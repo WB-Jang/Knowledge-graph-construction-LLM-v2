@@ -1,8 +1,20 @@
 """PDF 문서 처리 유틸리티"""
 import os
+import re
 from typing import Optional
 import fitz  # PyMuPDF
 from pathlib import Path
+
+# 법제처 국가법령정보센터 배포 PDF의 페이지 머리말 패턴
+# 예: "법제처                    5                    국가법령정보센터\n자본시장과 금융투자업에 관한 법률 시행령\n"
+_PAGE_HEADER_RE = re.compile(
+    r'법제처[ \t]+\d+[ \t]+국가법령정보센터[^\n]*\n(?:[^\n]+\n)?'
+)
+
+
+def remove_page_headers(text: str) -> str:
+    """PDF 추출 텍스트에서 페이지 머리말(법제처 N 국가법령정보센터 + 법령명 줄)을 제거한다."""
+    return _PAGE_HEADER_RE.sub('', text)
 
 
 def extract_text_from_pdf(pdf_path: str) -> str:

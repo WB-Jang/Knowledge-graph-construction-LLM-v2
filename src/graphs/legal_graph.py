@@ -149,8 +149,14 @@ class LegalKnowledgeGraphWorkflow:
         for i, entry in enumerate(main_raw, 1):
             art_no = entry.get("article_number") or "N/A"
             hang_no = entry.get("hang_number")
-            label = f"{art_no}" + (f" ({'①②③④⑤⑥⑦⑧⑨⑩'[hang_no-1] if hang_no and hang_no <= 10 else f'항{hang_no}'})"
-                                   if hang_no else "")
+            ho_no = entry.get("ho_number")
+            if hang_no:
+                unit_label = f" ({'①②③④⑤⑥⑦⑧⑨⑩'[hang_no-1] if hang_no <= 10 else f'항{hang_no}'})"
+            elif ho_no:
+                unit_label = f" [제{ho_no}호]"
+            else:
+                unit_label = ""
+            label = f"{art_no}{unit_label}"
 
             cross_refs = entry.get("cross_law_refs", [])
             law_title = state["document"].title
@@ -162,6 +168,7 @@ class LegalKnowledgeGraphWorkflow:
             if art_no and art_no != "N/A":
                 entity.article_number = art_no
             entity.hang_number = hang_no
+            entity.ho_number = ho_no
             entity.article_title = entry.get("article_title")
             entity.cross_law_refs = cross_refs
             entity.intra_law_refs = entry.get("intra_law_refs", [])

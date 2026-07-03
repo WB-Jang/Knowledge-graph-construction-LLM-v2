@@ -202,9 +202,21 @@ class RelationExtractionChain:
             for e in (local_context or [])
         ])
 
+        _GLOBAL_EXCERPT = 160  # DEFINITION full_text 최대 발췌 길이
+
+        def _global_line(e: LegalEntity) -> str:
+            ho_tag = f" 제{e.ho_number}호" if getattr(e, 'ho_number', None) else ""
+            base = (f"- [{e.article_number}{_hang_label(e)}{ho_tag}]"
+                    f" ({e.entity_type}): {e.concept}")
+            # 정의 조항은 실제 정의 내용을 발췌해 LLM이 용어를 해소할 수 있도록 함
+            if e.entity_type in ("DEFINITION", "CONCEPT") and e.full_text:
+                excerpt = (e.full_text[:_GLOBAL_EXCERPT].rstrip()
+                           + ("…" if len(e.full_text) > _GLOBAL_EXCERPT else ""))
+                return f"{base} | {excerpt}"
+            return base
+
         global_context_str = "\n".join([
-            f"- [{e.article_number}{_hang_label(e)}] ({e.entity_type}): {e.concept}"
-            for e in (global_context or [])
+            _global_line(e) for e in (global_context or [])
         ])
 
         hang_number_str = (circled[entity.hang_number - 1]

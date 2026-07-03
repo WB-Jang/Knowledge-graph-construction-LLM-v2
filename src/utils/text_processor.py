@@ -256,7 +256,8 @@ _CIRCLED_TO_INT = {c: i + 1 for i, c in enumerate(_CIRCLED)}
 # 내부 참조(제16조제1항 → 뒤에 '제'), 인용(제5조, → 뒤에 ',', 제33조에 → 뒤에 '에')은
 # 괄호가 따라오지 않으므로 경계로 잡히지 않는다. 부칙은 괄호 없이 인정.
 _ARTICLE_BOUNDARY_RE = re.compile(
-    r'(제\s*\d+\s*조(?:의\s*\d+)?(?=\s*\()|부\s*칙(?:\s*<[^>]*>)?)'
+    # 부칙 뒤에 '제N조' 형태(본문 내 참조)가 오면 section header가 아닌 인용이므로 제외
+    r'(제\s*\d+\s*조(?:의\s*\d+)?(?=\s*\()|부\s*칙(?!\s*제\s*\d)(?:\s*<[^>]*>)?)'
 )
 _ARTICLE_NUM_RE = re.compile(r'제\s*(\d+)\s*조(?:의\s*(\d+))?')
 _CHAPTER_FINDER = re.compile(r'제\s*(\d+)\s*장')
@@ -264,26 +265,41 @@ _SECTION_FINDER = re.compile(r'제\s*(\d+)\s*절')
 _HANG_FINDER = re.compile(r'[' + _CIRCLED + r']')
 _TITLE_RE = re.compile(r'제\s*\d+\s*조(?:의\s*\d+)?\s*\(([^)]*)\)')
 
+# 호(号) 마커: 줄 시작에 위치한 숫자호(1. 2.)·한글호(가. 나.)
+# (?!\d) → 날짜(2015. 10.) 오탐 방지; re.MULTILINE → ^ = 줄 시작
+# 숫자호와 한글호를 별도로 탐지해 "숫자호 안의 목(가. 나.)" 혼용 방지
+_NUM_HO_FINDER = re.compile(r'^[ \t]*(\d+)\.\s+(?!\d)', re.MULTILINE)
+_KOR_HO_FINDER = re.compile(
+    r'^[ \t]*([가나다라마바사아자차카타파하])\.\s+', re.MULTILINE
+)
+_KOR_HO_MAP = {c: i + 1 for i, c in enumerate('가나다라마바사아자차카타파하')}
 
-# 문제 2: 항 단위 최대 문자 수. 초과하면 경고 (현재는 분할하지 않고 경고만)
-# 이 값을 초과하는 항은 LLM이 긴 입력으로 인해 잘릴 수 있음을 로그로 알림
+# 항 단위 최대 문자 수. 초과하면 경고 (분할하지 않고 경고만)
 HANG_MAX_CHARS = int(os.getenv("HANG_MAX_CHARS", "3000"))
 
 
 def _make_unit(article_number, hang_number, structural_index, full_text,
-               article_title, is_addendum, cross_law_refs=None, intra_law_refs=None):
-    """항 단위 딕셔너리를 생성한다.
+               article_title, is_addendum, cross_law_refs=None, intra_law_refs=None,
+               ho_number=None):
+    """항/호 단위 딕셔너리를 생성한다.
 
     cross_law_refs: 타 법령(「법명」) 조항 참조 — HGT 다법령 통합 추론 학습용 핵심 특성.
     intra_law_refs: 본 법령 내부 조항 상호참조 — REFERS_TO 엣지용.
+    ho_number: 호 분할 시 설정(1=첫 번째 호); 항 분할이면 None.
     """
     if len(full_text) > HANG_MAX_CHARS:
-        label = f"{article_number}" + (f" 항{hang_number}" if hang_number else "")
-        print(f"  ⚠️  [parser] {label} 항 텍스트가 길어 LLM 입력 잘림 위험 "
+        if ho_number:
+            label = f"{article_number} 제{ho_number}호"
+        elif hang_number:
+            label = f"{article_number} 항{hang_number}"
+        else:
+            label = article_number
+        print(f"  ⚠️  [parser] {label} 텍스트가 길어 LLM 입력 잘림 위험 "
               f"({len(full_text)}자 > {HANG_MAX_CHARS}자 기준)")
     return {
         "article_number": article_number,
         "hang_number": hang_number,
+        "ho_number": ho_number,
         "structural_index": structural_index,
         "full_text": full_text,
         "article_title": article_title,
@@ -293,22 +309,63 @@ def _make_unit(article_number, hang_number, structural_index, full_text,
     }
 
 
+def _split_block_into_ho(block, article_number, article_int, chapter, section,
+                         article_title, is_addendum):
+    """항이 없는 조 블록을 호(1. 2. / 가. 나.) 단위로 분할.
+
+    숫자호(1. 2. 3.)를 우선 탐지하고, 없으면 한글호(가. 나. 다.)로 fallback.
+    이렇게 하면 숫자호 블록 내부의 목(가. 나.)을 독립 호로 오인하지 않는다.
+    호 2개 미만 또는 첫 번호가 1이 아니면 빈 리스트 반환 — caller가 1-unit fallback 처리.
+    """
+    num_positions = [(m.start(), int(m.group(1))) for m in _NUM_HO_FINDER.finditer(block)]
+    kor_positions = [(m.start(), _KOR_HO_MAP[m.group(1)])
+                     for m in _KOR_HO_FINDER.finditer(block)]
+
+    # 숫자호 우선: 1부터 시작하고 2개 이상
+    if len(num_positions) >= 2 and num_positions[0][1] == 1:
+        ho_positions = num_positions
+    # 한글호 fallback: 가(=1)부터 시작하고 2개 이상
+    elif len(kor_positions) >= 2 and kor_positions[0][1] == 1:
+        ho_positions = kor_positions
+    else:
+        return []
+
+    stem = clean_text(block[:ho_positions[0][0]])
+    units = []
+    for j, (pos, ho_no) in enumerate(ho_positions):
+        end = ho_positions[j + 1][0] if j + 1 < len(ho_positions) else len(block)
+        ho_text = block[pos:end]
+        full = clean_text(f"{stem}\n{ho_text}".strip() if stem else ho_text.strip())
+        units.append(_make_unit(
+            article_number, None, [chapter, section, article_int, None],
+            full, article_title, is_addendum,
+            extract_cross_law_refs(ho_text),
+            extract_intra_law_refs(ho_text),
+            ho_number=ho_no,
+        ))
+    return units
+
+
 def _split_block_into_hang(block, article_number, article_int, chapter, section,
                            article_title, is_addendum):
-    """조 블록을 항(①②③) 단위로 분할. 항이 없으면 조 전체를 1단위로 반환.
+    """조 블록을 항(①②③) 단위로 분할.
 
-    문제 1 대응: 각 항 full_text 앞에 조 제목(stem)을 붙여 "이 조항", "이 자" 같은
-    대명사를 LLM이 맥락으로 해소할 수 있도록 한다.
-    항별로 타 법령 참조(cross)와 본 법령 내부 참조(intra)를 각각 추출해 저장한다.
+    항이 없으면 호(1. 2. / 가. 나.) 단위 분할을 시도하고, 호도 없으면 조 전체를 1단위로 반환.
+    각 항/호 full_text 앞에 조 제목(stem)을 붙여 대명사("이 조항")를 LLM이 해소하도록 한다.
     """
     hang_positions = [(m.start(), _CIRCLED_TO_INT[m.group(0)])
                       for m in _HANG_FINDER.finditer(block)]
 
-    # 조 제목/본문 머리말(첫 항 이전 텍스트) = context stem (문제 1)
     stem_end = hang_positions[0][0] if hang_positions else len(block)
     stem = clean_text(block[:stem_end])
 
     if not hang_positions:
+        # 항 없음 → 호 단위 분할 시도
+        ho_units = _split_block_into_ho(block, article_number, article_int,
+                                        chapter, section, article_title, is_addendum)
+        if ho_units:
+            return ho_units
+        # 호도 없음 → 조 전체를 1 unit으로
         clean_block = clean_text(block)
         return [_make_unit(article_number, None, [chapter, section, article_int, None],
                            clean_block, article_title, is_addendum,
@@ -319,7 +376,6 @@ def _split_block_into_hang(block, article_number, article_int, chapter, section,
     for j, (pos, hno) in enumerate(hang_positions):
         end = hang_positions[j + 1][0] if j + 1 < len(hang_positions) else len(block)
         hang_text = block[pos:end]
-        # 조 제목(stem)을 context로 앞에 부착 → "이 조항"="stem에 정의된 해당 조항" 해소
         full = clean_text(f"{stem}\n{hang_text}".strip() if stem else hang_text.strip())
         units.append(_make_unit(article_number, hno,
                                 [chapter, section, article_int, hno],

@@ -9,8 +9,7 @@ from rich.prompt import Prompt, Confirm
 
 from models.schemas import LegalDocument
 from graphs.legal_graph import LegalKnowledgeGraphWorkflow
-from utils.pdf_processor import extract_text_from_pdf, get_pdf_metadata, list_pdf_files
-from utils.text_processor import clean_text
+from utils.pdf_processor import extract_text_from_pdf, get_pdf_metadata, list_pdf_files, remove_page_headers
 from utils.common_utils import check_gpu, test_llm_connection, save_to_memgraph, display_result_tables
 from utils.export_utils import export_all
 # 환경 변수 로드
@@ -78,11 +77,10 @@ def process_pdf_document(pdf_path: str):
     console.print(f"\n📄 PDF 파일 읽기 중: {Path(pdf_path).name}", style="bold blue")
     
     try:
-        # PDF에서 텍스트 추출
+        # PDF에서 텍스트 추출 후 페이지 머리말만 제거 (줄바꿈 보존)
+        # clean_text는 각 항 단위 텍스트 생성 시(_make_unit) 적용되므로 여기선 제거하지 않음
         content = extract_text_from_pdf(pdf_path)
-        
-        # text_processor를 사용하여 텍스트 정제 (파싱은 workflow 내부에서 수행)
-        content = clean_text(content)
+        content = remove_page_headers(content)
 
         metadata = get_pdf_metadata(pdf_path)
         

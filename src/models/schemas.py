@@ -15,8 +15,9 @@ class LegalEntity(BaseModel):
     """GNN 및 관계 추출에 최적화된 법률 개체 — 항(項) 단위"""
     article_number: Optional[str] = Field(default=None, description="조항 번호 (예: 제28조)")
     hang_number: Optional[int] = Field(default=None, description="항 번호 (①=1, ②=2 …; 항 없으면 None)")
+    ho_number: Optional[int] = Field(default=None, description="호 번호 (1=제1호 …; 호 분할 시 설정, 그 외 None)")
     article_title: Optional[str] = Field(default=None, description="조 제목 (괄호 안 이름)")
-    structural_index: List[Optional[int]] = Field(default=[], description="계층 인덱스 [장, 절, 조, 항]")
+    structural_index: List[Optional[int]] = Field(default=[], description="계층 인덱스 [장, 절, 조, 항] 또는 [장, 절, 조, None] (호 분할 시)")
     entity_type: Optional[str] = Field(description="노드 타입 (ACTOR, CONCEPT, REGULATION, PENALTY 등)")
     concept: Optional[str] = Field(description="핵심 개념")
     subject: Optional[str] = Field(default=None, description="의무 주체 (ACTOR일 경우)")
