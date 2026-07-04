@@ -125,16 +125,16 @@ def process_pdf_document(pdf_path: str):
             clear_existing = Confirm.ask("   기존 데이터를 삭제하시겠습니까?", default=False)
             save_to_memgraph(result, clear_existing=clear_existing)
         
-        return result
-        
+        return result, out_dir
+
     except FileNotFoundError as e:
         console.print(f"\n❌ {e}", style="bold red")
-        return None
+        return None, None
     except Exception as e:
         console.print(f"\n❌ PDF 처리 중 오류 발생: {e}", style="bold red")
         import traceback
         console.print(traceback.format_exc(), style="red")
-        return None
+        return None, None
 
 
 def main():
@@ -158,8 +158,8 @@ def main():
         sys.exit(1)
     
     # PDF 문서 처리
-    result = process_pdf_document(pdf_path)
-    
+    result, out_dir = process_pdf_document(pdf_path)
+
     if result:
         console.print("\n" + "=" * 80, style="bold cyan")
         console.print("✨ 모든 작업이 완료되었습니다!", style="bold green")
