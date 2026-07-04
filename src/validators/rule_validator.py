@@ -25,6 +25,15 @@ _UNKNOWN_RELATIONS_PATH = os.path.join(
 )
 
 
+def configure_output_dir(output_dir: str) -> None:
+    """출력 디렉토리를 지정하여 unknown_relations.csv 저장 경로를 변경한다.
+
+    process_pdf.py에서 워크플로우 시작 전에 호출한다.
+    """
+    global _UNKNOWN_RELATIONS_PATH
+    _UNKNOWN_RELATIONS_PATH = os.path.join(output_dir, "unknown_relations.csv")
+
+
 def flush_unknown_relations():
     """세션 종료 시 또는 수동 호출로 미등록 relation을 CSV에 기록한다."""
     if not _UNKNOWN_RELATION_COUNTER:

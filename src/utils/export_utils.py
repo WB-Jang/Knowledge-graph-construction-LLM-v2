@@ -12,6 +12,16 @@ def _make_output_dir(base_name: str) -> str:
     out_dir = os.path.join(OUTPUT_DIR, f"{base_name}_{timestamp}")
     os.makedirs(out_dir, exist_ok=True)
     return out_dir
+
+
+def make_output_dir(doc_id: str) -> str:
+    """처리 시작 전 출력 디렉토리를 미리 생성하고 경로를 반환한다.
+
+    워크플로우와 export_all이 동일한 디렉토리를 공유하도록 process_pdf.py에서
+    workflow 생성 전에 호출한다.
+    """
+    safe = "".join(c if c.isalnum() or c in "-_" else "_" for c in doc_id)
+    return _make_output_dir(safe)
 def export_nodes_csv(entities: List[LegalEntity], filepath: str):
     """노드를 CSV로 저장"""
     fieldnames = [
@@ -145,16 +155,24 @@ def export_summary_txt(document: LegalDocument, filepath: str):
         f.write("=== TRIPLETS ===\n")
         for t in document.triplets:
             f.write(f"[{t.article_number}] {t.subject} --[{t.relation}]--> {t.object}  (confidence={t.confidence:.2f})\n")
-def export_all(document: LegalDocument, base_name: Optional[str] = None) -> str:
+def export_all(document: LegalDocument,
+               base_name: Optional[str] = None,
+               out_dir: Optional[str] = None) -> str:
     """노드와 트리플을 CSV, TSV, TXT 세 가지 형식으로 모두 저장.
+
+    Args:
+        out_dir: 미리 생성된 출력 디렉토리. 지정 시 새 디렉토리를 만들지 않는다.
+                 process_pdf.py에서 make_output_dir()로 생성한 경로를 전달한다.
     Returns:
         저장된 디렉토리 경로
     """
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    base_name = base_name or document.doc_id or "output"
-    # 파일명에 사용할 수 없는 문자 제거
-    safe_base = "".join(c if c.isalnum() or c in "-_" else "_" for c in base_name)
-    out_dir = _make_output_dir(safe_base)
+    if out_dir is None:
+        base_name = base_name or document.doc_id or "output"
+        safe_base = "".join(c if c.isalnum() or c in "-_" else "_" for c in base_name)
+        out_dir = _make_output_dir(safe_base)
+    else:
+        os.makedirs(out_dir, exist_ok=True)
     export_nodes_csv(document.entities, os.path.join(out_dir, f"nodes_{timestamp}.csv"))
     export_triplets_csv(document.triplets, os.path.join(out_dir, f"triplets_{timestamp}.csv"))
     export_nodes_tsv(document.entities, os.path.join(out_dir, f"nodes_{timestamp}.tsv"))

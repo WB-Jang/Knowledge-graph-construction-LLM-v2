@@ -11,7 +11,8 @@ from models.schemas import LegalDocument
 from graphs.legal_graph import LegalKnowledgeGraphWorkflow
 from utils.pdf_processor import extract_text_from_pdf, get_pdf_metadata, list_pdf_files, remove_page_headers
 from utils.common_utils import check_gpu, test_llm_connection, save_to_memgraph, display_result_tables
-from utils.export_utils import export_all
+from utils.export_utils import export_all, make_output_dir
+from validators.rule_validator import configure_output_dir
 # 환경 변수 로드
 load_dotenv()
 
@@ -83,23 +84,29 @@ def process_pdf_document(pdf_path: str):
         content = remove_page_headers(content)
 
         metadata = get_pdf_metadata(pdf_path)
-        
+
         console.print(f"✅ PDF 읽기 완료 - {len(content)} 문자, {metadata['pages']} 페이지", style="green")
-        
+
         # 법률 문서 객체 생성
-        title = metadata.get('title') or metadata.get('subject') or Path(pdf_path).stem
-        
+        doc_id = Path(pdf_path).stem
+        title = metadata.get('title') or metadata.get('subject') or doc_id
+
         document = LegalDocument(
-            doc_id=Path(pdf_path).stem,
+            doc_id=doc_id,
             title=title,
             law_number=f"PDF 문서 - {Path(pdf_path).name}",
             enforcement_date=None,
             content=content
         )
-        
+
+        # 출력 디렉토리를 미리 생성 — DLQ·unknown_relations·nodes·triplets가 같은 경로에 저장됨
+        out_dir = make_output_dir(doc_id)
+        configure_output_dir(out_dir)
+        console.print(f"📁 출력 디렉토리: {out_dir}", style="dim")
+
         # 워크플로우 실행
         console.print("\n🚀 법률 지식 그래프 생성 시작...", style="bold green")
-        workflow = LegalKnowledgeGraphWorkflow()
+        workflow = LegalKnowledgeGraphWorkflow(output_dir=out_dir)
 
         # 주의: console.status(Live 스피너)로 감싸면 내부 print 진행 로그가
         # 스피너에 덮여 보이지 않으므로, 진행 상황이 보이도록 그대로 실행한다.
@@ -157,7 +164,7 @@ def main():
         console.print("\n" + "=" * 80, style="bold cyan")
         console.print("✨ 모든 작업이 완료되었습니다!", style="bold green")
         console.print("=" * 80, style="bold cyan")
-        export_all(result)
+        export_all(result, out_dir=out_dir)
     else:
         console.print("\n❌ 처리 실패", style="bold red")
         sys.exit(1)

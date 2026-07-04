@@ -25,9 +25,9 @@ from utils.text_processor import split_into_units
 MAX_RETRIES = int(os.getenv("MAX_RETRIES", "3"))
 # 의미 유사도 기반 동적 글로벌 컨텍스트 (옵션, 기본 비활성화)
 ENABLE_SEMANTIC_GLOBAL_CONTEXT = os.getenv("ENABLE_SEMANTIC_GLOBAL_CONTEXT", "false").lower() == "true"
-DLQ_PATH = os.path.join(
+_DEFAULT_DLQ_DIR = os.path.join(
     os.path.dirname(os.path.dirname(os.path.dirname(__file__))),
-    "data", "output", "dead_letter_queue.csv"
+    "data", "output"
 )
 
 
@@ -43,11 +43,11 @@ class GraphState(TypedDict):
     errors: List[str]
 
 
-def _append_dlq(article_number: str, full_text: str, reason: str, feedback: str):
+def _append_dlq(dlq_path: str, article_number: str, full_text: str, reason: str, feedback: str):
     """Append a failed article to the Dead Letter Queue CSV."""
-    os.makedirs(os.path.dirname(DLQ_PATH), exist_ok=True)
-    write_header = not os.path.exists(DLQ_PATH)
-    with open(DLQ_PATH, "a", newline="", encoding="utf-8-sig") as f:
+    os.makedirs(os.path.dirname(dlq_path), exist_ok=True)
+    write_header = not os.path.exists(dlq_path)
+    with open(dlq_path, "a", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, fieldnames=["timestamp", "article_number", "reason", "feedback", "full_text"])
         if write_header:
             writer.writeheader()
@@ -63,7 +63,7 @@ def _append_dlq(article_number: str, full_text: str, reason: str, feedback: str)
 class LegalKnowledgeGraphWorkflow:
     """법률 지식 그래프 생성 워크플로우 (v2)"""
 
-    def __init__(self):
+    def __init__(self, output_dir: Optional[str] = None):
         self.formatter = FormattingChain()
         self.entity_chain = EntityExtractionChain()
         self.relation_chain = RelationExtractionChain()
@@ -71,6 +71,11 @@ class LegalKnowledgeGraphWorkflow:
         self.pipeline_version = os.getenv("PIPELINE_VERSION", "2.0")
         self.generator_model = os.getenv("GENERATOR_MODEL", "google/gemma-4-26b-a4b-it")
         self.evaluator_model = os.getenv("EVALUATOR_MODEL", "deepseek/deepseek-v4-flash")
+        # DLQ 경로: 미리 생성된 출력 디렉토리가 있으면 그곳에, 없으면 기본 경로에 저장
+        self.dlq_path = os.path.join(
+            output_dir if output_dir else _DEFAULT_DLQ_DIR,
+            "dead_letter_queue.csv"
+        )
 
         # 옵션: 의미 유사도 기반 동적 글로벌 컨텍스트 선택기 (기본 비활성화)
         self.semantic_selector = None
@@ -287,6 +292,7 @@ class LegalKnowledgeGraphWorkflow:
                     # All retries exhausted — write to DLQ
                     print(f"  ⛔ [DLQ] {entity.article_number} failed after {MAX_RETRIES+1} attempts")
                     _append_dlq(
+                        dlq_path=self.dlq_path,
                         article_number=entity.article_number,
                         full_text=entity.full_text,
                         reason=eval_result.reason,
