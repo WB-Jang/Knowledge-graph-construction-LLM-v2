@@ -1,294 +1,198 @@
-# Legal Knowledge Graph v2 🏛️
-## Generator–Evaluator–Reflection Edition
+# Legal Knowledge Graph Construction with LLM (v2)
 
-한국어 법률 문서를 LLM과 Memgraph를 활용하여 **고품질** 지식 그래프로 변환하는 프로젝트입니다.
+**한국어 법령을 생성–검증–평가 반영 루프로 지식그래프화하는 파이프라인**
 
-문서가 입력되면 초소형 LLM이 Markdown으로 정규화하고, 단순·결정론적 파싱을 거쳐
-생성 모델이 노드/트리플을 만들고, 평가 모델이 실시간으로 품질(완전성·충실성)을
-판정하여 부족하면 조항 단위로 재생성하는 **다중 모델 반영(Reflection) 루프**가 핵심입니다.
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-workflow-1C3C3C)
+![Pydantic](https://img.shields.io/badge/Pydantic-schema-E92063)
+![OpenRouter](https://img.shields.io/badge/LLM-OpenRouter-6566F1)
+![Memgraph](https://img.shields.io/badge/Memgraph-graph%20DB-FB6E00)
 
----
+<br>
 
-## 🏗️ 파이프라인 아키텍처 (v2)
+## 한눈에 보기
 
-```
-Document(PDF) 입력
-  │
-  ├─ [A] Formatter LLM (mistral-nemo)
-  │       PDF 원문 → Markdown 정규화 (## 제N조 헤딩)
-  │       ※ 출력이 원문의 80% 미만이면 원문 그대로 폴백 (truncation 방지)
-  │
-  ├─ [B] 단순 파싱 (split_markdown_articles)
-  │       State Machine 파서: 장(章)/절(節)/조(條) 추적 → structural_index 산출
-  │       부칙(附則)은 back_raw로 격리 (본문 오염 방지)
-  │       ※ Markdown 헤딩이 없으면 정규식 파서로 자동 폴백
-  │
-  └─ 조항(Article) 단위 루프 ──────────────────────────────────┐
-        │                                                      │
-        ├─ [C] Generator LLM (gemma-4-26b-a4b-it)              │
-        │       노드(LegalEntity) + 트리플(GraphTriplet) 생성  │
-        │       ※ article_number·structural_index는 파서 값으로 │
-        │         덮어써 환각 방지                              │
-        │                                                      │
-        ├─ [D] 규칙 기반 검증 (rule_validator, 무비용)         │
-        │       조항번호 형식·관계 enum·명사구 길이·자기참조·   │
-        │       빈 값·신뢰도 범위 검사 → 위반 트리플 필터링     │
-        │                                                      │
-        ├─ [E] Evaluator LLM (deepseek-v4-flash, 전수 평가)    │
-        │       완전성(0~5) + 충실성(0~5) 채점 → PASS/FAIL     │
-        │                                                      │
-        ├─ PASS → 트리플 수집 ─────────────────────────────────┤
-        │                                                      │
-        └─ FAIL → 피드백 주입 후 재생성 (max_retries=3) ───────┘
-                  └─ 3회 초과 실패 시 Dead Letter Queue(DLQ)로 격리
-                       data/output/dead_letter_queue.csv
+| 항목 | 내용 |
+|---|---|
+| **입력** | 법령 PDF 또는 법제처 Open API (법률·시행령·행정규칙) |
+| **처리** | 텍스트 정규화 → 조·항·호 계층 파싱 → 노드·관계 생성 → 규칙 검증 → LLM 평가·재생성 |
+| **모델** | Formatter `mistral-nemo` · Generator `gemma-4-26b-a4b-it` · Evaluator `deepseek-v4-flash` |
+| **구축 결과** | 금융 법령 30종 : 노드 10,702 · 트리플 26,572 / 일반 법령 20종 : 노드 8,725 · 트리플 12,649 |
+| **스키마 준수** | 관계명 68.2% (v1) → 100% (v2, 검증 통과 기준) · 노드 타입 83.4% → 95.9% |
+| **활용** | 석사 학위논문 「법령 구조 정보를 활용한 금융 규제 질의응답 검색」 법령 그래프 기반 |
 
-  → 전역 중복 제거(validate_graph)
-  → Memgraph 저장 + pipeline 버전 속성 부여
-  → CSV/TSV/TXT export
+<br>
+
+## 파이프라인
+
+```mermaid
+flowchart LR
+    A[법령 PDF<br/>법제처 API] --> B[Formatter<br/>텍스트 정규화]
+    B --> C[계층 파서<br/>조·항·호 · 참조 추출]
+    C --> D[Generator<br/>노드 + 트리플]
+    D --> E[규칙 검증<br/>Enum · 형식 · 자기참조]
+    E --> F[Evaluator<br/>완전성 · 충실성]
+    F -- PASS --> G[중복 제거]
+    F -- "FAIL : 피드백 주입 후 재생성 (최대 3회)" --> D
+    F -. 4회 실패 .-> H[DLQ 격리]
+    G --> I[(Memgraph)]
+    G --> J[CSV / TSV]
 ```
 
-### 버전 추적 (pipeline versioning)
+| 단계 | 구현 | 위치 |
+|---|---|---|
+| 정규화 | 줄바꿈 복원·머리말 제거·항 번호 복원, 길이 비율(0.8~1.3) 이탈 청크는 원문 사용 | [`chains/formatting_chain.py`](src/chains/formatting_chain.py) |
+| 계층 파싱 | 조·항·호 단위 분할, 장·절 계층 인덱스, 타법(「법명」)·내부 조항 참조 추출 | [`utils/text_processor.py`](src/utils/text_processor.py) |
+| 생성 | 항 단위 노드 + 트리플 생성, Global·Local 컨텍스트 주입 | [`chains/entity_extraction_chain.py`](src/chains/entity_extraction_chain.py) · [`chains/relation_extraction_chain.py`](src/chains/relation_extraction_chain.py) |
+| 규칙 검증 | 관계명 정규화(활용형·동의어) 후 Enum 검사, 미등록 관계 필터링·집계 | [`validators/rule_validator.py`](src/validators/rule_validator.py) |
+| LLM 평가 | 완전성·충실성 각 0~5점, PASS 판정 + 점수 0.7 이상 통과, 실패 시 피드백 재생성 | [`chains/evaluator_chain.py`](src/chains/evaluator_chain.py) |
+| 워크플로우 | LangGraph 상태 그래프, 재시도·DLQ·중복 제거 | [`graphs/legal_graph.py`](src/graphs/legal_graph.py) |
 
-업그레이드된 코드로 생성한 그래프 데이터를 별도로 구분할 수 있도록,
-모든 노드·엣지·문서에 다음 메타데이터를 부여합니다. Memgraph와 CSV/TSV
-export 양쪽에 기록됩니다.
+<br>
 
-| 속성 | 설명 |
-| --- | --- |
-| `pipeline_version` | 파이프라인 버전 (기본 `2.0`) |
-| `generator_model` | 노드·트리플 생성 모델 ID |
-| `evaluator_model` | 품질 평가 모델 ID |
-| `eval_score` | 평가 점수 (0.0~1.0) |
-| `retry_count` | 재생성 시도 횟수 |
+## 핵심 설계
+
+**1. 구조는 파서, 의미는 LLM**
+- 조·항·호 번호, 계층 인덱스, 참조 관계는 결정론적 파서 값으로 LLM 출력을 덮어씀 → 구조 환각 방지
+- 정규화본과 원문을 모두 파싱해 단위 수가 많은 쪽 채택 → 조항 누락 방지
+
+**2. 생성–검증–평가 반영 루프**
+- 무비용 규칙 검증 → LLM 평가 → 실패 시 평가 피드백을 주입해 재생성 (최대 3회)
+- 4회 실패 단위는 `dead_letter_queue.csv`로 격리, 미등록 관계는 `unknown_relations.csv`로 집계
+
+**3. 컨텍스트 주입**
+- Global : 문서 앞 3개 조항(목적·정의·적용범위) · Local : 직전 3개 단위
+- 옵션 : 의미 유사도 기반 동적 앵커 선택 (`ENABLE_SEMANTIC_GLOBAL_CONTEXT`)
+
+**4. 법령 간 참조 그래프**
+- 타법 참조 포함 노드 : 금융 1,645개 (15.4%) · 일반 1,209개 (13.9%)
+- Memgraph에 `ExternalLaw`·`ExternalArticle` 노드로 연결 → 다법령 질의 탐색 가능
+
+**5. 버전 추적**
+- 모든 노드·엣지에 `pipeline_version` · `generator_model` · `evaluator_model` · `eval_score` · `retry_count` 기록
+
+<br>
+
+## 스키마
+
+| 구분 | 값 |
+|---|---|
+| 노드 단위 | 항 (항이 없으면 조, 필요 시 호) |
+| 노드 타입 `entity_type` | ACTOR · CONCEPT · REGULATION · PENALTY · PROCEDURE · DEFINITION |
+| 법적 강제성 `legal_force` | MANDATORY · PROHIBITIVE · PERMISSIVE · DEFINITIONAL |
+| 노드 속성 | 조·항·호 번호, 조 제목, 계층 인덱스, 핵심 개념, 주체·행위·대상, 원문, 타법·내부 참조 |
+
+| 관계 대분류 (6종) | 대표 관계 유형 (전체 60종, [`models/schemas.py`](src/models/schemas.py)) |
+|---|---|
+| STRUCTURE | 상위조항 · 참조함 · 준용함 · 위임함 · 근거함 |
+| LOGICAL | 정의함 · 구성함 · 예외로함 · 제외함 · 간주함 · 조건임 · 정함 |
+| ACTION | 요구함 · 제출함 · 공시함 · 금지함 · 허용함 · 권한을가짐 · 준수함 |
+| REPORT | 보고함 · 협조함 · 통보함 |
+| SANCTION | 처벌대상임 · 과태료대상임 · 책임이있음 · 위반함 |
+| SCOPE | 적용대상임 |
+
+<br>
+
+## 스키마 준수율 (v1 → v2)
+
+| 항목 | v1 (10종) | v2 금융 (30종) | v2 일반 (20종) |
+|---|---:|---:|---:|
+| 관계명 Enum 일치 | 68.2% | **100%** | **100%** |
+| 관계 대분류 일치 | 99.9% | 99.9% | 99.8% |
+| 노드 타입 일치 | 83.4% | **95.9%** | **95.6%** |
+| 법적 강제성 일치 | 65.1% | **95.5%** | **95.4%** |
+
+- v1 : 관계 19종, 관계명 검증 없음 → 비표준 관계명 2,079가지 (`위반함`·`정한다`·`할 수 있다` 등)
+- v2 개선
+  1. `unknown_relations.csv` 빈도 분석 기반 Enum 확장 (19종 → 60종), 프롬프트 동기화
+  2. 활용형·동의어 정규화 (`취소할 수 있다` → `취소함`, `보관함` → `보존함`)
+  3. 규칙 검증으로 미등록 관계 필터링 → 검증 통과 트리플 100% Enum 일치
+- 사후 정규화 한계 : v1 산출물을 v2 Enum·정규화로 재판정 시 68.2% → 74.8% → 생성 단계 개선(프롬프트·Enum 동기화)과 검증 필터 병행
+
+**남은 과제**
+
+| 항목 | 금융 | 일반 | 비고 |
+|---|---:|---:|---|
+| 첫 시도 평가 통과 | 44.1% | 31.7% | 재생성 루프 의존도 높음 |
+| 재시도 상한(3회) 도달 | 27.4% | 46.8% | 최종 통과 또는 DLQ |
+| 평균 평가 점수 | 0.833 | 0.773 | 일반 법령에서 낮음 |
+| 노드 타입에 강제성 값 혼입 | 281건 | 274건 | 노드 필드 규칙 검증 미적용 |
+
+<br>
+
+## 실행 방법
+
+```bash
+pip install -r requirements.txt      # 선택 의존성 : requirements-optional.txt
+cp .env.example .env                 # OPENROUTER_API_KEY 필수, 법제처 API 사용 시 LAW_OC
+cd src                               # 모든 스크립트는 src/ 안에서 실행
+```
+
+| 용도 | 명령 |
+|---|---|
+| 샘플 텍스트 검증 | `python main.py` |
+| PDF 변환 (`data/pdfs/`에 PDF 배치) | `python process_pdf.py` |
+| 법제처 API 변환 | `python process_law_api.py "보험업법" "보험업법 시행령"` |
+| 본문·분할 결과만 확인 (LLM 미사용) | `python process_law_api.py "보험업법" --dump-only` |
+| 여러 법령 일괄 구축·통합 | `python build_law_graph.py --plan` → `--run` → `--merge` |
+| 테스트 | `pytest` (저장소 루트에서) |
+
+> Memgraph 저장은 선택 사항 : `docker run -p 7687:7687 -p 3000:3000 memgraph/memgraph-platform` 후 `MEMGRAPH_HOST=localhost`
+
+<br>
+
+## 결과 데이터
+
+| 경로 | 내용 |
+|---|---|
+| [`data/nodes.csv`](data/nodes.csv) · [`data/triplets.csv`](data/triplets.csv) | 금융 법령 30종 통합 그래프 |
+| [`data/law_api_graph/`](data/law_api_graph) | 일반 법령 20종 통합 그래프 (법령해석례 인용 상위 20개 법령) |
+| [`data/output/`](data/output) | 법령별 실행 결과 — 노드·트리플 CSV/TSV, 요약, DLQ, 미등록 관계, API 원문 |
 
 ```cypher
-// 예: v2 파이프라인으로 생성된 트리플만 조회
-MATCH (s:Entity)-[r:RELATION {pipeline_version: "2.0"}]->(o:Entity)
-RETURN s.name, r.type, o.name, r.eval_score
-ORDER BY r.eval_score DESC;
-```
+// 그래프 모델
+(:Document)-[:CONTAINS]->(:Article {number, hang, entity_type, legal_force, concept, ...})
+(:Entity)-[:RELATION {type, relation_category, eval_score, pipeline_version}]->(:Entity)
+(:Article)-[:REFERS_TO_EXTERNAL]->(:ExternalArticle)-[:OF_LAW]->(:ExternalLaw)
 
----
-
-## 🤖 사용 모델 (OpenRouter)
-
-세 가지 역할 모두 OpenRouter 단일 프로바이더를 사용합니다. `.env`에서 변경 가능합니다.
-
-| 역할 | 환경변수 | 기본 모델 |
-| --- | --- | --- |
-| Formatter | `FORMATTER_MODEL` | `mistralai/mistral-nemo` |
-| Generator | `GENERATOR_MODEL` | `google/gemma-4-26b-a4b-it` |
-| Evaluator | `EVALUATOR_MODEL` | `deepseek/deepseek-v4-flash` |
-
----
-
-## 🚀 로컬에서 빠르게 실행하기 (Docker 불필요)
-
-OpenRouter API만 있으면 GPU·Docker 없이 CPU 환경에서 바로 실행할 수 있습니다.
-
-### 1. 클론 및 가상환경 설정
-
-```bash
-git clone https://github.com/WB-Jang/Knowledge-graph-construction-LLM-v2.git
-cd Knowledge-graph-construction-LLM-v2
-
-python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-
-pip install -r requirements.txt
-```
-
-> 💡 `requirements.txt`는 OpenRouter 단일 프로바이더 기준 최소 의존성입니다.
-> Groq·Gemini 등 다른 프로바이더나 GPU 확인이 필요하면 `requirements-optional.txt`를 추가 설치하세요.
-
-### 2. 환경 변수 설정
-
-```bash
-cp .env.example .env
-```
-
-`.env`에서 **최소한** 다음 두 가지만 설정하면 동작합니다:
-
-```bash
-LLM_PROVIDER=openrouter
-OPENROUTER_API_KEY=sk-or-...        # https://openrouter.ai/keys 에서 발급
-
-# (선택) 모델 변경 시
-FORMATTER_MODEL=mistralai/mistral-nemo
-GENERATOR_MODEL=google/gemma-4-26b-a4b-it
-EVALUATOR_MODEL=deepseek/deepseek-v4-flash
-
-# (선택) 반영 루프 파라미터
-MAX_RETRIES=3
-EVAL_PASS_THRESHOLD=0.7
-
-# (선택) 의미 유사도 기반 동적 글로벌 컨텍스트 — 기본 비활성화
-ENABLE_SEMANTIC_GLOBAL_CONTEXT=false
-```
-
-> 🧭 **의미 유사도 글로벌 컨텍스트 (옵션)**
-> `ENABLE_SEMANTIC_GLOBAL_CONTEXT=true`로 켜면, 각 조항의 관계를 추출할 때
-> 정적인 앞 3개 조항뿐 아니라 **현재 조항과 의미적으로 유사한 다른 조항**을
-> 동적으로 골라 글로벌 컨텍스트(참조 앵커)로 함께 주입합니다.
-> 기본 유사도 방식은 추가 의존성이 없는 `lexical`(문자 n-gram Jaccard)이며,
-> `SEMANTIC_SIMILARITY_METHOD=embedding`으로 임베딩 기반(코사인 유사도)으로
-> 바꿀 수 있습니다(이 경우 `langchain-openai`와 임베딩 API 키 필요).
-> 끄면(기본) 동작도, 추가 의존성도 없습니다.
-
-> ℹ️ Memgraph가 없어도 실행됩니다. 저장 단계는 건너뛰거나(프롬프트에서 N 선택)
-> 실패해도 경고만 출력하며, 결과는 항상 `data/output/`에 CSV/TSV/TXT로 저장됩니다.
-
-### 3. 실행
-
-스크립트는 `from models.schemas import ...` 형태의 임포트를 사용하므로
-반드시 **`src/` 디렉터리 안에서** 실행해야 합니다.
-
-#### (A) 샘플 텍스트로 빠르게 검증
-
-```bash
-cd src
-python main.py
-```
-
-내장된 짧은 샘플(개인정보 보호법 일부)로 전체 파이프라인을 한 번 돌려봅니다.
-API 연결·모델 응답·생성/평가 루프가 정상 동작하는지 확인하는 용도입니다.
-
-#### (B) 실제 PDF 처리
-
-```bash
-# 1) PDF를 data/pdfs/ 에 복사
-cp /path/to/법률문서.pdf data/pdfs/
-
-# 2) 처리 스크립트 실행 (src 디렉터리 안에서)
-cd src
-python process_pdf.py
-```
-
-실행하면:
-1. `data/pdfs/`의 PDF 목록이 표시됩니다 → 번호로 선택
-2. 텍스트 추출 → Formatter → 파싱 → 생성/평가 루프가 진행됩니다
-3. 콘솔에 조항별 `[eval]` PASS/FAIL과 점수가 출력됩니다
-4. Memgraph 저장 여부를 묻습니다 (없으면 N)
-5. 결과가 `data/output/<doc_id>_<timestamp>/`에 저장됩니다
-
-> ⚠️ 텍스트가 포함된 PDF여야 합니다. 스캔 이미지 PDF는 현재 미지원입니다.
-> ⚠️ 전수 평가(no sampling) 구조라 조항 수만큼 평가 모델 호출이 발생합니다.
-> 조항이 많은 문서는 시간·비용이 늘어날 수 있습니다.
-
-#### (C) 법제처 Open API로 처리 (PDF 없이)
-
-```bash
-# .env 에 LAW_OC=발급받은OC값 을 넣은 뒤 (src 디렉터리 안에서)
-cd src
-python process_law_api.py "보험업법" --dump-only   # LLM 없이 본문·분할 결과만 확인
-python process_law_api.py "보험업법" "보험업법 시행령" "보험업감독규정"
-python process_law_api.py --mst <법령일련번호> --efyd <시행일자>   # 특정 연혁·시행일 지정
-```
-
-본문의 출처만 다르고 변환은 (B)와 같습니다. `doc_id`도 PDF 파일명과 같은 형식
-(`법령명(법종)(제NNNNN호)(시행일자)`)으로 만들어집니다. 받은 원본 XML과 조립한 평문은
-출력 폴더에 `source_api.xml`, `source_text.txt`로 함께 저장됩니다. 부칙은 기본으로
-제외되며 `--include-addenda`로 포함할 수 있습니다. 법령명으로 받으면 현재 시행 중인 본문만
-받습니다(공포됐지만 아직 시행 전인 조문은 제외).
-
-### 4. 결과 확인
-
-```
-data/output/<doc_id>_<timestamp>/
-├── nodes_<ts>.csv / .tsv        # 노드 + pipeline 메타데이터 컬럼
-├── triplets_<ts>.csv / .tsv     # 트리플 + pipeline 메타데이터 컬럼
-└── summary_<ts>.txt             # 요약
-
-data/output/dead_letter_queue.csv  # 3회 재시도 후에도 실패한 조항 (있을 경우)
-```
-
----
-
-## 🐳 (선택) Memgraph로 그래프 저장·시각화
-
-저장·시각화까지 보려면 Memgraph가 필요합니다. Docker가 있다면:
-
-```bash
-docker run -p 7687:7687 -p 3000:3000 memgraph/memgraph-platform
-```
-
-`.env`에 호스트를 맞춘 뒤(`MEMGRAPH_HOST=localhost`) 실행하고, 처리 후
-저장 프롬프트에서 `Y`를 선택하면 됩니다.
-
-- **Memgraph Lab**: http://localhost:3000
-- **Bolt**: bolt://localhost:7687
-
-```cypher
-// 문서 조회
-MATCH (d:Document) RETURN d;
-
-// 특정 조항과 트리플
-MATCH (s:Entity)-[r:RELATION {article_number: "제1조"}]->(o:Entity)
-RETURN s, r, o;
-
-// 평가 점수가 높은 트리플 Top 10
+// 예 : 평가 점수 상위 트리플
 MATCH (s:Entity)-[r:RELATION]->(o:Entity)
-RETURN s.name, r.type, o.name, r.eval_score
-ORDER BY r.eval_score DESC LIMIT 10;
+RETURN s.name, r.type, o.name, r.eval_score ORDER BY r.eval_score DESC LIMIT 10;
 ```
 
----
+<br>
 
-## 🗂️ 프로젝트 구조
+## 저장소 구조
 
 ```
-├── requirements.txt              # 로컬 CPU 최소 의존성 (OpenRouter)
-├── requirements-optional.txt     # Groq/Gemini/torch/시각화 등 선택 의존성
-├── .env.example                  # 환경 변수 템플릿
+.
 ├── src/
-│   ├── llm/
-│   │   └── llm_client.py          # get_formatter/generator/evaluator_llm()
-│   ├── chains/
-│   │   ├── formatting_chain.py    # [A] Markdown 정규화
-│   │   ├── entity_extraction_chain.py    # [C] 노드 추출
-│   │   ├── relation_extraction_chain.py  # [C] 트리플 추출
-│   │   └── evaluator_chain.py     # [E] 품질 평가 (LLM-as-a-Judge)
-│   ├── validators/
-│   │   └── rule_validator.py      # [D] 규칙 기반 검증
-│   ├── graphs/
-│   │   └── legal_graph.py         # LangGraph 워크플로우 + 반영 루프 + DLQ
-│   ├── database/
-│   │   └── memgraph_client.py     # Memgraph 저장 (+ pipeline 메타데이터)
-│   ├── models/
-│   │   └── schemas.py             # Pydantic 스키마 + RelationType enum
-│   ├── utils/
-│   │   ├── text_processor.py      # [B] split_markdown_articles 등
-│   │   ├── pdf_processor.py
-│   │   ├── export_utils.py        # CSV/TSV/TXT export
-│   │   └── common_utils.py
-│   ├── main.py                    # 샘플 텍스트 실행
-│   └── process_pdf.py             # PDF 처리 실행
-├── data/
-│   ├── pdfs/                      # 입력 PDF
-│   └── output/                    # 결과물 + DLQ
-└── docs/
-    └── GRAPH_QUALITY_IMPROVEMENT_PLAN.md   # 개선 계획 상세
+│   ├── process_pdf.py · process_law_api.py · build_law_graph.py · main.py   # 실행 진입점
+│   ├── graphs/          # LangGraph 워크플로우 (반영 루프 · DLQ)
+│   ├── chains/          # Formatter · 노드 · 관계 · Evaluator 체인
+│   ├── validators/      # 규칙 검증 · 관계명 정규화
+│   ├── models/          # Pydantic 스키마 · RelationType Enum
+│   ├── utils/           # 계층 파서 · PDF · 내보내기 · 의미 유사도 컨텍스트
+│   ├── law_api/         # 법제처 Open API 수집 · 법령해석례 평가셋 구축
+│   ├── llm/             # OpenRouter · Groq · Gemini · llama.cpp 클라이언트
+│   └── database/        # Memgraph 저장
+├── tests/               # 법제처 API 본문 → 파서 연동 테스트
+├── data/                # 통합 그래프 · 법령별 결과 · 입력 PDF
+├── docs/                # 그래프 품질 개선 분석 · 계획
+├── archive/             # v1 결과 · 백업 · 미사용 코드 (실행에 불필요)
+└── requirements.txt · requirements-optional.txt · .env.example · pytest.ini
 ```
 
----
+<br>
 
-## 🐛 트러블슈팅
+## 관련 연구
 
-**`ModuleNotFoundError: No module named 'models'`**
-→ `src/` 디렉터리 **안에서** 실행했는지 확인하세요 (`cd src` 후 `python process_pdf.py`).
+- 금융 법령 30종 그래프 : 석사 학위논문 **「법령 구조 정보를 활용한 금융 규제 질의응답 검색」** (한양대학교 인공지능융합대학원) 법령 그래프 기반
+- 평가셋 구축 : 법제처 법령해석례에서 질의–인용 조문 쌍 추출 ([`law_api/build_moleg_pairs.py`](src/law_api/build_moleg_pairs.py))
+- 상세 분석 : [`docs/GRAPH_QUALITY_IMPROVEMENT_PLAN.md`](docs/GRAPH_QUALITY_IMPROVEMENT_PLAN.md)
 
-**OpenRouter 연결 실패**
-→ `OPENROUTER_API_KEY`가 `.env`에 설정됐는지, 잔액/모델 접근 권한이 있는지 확인하세요.
+<br>
 
-**Memgraph 저장 실패 경고**
-→ 정상입니다. Memgraph 없이도 결과는 `data/output/`에 저장됩니다. 저장 프롬프트에서 `N`을 선택하면 경고도 사라집니다.
-
-**평가가 너무 느림 / 비용이 큼**
-→ 전수 평가 구조입니다. `MAX_RETRIES`를 낮추거나 작은 문서로 먼저 검증하세요.
-
----
-
-## 📄 라이선스
+## 라이선스
 
 MIT License
