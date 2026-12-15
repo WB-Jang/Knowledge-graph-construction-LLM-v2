@@ -1,0 +1,613 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+자금세탁방지 및 공중협박자금조달금지에 관한 업무규정 제1편	적용대상임	SCOPE	법 제2조제1호에 따른 금융회사등(법 제2조제1호파목에 따른 카지노사업자 제외)	제3조	1.0	카지노사업자 제외	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+자금세탁방지 및 공중협박자금조달금지에 관한 업무규정 제2편	적용대상임	SCOPE	법 제2조제1호파목에 따른 카지노사업자	제3조	1.0	카지노사업자	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	요구함	ACTION	이사회에 대한 자금세탁방지등 업무 관련 역할과 책임 부여	제4조제1항	1.0	자금세탁방지와 공중협박자금ㆍ대량살상무기확산자금조달금지(자금세탁방지등) 업무 관련	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+이사회의 역할과 책임	구성함	LOGICAL	법 제5조제1항제2호에 따른 절차 및 업무지침의 제정ㆍ개정 및 폐지	제4조제2항제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+이사회의 역할과 책임	구성함	LOGICAL	독립적 감사 결과 및 사후조치에 대한 검토와 승인	제4조제2항제2호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+이사회의 역할과 책임	구성함	LOGICAL	준법감시인등 및 보고책임자에 대한 내부통제체계 구축ㆍ운영 실태의 보고요구, 취약점에 대한 개선지시, 취약점 개선조치 사항에 대한 검토와 승인	제4조제2항제3호	1.0	준법감시인등: 대표이사, 금융사지배구조법에 따른 준법감시인, 상법에 따른 준법지원인, 보고책임자 포함|내부통제체계 범위: 계열회사와 자회사를 보유한 금융회사등의 경우 계열회사와 자회사를 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+이사회	요구함	ACTION	준법감시인등 및 보고책임자	제4조제2항제3호	0.9	내부통제체계 구축ㆍ운영 실태 보고요구	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+이사회	시정함	ACTION	내부통제체계 취약점	제4조제2항제3호	0.9	취약점에 대한 개선지시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+이사회	점검함	ACTION	취약점 개선조치 사항	제4조제2항제3호	0.9	검토와 승인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	요구함	ACTION	대표이사(대표이사가 없는 경우 이에 준하는 자)	제5조제1항	1.0	자금세탁방지등 업무 관련 역할과 책임 부여	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	요구함	ACTION	준법감시인등	제5조의2①	1.0	자금세탁방지등 업무와 관련하여 역할과 책임을 부여함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+준법감시인등을 둘 법령상 의무가 없는 금융회사등	요구함	ACTION	보고책임자	제5조의2①	1.0	제2항제1호의 역할과 책임을 부여함|단서 조항 적용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+금융회사등의 보고책임자	보고함	REPORT	금융정보분석원장	제6조제1항	1.0	의심되는 거래 또는 고액현금거래|「특정금융거래정보의 보고 및 이용 등에 관한 법률」 제4조 및 제4조의2에 근거	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등의 보고책임자	구성함	LOGICAL	법 제5조의2에 따른 고객확인의 이행과 관련된 업무	제6조제2항	1.0	업무 총괄	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	보고책임자	제6조제3항	1.0	자금세탁방지등을 위한 내부통제체계의 구체적 구축ㆍ운영과 관련하여|역할과 책임을 부여함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제6조제4항에 따른 보고책임자의 역할과 책임	구성함	LOGICAL	세부 업무지침의 마련 및 운용	제6조④제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제6조제4항에 따른 보고책임자의 역할과 책임	구성함	LOGICAL	직무기술서 등에 자금세탁방지등의 업무와 관련한 임직원별 역할과 책임 및 보고체계 명시	제6조④제2호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제6조제4항에 따른 보고책임자의 역할과 책임	구성함	LOGICAL	자금세탁행위등 유형과 기법에 대한 대응방안 마련	제6조④제3호	1.0	전자금융기술의 발전|금융 신상품의 개발 등	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제6조제4항에 따른 보고책임자의 역할과 책임	구성함	LOGICAL	직원알기제도의 수립 및 운영	제6조④제4호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제6조제4항에 따른 보고책임자의 역할과 책임	구성함	LOGICAL	임직원에 대한 교육 및 연수	제6조④제5호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제6조제4항에 따른 보고책임자의 역할과 책임	구성함	LOGICAL	자금세탁방지등의 업무와 관련된 자료의 보존책임	제6조④제6호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제6조제4항에 따른 보고책임자의 역할과 책임	구성함	LOGICAL	자금세탁방지등 관련 내부통제체계 구축ㆍ운영실태의 정기적 점검 및 그 결과 발견된 취약점의 대표이사 등에 대한 보고	제6조④제7호	1.0	정기적 점검|대표이사는 준법감시인등이 점검·보고하도록 할 수 있음	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제6조제4항에 따른 보고책임자의 역할과 책임	구성함	LOGICAL	기타 자금세탁방지등과 관련하여 필요한 사항 등	제6조④제8호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등의 보고책임자	요구함	ACTION	금융정보분석원과의 업무협조 및 정보교환을 위한 적절한 조치	제6조제6항	1.0	업무협조 및 정보교환 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융회사등의 보고책임자	협조함	REPORT	금융정보분석원	제6조제6항	0.9	업무협조 및 정보교환	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융회사등	요구함	ACTION	법 제5조제1항제3호에 따른 교육 및 연수프로그램	제7조제1항	1.0	수립 및 운용 의무	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보고책임자	준수함	ACTION	제7조제1항에 따른 교육 및 연수	제7조제2항	1.0	연 1회 이상 실시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	준수함	ACTION	자금세탁방지등에 관한 법규 및 제도의 주요내용	제8조제2항제1호	1.0	교육 및 연수 내용에 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	준수함	ACTION	자금세탁방지등과 관련된 내부정책 및 절차	제8조제2항제2호	1.0	교육 및 연수 내용에 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	준수함	ACTION	의심되는 거래의 유형 및 최근 동향	제8조제2항제3호	1.0	교육 및 연수 내용에 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	준수함	ACTION	고객확인의 이행과 관련한 고객 유형별 업무처리 절차	제8조제2항제4호	1.0	교육 및 연수 내용에 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	준수함	ACTION	의심되는 거래 및 고액현금거래보고 업무처리 절차	제8조제2항제5호	1.0	교육 및 연수 내용에 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	준수함	ACTION	자금세탁방지등과 관련된 임직원의 역할	제8조제2항제6호	1.0	교육 및 연수 내용에 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	허용함	ACTION	집합, 전달, 화상 등 다양한 방법으로 제7조에 따른 교육 및 연수를 실시하는 것	제9조①	1.0	집합|전달|화상 등 다양한 방법	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융회사등	보존함	ACTION	교육 및 연수 관련 정보(일자, 대상, 내용 등)	제9조제2항	1.0	교육 및 연수를 실시한 경우|기록 및 보존 의무	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+직원알기제도	정의함	LOGICAL	금융회사등이 자금세탁행위등에 자신의 임ㆍ직원이 이용되지 않도록 하기 위해 임ㆍ직원을 채용(재직 중 포함)하는 때에 그 신원사항 등을 확인하고 심사하는 것	제10조	1.0	임ㆍ직원 채용 시|재직 중 포함|신원사항 확인 및 심사	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	정함	LOGICAL	직원알기제도의 이행과 관련된 절차와 방법	제11조①	1.0	직원알기제도 이행	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	준수함	ACTION	제11조제1항에 따라 수립된 관련 절차 등의 원활한 운용을 위한 적절한 조치	제11조②	0.95	원활한 운용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+독립적 감사체계	정의함	LOGICAL	금융회사등이 자금세탁방지등의 업무를 수행하는 부서와는 독립된 부서에서 그 업무수행의 적절성, 효과성을 검토ㆍ평가하고 이에 따른 문제점 등을 개선하기 위해 취하는 절차 및 방법 등	제12조제1항	1.0	업무수행의 적절성 및 효과성 검토·평가|문제점 개선	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+독립된 부서	구성함	LOGICAL	독립적 감사체계	제12조제1항	0.9	자금세탁방지등의 업무를 수행하는 부서와는 독립된 부서	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+독립된 부서	점검함	ACTION	자금세탁방지등의 업무수행의 적절성 및 효과성	제12조제1항	0.95	검토·평가	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+독립된 부서	시정함	ACTION	자금세탁방지등의 업무수행에 따른 문제점	제12조제1항	0.95	개선	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사등	요구함	ACTION	감사 또는 감사위원회	제13조제1항	1.0	제12조에 따른 독립적 감사 실시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	독립적 감사를 실시하는 자의 관련 전문성 확보	제13조제2항	1.0	자금세탁방지등의 업무평가를 위해|적절한 조치를 취하여야 함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사등	허용함	ACTION	감사부서 외의 내부부서 또는 외부전문가	제13조제3항	1.0	제1항에도 불구하고|독립적 감사 실시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자금세탁방지등의 업무를 담당하는 부서	제외함	LOGICAL	감사부서 외의 내부부서	제13조제3항	1.0	독립적 감사 실시를 위한 내부부서 선정 시 제외	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	준수함	ACTION	독립적 감사	제14조	1.0	연 1회 이상 실시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+자금세탁방지등의 이행수준과 자금세탁행위등의 위험도	조건임	LOGICAL	영업점에 대한 감사주기 별도 결정	제14조	0.9	영업점에 대해서는 감사주기를 따로 정할 수 있음	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+영업점	예외로함	LOGICAL	연 1회 이상 독립적 감사 실시 의무	제14조	0.95	자금세탁방지등의 이행수준과 자금세탁행위등의 위험도를 고려하여 감사주기를 따로 정할 수 있음	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	준수함	ACTION	실지감사의 방법으로 독립적 감사 실시	제15조제1항	1.0	실지감사의 방법	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+실지감사·서면·모니터링 등의 방법	예외로함	LOGICAL	실지감사의 방법으로 독립적 감사 실시	제15조제1항	1.0	영업점에 한함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사등	허용함	ACTION	영업점에 대한 실지감사·서면·모니터링 등의 방법 활용	제15조제1항	1.0	영업점 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+독립적 감사	정함	LOGICAL	자금세탁방지등의 업무수행의 적절성과 효과성 검토·평가 및 의견 제시	제15조제2항	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+독립적 감사	구성함	LOGICAL	자금세탁방지등 관련정책, 절차 및 통제활동 등의 설계ㆍ운영의 적정성 및 효과성	제15조제2항제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+독립적 감사	구성함	LOGICAL	자금세탁방지등 모니터링 시스템의 적정성	제15조제2항제2호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+독립적 감사	구성함	LOGICAL	관련업무의 효율적 수행을 위한 인원의 적정성 등	제15조제2항제3호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	준수함	ACTION	제15조제2항에 따른 독립적 감사 구성 사항	제15조제2항	0.9	독립적 감사 실시 시 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	요구함	ACTION	자금세탁행위등의 위험을 식별·확인·평가·이해하기 위한 정책과 절차	제17조	1.0	수립·운영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	요구함	ACTION	위험요소를 관리·경감하기 위한 적절한 조치	제17조	1.0	취하여야 한다	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자금세탁행위등의 위험을 식별·확인·평가·이해하기 위한 정책과 절차	조건임	LOGICAL	금융회사 자체 및 금융거래 등에 내재된 자금세탁행위등의 위험	제17조	0.9	제1호 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	요구함	ACTION	자금세탁방지 정책과 절차	제17조	1.0	식별, 확인, 평가, 이해를 위한 수립 및 운영|신규 금융상품 및 서비스(새로운 기술 및 지급·결제 수단 이용 포함)를 이용한 자금세탁행위등의 위험	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융회사등	요구함	ACTION	위험요소 관리 및 경감 조치	제17조	1.0	적절한 조치를 취할 것	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+자금세탁방지 정책과 절차	조건임	LOGICAL	신규 금융상품 및 서비스 등을 이용한 자금세탁행위등의 위험 식별·확인·평가·이해	제17조	0.9	새로운 기술 및 지급·결제 수단의 이용 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융회사등	요구함	ACTION	자금세탁 행위등의 위험 확인ㆍ평가ㆍ이해	제19조제1항	1.0	위험평가 등	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	구성함	LOGICAL	위험평가등의 결과 문서화	제19조제1항제1호	1.0	적절한 조치	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	조건임	LOGICAL	전반적 위험의 수준과 위험 완화 조치의 수준 및 종류 결정	제19조제1항제2호	0.9	관련된 모든 위험요소들을 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	정함	LOGICAL	위험평가등의 결과의 지속적인 최신 상태 유지	제19조제1항제3호	1.0	지속적으로	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	제출함	REPORT	금융정보분석원장 및 법 제15조제6항에 따른 검사수탁기관의 장	제19조제1항제4호	1.0	위험평가등의 정보 제공|적절한 운영체계 구축	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	준수함	ACTION	제28조부터 제31조까지의 내용	제19조제1항제5호	0.9	위험평가등에 반영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	준수함	ACTION	자금세탁행위등의 위험 관리 및 경감	제19조제2항	1.0	자금세탁행위등의 위험을 관리하고 경감하기 위한 조치 수행	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	경영진의 승인을 거친 정책ㆍ통제ㆍ절차(통제등)	제19조제2항제1호	1.0	경영진의 승인 필요	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	점검함	ACTION	통제등의 시행 여부	제19조제2항제2호	1.0	필요한 경우 통제등을 강화	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	자금세탁행위등의 위험이 높은 분야에 대한 강화된 조치	제19조제2항제3호	1.0	위험이 높은 것으로 확인된 분야 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	구성함	LOGICAL	자금세탁행위등의 위험을 평가할 수 있는 절차	제19조제2항제4호	1.0	제17조 및 제70조제2항에 따른 위험 평가 절차 수립 및 운영 사항 반영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융정보분석원장	요구함	ACTION	금융회사등	제72조②	1.0	관련 국가의 위험에 상응하여|FATF 국제기준에 따른 대응조치 포함|제1항에 따른 조치 이외의 별도 조치	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	보고함	REPORT	금융정보분석원장	제19조제5항	1.0	금융정보분석원장이 정하여 통보한 방법 및 기한 준수|위험관리수준 평가 내용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융정보분석원장이 검사수탁기관의 장과 협의하여 달리 정하는 경우	우선함	LOGICAL	금융정보분석원장이 정하여 통보한 방법 및 기한	제19조제5항	0.9	검사수탁기관의 장과 협의	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융정보분석원장	보고함	REPORT	검사수탁기관의 장	제19조⑥	0.9	위험관리수준 평가 결과 공유	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융정보분석원장	준수함	ACTION	금융회사등에 대한 검사계획 수립 시 고려사항	제19조⑥	0.95	검사의 강도 및 빈도 결정 시 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+검사수탁기관장	준수함	ACTION	금융회사등에 대한 검사계획 수립 시 고려사항	제19조⑥	0.95	검사의 강도 및 빈도 결정 시 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등에 대한 검사계획 수립 시 고려사항	구성함	LOGICAL	각 금융회사등의 위험 특성 및 자금세탁행위등의 위험	제19조⑥	0.9	제1호: 관련 정책, 내부통제 및 절차 위험 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등에 대한 검사계획 수립 시 고려사항	구성함	LOGICAL	국가위험평가 등을 통해 확인된 자금세탁행위등의 위험	제19조⑥	0.9	제2호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등에 대한 검사계획 수립 시 고려사항	구성함	LOGICAL	우리나라에 존재하는 자금세탁행위등의 위험	제19조⑥	0.9	제3호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등에 대한 검사계획 수립 시 고려사항	구성함	LOGICAL	금융회사등의 특성	제19조⑥	0.9	제4호: 다양성, 수, 위험기반접근법에 따른 재량 수준 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+고객확인	정의함	LOGICAL	금융회사등이 고객과 금융거래를 하는 때에 자신이 제공하는 금융상품 또는 서비스가 자금세탁행위등에 이용되지 않도록 법 제5조의2에 따라 고객의 신원확인 및 검증, 거래목적 및 실제소유자 확인 등 고객에 대하여 합당한 주의를 기울이는 것	제20조제1항	1.0	금융거래 시|자금세탁행위등 이용 방지 목적|법 제5조의2에 따름	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	고객확인	제20조제1항	0.9	고객의 신원확인 및 검증|거래목적 및 실제소유자 확인|합당한 주의를 기울임|법 제5조의2에 따름	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+간소화된 고객확인	정의함	LOGICAL	고객확인 조치를 이행하는 금융회사 또는 금융정보분석원 등이 실시한 위험평가 결과 자금세탁행위등의 위험이 낮은 것으로 평가된 고객 또는 상품 및 서비스에 대하여 제20조제1항에 따른 고객확인을 위한 절차와 방법 중 일부(제38조에 따른 고객신원확인 제외)를 적용하지 않을 수 있는 것	제20조제2항	1.0	위험이 낮은 고객 또는 상품 및 서비스|제38조에 따른 고객신원확인 제외	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제38조에 따른 고객신원확인	제외함	LOGICAL	간소화된 고객확인	제20조제2항	1.0	간소화된 고객확인 시 적용하지 않을 수 있는 절차 중 제외되는 항목	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+외국인인 고객이 FATF 권고사항을 도입하여 효과적으로 이행하고 있는 국가의 국민(법인 포함)이 아닌 경우	제외함	LOGICAL	간소화된 고객확인	제20조제2항제1호	1.0	간소화된 고객확인 적용 불가 조건	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자금세탁등이 의심되거나 위험이 높은 것으로 평가되는 경우	제외함	LOGICAL	간소화된 고객확인	제20조제2항제2호	1.0	간소화된 고객확인 적용 불가 조건	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+강화된 고객확인	정의함	LOGICAL	고객확인 조치를 이행하는 금융회사등 또는 정부에서 실시한 위험평가 결과 자금세탁행위등의 위험이 높은 것으로 평가된 고객 또는 상품 및 서비스에 대하여 제38조부터 제40조에 따른 신원확인 및 검증 이외에 제41조부터 제42조 및 제4장에 따른 추가적인 정보를 확인하는 것	제20조제3항	1.0	위험평가 결과 자금세탁행위등의 위험이 높은 경우|제38조부터 제40조에 따른 신원확인 및 검증 이외의 조치	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	준수함	ACTION	강화된 고객확인	제20조제3항	0.9	고객확인 조치를 이행하는 경우|자금세탁행위등의 위험이 높은 고객 또는 상품 및 서비스 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+강화된 고객확인	참조함	STRUCTURE	제38조부터 제40조	제20조제3항	1.0	신원확인 및 검증 관련 조항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+강화된 고객확인	참조함	STRUCTURE	제41조부터 제42조 및 제4장	제20조제3항	1.0	추가적인 정보 확인 관련 조항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+계좌의 신규 개설	정의함	LOGICAL	법 제5조의2 제1항제1호 및 영 제10조의2 제2항에 의한 계좌의 신규 개설	제22조	1.0	예금계좌의 신규 개설 포함|위탁매매계좌 등의 신규 개설 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+계좌의 신규 개설	구성함	LOGICAL	예금계좌	제22조	0.9	신규 개설 범위에 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+계좌의 신규 개설	구성함	LOGICAL	위탁매매계좌 등	제22조	0.9	신규 개설 범위에 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+계좌의 신규 개설	구성함	LOGICAL	보험ㆍ공제계약ㆍ대출ㆍ보증ㆍ팩토링 계약의 체결	제22조	1.0	법 제5조의2 제1항제1호 및 영 제10조의2 제2항에 의한 범위	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+계좌의 신규 개설	구성함	LOGICAL	양도성 예금증서, 표지어음 등의 발행	제22조	1.0	법 제5조의2 제1항제1호 및 영 제10조의2 제2항에 의한 범위	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+계좌의 신규 개설	구성함	LOGICAL	펀드 신규 가입	제22조	1.0	법 제5조의2 제1항제1호 및 영 제10조의2 제2항에 의함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+계좌의 신규 개설	근거함	STRUCTURE	특정금융거래정보의 보고 및 이용 등에 관한 법 제5조의2 제1항제1호	제22조	0.95		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+계좌의 신규 개설	근거함	STRUCTURE	특정금융거래정보의 보고 및 이용 등에 관한 법 시행령 제10조의2 제2항	제22조	0.95		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+계좌의 신규 개설	구성함	LOGICAL	대여금고 약정	제22조	1.0	법 제5조의2 제1항제1호 및 영 제10조의2 제2항에 의한	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+계좌의 신규 개설	구성함	LOGICAL	보관어음 수탁을 위한 계약	제22조	1.0	법 제5조의2 제1항제1호 및 영 제10조의2 제2항에 의한	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+계좌의 신규 개설	구성함	LOGICAL	금융거래를 개시할 목적으로 금융회사등과 계약을 체결하는 것	제22조	1.0	영 제10조의2 제2항에 따른 금융거래 개시 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	체결함	ACTION	금융거래를 개시할 목적으로 하는 계약	제22조	0.9	영 제10조의2 제2항에 따른 금융거래 개시 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+일회성 금융거래	정의함	LOGICAL	특정금융거래정보의 보고 및 이용 등에 관한 법 제5조의2 제1항제1호 및 대통령령 제10조의2 제2항에 따른 일회성 금융거래	제23조제1항	1.0	무통장 입금(송금)|외화송금|환전|자기앞수표의 발행 및 지급|보호예수|선불카드 매매	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+일회성 금융거래	구성함	LOGICAL	무통장 입금(송금), 외화송금 및 환전	제23조제1항제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+일회성 금융거래	구성함	LOGICAL	자기앞수표의 발행 및 지급	제23조제1항제2호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+일회성 금융거래	구성함	LOGICAL	보호예수	제23조제1항제3호	1.0	봉함된 경우 기준금액 미만으로 봄	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+일회성 금융거래	구성함	LOGICAL	선불카드 매매	제23조제1항제4호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제24조제2항	제외함	LOGICAL	기타 고객확인이 필요한 거래	제24조제2항	1.0	삭제됨	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	요구함	ACTION	송금자의 성명, 주민등록번호, 수취인의 계좌번호	제24조제3항	1.0	제45조에 따른 100만원 초과의 전신송금거래가 발생하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	기존고객에 대한 고객확인	제25조①	1.0	법령 등의 개정에 따른 효력이 발생하기 이전에 이미 거래를 하고 있었거나 거래를 한 고객|적절한 시기에	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+고객확인 실시 시기	구성함	LOGICAL	자금세탁행위등의 우려가 높은 거래가 발생하는 경우	제25조제2항제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+고객확인 실시 시기	구성함	LOGICAL	고객확인자료 기준이 실질적으로 변한 경우	제25조제2항제2호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+고객확인 실시 시기	구성함	LOGICAL	계좌운영방식에 중요한 변화가 있는 경우	제25조제2항제3호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+고객확인 실시 시기	구성함	LOGICAL	고객에 대한 정보가 충분히 확보되지 않았음을 알게 된 경우	제25조제2항제4호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	요구함	ACTION	새롭게 고객이 된 자에 대한 고객확인	제26조	1.0	인수·합병 등을 통해 새롭게 고객이 된 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+고객확인	예외로함	LOGICAL	금융회사등의 고객확인 의무	제26조	1.0	다음 각 호를 모두 충족하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+고객확인 생략 조건	구성함	LOGICAL	고객확인 관련기록 입수 및 피인수기관의 법 제5조의2에 의한 고객확인 이행 보증	제26조	1.0	1. 고객확인 관련기록을 입수하고 피인수기관으로부터 법 제5조의2에 의한 고객확인 이행을 보증받은 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	준수함	ACTION	인수 및 합병 시 고객확인 의무	제26조	1.0	인수ㆍ합병 등을 통해 새롭게 고객이 된 자	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+고객확인 생략	조건임	LOGICAL	제1호의 고객확인 관련자료에 대한 표본추출 점검 등을 통해 적정하다고 판단되는 경우	제26조	0.9	제26조 제2호|표본추출 점검을 통해 적정하다고 판단되는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	수행함	ACTION	자금세탁행위등의 위험을 관리·경감할 수 있는 추가적인 조치	제27조④	1.0	현지 국가의 자금세탁방지등의 기준이 국내 기준보다 낮은 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	통보함	REPORT	금융정보분석원	제27조④	1.0	자금세탁행위등의 위험을 관리·경감할 수 있는 추가적인 조치 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	요구함	ACTION	자금세탁행위등과 관련된 위험의 식별	제28조제1항	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	요구함	ACTION	자금세탁행위등과 관련된 위험의 평가	제28조제1항	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	준수함	ACTION	고객확인에 자금세탁행위등과 관련된 위험의 식별 및 평가 결과 활용	제28조제1항	0.9	자금세탁행위등과 관련된 위험을 식별하고 평가하여 고객확인에 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	요구함	ACTION	자금세탁등과 관련된 위험	제28조제2항	1.0	식별하고 평가함에 있어|위험을 반영하여야 함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+자금세탁등과 관련된 위험	구성함	LOGICAL	국가위험	제28조제2항제1호	1.0	식별하고 평가함에 있어 반영할 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+자금세탁등과 관련된 위험	구성함	LOGICAL	고객유형	제28조제2항제2호	1.0	식별하고 평가함에 있어 반영할 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+자금세탁등과 관련된 위험	구성함	LOGICAL	상품 및 서비스 위험	제28조제2항제3호	1.0	식별하고 평가함에 있어 반영할 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사등	정함	LOGICAL	위험 평가요소와 중요도	제28조제3항	1.0	고객의 자금세탁행위등의 위험도가 적정하게 반영되도록	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+금융회사등	요구함	ACTION	자금세탁등의 위험	제28조제3항	1.0	위험 평가요소와 중요도를 정하여|위험 평가를 수행함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+금융정보분석원장	요구함	ACTION	금융회사등의 제28조제3항에 따른 위험 평가 의무 이행	제28조제4항	1.0	검사수탁기관의 장 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	국가위험	제29조제1항	1.0	특정국가의 자금세탁방지제도와 금융거래 환경이 취약하여 발생할 수 있는 자금세탁행위등의 위험	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국가위험	정의함	LOGICAL	특정국가의 자금세탁방지제도와 금융거래 환경이 취약하여 발생할 수 있는 자금세탁행위등의 위험	제29조제1항	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	준수함	ACTION	제29조제1항에 따른 국가위험 평가 시 공신력 있는 기관의 자료 활용	제29조제2항	1.0	제29조제1항에 따른 국가위험 평가 시|공신력 있는 기관의 자료 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국가위험 평가 시 활용 자료	구성함	LOGICAL	FATF 발표 고위험 국가(Higher-risk countries) 리스트	제29조제2항제1호	1.0	FATF 성명서(Public Statement) 등을 통해 발표	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국가위험 평가 시 활용 자료	구성함	LOGICAL	FATF 발표 이행 취약국가(Non-compliance) 리스트	제29조제2항제2호	1.0	FATF가 발표	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국가위험 평가 시 활용 자료	구성함	LOGICAL	UN 또는 타 국제기구(World bank, OECD, IMF 등) 발표 제재·봉쇄 관련 국가리스트	제29조제2항제3호	1.0	UN 또는 타 국제기구(World bank, OECD, IMF 등)에서 발표|제재, 봉쇄 또는 기타 이와 유사한 조치와 관련된 국가리스트	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국가위험 평가 시 활용 자료	구성함	LOGICAL	금융회사등의 주요 해외지점등 소재 국가 정부 발표 자금세탁행위등 위험 국가리스트	제29조제2항제4호	1.0	금융회사등의 주요 해외지점등 소재 국가의 정부에서 발표	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국가위험 평가 시 활용 자료	구성함	LOGICAL	국제투명성기구 등이 발표하는 부패관련 국가리스트	제29조제2항제5호	1.0	국제투명성기구 등이 발표	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	요구함	ACTION	고객 위험	제30조①	1.0	고객의 특성에 따라 다양하게 발생하는 자금세탁행위등의 위험	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+고객 위험 평가	구성함	LOGICAL	고객의 직업(업종)ㆍ거래유형 및 거래빈도 등	제30조①	0.9	활용할 수 있음	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	허용함	ACTION	국가기관, 지방자치단체, 공공단체(영 제8조의5에 따른 공공단체)를 자금세탁행위등의 위험이 낮은 고객으로 고려함	제30조제2항제1호	1.0	자금세탁행위등의 위험이 낮은 고객으로 고려 가능	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	허용함	ACTION	법 제2조 및 제11조에 따른 감독ㆍ검사의 대상인 금융회사등(카지노사업자, 환전영업자, 소액해외송금업자, 대부업자 제외)을 자금세탁행위등의 위험이 낮은 고객으로 고려함	제30조제2항제2호	1.0	자금세탁행위등의 위험이 낮은 고객으로 고려 가능|카지노사업자, 환전영업자, 소액해외송금업자, 대부업자 제외	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	허용함	ACTION	주권상장법인 및 코스닥 상장법인 공시규정에 따라 공시의무를 부담하는 상장회사를 자금세탁행위등의 위험이 낮은 고객으로 고려함	제30조제2항제3호	1.0	자금세탁행위등의 위험이 낮은 고객으로 고려 가능|코스닥 상장법인 공시규정에 따른 공시의무 부담	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	정함	LOGICAL	추가정보 확인이 필요한 고객	제30조제3항	1.0	자금세탁등과 관련하여	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+추가정보 확인이 필요한 고객	구성함	LOGICAL	종합자산관리서비스를 받는 고객 중 금융회사등이 추가정보 확인이 필요하다고 판단한 고객	제30조제3항제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+추가정보 확인이 필요한 고객	구성함	LOGICAL	외국의 정치적 주요인물	제30조제3항제2호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+추가정보 확인이 필요한 고객	구성함	LOGICAL	비거주자	제30조제3항제3호	1.0	자금세탁행위등의 위험도를 고려하여 달리 정할 수 있음	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+추가정보 확인이 필요한 고객	구성함	LOGICAL	대량의 현금(또는 현금등가물)거래가 수반되는 카지노사업자, 대부업자, 환전영업자 등	제30조제3항제4호	1.0	영 제8조의4제2호에 따른 금융정보분석원장이 정하여 고시하는 자 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+추가정보 확인이 필요한 고객	구성함	LOGICAL	고가의 귀금속 판매상	제30조제3항제5호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+추가정보 확인이 필요한 고객	구성함	LOGICAL	테러자금금지법 제4조제4항에 따른 금융거래등제한대상자	제30조제3항제6호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+추가정보 확인이 필요한 고객	구성함	LOGICAL	UN에서 지정하는 제재대상자	제30조제3항제7호	1.0	UN 결의 제1267호, 제1989호, 제2253호, 제1718호, 제1737호, 제1988호에 의거 국제연합 안전보장이사회 또는 동 이사회 결의에 의해 구성된 위원회가 지정한 자	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+추가정보 확인이 필요한 고객	구성함	LOGICAL	개인자산을 신탁받아 보유할 목적으로 설립 또는 운영되는 법인 또는 단체	제30조제3항제8호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+추가정보 확인이 필요한 고객	구성함	LOGICAL	명의주주가 있거나 무기명주식을 발행한 회사	제30조제3항제9호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	요구함	ACTION	자금 세탁행위등의 위험	제31조제1항	1.0	상품위험|고객에게 제공하는 상품 및 서비스에 따라 발생하는 위험	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+자금 세탁행위등의 위험	구성함	LOGICAL	상품위험	제31조제1항	1.0	정의	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사등	점검함	ACTION	자금 세탁행위등의 위험	제31조제1항	0.9	상품 및 서비스의 종류 활용|거래채널 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사등	허용함	ACTION	연간보험료가 300만원 이하 이거나 일시 보험료가 500만원 이하인 보험을 자금세탁행위등의 위험이 낮은 상품 및 서비스로 고려함	제31조제2항제1호	1.0	연간보험료 300만원 이하|일시 보험료 500만원 이하	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	허용함	ACTION	보험해약 조항이 없고 저당용으로 사용될 수 없는 연금보험을 자금세탁행위등의 위험이 낮은 상품 및 서비스로 고려함	제31조제2항제2호	1.0	보험해약 조항 없음|저당용 사용 불가	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	허용함	ACTION	권리를 타인에게 양도할 수 없는 연금, 퇴직수당 및 기타 고용인 퇴직 후 혜택 제공용 기금을 자금세탁행위등의 위험이 낮은 상품 및 서비스로 고려함	제31조제2항제3호	1.0	급여에서 공제되어 조성된 기금|권리 양도 불가	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	요구함	ACTION	양도성 예금증서(증서식 무기명)	제31조제3항제1호	1.0	자금세탁행위등의 위험이 높은 상품 및 서비스로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	요구함	ACTION	환거래 서비스	제31조제3항제2호	1.0	자금세탁행위등의 위험이 높은 상품 및 서비스로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	요구함	ACTION	자금세탁행위등의 위험성이 높은 비대면 거래	제31조제3항제3호	1.0	자금세탁행위등의 위험이 높은 상품 및 서비스로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	요구함	ACTION	기타 정부 또는 감독기관에서 고위험으로 판단하는 상품 및 서비스	제31조제3항제4호	1.0	자금세탁행위등의 위험이 높은 상품 및 서비스로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	준수함	ACTION	영 제10조의6	제32조	1.0	고객확인 의무의 근거	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융회사등	요구함	ACTION	고객	제32조	1.0	고객확인|계좌를 신규로 개설하기 전|당해 금융거래가 완료되기 전까지	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융회사등	요구함	ACTION	제20조제4항에 따른 보험금 수익자	제32조	1.0	고객확인|수익자 지정시|금융회사등이 수익자에게 보험금을 지급할 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융회사등	준수함	ACTION	영 제10조의6 및 감독규정 제23조에 따른 고객확인 시기	제33조①	1.0	지체없이|금융거래 후 고객확인 이행	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등의 금융거래 후 고객확인	조건임	LOGICAL	고객확인이 가능한 때에는 지체없이 고객확인을 이행할 것	제33조①제1호	0.95	지체없이	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등의 금융거래 후 고객확인	조건임	LOGICAL	금융회사등이 고객의 자금세탁행위등의 위험을 효과적으로 관리할 수 있을 것	제33조①제2호	0.95	자금세탁행위등의 위험의 효과적 관리	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등의 금융거래 후 고객확인	조건임	LOGICAL	고객의 정상적인 사업 수행을 방해하지 않을 것	제33조①제3호	0.95	고객의 정상적인 사업 수행 방해 금지	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	자금세탁행위등의 위험을 관리ㆍ통제할 수 있는 절차	제33조제2항	1.0	제1항에 따라 금융거래 후 고객확인을 하는 경우|절차의 수립 및 운영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	지속적인 고객확인	제34조제1항	1.0	고객과 거래가 유지되는 동안|대상: 고객	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지속적인 고객확인	조건임	LOGICAL	고객과 거래가 유지되는 동안	제34조제1항	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	제34조제1항에 따른 고객확인 방법	제34조제2항	1.0	지속적인 고객확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	점검함	ACTION	고객ㆍ사업ㆍ위험평가ㆍ자금출처 등 정보와 실제 거래내용의 일관성	제34조제2항제1호	1.0	거래전반에 대한 면밀한 조사|정보의 일관성 검토	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	점검함	ACTION	수집된 문서, 자료, 정보의 최신성 및 적절성	제34조제2항제2호	1.0	현존 기록에 대한 검토|고위험군 고객 또는 거래의 경우 특별 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	요구함	ACTION	비대면 거래와 관련된 자금세탁등의 위험에 대처하기 위한 절차와 방법	제35조①	1.0	비대면 거래|자금세탁등의 위험 대처	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	제35조제1항에 따른 비대면거래 고객확인 절차와 방법	제35조제2항	1.0	비대면에 의해 고객과 새로운 금융거래를 하는 경우|지속적인 고객확인을 하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	공시함	ACTION	고객확인을 위해 필요한 문서와 자료 등	제36조제1항	1.0	고객에게 공지	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	공시함	ACTION	고객확인의 법적근거	제36조제2항제1호	1.0	제36조제1항에 따른 공지	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	공시함	ACTION	고객확인에 필요한 정보, 문서, 자료 등	제36조제2항제2호	1.0	제36조제1항에 따른 공지	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	공시함	ACTION	고객이 정보 등의 제출을 거부하거나 검증이 불가능한 경우에 금융회사등이 취하는 조치	제36조제2항제3호	1.0	제36조제1항에 따른 공지	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	요구함	ACTION	고객의 신원 확인	제37조①	1.0	고객과 금융거래를 하는 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	준수함	ACTION	신뢰할 수 있고 독립적인 문서·자료·정보 등을 통한 정확성 검증	제37조①	1.0	신뢰할 수 있고 독립적인 문서·자료·정보 등 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	요구함	ACTION	고객과 금융거래를 하는 경우의 거래관계의 목적 및 성격	제37조②	0.95	거래관계의 목적 및 성격 이해	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융회사등	요구함	ACTION	관련 정보	제37조②	0.95	필요한 경우|정보 확보	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융회사등	요구함	ACTION	법인 및 단체 고객의 사업 성격, 지배구조 및 통제구조	제37조제3항	1.0	법인 및 단체 고객(영리법인, 비영리법인, 외국법인, 신탁 및 그 밖의 단체 포함)|사업의 성격 이해|지배구조 이해|통제구조 이해	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	법인ㆍ단체 고객의 신원정보	제38조제2항	1.0	법인·단체 고객 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	준수함	ACTION	법인(단체)명	제38조제2항제1호	1.0	신원확인 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	준수함	ACTION	실명번호	제38조제2항제2호	1.0	신원확인 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	준수함	ACTION	본점 및 사업장의 주소ㆍ소재지	제38조제2항제3호	1.0	외국법인인 경우 연락가능한 실제 사업장 소재지 포함|신원확인 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	준수함	ACTION	대표자 또는 대표이사ㆍ이사 등 고위 임원에 대한 정보	제38조제2항제4호	1.0	개인고객의 신원확인 사항에 준함|신원확인 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	준수함	ACTION	업종(영리법인인 경우) 및 회사 연락처	제38조제2항제5호	1.0	신원확인 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	준수함	ACTION	설립목적(비영리법인인 경우)	제38조제2항제6호	1.0	신원확인 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	준수함	ACTION	신탁의 경우 위탁자, 수탁자, 신탁관리인 및 수익자에 대한 신원정보	제38조제2항제7호	1.0	신탁 시 적용|신원확인 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	요구함	ACTION	대리인의 권한 확인	제38조제3항	1.0	개인 및 법인·단체 고객을 대신하여 계좌의 신규개설, 일회성 금융거래 등 금융거래를 하는 자(대리인)|영 제10조의4 제1호에 의거	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	대리인에 대한 고객확인	제38조제3항	1.0	대리인(개인 및 법인·단체 고객을 대신하여 금융거래를 하는 자)	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+자금세탁등의 위험이 낮은 경우로서 다음 각 호의 방법으로 고객의 신원을 확인한 경우	간주함	LOGICAL	제37조제1항에 따른 검증	제39조제2항	1.0	제1항에도 불구하고|자금세탁등의 위험이 낮은 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+주민등록증 또는 운전면허증과 같이 고객의 사진이 부착되어 있으면서 제1항의 검증사항(연락처는 제외)을 모두 확인할 수 있는 실명확인증표	조건임	LOGICAL	제37조제1항에 따른 검증 이행 간주	제39조제2항제1호	0.95	사진 부착|제1항의 검증사항(연락처 제외) 모두 확인 가능	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+학생ㆍ군인ㆍ경찰ㆍ교도소재소자 등에 대해 금융실명법상의 실명확인서류 원본에 의해 실명을 확인한 경우	조건임	LOGICAL	제37조제1항에 따른 검증 이행 간주	제39조제2항제2호	0.95	금융실명법상 실명확인서류 원본 사용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	준수함	ACTION	금융실명법상 실명확인증표의 진위여부 확인 주의의무	제39조제2항	0.9	금융실명법상 실명확인증표의 진위여부에 주의를 기울여야 함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	허용함	ACTION	법인ㆍ단체 고객에 대한 간소화된 고객확인	제40조제2항	1.0	법인ㆍ단체 고객이 다음 각 호에 해당할 것|자금세탁행위등의 위험이 낮은 것으로 평가될 것|제20조제2항에 따른 간소화된 고객확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+법인ㆍ단체 고객에 대한 간소화된 고객확인	조건임	LOGICAL	국가기관, 지방자치단체, 공공단체(영 제8조의5에 따른 공공단체)	제40조제2항제1호	0.95	대상 요건	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+법인ㆍ단체 고객에 대한 간소화된 고객확인	조건임	LOGICAL	법 제2조 및 제11조에 따른 감독ㆍ검사의 대상인 금융회사등(카지노사업자, 환전영업자, 소액해외송금업자, 대부업자 제외)	제40조제2항제2호	0.95	대상 요건	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+법인ㆍ단체 고객에 대한 간소화된 고객확인	조건임	LOGICAL	주권상장법인 및 코스닥 상장법인 공시규정에 따라 공시의무를 부담하는 상장회사	제40조제2항제3호	0.95	대상 요건	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	실제소유자의 신원 확인 및 검증을 위한 합리적 조치	제41조①	1.0	고객을 궁극적으로 지배하거나 통제하는 자연인|신뢰할 수 있고 독립적인 관련정보 및 자료 이용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+실제소유자	정의함	LOGICAL	고객을 궁극적으로 지배하거나 통제하는 자연인	제41조①	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제41조제2항에 따른 대표자	정의함	LOGICAL	법인ㆍ단체를 대표하는 자, 법인ㆍ단체 고객을 최종적으로 지배 하거나 통제하는 자로서 대표이사ㆍ임원 등 고위 경영진의 직책에 있는 자연인 등	제41조제2항	1.0	영 제10조의5제2항제3호에 따른 정의	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	요구함	ACTION	실제소유자 여부 파악을 위한 필요한 조치	제41조제3항	1.0	법인·단체 고객의 실제 거래당사자 여부가 의심되는 경우|고객이 자금세탁행위등을 할 우려가 있는 경우|시행령 제10조의5 제5항에도 불구하고	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+금융회사등	요구함	ACTION	자금세탁행위등의 위험이 높은 고객의 금융 거래의 목적 등 추가적인 정보	제42조제1항	1.0	자금세탁행위등의 위험이 높은 것으로 평가된 고객	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	준수함	ACTION	제42조제2항에 따른 추가 확인정보의 범위	제42조제2항	0.95	개인고객 대상|제1항에 따른 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	요구함	ACTION	직업 또는 업종(개인사업자)	제42조제2항제1호	0.9	개인고객 대상|추가 확인정보	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	요구함	ACTION	거래의 목적	제42조제3항제3호	1.0	제1항에 따라|법인·단체 고객 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+금융회사등	요구함	ACTION	거래자금의 원천	제42조제3항제2호	1.0	제1항에 따라|법인·단체 고객 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+금융회사등	요구함	ACTION	자금세탁 우려 해소를 위해 필요하다고 판단한 사항	제42조제2항제4호	0.9	개인고객 대상|추가 확인정보|자금세탁 우려 해소 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	요구함	ACTION	법인구분 정보(대기업, 중소기업 등), 상장정보(거래소, 코스닥 등), 사업체 설립일, 홈페이지(또는 이메일) 등 회사에 관한 기본 정보	제42조제3항제1호	1.0	제1항에 따라|법인·단체 고객 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+금융회사등	요구함	ACTION	예상거래 횟수 및 금액, 회사의 특징이나 세부정보(주요상품/서비스, 시장 점유율, 재무정보, 종업원 수, 주요 공급자, 주요 고객 등)	제42조제3항제4호	1.0	금융회사등이 필요하다고 판단하는 경우|제1항에 따라|법인·단체 고객 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+금융회사등	준수함	ACTION	고객의 부당한 권리침해 및 불편 방지 주의의무	제42조제4항	1.0	제1항 내지 제3항 이행 시|고객의 부당한 권리침해 및 불편 발생 방지	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	요주의 인물 여부 확인 절차	제43조제1항	1.0	금융거래가 완료되기 전에|수립·운영하여야 함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+요주의 인물 여부 확인 절차	구성함	LOGICAL	테러자금금지법 제4조제4항에 따른 금융거래등제한대상자 리스트	제43조제1항제1호	0.9	비교 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+요주의 인물 여부 확인 절차	구성함	LOGICAL	UN에서 지정하는 제재대상자 리스트	제43조제1항제2호	0.9	비교 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+요주의 인물 여부 확인 절차	구성함	LOGICAL	제69조 각 호에 따른 FATF지정 위험국가의 국적자 또는 거주자 리스트	제43조제1항제3호	0.9	비교 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+요주의 인물 여부 확인 절차	구성함	LOGICAL	금융회사등의 주요 해외지점등 소재 국가의 정부가 발표한 금융거래등 제한 대상자 리스트	제43조제1항제4호	0.9	비교 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+요주의 인물 여부 확인 절차	구성함	LOGICAL	외국의 정치적 주요인물 리스트	제43조제1항제5호	0.9	비교 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+요주의 인물 여부 확인 절차	대상임	SCOPE	당해 거래고객(대리인, 실제소유자, 법인·단체 고객의 대표자 포함)	제43조제1항	1.0	금융거래가 완료되기 전에 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	요구함	ACTION	고객과의 거래 거절 또는 고위경영진 승인 등 필요한 조치	제43조제2항	1.0	고객이 제43조제1항에 따른 요주의 인물에 해당하는 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제43조제2항	조건임	LOGICAL	제43조제1항에 따른 요주의 인물 해당 여부	제43조제2항	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	준수함	ACTION	전신송금 고객정보 확인 및 보관 의무	제46조	1.0	법 제5조의3 및 영 제10조의7에 근거|100만원 초과(외화 1천 미합중국 달러 또는 그 상당액 초과) 국내·외 전신송금	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	확인함	ACTION	고객과 관련된 정보	제46조	1.0	100만원(외화 1천 미합중국 달러 또는 그 상당액 초과) 초과 전신송금 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	보존함	ACTION	고객과 관련된 정보	제46조	1.0	100만원(외화 1천 미합중국 달러 또는 그 상당액 초과) 초과 전신송금 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전신송금 고객정보 확인 및 보관 의무	예외로함	LOGICAL	현금카드, 직불카드 또는 체크카드 등에 의한 출금을 위한 이체	제46조	1.0	제46조 제1호 거래	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	전신송금 고객관련 정보 확인 및 보관 의무	제46조	1.0	법 제5조의3 및 영 제10조의7에 따름|100만원 초과 국내외 전신송금|외화의 경우 1천 미합중국 달러 또는 그에 상당하는 다른 통화	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전신송금 고객관련 정보 확인 및 보관 의무	예외로함	LOGICAL	신용카드에 의한 현금 또는 대출서비스를 위한 이체	제46조	1.0	제46조 제3호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+송금금융회사등	보존함	ACTION	송금인 및 수취인의 성명	제47조제1항	1.0	국내ㆍ외 다른 금융회사등으로 자금을 이체할 때마다	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+송금금융회사등	보존함	ACTION	송금인 및 수취인의 계좌번호(계좌번호가 없는 경우 참조 가능한 단일번호)	제47조제1항	1.0	국내ㆍ외 다른 금융회사등으로 자금을 이체할 때마다	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+송금금융회사등	보존함	ACTION	해외송금의 경우 송금인의 주소 또는 고유번호 또는 주민등록번호(법인인 경우 법인등록번호, 외국인인 경우 여권번호 또는 외국인등록번호 등)	제47조제1항	1.0	국내ㆍ외 다른 금융회사등으로 자금을 이체할 때마다|해외송금의 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+송금금융회사등	보존함	ACTION	송금금액 및 송금일자	제47조제1항	1.0	국내ㆍ외 다른 금융회사등으로 자금을 이체할 때마다	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+송금금융회사등	보존함	ACTION	수취금융회사등의 명칭	제47조제1항	1.0	국내ㆍ외 다른 금융회사등으로 자금을 이체할 때마다	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+송금금융회사등	보존함	ACTION	수취인의 성명 및 계좌번호(계좌번호가 없는 경우 참조 가능한 단일번호)	제47조제1항	1.0	국내ㆍ외 다른 금융회사등으로 자금을 이체할 때마다	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+송금금융회사등	제공함	ACTION	중개금융회사등 또는 수취금융회사등	제47조제1항	1.0	국내ㆍ외 다른 금융회사등으로 자금을 이체할 때마다|송금관련 정보(성명, 계좌번호, 해외송금 시 주소/고유번호/주민등록번호, 송금금액, 송금일자, 수취금융회사등의 명칭, 수취인 성명 및 계좌번호)	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	준수함	ACTION	제47조제1항	제47조제2항	1.0	해외 송금 시|고객으로부터 의뢰받은 여러 개의 송금을 묶음 형태로 일괄 송금하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+중개ㆍ수취 금융회사등	요구함	ACTION	송금인 또는 수취인 정보의 누락 여부 확인을 위한 모니터링 등 합리적 조치	제48조제2항	1.0	송금인 또는 수취인 정보의 누락 여부 확인|모니터링 등 합리적 조치	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+자금세탁방지 및 공중협박자금조달금지에 관한 업무규정 제51조	제외함	LOGICAL	해당 조항 없음	제51조	1.0	삭제됨	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제3자를 통한 고객확인	정의함	LOGICAL	금융회사등이 금융거래를 할 때마다 자신을 대신하여 타인인 제3자로 하여금 고객확인 하도록 하거나 타인인 제3자가 이미 당해고객에 대하여 고객확인을 통해 확보한 정보 등을 자신의 고객확인에 갈음하여 이를 활용하는 것	제52조제1항	1.0	금융거래 시마다	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	위임함	STRUCTURE	제3자	제52조제1항	0.9	자신을 대신하여|고객확인 업무	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제3자	수행함	ACTION	고객확인	제52조제1항	0.9	금융회사등을 대신하여	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제3자가 확보한 고객확인 정보	준용함	STRUCTURE	금융회사등의 고객확인	제52조제1항	0.9	이미 확보한 정보|고객확인에 갈음하여 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자금세탁방지 및 공중협박자금조달금지에 관한 업무규정 제52조제2항	제외함	LOGICAL	제52조의 정의 내용	제52조제2항	1.0	삭제됨	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	충족함	ACTION	제3자를 통한 고객확인 이행요건	제53조	1.0	제52조에 따라 제3자를 통해 고객확인을 하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제3자	충족함	ACTION	제3자를 통한 고객확인 이행요건	제53조	1.0	제52조에 따라 제3자를 통해 고객확인을 하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	요구함	ACTION	고객확인과 관련된 필요한 정보	제53조	1.0	제3자로부터|즉시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제3자	제출함	ACTION	고객확인과 관련된 필요한 정보	제53조	1.0	금융회사등에게|즉시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	충족함	ACTION	제53조 각 호의 이행요건	제53조	1.0	제52조에 따라 제3자를 통해 고객확인을 하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제3자	충족함	ACTION	제53조 각 호의 이행요건	제53조	1.0	제52조에 따라 제3자를 통해 고객확인을 하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	제3자	제53조제2호	0.95	요청시|제52조에 따라 제3자를 통해 고객확인을 하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제3자	제출함	ACTION	금융회사등	제53조제2호	0.95	지체없이|고객신원정보 및 기타 고객 확인과 관련된 문서사본 등의 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	절차를따름	ACTION	제52조	제53조	1.0	제3자를 통해 고객확인을 하고자 하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	점검함	ACTION	제3자의 규제 및 감독 수용 여부와 고객확인 조치 마련 여부	제53조	1.0	제3자가 자금세탁방지등과 관련하여 감독기관의 규제 및 감독을 받고 있는지 확인|제3자가 고객확인을 위한 조치를 마련하고 있는지 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제3자	충족함	ACTION	감독기관의 규제 및 감독	제53조	0.9	자금세탁방지등과 관련하여	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제3자	충족함	ACTION	고객확인을 위한 조치	제53조	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	충족함	ACTION	제53조 제4호의 고객확인 이행요건	제53조	1.0	제52조에 따른 제3자를 통한 고객확인 시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제3자	충족함	ACTION	제53조 제4호의 고객확인 이행요건	제53조	1.0	제52조에 따른 제3자를 통한 고객확인 시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사등	점검함	ACTION	제3자가 거주하는 국가의 FATF 권고사항 준수 여부	제53조	0.95	제3자가 국외 거주자인 경우|FATF의 권고사항을 도입하여 효과적으로 이행하고 있는 국가에 거주하는 자에 한함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사등	책임이있음	SANCTION	제52조에 따른 제3자를 통한 고객확인에 대한 최종책임	제54조	1.0	제52조에 따라 고객확인을 제3자가 하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+자금세탁행위등의 고위험군	정의함	LOGICAL	제30조제3항 및 제31조제3항에 따른 고객 또는 상품 및 서비스 등	제55조제1항	1.0	제30조제3항 및 제31조제3항에 따른	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	요구함	ACTION	고위험군에 대한 강화된 고객확인	제55조제2항	1.0	제55조제1항에 따른 고위험군	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	고위험군에 대한 적절한 조치	제55조제2항	1.0	강화된 고객확인을 위한 조치	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	제55조제1항에 따른 고위험군 및 이 장에서 별도로 규정하지 아니한 고위험군에 대한 필요한 조치	제56조	1.0	제55조제2항에 따른 조치	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제56조	상위조항	STRUCTURE	제2절 환거래계약	제56조	0.9	제2절 환거래계약 소속	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제56조	참조함	STRUCTURE	제55조제1항	제56조	1.0	고위험군의 정의 참조	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제56조	참조함	STRUCTURE	제55조제2항	제56조	1.0	조치 방법 참조	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+환거래은행	준수함	ACTION	환거래계약 시 자금세탁행위등의 위험 예방 및 완화를 위한 절차와 통제방안	제58조제1항	1.0	제57조에 따른 환거래계약 체결 시|자금세탁행위등의 위험 예방 및 완화 목적|절차와 통제방안의 수립 및 운용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+환거래계약 시 절차와 통제방안	근거함	STRUCTURE	제57조	제58조제1항	0.9	환거래계약 체결과 관련됨	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+환거래은행	금지함	ACTION	위장은행과 제57조에 따른 환거래계약을 체결하거나 거래를 계속하는 행위	제58조제2항	1.0	실제로 존재하지 않는 은행|감독권이 미치지 않는 지역 또는 국가에 설립된 은행	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+위장은행	정의함	LOGICAL	실제로 존재하지 않는 은행 또는 감독권이 미치지 않는 지역 또는 국가에 설립된 은행	제58조제2항	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+위장은행과 제57조에 따른 환거래계약 체결 및 거래 계속 행위	참조함	STRUCTURE	제57조	제58조제2항	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+환거래은행	요구함	ACTION	환거래요청은행의 제2항에 따른 위장은행의 계좌이용 금지 여부 확인을 위한 적절한 조치	제58조제3항	1.0	제2항에 따른 위장은행의 계좌이용 금지 여부 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	준수함	ACTION	제61조제1항의 추가정보 확인이 필요한 고객에 대한 강화된 고객확인	제62조제1항	1.0	제20조제3항에 따라|강화된 고객확인 수행	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	요구함	ACTION	관리자의 검토 및 승인	제62조제2항	1.0	제61조제1항의 추가정보 확인이 필요한 고객으로 선정된 경우|신규로 편입된 고객이 계좌를 신규로 개설하는 때|강화된 고객확인을 통해 획득한 신원정보 등의 적정성|거래의 수용여부 등	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+관리자의 검토 및 승인	구성함	LOGICAL	강화된 고객확인 시 신원정보 등의 적정성	제62조제2항제1호	0.95	강화된 고객확인을 통해 획득한 신원정보 등의 적정성	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+관리자의 검토 및 승인	구성함	LOGICAL	거래의 수용여부	제62조제2항제2호	0.95	거래의 수용여부 등	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	요구함	ACTION	고위험 고객에 대한 지속적인 모니터링	제63조②	1.0	자금세탁행위등의 위험이 특히 높은 고객|제61조제1항의 추가정보 확인이 필요한 고객|지속적으로	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융거래 승인부서와 독립된 부서	수행함	ACTION	고위험 고객에 대한 지속적인 모니터링	제63조②	0.95	업무상 또는 조직체계상 독립성 확보|자금세탁행위등의 위험이 특히 높은 고객|지속적으로	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+고위험 고객에 대한 지속적인 모니터링	조건임	LOGICAL	금융거래 승인부서와 독립된 부서	제63조②	0.9	업무상 또는 조직체계상 독립성	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+외국의 정치적 주요인물	정의함	LOGICAL	현재 또는 과거에 외국에서 정치적ㆍ사회적으로 영향력을 가진 자, 그의 가족 또는 그와 밀접한 관계가 있는 자	제64조①	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제64조제2항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	외국정부의 행정, 사법, 국방, 기타 정부기관(국제기구를 포함한다)의 고위관리자	제64조제2항제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제64조제2항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	주요 외국 정당의 고위관리자	제64조제2항제2호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제64조제2항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	외국 국영기업의 경영자	제64조제2항제3호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제64조제2항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	왕족 및 귀족	제64조제2항제4호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제64조제2항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	종교계 지도자	제64조제2항제5호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제64조제2항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	외국의 정치적 주요인물과 관련되어 있는 사업체 또는 단체	제64조제2항제6호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제64조제3항	정의함	LOGICAL	가족 또는 밀접한 관계가 있는 자	제64조제3항	1.0	제1항에 따른	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+가족	구성함	LOGICAL	외국의 정치적 주요인물의 부모, 형제, 배우자, 자녀, 혈연 또는 결혼에 의한 친인척	제64조제3항제1호	1.0	제64조제1항에 따른 외국의 정치적 주요인물 관련	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+밀접한 관계가 있는 자	구성함	LOGICAL	외국의 정치적 주요인물과 특별한 금전거래를 수행하는 자	제64조제3항제2호	1.0	제64조제1항에 따른 외국의 정치적 주요인물과 특별한 금전거래 수행	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	요구함	ACTION	적절한 절차	제65조	1.0	고객 또는 실제소유자가 외국의 정치적 주요인물인지 판단할 수 있도록	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+적절한 절차	정함	LOGICAL	고객 또는 실제소유자가 외국의 정치적 주요인물인지 여부의 판단	제65조	0.9	판단 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+금융회사등	요구함	ACTION	고위경영진의 승인	제66조	1.0	영 제10조의5제1항에 따른 고객확인 절차|외국의 정치적 주요인물과 관련하여	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+고위경영진의 승인	조건임	LOGICAL	외국의 정치적 주요인물이 신규로 계좌를 개설하는 경우 그 거래의 수용	제66조	0.95	제1호: 외국의 정치적 주요인물이 신규로 계좌를 개설하는 경우 그 거래의 수용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	절차를따름	ACTION	제20조제3항에 따른 강화된 고객확인	제67조	1.0	고객(또는 실제소유자)이 외국의 정치적 주요인물로 확인된 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	요구함	ACTION	재산 및 자금의 원천 파악을 위한 합당한 조치	제67조	1.0	고객 또는 실제소유자가 외국의 정치적 주요인물로 확인된 때|다음 각 호의 정보를 추가로 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	요구함	ACTION	계좌에 대한 거래권한을 가지고 있는 가족 또는 밀접한 관계가 있는 자의 성명, 생년월일, 국적	제67조	1.0	고객(또는 실제소유자)이 외국의 정치적 주요인물로 확인된 경우|재산 및 자금의 원천을 파악하기 위한 추가 확인 정보	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	확인함	ACTION	외국의 정치적 주요인물과 관련된 법인 또는 단체에 대한 정보	제67조	1.0	제67조 제2호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	점검함	ACTION	이미 계좌를 개설한 고객의 외국의 정치적 주요인물 여부	제68조제1항	1.0	지속적으로|이미 계좌를 개설한 고객	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	준수함	ACTION	외국의 정치적 주요인물인 고객과의 거래에 대한 거래모니터링 강화	제68조②	1.0	거래가 지속되는 동안	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+FATF 지정 위험국가	정의함	LOGICAL	FATF가 성명서(Public Statement) 등을 통해 발표하는 고위험 국가(Higher-risk countries) 리스트에 속한 국가	제69조	1.0	FATF 성명서(Public Statement) 등을 통한 발표	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+FATF 지정 위험국가	정의함	LOGICAL	다음 각호의 리스트에 속한 국가	제69조	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+다음 각호의 리스트	구성함	LOGICAL	FATF가 이행 취약국가(Non-compliance)로 발표한 국가리스트	제69조	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+금융회사등	준수함	ACTION	특별 주의의무	제70조제1항	1.0	FATF 지정 위험국가의 고객(개인, 법인, 금융회사등)과 거래하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특별 주의의무	조건임	LOGICAL	FATF 지정 위험국가의 고객과 거래하는 경우	제70조제1항	0.9	대상: FATF 지정 위험국가의 고객(개인, 법인, 금융회사등)	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	위험 평가 절차	제70조제2항	1.0	수립하여 운영하여야 한다|FATF 지정 위험 국가의 고객에 대하여|자금세탁행위등의 위험을 평가할 수 있는	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+위험 평가 절차	적용대상임	SCOPE	FATF 지정 위험 국가의 고객	제70조제2항	0.95	자금세탁행위등의 위험을 평가하기 위한 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+위험 평가 절차	정함	LOGICAL	자금세탁행위등의 위험	제70조제2항	0.9	위험을 평가하기 위한 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	요구함	ACTION	FATF 지정 위험국가의 고객과 거래 시 적절한 조치	제72조①	1.0	제69조에 따른 FATF 지정 위험국가 고객 거래 시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	준수함	ACTION	FATF 지정 위험국가의 고객에 대한 강화된 고객확인	제72조①제1호	1.0	강화된 고객확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	준수함	ACTION	FATF 지정 위험국가의 고객의 거래에 대한 모니터링 강화 및 의심되는 거래보고 체계 등 강화	제72조①제2호	1.0	모니터링 강화|의심되는 거래보고 체계 강화	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	준수함	ACTION	금융정보분석원장의 대응조치 요청	제72조②	1.0	금융정보분석원장의 요청에 따라야 함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융정보분석원장의 대응조치 요청	구성함	LOGICAL	FATF 지정 위험국가 소재 금융회사등의 해외지점등에 대한 감독ㆍ검사 및 제12조에 따른 금융회사등의 독립적 감사 강화	제72조②제1호	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융정보분석원장의 대응조치 요청	구성함	LOGICAL	FATF 지정 위험국가에 소재하는 금융회사등을 통하여 제52조에 따른 고객확인을 금지	제72조②제2호	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융정보분석원장의 대응조치 요청	구성함	LOGICAL	FATF 지정 위험국가에 있는 고객에 대한 제59조제2항에 따른 대리지불계좌 개설의 금지	제72조②제3호	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융정보분석원장의 대응조치 요청	구성함	LOGICAL	금융회사등에 법 제5조의2제1항제2호에 따른 고객확인을 이행하도록 요구	제72조②제4호	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융정보분석원장의 대응조치 요청	구성함	LOGICAL	FATF 지정 위험국가에 금융회사등이 자회사, 지점 또는 대표사무소를 설립하는 것을 제한	제72조②제5호	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융정보분석원장의 대응조치 요청	구성함	LOGICAL	FATF 지정 위험국가 또는 그 국가에 있는 자와의 거래관계 또는 금융거래를 제한	제72조②제6호	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융정보분석원장의 대응조치 요청	구성함	LOGICAL	FATF 지정 위험국가에 소재한 금융회사등과의 제휴관계를 종료할 것을 요구	제72조②제7호	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+공중협박자금 및 대량살상무기확산자금조달고객	정의함	LOGICAL	테러자금금지법 제4조제4항에 따른 금융거래등제한대상자	제73조제1항제1호	1.0	테러자금금지법 제4조제4항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공중협박자금 및 대량살상무기확산자금조달고객	정의함	LOGICAL	UN에서 지정하는 제재대상자	제73조제1항제2호	1.0	UN 지정	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+자금세탁방지 및 공중협박자금조달금지에 관한 업무규정 제73조제2항	정의함	LOGICAL	삭제됨	제73조제2항	1.0	삭제	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	요구함	ACTION	공중협박자금 및 대량살상무기확산자금조달고객과 관련된 자금세탁행위등의 위험을 예방하고 완화시킬 수 있는 절차 및 통제방안	제73조제3항	1.0	자금세탁행위등의 위험 예방 및 완화	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	제20조제3항에 따른 강화된 고객확인	제74조	1.0	테러자금금지법 제4조제4항에 따라 금융위원회로부터 금융거래등의 허가를 받은 자와 금융거래등을 할 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+테러자금금지법 제4조제4항에 따라 금융위원회로부터 금융거래등의 허가를 받은 자	조건임	LOGICAL	제74조의 강화된 고객확인 이행	제74조	0.95	금융거래등의 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	점검함	ACTION	고객의 공중협박자금 및 대량살상무기확산자금조달고객 여부	제75조제1항	1.0	지속적으로|이미 계좌를 개설한 고객 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융회사등	준수함	ACTION	거래모니터링 강화	제75조제2항	1.0	공중협박자금 및 대량살상무기확산자금조달 고객과의 거래|거래가 지속되는 동안	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+거래모니터링 강화	조건임	LOGICAL	공중협박자금 및 대량살상무기확산자금조달 고객과의 거래	제75조제2항	0.9	거래가 지속되는 동안	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	정함	LOGICAL	고객의 거래 등에 대하여 지속적으로 모니터링할 수 있는 체계	제76조①	1.0	수립 및 운영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	구성함	LOGICAL	지속적인 거래 모니터링체계	제76조제2항	1.0	제1항에 따른 지속적인 거래 모니터링체계 수립 시|다음 각 호의 사항 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+지속적인 거래 모니터링체계	구성함	LOGICAL	고객의 거래 등에 대한 지속적인 모니터링 수행 방법	제76조제2항제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+지속적인 거래 모니터링체계	구성함	LOGICAL	거래점검 결과 분석 및 보고	제76조제2항제2호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+지속적인 거래 모니터링체계	구성함	LOGICAL	분석자료 보존절차	제76조제2항제3호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	준수함	ACTION	비정상적인 유형의 거래에 대한 특별 주의 의무	제77조제1항	1.0	명확한 경제적·법적 목적이 없는 경우|복잡하거나 규모가 큰 거래|거래금액이나 거래량이 지나치게 큰 경우|잔액 규모에 비해 예금회전수가 지나치게 큰 경우|거래가 정상적인 계좌활동의 유형에서 벗어나는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+비정상적인 유형의 거래에 대한 특별 주의 의무	구성함	LOGICAL	제77조제1항 각 호의 거래 유형	제77조제1항	0.9	1. 거래금액이나 거래량이 지나치게 큰 경우|2. 잔액 규모에 비해 예금회전수가 지나치게 큰 경우|3. 거래가 정상적인 계좌활동의 유형에서 벗어나는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	비정상적 거래 등의 배경과 목적	제77조제2항	1.0	제1항에 따른 비정상적 거래 등|최대한 검토	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+자금세탁방지 및 공중협박자금조달금지에 관한 업무규정 제77조의2	정의함	LOGICAL	민사상 책임의 면책	제77조의2	1.0	법 제4조제7항의 '손해배상 책임을 지지 아니한다'는 문구의 의미	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+민사상 책임의 면책	구성함	LOGICAL	손해배상 책임을 지지 아니함	제77조의2	0.9	특정금융거래정보의 보고 및 이용 등에 관한 법 제4조제7항 근거	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	준수함	ACTION	지속적인 거래모니터링 절차	제78조	1.0	자금세탁행위등을 예방하기 위해|비정상적인 거래행위 또는 유형 등을 식별하는 절차 마련	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지속적인 거래모니터링 절차	구성함	LOGICAL	고객의 수집ㆍ정리된 정보 또는 유사한 고객그룹의 수집ㆍ정리된 정보와 고객의 거래이력 비교 및 검토	제78조	0.95	거래모니터링의 구체적 방법	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사등	요구함	ACTION	비정상적인 거래행위 또는 유형 등을 식별하는 거래모니터링 절차	제78조	1.0	자금세탁행위등을 예방하기 위해|다음 각 호의 절차와 방법 등과 같은 거래모니터링을 통해	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+비정상적인 거래행위 또는 유형 등을 식별하는 거래모니터링 절차	구성함	LOGICAL	과거 자금세탁 사례의 정형화를 통한 고객 거래정보와의 비교 및 검토	제78조	0.95	제2호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	요구함	ACTION	거래모니터링 절차 및 방법	제78조	1.0	자금세탁행위등을 예방하기 위한 목적|비정상적인 거래행위 또는 유형 등을 식별하기 위한 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+거래모니터링 절차 및 방법	정함	LOGICAL	비정상적인 거래행위 또는 유형 등 식별	제78조	0.95	자금세탁행위등 예방 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사등	준수함	ACTION	고객 거래정보에 대한 자금세탁 위험도 측정 및 거래내역 평가	제78조	0.9	제78조 제3호에 따른 절차	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사등	요구함	ACTION	거래모니터링 절차	제78조	1.0	자금세탁행위등을 예방하기 위한 목적|비정상적인 거래행위 또는 유형 등을 식별하는 절차 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+거래모니터링 절차	구성함	LOGICAL	고객, 계좌 및 거래정보의 연계를 통한 금융거래 패턴 분석 등	제78조	0.95	제78조 제4호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	요구함	ACTION	비정상적인 거래행위 또는 유형의 분석 및 의심거래 보고를 위한 절차	제79조	1.0	거래모니터링을 통해 식별된 비정상적인 거래행위 또는 유형 분석|의심되는 거래로 보고하기 위한 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	구성함	LOGICAL	비정상적인 거래행위로 의심되는 거래를 분석할 수 있는 직원을 담당자로 지정하는 절차	제79조	1.0	제1호: 비정상적인 거래행위로 의심되는 거래를 분석할 수 있는 직원을 담당자로 지정	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	준수함	ACTION	의심거래 보고를 위한 거래 분석 절차	제79조	1.0	거래모니터링을 통해 식별된 비정상적인 거래행위 또는 유형 분석	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+의심거래 보고를 위한 거래 분석 절차	구성함	LOGICAL	과거 금융거래, 신용정보, 기타 정보 등을 활용한 거래 분석	제79조	1.0	제79조 제2호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	요구함	ACTION	과거 금융거래, 신용정보, 기타 정보 등을 활용한 거래 분석	제79조	0.9	제79조 제2호|의심되는 거래로 보고하기 위한 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	준수함	ACTION	의심거래 보고를 위한 분석 절차	제79조	1.0	거래모니터링을 통해 식별된 비정상적인 거래행위 또는 유형 분석	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+의심거래 보고를 위한 분석 절차	구성함	LOGICAL	분석 과정에서 확인된 고객의 최신 정보 갱신	제79조	1.0	제79조 제3호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	내부보고체제	제81조	1.0	법 제4조 및 제4조의2에 따른 의심되는 거래 등 보고를 위해|지점 등 내부에서 보고책임자에게 보고하는 체제	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	구성함	LOGICAL	외부보고체제	제81조	1.0	법 제4조 및 제4조의2에 따른 의심되는 거래 등 보고를 위해|금융정보분석원에 보고하는 체제	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	보고체제수립	제81조	0.9	내부보고체제 및 외부보고체제를 수립하여야 함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	참조함	STRUCTURE	제81조	제82조제1항	1.0	내부보고체제 수립 시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	허용함	ACTION	내부보고체제 수립 방법	제82조제1항	0.95	참고할 수 있음	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+내부보고체제 수립 방법	구성함	LOGICAL	지점 직원이 의심되는 거래 등 보고서를 작성하여 지점의 담당책임자에게 보고하고 담당책임자는 이를 검토하여 보고책임자에게 보고하는 방법	제82조제1항제1호	1.0	지점 직원 -> 담당책임자(검토) -> 보고책임자	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+내부보고체제 수립 방법	구성함	LOGICAL	지점 직원이 의심되는 거래 등 보고서를 작성하여 보고책임자에게 보고하는 방법	제82조제1항제2호	1.0	지점 직원 -> 보고책임자	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+내부보고체제 수립 방법	구성함	LOGICAL	지점 직원이 의심되는 거래 등 발생 사실을 보고서 작성 없이 보고책임자에게 직접 보고하는 방법	제82조제1항제3호	1.0	보고서 작성 없이|지점 직원 -> 보고책임자 직접 보고	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	금지함	ACTION	보고 여부 검토자 또는 보고책임자의 보고서 작성자 겸직	제82조제2항	1.0	내부보고체제 수립 시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+소규모 금융회사등	예외로함	LOGICAL	보고 여부 검토자 또는 보고책임자의 보고서 작성자 겸직 금지	제82조제2항	1.0	단서 조항 적용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	조건임	LOGICAL	제81조에 의해 수립된 내부보고체제에 따른 보고서 작성	제83조	1.0	제81조에 의해 수립된 내부보고체제에 따라 보고서를 작성한 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융회사등	요구함	ACTION	외부보고체제	제83조	1.0	수립하여야 한다	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+외부보고체제	허용함	ACTION	보고 책임자의 금융정보분석원장 보고	제83조	0.95	보고 책임자가 금융정보분석원장에게 보고할 수 있는 체제	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융회사등	준수함	ACTION	고객확인기록 관련 자료 보존 의무	제85조①	1.0	고객확인기록과 관련하여 보존해야 할 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+고객확인기록 관련 자료	구성함	LOGICAL	고객(대리인, 실제소유자 포함)에 대한 고객확인서, 실명확인증표 사본 또는 고객신원정보를 확인하거나 검증하기 위해 확보한 자료	제85조①제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+고객확인기록 관련 자료	구성함	LOGICAL	고객신원정보 외에 금융거래의 목적 및 성격을 파악하기 위해 추가로 확인한 자료	제85조①제2호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+고객확인기록 관련 자료	구성함	LOGICAL	고객확인을 위한 내부승인 관련 자료	제85조①제3호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+고객확인기록 관련 자료	구성함	LOGICAL	계좌개설 일시, 계좌개설 담당자 등 계좌개설 관련 자료	제85조①제4호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	준수함	ACTION	제85조제2항에 따른 금융거래기록 보존 대상 자료	제85조제2항	1.0	금융거래기록과 관련하여 보존해야 함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	보존함	ACTION	거래에 사용된 계좌번호, 상품 종류, 거래일자, 통화 종류, 거래 금액을 포함한 전산자료, 거래신청서, 약정서, 내역표, 전표의 사본 및 업무서신	제85조제2항제1호	1.0	제1호의 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	보존함	ACTION	금융거래에 대한 내부승인 관련 근거 자료 등	제85조제2항제2호	1.0	제2호의 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	준수함	ACTION	제85조제3항에 따른 보존대상 자료	제85조제3항	1.0	내·외부 보고와 관련하여 보존해야 할 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제85조제3항제1호	구성함	LOGICAL	의심되는 거래 보고서(사본 또는 결재 양식) 및 보고대상이 된 금융거래 자료	제85조제3항제1호	1.0	보존대상 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제85조제3항제2호	구성함	LOGICAL	의심되는 합당한 근거를 기록한 자료	제85조제3항제2호	1.0	보존대상 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제85조제3항제3호	구성함	LOGICAL	의심되는 거래 미보고 대상에 대하여 자금세탁행위등의 가능성과 관련하여 조사하였던 기록 및 기타 자료	제85조제3항제3호	1.0	보존대상 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제85조제3항제4호	구성함	LOGICAL	고액현금거래 보고서(사본 또는 결재 양식) 및 보고대상이 된 금융거래 자료	제85조제3항제4호	1.0	보존대상 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제85조제3항제5호	구성함	LOGICAL	고액현금거래 미보고 대상에 대하여 조사하였던 기록 및 기타자료	제85조제3항제5호	1.0	보존대상 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제85조제3항제6호	구성함	LOGICAL	자금세탁방지업무 보고책임자의 경영진 보고서 등	제85조제3항제6호	1.0	보존대상 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	보존함	ACTION	자금세탁방지등을 위한 내부통제 활동의 설계ㆍ운영ㆍ평가와 관련된 자료	제85조④	1.0	5년간	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	보존함	ACTION	독립적인 감사수행 및 사후조치 기록	제85조④	1.0	5년간	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	보존함	ACTION	자금세탁방지등에 관한 교육내용, 일자, 대상자를 포함한 교육 관련 사항	제85조④	1.0	5년간	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	제85조에 따른 자료 보존·관리 절차	제86조①	1.0	자료 보존·관리 절차 수립 및 운영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	요구함	ACTION	제85조에 따른 자료 보존·관리 절차 수립 및 운영	제86조①	0.9	자료 보존·관리 절차 수립 및 운영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등	허용함	ACTION	원본, 사본, 마이크로필름, 스캔, 전산화 등 다양한 형태의 자료 보존	제86조제2항	1.0	내부관리 절차에 따라	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보존자료	조건임	LOGICAL	보안 유지	제86조제3항	0.9	금융회사등의 관리 시 보안이 유지되어야 함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+보고책임자	책임이있음	SANCTION	보존자료 관리	제86조제3항	0.95	금융회사등의 보존자료 관리 시 책임 주체	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융회사등	제출함	ACTION	금융정보분석원장	제86조제4항	1.0	적시에|제85조에 따른 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	제출함	ACTION	법 제11조제3항에 따라 검사업무를 위탁받은 기관의 장	제86조제4항	1.0	적시에|제85조에 따른 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+법 제11조제3항에 따라 검사업무를 위탁받은 기관의 장	요구함	ACTION	금융회사등	제86조제4항	0.9	제85조에 따른 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	준수함	ACTION	보존대상 자료의 본점 또는 문서보관소 보존 의무	제87조	1.0	본점 또는 문서보관소(본점 등)에 보존	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	허용함	ACTION	지정된 장소에 보존	제87조	0.95	보존대상 자료를 본점 등에 보존하는 것이 현저히 곤란할 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	준용함	STRUCTURE	제4조	제88조	1.0	카지노사업자에 대한 이사회의 역할 및 책임 규정 준용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제89조	준용함	STRUCTURE	제5조	제89조	1.0	적용대상: 카지노사업자	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+카지노사업자	준용함	STRUCTURE	제5조의2	제89조의2	1.0	준법감시인등의 역할 및 책임 준용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제90조	준용함	STRUCTURE	제6조	제90조	1.0	카지노사업자에 대하여 적용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+카지노사업자	준용함	STRUCTURE	제6조	제90조	1.0	보고책임자의 역할 및 책임 관련	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+카지노사업자	요구함	ACTION	교육 및 연수프로그램	제91조제1항	1.0	법 제5조제3호에 따른 교육 및 연수프로그램 수립 및 운용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	준수함	ACTION	제92조제2항 각 호의 교육 및 연수 내용	제92조제2항	1.0	제1항에 따른 교육 및 연수 실시 시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제92조제2항제1호	구성함	LOGICAL	카지노사업자의 교육 및 연수 내용	제92조제2항	0.9	자금세탁방지등에 관한 법규 및 제도의 주요내용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제92조제2항제2호	구성함	LOGICAL	카지노사업자의 교육 및 연수 내용	제92조제2항	0.9	자금세탁방지등과 관련된 내부정책 및 절차	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제92조제2항제3호	구성함	LOGICAL	카지노사업자의 교육 및 연수 내용	제92조제2항	0.9	의심되는 거래의 유형 및 최근 동향	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제92조제2항제4호	구성함	LOGICAL	카지노사업자의 교육 및 연수 내용	제92조제2항	0.9	고객확인의 이행과 관련한 고객 유형별 업무처리 절차	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제92조제2항제5호	구성함	LOGICAL	카지노사업자의 교육 및 연수 내용	제92조제2항	0.9	의심되는 거래 및 고액현금거래보고 업무처리 절차	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제92조제2항제6호	구성함	LOGICAL	카지노사업자의 교육 및 연수 내용	제92조제2항	0.9	자금세탁방지등과 관련된 임직원의 역할 등	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	허용함	ACTION	교육 및 연수	제93조①	1.0	집합|전달|화상 등 다양한 방법|제91조에 따른 교육 및 연수	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	보존함	ACTION	교육 및 연수 실시 정보(일자, 대상, 내용 등)	제93조제2항	1.0	교육 및 연수 실시 시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+직원알기제도	정의함	LOGICAL	카지노사업자가 자금세탁행위등에 자신의 임ㆍ직원이 이용되지 않도록 하기 위해 임ㆍ직원을 채용(재직 중 포함)하는 때에 그 신원사항 등을 확인하는 것	제94조	1.0	임ㆍ직원 채용 시(재직 중 포함)|신원사항 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+카지노사업자	요구함	ACTION	직원알기제도의 이행과 관련된 절차와 방법	제95조제1항	1.0	직원알기제도 이행	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	준수함	ACTION	제95조제1항에 따라 수립된 관련 절차의 원활한 운용을 위한 적절한 조치	제95조제2항	1.0	원활한 운용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+독립적 감사체계	정의함	LOGICAL	카지노사업자가 자금세탁방지등의 업무를 수행하는 부서와는 독립된 부서에서 그 업무수행의 적절성, 효과성을 검토ㆍ평가하고 이에 따른 문제점 등을 개선하기 위해 취하는 절차 및 방법 등	제96조①	1.0	카지노사업자|자금세탁방지등의 업무 수행 부서와 독립된 부서	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	요구함	ACTION	감사 또는 감사위원회	제97조①	1.0	제96조에 따른 독립적 감사 실시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+카지노사업자	요구함	ACTION	독립적 감사인	제97조제2항	1.0	자금세탁방지등의 업무평가를 위한 관련 전문성 확보|적절한 조치 취함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+독립적 감사인	조건임	LOGICAL	자금세탁방지등의 업무평가 관련 전문성	제97조제2항	0.9	제1항에 따른 독립적 감사를 실시하는 자	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+카지노사업자	허용함	ACTION	내부부서 또는 외부전문가	제97조제3항	1.0	감사 또는 감사위원회가 독립적 감사를 실시하기 어려운 경우|내부부서의 경우 감사부서 외의 내부부서여야 함|자금세탁방지등의 업무를 담당하는 부서는 제외	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+내부부서(감사부서 외의 내부부서)	조건임	LOGICAL	자금세탁방지등의 업무를 담당하는 부서	제97조제3항	1.0	제외함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+독립적 감사 실시	조건임	LOGICAL	감사 또는 감사위원회가 독립적 감사를 실시하기 어려운 경우	제97조제3항	0.95		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+카지노사업자	준수함	ACTION	독립적 감사 실시 주기	제98조	1.0	연 1회 이상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	요구함	ACTION	독립적 감사	제98조	0.95	연 1회 이상 실시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	준수함	ACTION	독립적 감사의 범위 및 포함 사항	제99조②	0.95	자금세탁방지등의 업무수행의 적절성과 효과성 검토·평가|의견 제시 가능	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+독립적 감사	구성함	LOGICAL	관련업무의 효율적 수행을 위한 인원의 적정성	제99조②제3호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제101조(위험관리수준 평가)	준용함	STRUCTURE	제19조	제101조	1.0	카지노사업자에 대하여 적용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+고객확인	정의함	LOGICAL	카지노사업자가 고객과 금융거래를 하는 때에 자신이 제공하는 금융상품 또는 서비스가 자금세탁행위등에 이용되지 않도록 법 제5조의2에 따라 고객의 신원확인 및 검증, 거래목적 및 실소유자 확인 등 고객에 대하여 합당한 주의를 기울이는 것	제102조제1항	1.0	고객과 금융거래를 하는 때|자금세탁행위등에 이용되지 않도록	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+카지노사업자	수행함	ACTION	고객의 신원확인 및 검증, 거래목적 및 실소유자 확인 등 고객에 대하여 합당한 주의를 기울이는 행위	제102조제1항	0.95	고객과 금융거래를 하는 때|자금세탁행위등에 이용되지 않도록|법 제5조의2에 따름	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+고객확인	근거함	STRUCTURE	특정금융거래정보의 보고 및 이용 등에 관한 법률 제5조의2	제102조제1항	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+간소화된 고객확인	정의함	LOGICAL	자금세탁행위등의 위험이 낮은 것으로 평가된 고객 또는 상품 및 서비스에 대하여 제102조제1항에 따른 고객확인을 위한 절차와 방법 중 일부(제115조에 따른 고객신원확인 제외)를 적용하지 않을 수 있음	제102조제2항	1.0	자금세탁행위등의 위험이 낮은 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+간소화된 고객확인	예외로함	LOGICAL	외국인인 고객이 FATF 권고사항을 도입하여 효과적으로 이행하고 있는 국가의 국민(법인 포함)이 아닌 경우	제102조제2항제1호	1.0	적용 불가 사유	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+간소화된 고객확인	예외로함	LOGICAL	자금세탁행위등이 의심되거나 위험이 높은 것으로 평가되는 경우	제102조제2항제2호	1.0	적용 불가 사유	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+강화된 고객확인의무	정의함	LOGICAL	자금세탁행위등의 위험이 높은 것으로 평가된 고객 또는 상품 및 서비스에 대하여 제115조부터 제116조에 따른 신원확인 및 검증 이외에 제117조부터 제118조 및 제10장에 따른 추가적인 정보를 확인하는 것	제102조제3항	1.0	자금세탁행위등의 위험이 높은 것으로 평가된 고객 또는 상품 및 서비스	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+카지노사업자	요구함	ACTION	업무지침	제103조	1.0	법 제5조의2에 따른 고객확인의 효과적 이행을 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+업무지침	구성함	LOGICAL	자금세탁행위등의 위험도에 따른 고객의 신원확인 및 검증 절차와 방법	제103조	1.0	제2호 사항 포함 의무	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+법 제5조의2에 따른 업무지침	준용함	STRUCTURE	법 제5조 제2호에 따른 업무지침	제103조	0.95	포함하여 작성 및 운용 가능(단서 조항)	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+업무지침	구성함	LOGICAL	주요 고위험고객군에 대한 고객확인 이행	제103조	1.0	제103조 제4호 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+업무지침	구성함	LOGICAL	자금세탁행위등의 위험도에 따른 거래모니터링 체계 구축 및 운용 등	제103조	0.95	제103조 제6호 사항	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+일회성 금융거래	정의함	LOGICAL	금융거래 건별로 영 제10조의3에 의한 기준금액 이상인 금융거래	제104조	1.0	법 제5조의2 제1항 제1호에 의한 기준	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	고객확인	제105조제1항	1.0	고객이 자금세탁행위등을 하고 있다고 의심되는 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+고객확인	조건임	LOGICAL	고객이 자금세탁행위등을 하고 있다고 의심되는 때	제105조제1항	0.9	의심되는 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+카지노사업자	준수함	ACTION	자금세탁행위등과 관련된 위험 식별 및 평가	제106조②	1.0	국가위험 반영|고객유형 반영|상품 및 서비스 위험 반영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+자금세탁행위등과 관련된 위험 식별 및 평가	구성함	LOGICAL	국가위험, 고객유형, 상품 및 서비스 위험 등	제106조②	0.95	위험 반영 필수	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	요구함	ACTION	자금세탁행위등의 위험	제106조③	1.0	해당 고객의 위험도가 적정하게 반영되도록|위험 평가요소와 중요도를 정하여	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+카지노사업자	정함	LOGICAL	위험 평가요소와 중요도	제106조③	0.95	자금세탁행위등의 위험을 평가하기 위하여	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+카지노사업자	요구함	ACTION	국가위험	제107조①	1.0	국가위험 평가 의무	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+카지노사업자	준수함	ACTION	제107조제1항에 따른 국가위험 평가 시 공신력 있는 기관의 자료 활용	제107조②	0.95	제107조제1항에 따른 국가위험 평가 시|공신력 있는 기관의 자료 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	FATF가 성명서(Public Statement) 등을 통해 발표하는 고위험 국가(Higher-risk countries) 리스트	제107조②제1호	0.9	국가위험 평가 시 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	FATF가 이행 취약국가(Non-compliance)로 발표한 국가리스트	제107조②제2호	0.9	국가위험 평가 시 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	UN 또는 타 국제기구(World bank, OECD, IMF 등)에서 발표하는 제재, 봉쇄 또는 기타 이와 유사한 조치와 관련된 국가리스트	제107조②제3호	0.9	국가위험 평가 시 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	금융회사등의 해외지점등 소재 국가의 정부에서 자금세탁등의 위험이 있다고 발표하는 국가리스트	제107조②제4호	0.9	국가위험 평가 시 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	국제투명성기구 등이 발표하는 부패관련 국가리스트	제107조②제5호	0.9	국가위험 평가 시 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	고객위험	제108조제1항	1.0	고객위험 평가 의무	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+카지노사업자	허용함	ACTION	고객의 직업(업종)ㆍ거래유형 및 거래빈도 등	제108조제1항	1.0	고객위험 평가 시 활용 가능한 요소	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+카지노사업자	요구함	ACTION	고객	제108조제2항	1.0	자금세탁행위등과 관련하여 추가정보 확인이 필요한 고객으로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	카지노사업자로부터 특별한 서비스를 받는 고객 중 카지노사업자가 추가정보 확인이 필요하다고 판단한 고객	제108조제2항제1호	1.0	자금세탁행위등과 관련하여 추가정보 확인이 필요한 고객으로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	외국의 정치적 주요인물	제108조제2항제2호	1.0	자금세탁행위등과 관련하여 추가정보 확인이 필요한 고객으로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	비거주자	제108조제2항제3호	1.0	자금세탁행위등과 관련하여 추가정보 확인이 필요한 고객으로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	대량의 현금(또는 현금등가물)거래가 수반되는 카지노사업자, 대부업자, 환전상 등	제108조제2항제4호	1.0	자금세탁행위등과 관련하여 추가정보 확인이 필요한 고객으로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	고가의 귀금속 판매상	제108조제2항제5호	1.0	자금세탁행위등과 관련하여 추가정보 확인이 필요한 고객으로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	테러자금금지법 제4조제4항에 따른 금융거래등제한대상자	제108조제2항제6호	1.0	자금세탁행위등과 관련하여 추가정보 확인이 필요한 고객으로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	UN에서 지정하는 제재대상자	제108조제2항제7호	1.0	자금세탁행위등과 관련하여 추가정보 확인이 필요한 고객으로 고려	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	상품위험 평가	제109조	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+상품위험 평가	조건임	LOGICAL	상품 및 서비스의 종류, 거래 채널	제109조	0.9	상품 및 서비스의 종류 활용|거래 채널 활용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+카지노사업자	준수함	ACTION	영 제10조의5	제110조	1.0	영 제10조의5에 따른 규정 준수	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+카지노사업자	준수함	ACTION	자금세탁행위등의 위험을 관리ㆍ통제할 수 있는 절차	제111조제2항	1.0	제1항에 따라 금융거래 후 고객확인을 하는 경우|절차의 수립 및 운영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	준수함	ACTION	지속적인 고객확인	제112조①	1.0	고객확인을 한 고객과 거래가 유지되는 동안|당해 고객에 대하여	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	절차를따름	ACTION	제112조제1항에 따른 고객확인	제112조②	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+카지노사업자	조사함	ACTION	거래전반	제112조②제1호	1.0	면밀한 조사	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+카지노사업자	점검함	ACTION	고객ㆍ사업ㆍ위험평가ㆍ자금출처 등 정보와 실제 거래내용의 일관성	제112조②제1호	1.0	검토	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+카지노사업자	점검함	ACTION	수집된 문서, 자료, 정보의 최신성 및 적절성	제112조②제2호	1.0	고위험군에 속하는 고객 또는 거래인 경우|현존 기록에 대한 검토를 통해	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+카지노사업자	정함	LOGICAL	고객확인의 재이행 주기	제112조제3항	1.0	고객의 거래행위를 고려한 자금세탁행위등의 위험도에 따라|설정 및 운용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+카지노사업자	공시함	ACTION	고객확인을 위해 필요한 문서와 자료 등	제113조①	1.0	대상: 고객	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+카지노사업자	공시함	ACTION	고객공지 내용	제113조②	1.0	제113조제1항에 따른 공지|1. 고객확인의 법적근거 포함|2. 고객확인에 필요한 정보, 문서, 자료 등 포함|3. 고객의 정보 제출 거부 또는 검증 불가능 시 카지노사업자의 조치 사항 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+고객공지 내용	구성함	LOGICAL	고객확인의 법적근거	제113조②	0.9	제113조제2항제1호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+고객공지 내용	구성함	LOGICAL	고객확인에 필요한 정보, 문서, 자료 등	제113조②	0.9	제113조제2항제2호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+고객공지 내용	구성함	LOGICAL	고객의 정보 제출 거부 또는 검증 불가능 시 카지노사업자가 취하는 조치	제113조②	0.9	제113조제2항제3호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	고객의 신원 확인	제114조①	1.0	고객과 금융거래를 하는 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+카지노사업자	준수함	ACTION	고객 신원의 정확성 검증	제114조①	1.0	신뢰할 수 있는 문서ㆍ자료ㆍ정보 등을 통하여	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+카지노사업자	요구함	ACTION	거래의 목적 및 성격	제114조②	1.0	고객과 금융거래를 하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+카지노사업자	준수함	ACTION	고객 확인 의무	제114조②	0.9	고객과 금융거래를 하는 경우|거래의 목적 및 성격 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+카지노사업자	요구함	ACTION	대리인의 권한 유무	제115조②	1.0	권한 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	제출함	ACTION	대리인에 대한 고객확인	제115조②	1.0	고객확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+자금세탁행위등의 위험이 낮은 경우로서 다음 각 호의 방법으로 고객의 신원을 확인한 경우	간주함	LOGICAL	제114조제1항에 따른 검증	제116조②	1.0	제1항에도 불구하고|자금세탁행위등의 위험이 낮은 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+주민등록증 또는 운전면허증과 같이 고객의 사진이 부착되어 있으면서 제1항의 검증사항(연락처는 제외)을 모두 확인할 수 있는 실명확인증표로 고객의 신원을 확인한 경우	조건임	LOGICAL	제114조제1항에 따른 검증	제116조②	0.95	사진 부착 실명확인증표 사용|제1항의 검증사항(연락처 제외) 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+학생ㆍ군인ㆍ경찰ㆍ교도소재소자 등에 대해 금융실명법상의 실명확인서류 원본에 의해 실명을 확인한 경우	조건임	LOGICAL	제114조제1항에 따른 검증	제116조②	0.95	금융실명법상 실명확인서류 원본 사용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+외국인에 대해 여권 등으로 고객의 신원을 확인한 경우	조건임	LOGICAL	제114조제1항에 따른 검증	제116조②	0.95	여권 등 사용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+고객의 신원확인	준수함	ACTION	금융실명법상 실명확인증표의 진위여부 확인	제116조②	0.9	진위여부에 주의를 기울여야 함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+카지노사업자	요구함	ACTION	금융거래의 목적 등 추가적인 정보	제118조제1항	1.0	자금세탁행위등의 위험이 높은 것으로 평가된 고객	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+추가 확인정보의 범위	구성함	LOGICAL	금융거래의 목적 등 추가적인 정보	제118조제1항	0.9	자금세탁행위등의 위험이 높은 것으로 평가된 고객에 대한 정보	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+카지노사업자	요구함	ACTION	추가 확인정보	제118조②	1.0	제1항에 따른 개인고객 대상	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+추가 확인정보	구성함	LOGICAL	직업 또는 업종(개인사업자)	제118조②	1.0	제1호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+추가 확인정보	구성함	LOGICAL	거래의 목적	제118조②	1.0	제2호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+추가 확인정보	구성함	LOGICAL	거래자금의 원천	제118조②	1.0	제3호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+추가 확인정보	구성함	LOGICAL	기타 카지노사업자가 자금세탁행위등의 우려를 해소하기 위해 필요하다고 판단한 사항	제118조②	1.0	제4호|자금세탁행위등의 우려 해소 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+카지노사업자	준수함	ACTION	고객의 권리침해 및 불편 방지 주의의무	제118조제3항	0.95	제1항 및 제2항 이행 시|고객의 부당한 권리침해 및 불편 발생 방지	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	준수함	ACTION	요주의 인물 여부 확인 절차	제119조①	1.0	금융거래가 완료되기 전|요주의 인물 리스트 정보와의 비교를 통한 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+요주의 인물 여부 확인 절차	구성함	LOGICAL	테러자금금지법 제4조제4항에 따른 금융거래등제한대상자	제119조①	0.9	비교 대상 리스트 1	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+요주의 인물 여부 확인 절차	구성함	LOGICAL	UN에서 지정하는 제재대상자	제119조①	0.9	비교 대상 리스트 2	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+요주의 인물 여부 확인 절차	구성함	LOGICAL	FATF에서 발표하는 고위험 국가 및 이행 취약국가의 국적자 또는 거주자	제119조①	0.9	비교 대상 리스트 3|개인, 법인 및 단체 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+요주의 인물 여부 확인 절차	구성함	LOGICAL	금융회사등의 해외지점등 소재 국가의 정부가 발표한 금융거래등제한 대상자 리스트	제119조①	0.9	비교 대상 리스트 4|자금세탁행위등의 위험을 우려하여 발표	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	요구함	ACTION	고객과의 거래 거절 또는 고위경영진 승인 획득 등 필요한 조치	제119조제2항	1.0	고객이 제119조제1항에 따른 요주의 인물에 해당하는 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	절차를따름	ACTION	고위경영진의 승인	제119조제2항	0.9	거래 관계 수립을 위해|고객이 제119조제1항에 따른 요주의 인물에 해당하는 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	허용함	ACTION	고객과의 거래 거절	제120조	1.0	고객이 신원확인 정보 등의 제공을 거부하는 등 고객확인을 할 수 없는 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	요구함	ACTION	의심되는 거래보고 검토	제120조	1.0	고객이 신원확인 정보 등의 제공을 거부하는 등 고객확인을 할 수 없는 때|법 제4조에 따른 의심되는 거래보고	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자금세탁행위등의 고위험군	구성함	LOGICAL	제108조제2항에 따른 고객	제121조①	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+자금세탁행위등의 고위험군	구성함	LOGICAL	제109조에 따라 고위험으로 평가된 상품 및 서비스 등	제121조①	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	요구함	ACTION	제121조제1항에 따른 고위험군에 대한 강화된 고객확인	제121조제2항	1.0	강화된 고객확인 실시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	요구함	ACTION	고위험군에 대한 적절한 조치	제121조제2항	1.0	적절한 조치 취함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	요구함	ACTION	제121조제1항에 따른 고위험군 및 이 장에서 별도로 규정하지 아니한 고위험군	제122조	1.0	제121조제2항에 따른 필요한 조치 취함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제121조제2항	조건임	LOGICAL	카지노사업자의 고위험군에 대한 조치	제122조	0.9	필요한 조치의 근거 및 내용	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+추가정보 확인이 필요한 고객	정의함	LOGICAL	카지노사업자로부터 별도 게임장 제공 등 특별한 서비스를 제공받는 고객 중 카지노사업자가 추가정보 확인이 필요하다고 판단한 고객	제123조제1항	1.0	제108조제2항제1호의 카지노사업자로부터 특별한 서비스를 받는 고객 중	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+추가정보 확인이 필요한 고객	구성함	LOGICAL	카지노사업자로부터 별도 게임장 제공 등 특별한 서비스를 제공받는 고객	제123조제1항	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+추가정보 확인이 필요한 고객	구성함	LOGICAL	카지노사업자가 추가정보 확인이 필요하다고 판단한 고객	제123조제1항	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	정함	LOGICAL	자체 기준	제123조제2항	1.0	자체 기준 마련	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+카지노사업자	요구함	ACTION	제123조제1항의 추가정보 확인이 필요한 고객	제123조제2항	1.0	자체 기준에 따른 선정	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+카지노사업자	요구함	ACTION	제123조제1항의 추가정보 확인이 필요한 고객과 관련된 자금세탁행위등의 위험을 예방하고 완화하기 위한 절차와 통제방안	제123조제3항	1.0	수립ㆍ운용하여야 한다|자금세탁행위등의 위험 예방 및 완화	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+카지노사업자	준수함	ACTION	강화된 고객확인	제124조제1항	1.0	제123조제1항의 추가정보 확인이 필요한 고객 대상|제102조제3항에 따름	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+강화된 고객확인	조건임	LOGICAL	제123조제1항의 추가정보 확인이 필요한 고객	제124조제1항	0.95		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+강화된 고객확인	근거함	STRUCTURE	제102조제3항	제124조제1항	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+카지노사업자	절차를따름	ACTION	관리자의 검토 및 승인	제124조제2항	1.0	제123조제1항에 따라 추가정보 확인이 필요한 고객으로 선정한 때|신원정보 등의 적정성 검토|거래의 수용여부 검토	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+카지노사업자	요구함	ACTION	관리자의 검토 및 승인	제124조제2항	0.9	제123조제1항에 따라 추가정보 확인이 필요한 고객으로 선정한 때|대상: 강화된 고객확인을 통해 획득한 신원정보 등의 적정성 및 거래의 수용여부	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+카지노사업자	준수함	ACTION	고객의 금융거래 모니터링	제125조①	1.0	지속적으로|제123조제1항의 추가정보 확인이 필요한 고객의 금융거래	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+고객의 금융거래 모니터링	조건임	LOGICAL	제123조제1항의 추가정보 확인이 필요한 고객의 금융거래	제125조①	0.9	지속적으로	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+카지노사업자	요구함	ACTION	모니터링 수행자	제125조②	1.0	자금세탁행위등의 위험이 특히 높다고 판단되는 경우|지속적으로 모니터링 하도록 조치	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+모니터링 수행자	준수함	ACTION	금융거래 승인부서와 독립된 부서의 상위 책임자	제125조②	0.9	업무상 또는 조직체계상 금융거래 승인부서와 독립된 부서의 상위 책임자로서 수행	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+모니터링 수행자	점검함	ACTION	제123조제1항의 추가정보 확인이 필요한 고객	제125조②	1.0	자금세탁행위등의 위험이 특히 높다고 판단되는 고객|지속적으로 모니터링	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+외국의 정치적 주요인물	정의함	LOGICAL	현재 또는 과거(일반적으로 사임 후 1년 이내)에 외국에서 정치적ㆍ사회적으로 영향력을 가진 자, 그의 가족 또는 그와 밀접한 관계가 있는 자	제126조제1항	1.0	사임 후 1년 이내	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제126조제1항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	외국정부의 행정, 사법, 국방, 기타 정부기관의 고위관리자	제126조제2항제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제126조제1항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	주요 외국 정당의 고위관리자	제126조제2항제2호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제126조제1항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	외국 국영기업의 경영자	제126조제2항제3호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제126조제1항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	왕족 및 귀족	제126조제2항제4호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제126조제1항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	종교계 지도자	제126조제2항제5호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제126조제1항에 따른 정치적ㆍ사회적으로 영향력을 가진 자	정의함	LOGICAL	외국의 정치적 주요인물과 관련되어 있는 사업체 또는 단체	제126조제2항제6호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제126조제3항에 따른 가족	정의함	LOGICAL	외국의 정치적 주요인물의 부모, 형제, 배우자, 자녀, 혈연 또는 결혼에 의한 친인척	제126조제3항제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제126조제3항에 따른 밀접한 관계가 있는 자	정의함	LOGICAL	외국의 정치적 주요인물과 공식적으로 특별한 금전거래를 수행하는 자	제126조제3항제2호	1.0	공식적으로 특별한 금전거래 수행	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제126조제3항의 가족 또는 밀접한 관계가 있는 자	구성함	LOGICAL	제126조제1항에 따른 가족 또는 밀접한 관계가 있는 자	제126조제3항	0.9	제126조제1항 참조	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	요구함	ACTION	고객 또는 실소유자의 외국의 정치적 주요인물 여부 판단을 위한 적절한 절차	제127조	1.0	고객 또는 실소유자|외국의 정치적 주요인물 여부 판단	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+카지노사업자	요구함	ACTION	고위경영진의 승인	제128조	1.0	외국의 정치적 주요인물과 금융거래를 하고자 할 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+카지노사업자	절차를따름	ACTION	제102조제3항에 따른 강화된 고객확인	제129조	1.0	고객 또는 실소유자가 외국의 정치적 주요인물로 확인된 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	요구함	ACTION	재산 및 자금의 원천 파악을 위한 합당한 조치	제129조	1.0	강화된 고객확인 시 추가 정보 확인	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	요구함	ACTION	외국의 정치적 주요인물과 관련된 법인 또는 단체에 대한 정보	제129조	1.0	재산 및 자금의 원천을 파악하기 위한 추가 확인 정보	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	점검함	ACTION	고객의 외국의 정치적 주요인물 여부	제130조제1항	1.0	지속적으로	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+카지노사업자	준수함	ACTION	거래모니터링 강화	제130조제2항	1.0	외국의 정치적 주요인물인 고객|거래가 지속되는 동안	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	요구함	ACTION	특별한 주의	제132조제1항	1.0	FATF 지정 위험국가의 고객과 거래하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+카지노사업자	준수함	ACTION	FATF 지정 위험국가의 고객에 대한 자금세탁행위등의 위험 평가 절차	제132조제2항	1.0	절차의 수립 및 운영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+FATF 지정 위험국가의 고객에 대한 자금세탁행위등의 위험 평가 절차	구성함	LOGICAL	카지노사업자의 특별 주의의무	제132조제2항	0.9	위험 평가 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+카지노사업자	요구함	ACTION	FATF 지정 위험국가의 고객에 대한 적절한 조치	제134조①	1.0	제131조에 따른 FATF 지정 위험국가 고객과 거래하는 경우|강화된 고객확인 포함|거래 모니터링 강화 및 의심되는 거래보고 체계 강화 포함	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	준수함	ACTION	FATF 지정 위험국가의 고객에 대한 강화된 고객확인	제134조①제1호	1.0	제131조에 따른 FATF 지정 위험국가 고객과 거래 시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	준수함	ACTION	FATF 지정 위험국가의 고객의 거래에 대한 모니터링 강화 및 의심되는 거래보고 체계 강화	제134조①제2호	1.0	제131조에 따른 FATF 지정 위험국가 고객과 거래 시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	준수함	ACTION	금융정보분석원장의 별도 조치 요청	제134조제2항	1.0	금융정보분석원장이 제134조제1항에 따른 조치 이외에 별도의 조치를 취하도록 요청하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융정보분석원장	요구함	ACTION	카지노사업자	제134조제2항	0.95	제134조제1항에 따른 조치 이외의 별도 조치 요청	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	요구함	ACTION	공중협박자금 및 대량살상무기확산자금조달고객과 관련된 자금세탁행위등의 위험을 예방하고 완화시킬 수 있는 절차 및 통제방안	제135조제3항	1.0	자금세탁행위등의 위험 예방 및 완화	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	조건임	LOGICAL	금융위원회로부터 금융거래등의 허가를 받은 자와 금융거래등을 하는 경우	제136조	1.0	테러자금금지법 제4조제4항에 따른 허가자	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	준수함	ACTION	제102조제3항에 따른 강화된 고객확인	제136조	1.0	금융위원회로부터 금융거래등의 허가를 받은 자와 금융거래등을 할 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	요구함	ACTION	고객의 거래 등에 대하여 지속적으로 모니터링할 수 있는 체계	제138조①	1.0	수립 및 운영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	구성함	LOGICAL	지속적인 거래 모니터링체계	제138조제2항	1.0	제1항에 따른	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지속적인 거래 모니터링체계	구성함	LOGICAL	고객의 거래 등에 대한 지속적인 모니터링 수행 방법 등	제138조제2항제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	준수함	ACTION	비정상적인 유형의 거래에 대한 특별한 주의 의무	제139조제1항	1.0	명확한 경제적·법적 목적이 없는 경우|복잡하거나 규모가 큰 거래|거래금액이나 거래량이 지나치게 큰 경우|거래가 정상적인 유형에서 벗어나는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+비정상적인 유형의 거래에 대한 특별한 주의 의무	구성함	LOGICAL	제139조제1항 각 호의 거래 유형	제139조제1항	0.9	1. 거래금액이나 거래량이 지나치게 큰 경우|2. 거래가 정상적인 유형에서 벗어나는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	요구함	ACTION	비정상적 거래 등의 배경과 목적	제139조②	1.0	최대한 검토	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+비정상적 거래 등의 배경과 목적 검토 의무	조건임	LOGICAL	제139조①에 따른 비정상적 거래 등	제139조②	0.9		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	준수함	ACTION	제139조제2항에 따른 검토 결과의 기록ㆍ관리	제139조제3항	1.0	제2항에 따른 검토 결과|기록 및 관리 의무	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+카지노사업자	준수함	ACTION	지속적인 거래모니터링 절차	제140조	1.0	자금세탁행위등을 예방하기 위한 목적|비정상적인 거래행위 또는 유형 등을 식별하기 위한 절차 마련	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지속적인 거래모니터링 절차	구성함	LOGICAL	과거 자금세탁 사례의 정형화를 통한 고객 거래정보와의 비교 및 검토	제140조	0.95	제140조 제2호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지속적인 거래모니터링 절차	구성함	LOGICAL	고객 거래정보에 대한 자금세탁 위험도 측정 및 거래내역 평가	제140조	1.0	제140조 제3호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	준수함	ACTION	지속적인 거래모니터링 절차 등	제140조	1.0	자금세탁행위등을 예방하기 위해|비정상적인 거래행위 또는 유형 등을 식별	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+카지노사업자	요구함	ACTION	고객 및 거래정보의 연계를 통한 금융거래 패턴 분석 등	제140조	0.95	거래모니터링을 통해 비정상적인 거래행위 또는 유형 등을 식별하는 절차 마련	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+카지노사업자	준수함	ACTION	의심되는 거래 보고를 위한 분석 절차	제141조	1.0	거래모니터링을 통해 식별된 비정상적인 거래행위 또는 유형 분석	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+의심되는 거래 보고를 위한 분석 절차	구성함	LOGICAL	비정상적인 거래행위로 의심되는 거래를 분석할 수 있는 직원을 담당자로 지정	제141조	1.0	제1호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+카지노사업자	요구함	ACTION	비정상적인 거래행위로 의심되는 거래를 분석할 수 있는 직원을 담당자로 지정	제141조	0.9	제1호|분석 담당자 지정 의무	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+카지노사업자	준수함	ACTION	의심거래 보고를 위한 거래 분석 절차	제141조	1.0	거래모니터링을 통해 식별된 비정상적인 거래행위 또는 유형 분석	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+카지노사업자	요구함	ACTION	과거 금융거래, 신용정보, 기타 정보 등을 활용한 거래 분석	제141조	0.95	제141조 제2호|의심되는 거래로 보고하기 위한 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+의심되는 거래 보고를 위한 분석 절차	구성함	LOGICAL	분석 과정에서 확인된 고객의 최신 정보 갱신	제141조	1.0	제141조 제3호	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+카지노사업자	준수함	ACTION	비정상적인 거래행위 또는 유형의 분석 및 의심거래 보고 절차	제141조	1.0	거래모니터링을 통해 식별된 비정상적인 거래행위 또는 유형	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	요구함	ACTION	분석 완료 후 유사거래의 재발 방지를 위한 분석내용 정보화	제141조	0.95	제5호|분석 완료 후|유사거래 재발 방지 목적	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	구성함	LOGICAL	내부보고체제	제143조	1.0	의심되는 거래 등 보고를 위해|지점 등 내부에서 보고책임자에게 보고하는 체제	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	구성함	LOGICAL	외부보고체제	제143조	1.0	의심되는 거래 등 보고를 위해|금융정보분석원에 보고하는 체제	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	요구함	ACTION	내부보고체제 및 외부보고체제 수립	제143조	0.95	의심되는 거래 등 보고를 위한 체제 수립 의무	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+카지노사업자	준수함	ACTION	제143조	제144조제1항	1.0	내부보고체제 수립 시	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+직원	보고함	REPORT	담당책임자	제144조제1항제1호	0.95	의심되는 거래 등 보고서 작성	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+담당책임자	보고함	REPORT	보고책임자	제144조제1항제1호	0.95	직원이 작성한 보고서 검토 후 보고	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+직원	보고함	REPORT	보고책임자	제144조제1항제2호	0.95	의심되는 거래 등 보고서 작성	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제144조제2항	금지함	ACTION	보고 여부 검토자 또는 보고책임자가 제1항에 따른 보고서 작성자가 되는 것	제144조제2항	1.0	카지노사업자가 내부보고체제를 수립하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+소규모 카지노사업자	예외로함	LOGICAL	제144조제2항	제144조제2항	1.0	보고 여부 검토자 또는 보고책임자가 제1항에 따른 보고서 작성자가 될 수 있음	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	준수함	ACTION	고객확인기록 보존 의무	제147조①	1.0	고객확인기록 관련 자료 보존	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+고객확인기록 보존 대상 자료	구성함	LOGICAL	고객(대리인, 실소유자 포함)에 대한 고객확인서, 실명확인증표 사본 또는 고객신원정보를 확인하거나 검증하기 위해 확보한 자료	제147조①제1호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+고객확인기록 보존 대상 자료	구성함	LOGICAL	고객확인을 위한 내부승인 관련 자료	제147조①제2호	1.0		2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	준수함	ACTION	제147조제2항제1호에 따른 고객의 게임일자, 게임종류, 환전일자 및 금액, 칩스 구매일자 및 금액 등을 포함한 전산자료나 기타 관련 거래 내역 등의 사본	제147조제2항제1호	1.0	금융거래기록 관련 자료 보존	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+카지노사업자	준수함	ACTION	제147조제2항제2호에 따른 금융거래에 대한 내부승인 관련 근거 자료 등	제147조제2항제2호	1.0	금융거래기록 관련 자료 보존	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+카지노사업자	준수함	ACTION	제147조제3항에 따른 내ㆍ외부 보고 관련 자료 보존 의무	제147조제3항	1.0	내ㆍ외부 보고 관련 자료	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	보존함	ACTION	의심되는 거래 보고서(사본 또는 결재 양식) 및 보고대상이 된 금융거래 자료	제147조제3항제1호	1.0	내ㆍ외부 보고 관련	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	보존함	ACTION	의심되는 합당한 근거를 기록한 자료	제147조제3항제2호	1.0	내ㆍ외부 보고 관련	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	보존함	ACTION	의심되는 거래 미보고 대상에 대하여 자금세탁행위등의 가능성과 관련하여 조사하였던 기록 및 기타 자료	제147조제3항제3호	1.0	내ㆍ외부 보고 관련	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	보존함	ACTION	자금세탁방지등 업무에 대한 보고책임자의 경영진 보고서 등	제147조제3항제4호	1.0	내ㆍ외부 보고 관련	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+카지노사업자	요구함	ACTION	제147조에 따른 자료를 보존ㆍ관리하기 위한 절차	제148조①	1.0	절차의 수립 및 운영	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	허용함	ACTION	자료 보존	제148조제2항	1.0	원본, 사본, 마이크로필름, 스캔, 전산화 등 다양한 형태|내부관리 절차에 따라	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자료 보존	조건임	LOGICAL	내부관리 절차	제148조제2항	0.95	내부관리 절차에 따라 보존할 수 있음	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	준수함	ACTION	보존자료 관리 의무	제148조제3항	1.0	보고책임자의 책임하에|보안이 유지되도록	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+카지노사업자	제출함	ACTION	금융정보분석원장	제148조④	1.0	제147조에 따른 자료|적시에	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+카지노사업자	제출함	ACTION	법 제11조제3항에 따라 검사업무를 위탁받은 기관의 장	제148조④	1.0	제147조에 따른 자료|적시에	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+법 제4조의 규정에 의한 관련자료	제외함	LOGICAL	법 제11조제3항에 따라 검사업무를 위탁받은 기관의 장이 요구하는 자료	제148조④	0.95	법 제11조제3항에 따라 검사업무를 위탁받은 기관의 장이 요구하는 경우	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+카지노사업자	준수함	ACTION	보존대상 자료의 본점 또는 문서보관소 보존 의무	제149조	1.0	본점 또는 문서보관소(본점 등)에 보존	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+카지노사업자	허용함	ACTION	다른 장소에 보존	제149조	1.0	보존대상 자료를 본점 등에 보존하는 것이 현저히 곤란할 때	2026-07-11	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1

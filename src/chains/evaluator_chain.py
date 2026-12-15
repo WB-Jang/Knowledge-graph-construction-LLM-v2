@@ -18,7 +18,7 @@ from pydantic import BaseModel, Field
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 
-from models.schemas import LegalEntity, GraphTriplet
+from models.schemas import LegalEntity, GraphTriplet, EXTRACT_CONFIDENCE
 from llm.llm_client import get_evaluator_llm
 
 PASS_THRESHOLD = float(os.getenv("EVAL_PASS_THRESHOLD", "0.7"))
@@ -78,7 +78,8 @@ def _format_triplets(triplets: List[GraphTriplet]) -> str:
         return "(없음)"
     lines = []
     for t in triplets:
-        lines.append(f"  [{t.article_number}] {t.subject} --[{t.relation}]--> {t.object} (conf={t.confidence:.2f})")
+        conf = f" (conf={t.confidence:.2f})" if EXTRACT_CONFIDENCE else ""
+        lines.append(f"  [{t.article_number}] {t.subject} --[{t.relation}]--> {t.object}{conf}")
     return "\n".join(lines)
 
 

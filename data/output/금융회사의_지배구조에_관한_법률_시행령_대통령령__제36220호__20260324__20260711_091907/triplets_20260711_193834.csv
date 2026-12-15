@@ -1,0 +1,387 @@
+﻿subject,relation,relation_category,object,article_number,confidence,concepts,created_at,pipeline_version,generator_model,evaluator_model,eval_score,retry_count
+금융회사의 지배구조에 관한 법률 시행령,정함,LOGICAL,「금융회사의 지배구조에 관한 법률」에서 위임된 사항과 그 시행에 필요한 사항,제1조,1.0,시행령의 목적,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사의 범위,정의함,LOGICAL,대통령령으로 정하는 회사,제2조,1.0,「금융회사의 지배구조에 관한 법률」 제2조제1호사목,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 회사,구성함,LOGICAL,한국산업은행,제2조제1호,1.0,「한국산업은행법」에 따른 한국산업은행,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사의 범위,정의함,LOGICAL,중소기업은행,제2조,1.0,「중소기업은행법」에 따른 중소기업은행,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중소기업은행,적용대상임,SCOPE,금융회사의 범위,제2조,0.9,「금융회사의 지배구조에 관한 법률」 제2조제1호사목에 따른 대통령령으로 정하는 회사,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사의 범위,정의함,LOGICAL,농협은행,제2조,1.0,「농업협동조합법」에 따른 자,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 회사,구성함,LOGICAL,수협은행,제2조,1.0,수산업협동조합법에 따른 수협은행,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+주요주주의 범위,정의함,LOGICAL,대통령령으로 정하는 자,제4조,1.0,법 제2조제6호나목2),2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 자,구성함,LOGICAL,혼자서 또는 다른 주주와의 합의ㆍ계약 등에 따라 대표이사 또는 이사의 과반수를 선임한 주주,제4조,1.0,혼자서 또는 다른 주주와의 합의ㆍ계약 등에 따라|대표이사 또는 이사의 과반수를 선임함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+임원의 자격요건 관련 대통령령으로 정하는 사람,구성함,LOGICAL,해당 조치의 원인이 되는 사유가 발생한 당시의 임직원,제7조①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+임원의 자격요건 관련 대통령령으로 정하는 사람,구성함,LOGICAL,감사 또는 금융회사의 지배구조에 관한 법 제19조에 따른 감사위원회 위원,제7조①제1호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+임원의 자격요건 관련 대통령령으로 정하는 사람,구성함,LOGICAL,"금융위원회 또는 금융감독원장으로부터 주의ㆍ경고ㆍ문책ㆍ직무정지ㆍ해임요구, 그 밖에 이에 준하는 조치를 받은 임원(업무집행책임자 제외)",제7조①제2호,1.0,금융위원회의 설치 등에 관한 법률에 따라 설립된 금융감독원,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+임원의 자격요건 관련 대통령령으로 정하는 사람,구성함,LOGICAL,"금융위원회 또는 금융감독원장으로부터 직무정지ㆍ해임요구, 그 밖에 이에 준하는 조치를 받은 임원",제7조①제3호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+임원의 자격요건 관련 대통령령으로 정하는 사람,구성함,LOGICAL,금융위원회 또는 금융감독원장으로부터 직무정지요구 또는 정직요구 이상에 해당하는 조치를 받은 직원(업무집행책임자 포함),제7조①제4호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+임원의 자격요건 관련 대통령령으로 정하는 사람,구성함,LOGICAL,제2호부터 제4호까지의 제재 대상자로서 그 제재를 받기 전에 퇴임하거나 퇴직한 사람,제7조①제5호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융회사의 지배구조에 관한 법률 시행령 제7조제2항,정의함,LOGICAL,대통령령으로 정하는 기간,제7조②,1.0,법 제5조제1항제7호 관련,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+임원에 대한 해임(해임요구 또는 해임권고 포함) 제재조치,정함,LOGICAL,해임일(해임요구 또는 해임권고의 경우에는 해임요구일 또는 해임권고일)부터 5년,제7조②제1호가목,1.0,제재조치 종류별 기간,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+임원에 대한 직무정지(직무정지 요구 포함) 또는 업무집행정지 제재조치,정함,LOGICAL,직무정지 종료일(직무정지 요구의 경우에는 직무정지 요구일) 또는 업무집행정지 종료일부터 4년,제7조②제1호나목,1.0,제재조치 종류별 기간,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+임원에 대한 문책경고 제재조치,정함,LOGICAL,문책경고일부터 3년,제7조②제1호다목,1.0,제재조치 종류별 기간,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+직원에 대한 면직요구 제재조치,정함,LOGICAL,면직요구일부터 5년,제7조②제2호가목,1.0,제재조치 종류별 기간,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+직원에 대한 정직요구 제재조치,정함,LOGICAL,정직요구일부터 4년,제7조②제2호나목,1.0,제재조치 종류별 기간,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+직원에 대한 감봉요구 제재조치,정함,LOGICAL,감봉요구일부터 3년,제7조②제2호다목,1.0,제재조치 종류별 기간,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+재임 또는 재직 당시 금융관계법령에 따른 제재조치 준용,정함,LOGICAL,제1호 또는 제2호에서 정하는 기간,제7조②제3호,0.9,소속기관 또는 금융위원회·금융감독원장 외의 감독·검사기관으로부터 받은 제재조치에 준하는 조치,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+퇴임하거나 퇴직한 임직원의 조치 내용 통보,정함,LOGICAL,통보받은 날부터 제1호부터 제3호까지에서 정하는 기간,제7조②제4호,0.9,재임 또는 재직 중이었더라면 조치를 받았을 것으로 인정되는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+사외이사의 자격요건 중 중요한 거래관계·경쟁관계·협력관계 법인,정의함,LOGICAL,법 제6조제1항제6호에 따른 중요한 거래관계가 있거나 사업상 경쟁관계 또는 협력관계에 있는 법인,제8조①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+사외이사의 자격요건 중 중요한 거래관계·경쟁관계·협력관계 법인,구성함,LOGICAL,최근 3개 사업연도 중 해당 금융회사와의 거래실적 합계액이 자산총액 또는 영업수익의 100분의 10 이상인 법인,제8조①제1호,1.0,최근 3개 사업연도|자산총액 또는 영업수익의 100분의 10 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+사외이사의 자격요건 중 중요한 거래관계·경쟁관계·협력관계 법인,구성함,LOGICAL,최근 사업연도 중에 해당 금융회사와 매출총액의 100분의 10 이상의 금액에 상당하는 단일 거래계약을 체결한 법인,제8조①제2호,1.0,최근 사업연도|매출총액의 100분의 10 이상|단일 거래계약,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+사외이사의 자격요건 중 중요한 거래관계·경쟁관계·협력관계 법인,구성함,LOGICAL,최근 사업연도 중 해당 금융회사의 대여·차입·채무보증 합계액이 자본 또는 자본금의 100분의 10 이상인 법인,제8조①제3호,1.0,최근 사업연도|자본 또는 자본금의 100분의 10 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+사외이사의 자격요건 중 중요한 거래관계·경쟁관계·협력관계 법인,구성함,LOGICAL,해당 금융회사의 정기주주총회일 현재 해당 금융회사가 자본금의 100분의 5 이상을 출자한 법인,제8조①제4호,1.0,정기주주총회일(상호회사인 보험회사는 정기사원총회일)|자본금의 100분의 5 이상 출자,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+사외이사의 자격요건 중 중요한 거래관계·경쟁관계·협력관계 법인,구성함,LOGICAL,해당 금융회사와 기술제휴계약을 체결하고 있는 법인,제8조①제5호,1.0,기술제휴계약 체결,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+사외이사의 자격요건 중 중요한 거래관계·경쟁관계·협력관계 법인,구성함,LOGICAL,해당 금융회사의 회계감사인으로 선임된 회계법인,제8조①제6호,1.0,회계감사인,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+사외이사의 자격요건 중 중요한 거래관계·경쟁관계·협력관계 법인,구성함,LOGICAL,"해당 금융회사와 주된 법률자문, 경영자문 등의 자문계약을 체결하고 있는 법인",제8조①제7호,1.0,법률자문·경영자문 등 자문계약 체결,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+한국은행,제외함,LOGICAL,제8조제1항에 따른 사외이사의 자격요건,제8조제2항제1호,1.0,「한국은행법」에 따른 한국은행,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+「자본시장과 금융투자업에 관한 법률 시행령」 제10조제2항 각 호의 어느 하나에 해당하는 자,제외함,LOGICAL,제8조제1항에 따른 사외이사의 자격요건,제8조제2항제2호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+「자본시장과 금융투자업에 관한 법률 시행령」 제10조제3항제1호부터 제13호까지의 어느 하나에 해당하는 자,제외함,LOGICAL,제8조제1항에 따른 사외이사의 자격요건,제8조제2항제3호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+법인 및 이에 준하는 외국법인,제외함,LOGICAL,제8조제1항에 따른 사외이사의 자격요건,제8조제2항,0.9,제1항에도 불구하고,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제8조제4항,정의함,LOGICAL,대통령령으로 정하는 사람,제8조제4항,1.0,법 제6조제3항에 따른 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 사람,충족함,ACTION,금융업 관련 분야 경력,제8조제4항,0.95,"금융, 경영, 경제, 법률, 회계, 소비자보호 또는 정보기술 등 금융회사의 금융업 영위와 관련된 분야|연구ㆍ조사 또는 근무한 경력이 있는 사람",2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+해당 금융회사,정함,LOGICAL,대통령령으로 정하는 사람,제8조제4항,0.9,사외이사 직무 수행에 필요한 전문지식이나 실무경험이 풍부하다고 판단함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+임원의 자격요건 적합 여부 보고 대상,정의함,LOGICAL,임원의 책무를 변경하거나 추가하려는 경우,제8조의2,1.0,법 제7조제1항제3호에 따른 대통령령으로 정하는 경우|법 제30조의3제1항에 따른 책무구조도,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+이사회,심의·의결함,ACTION,주요업무집행책임자,제9조,1.0,이사회의 의결을 거쳐 임면|경영전략 수립 등 전략기획 업무를 집행하는 업무집행책임자,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+주요업무집행책임자,정의함,LOGICAL,경영전략 수립 등 전략기획 업무를 집행하는 업무집행책임자,제9조,1.0,법 제8조제1항에 따른 주요업무를 집행하는 자,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제9조,근거함,STRUCTURE,금융회사의 지배구조에 관한 법률 제8조제1항,제9조,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+주요업무집행책임자,구성함,LOGICAL,"재무, 예산 및 결산 회계 등 재무관리 업무를 집행하는 업무집행책임자",제9조,0.9,법 제8조제1항에 따른 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사의 지배구조에 관한 법률,근거함,STRUCTURE,제9조 주요업무집행책임자의 임면,제9조,0.95,법 제8조제1항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제10조제2항의 대통령령으로 정하는 회사,정의함,LOGICAL,금융 및 보험업을 영위하는 회사 또는 금융업의 영위와 밀접한 관련이 있는 회사,제10조제2항,1.0,「금융지주회사법 시행령」 제2조제1항에 따른 금융 및 보험업 영위 회사|「금융지주회사법 시행령」 제2조제2항에 따른 금융업 영위와 밀접한 관련이 있는 회사,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제10조제2항의 대통령령으로 정하는 회사,참조함,STRUCTURE,「금융지주회사법 시행령」 제2조제1항,제10조제2항,1.0,금융 및 보험업 영위 여부 판단 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제10조제2항의 대통령령으로 정하는 회사,참조함,STRUCTURE,「금융지주회사법 시행령」 제2조제2항,제10조제2항,1.0,금융업의 영위와 밀접한 관련이 있는 회사 판단 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사의 지배구조에 관한 법률 시행령 제10조제3항,정의함,LOGICAL,법 제10조제4항제2호가목에서 대통령령으로 정하는 경우,제10조제3항,1.0,집합투자업의 업무 중 특정 업무에 해당하는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법 제10조제4항제2호가목에서 대통령령으로 정하는 경우,구성함,LOGICAL,집합투자업의 업무,제10조제3항,0.95,「자본시장과 금융투자업에 관한 법률」에 따른 집합투자업의 업무,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자업의 업무,정함,LOGICAL,집합투자재산 중 외화자산의 운용ㆍ운용지시업무,제10조제3항제1호,1.0,지분증권과 관련된 증권예탁증권의 의결권 행사 포함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자업의 업무,정함,LOGICAL,집합투자재산(외화자산이 아닌 자산만 해당) 총액의 100분의 50 범위에서의 운용ㆍ운용지시업무,제10조제3항제2호,1.0,외화자산 제외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자업의 업무,정함,LOGICAL,집합투자재산의 운용ㆍ운용지시업무와 관련한 조사ㆍ분석업무,제10조제3항제3호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자업의 업무,정함,LOGICAL,집합투자재산의 평가업무,제10조제3항제4호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자업의 업무,정함,LOGICAL,"집합투자재산 중 증권, 장내파생상품 또는 대외지급수단의 단순매매주문업무",제10조제3항제5호,1.0,「외국환거래법」에 따른 대외지급수단 포함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자업의 업무,정함,LOGICAL,"집합투자재산 중 부동산의 개발, 임대, 운영, 관리 및 개량 업무와 그에 부수하는 업무",제10조제3항제6호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사의 임직원 겸직 운용기준,정의함,LOGICAL,대통령령으로 정하는 기준,제11조제1항,1.0,법 제11조제1항 각 호 외의 부분 본문,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사의 임직원 겸직 운용기준,구성함,LOGICAL,임직원 겸직에 따른 위험관리ㆍ평가,제11조제1항제1호가목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사의 임직원 겸직 운용기준,구성함,LOGICAL,임직원 겸직개시ㆍ종료절차,제11조제1항제1호나목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사의 임직원 겸직 운용기준,구성함,LOGICAL,겸직 임직원에 대한 관리ㆍ감독,제11조제1항제1호다목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사의 임직원 겸직 운용기준,구성함,LOGICAL,고객정보 보호,제11조제1항제1호라목,1.0,「금융지주회사법」제48조의2제3항에 따른 고객정보,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사의 임직원 겸직 운용기준,구성함,LOGICAL,임직원 겸직에 따른 이해상충 방지체계,제11조제1항제1호마목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사의 임직원 겸직 운용기준,구성함,LOGICAL,겸직 임직원의 업무범위,제11조제1항제1호바목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사의 임직원 겸직 운용기준,구성함,LOGICAL,임직원 겸직에 따른 해당 금융회사의 책임범위,제11조제1항제1호사목,1.0,금융지주회사인 경우 금융지주회사와 그 자회사등을 포함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사의 임직원 겸직 운용기준,구성함,LOGICAL,"비상계획 마련, 분쟁해결방법, 손해배상책임 등",제11조제1항제1호아목,1.0,고객과의 이해상충 발생 등에 대비,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사의 임직원 겸직 운용기준,구성함,LOGICAL,금융위원회가 정하여 고시하는 사항,제11조제1항제1호자목,1.0,겸직에 따른 이해상충 방지 및 금융회사의 건전성 등에 관하여 필요한 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+확인서,정의함,LOGICAL,임직원이 겸직하는 금융회사가 마련해야 하는 사항,제11조제1항제2호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+확인서,구성함,LOGICAL,겸직하는 회사에서 수행하는 업무의 범위,제11조제1항제2호가목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+확인서,구성함,LOGICAL,겸직하는 업무의 처리에 대한 기록유지,제11조제1항제2호나목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+확인서,구성함,LOGICAL,겸직의 목적,제11조제1항제2호다목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+확인서,구성함,LOGICAL,겸직의 기간,제11조제1항제2호라목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+확인서,구성함,LOGICAL,금융위원회가 정하여 고시하는 사항,제11조제1항제2호마목,1.0,겸직에 따른 이해상충 방지 및 금융회사의 건전성 등에 관하여 필요한 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 경우,정의함,LOGICAL,법 제11조제1항 단서에 따른 겸직 승인 제외 대상,제11조②,1.0,제11조제2항의 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"금융회사의 대표이사, 대표집행임원, 사내이사 또는 주요업무집행책임자",구성함,LOGICAL,겸직 승인 제외 대상(제1호),제11조②제1호,0.95,다른 회사의 상시적인 업무에 종사하는 임직원을 겸직하려는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융지주회사와 해당 금융지주회사의 자회사등 간의 겸직,예외로함,LOGICAL,"금융회사의 대표이사, 대표집행임원, 사내이사 또는 주요업무집행책임자의 겸직 제한",제11조②제1호가목,0.95,제1호의 예외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+신기술사업금융업자의 여신전문금융업법 제41조제1항 각 호의 업무 수행을 위한 겸직,예외로함,LOGICAL,"금융회사의 대표이사, 대표집행임원, 사내이사 또는 주요업무집행책임자의 겸직 제한",제11조②제1호나목,0.95,제1호의 예외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"금융회사의 감사위원(감사 포함), 준법감시인 또는 위험관리책임자",구성함,LOGICAL,겸직 승인 제외 대상(제2호),제11조②제2호,0.95,"다른 금융회사의 감사위원, 준법감시인 또는 위험관리책임자를 겸직하려는 경우",2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융지주회사의 자회사등에서 해당 금융지주회사와 동일한 업무를 겸직하는 경우,예외로함,LOGICAL,"금융회사의 감사위원, 준법감시인 또는 위험관리책임자의 겸직 제한",제11조②제2호 단서,0.95,제2호의 예외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융회사의 임직원(제1호 임원 제외),구성함,LOGICAL,겸직 승인 제외 대상(제3호),제11조②제3호,0.95,다른 금융회사의 상시적인 업무에 종사하는 임직원을 겸직하려는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+법 제10조제4항제2호 각 목의 업무,조건임,LOGICAL,금융회사의 임직원의 겸직 승인 제외 대상 여부,제11조②제3호가목,0.95,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+자본시장법 시행령 제47조제1항제6호 각 목의 업무(신탁업),조건임,LOGICAL,금융회사의 임직원의 겸직 승인 제외 대상 여부,제11조②제3호나목,0.95,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"전자등록주식등, 예탁대상증권등 또는 외화자산인 집합투자재산·신탁재산의 보관·관리업무",예외로함,LOGICAL,신탁업 관련 겸직 승인 제외 대상(제3호나목),제11조②제3호나목1),0.9,외화자산인 집합투자재산의 운용 및 운용지시 이행업무 포함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+신탁재산 중 외화자산의 운용업무,예외로함,LOGICAL,신탁업 관련 겸직 승인 제외 대상(제3호나목),제11조②제3호나목2),0.9,지분증권 관련 증권예탁증권의 의결권 행사 포함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+신탁재산(비외화자산) 총액의 20% 범위 내 운용업무,예외로함,LOGICAL,신탁업 관련 겸직 승인 제외 대상(제3호나목),제11조②제3호나목3),0.9,금융투자업자에게 위탁하는 경우만 해당,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+신탁재산의 운용업무와 관련한 조사·분석업무,예외로함,LOGICAL,신탁업 관련 겸직 승인 제외 대상(제3호나목),제11조②제3호나목4),0.9,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"증권, 장내파생상품 또는 대외지급수단의 단순매매주문업무",예외로함,LOGICAL,신탁업 관련 겸직 승인 제외 대상(제3호나목),제11조②제3호나목5),0.9,신탁재산 중 해당 자산,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+법 제6조제10항제3호에 따른 업무,예외로함,LOGICAL,신탁업 관련 겸직 승인 제외 대상(제3호나목),제11조②제3호나목6),0.9,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+손해보험회사 임직원의 생명보험회사 임직원 겸직,구성함,LOGICAL,겸직 승인 제외 대상(제4호),제11조②제4호,0.95,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+생명보험회사 임직원의 손해보험회사 임직원 겸직,구성함,LOGICAL,겸직 승인 제외 대상(제4호),제11조②제4호,0.95,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,심의·의결함,ACTION,해당 임직원의 겸직 요건 충족 여부,제11조⑤,1.0,제4항제4호 각 목의 요건|제출일부터 30일 이내,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,정함,LOGICAL,겸직 승인 여부,제11조⑤,1.0,제출일부터 30일 이내,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,통보함,REPORT,해당 금융회사,제11조⑤,1.0,겸직 승인 결과와 이유|지체 없이|문서로 통지,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,요구함,ACTION,승인신청서의 보완,제11조⑤,1.0,승인신청서에 흠결이 있는 경우|할 수 있다(임의적 권한),2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,정함,LOGICAL,보완기간 등 심사기간에서 제외되는 기간,제11조⑥,1.0,승인신청서 흠결의 보완기간|고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+보완기간 등 금융위원회가 정하여 고시하는 기간,제외함,LOGICAL,제5항에 따른 심사기간,제11조⑥,1.0,심사기간 계산 시 제외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융회사의 지배구조에 관한 법률 시행령 제11조제8항,정의함,LOGICAL,대통령령으로 정하는 사항,제11조제8항,1.0,법 제11조제1항제3호의 위임 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 사항,구성함,LOGICAL,겸직의 목적,제11조제8항제1호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 사항,구성함,LOGICAL,겸직의 기간,제11조제8항제2호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,정함,LOGICAL,이해상충 방지 또는 금융회사의 건전성 유지를 위하여 필요한 사항,제11조제8항제3호,1.0,고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 사항,구성함,LOGICAL,금융위원회가 정하여 고시하는 사항,제11조제8항제3호,1.0,이해상충 방지|금융회사의 건전성 유지,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융회사,제출함,ACTION,금융위원회,제11조제9항,1.0,반기별 겸직 현황|매 반기 경과 후 1개월 이내|금융위원회가 정하여 고시하는 서류 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+제11조제9항의 겸직 대상,정의함,LOGICAL,"해당 금융회사의 사외이사, 비상임이사 또는 비상근감사가 다른 금융회사의 임원을 겸직하는 경우",제11조제9항,1.0,법 제11조제2항에 따른 대통령령으로 정하는 경우|제10조에 따른 겸직은 제외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+금융위원회,정함,LOGICAL,임직원 겸직 승인ㆍ보고의 방법 및 절차에 관한 세부사항,제11조⑩,1.0,고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+임직원 겸직 승인ㆍ보고의 방법 및 절차에 관한 세부사항,근거함,STRUCTURE,제11조제1항부터 제9항까지,제11조⑩,0.9,제1항부터 제9항까지에서 규정한 사항 외에 필요한 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금융회사,정의함,LOGICAL,제6조제3항에 해당하는 자로서 다음 각 호의 어느 하나에 해당하는 자,제12조,1.0,법 제12조제2항 단서,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주권상장법인,제외함,LOGICAL,「상법 시행령」 제34조제1항 각 호의 어느 하나에 해당하는 경우,제12조,1.0,제12조 제1호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 금융회사,정의함,LOGICAL,제6조제3항에 해당하는 자로서 최근 사업연도 말 현재 자산총액이 3천억원 이상인 금융투자업자 또는 종합금융회사,제12조,1.0,최근 사업연도 말 현재|자산총액 3천억원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금융회사,정의함,LOGICAL,제6조제3항에 해당하는 자로서 최근 사업연도 말 현재 자산총액이 3천억원 이상인 여신전문금융회사,제12조,1.0,자산총액 3천억원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금융회사,정의함,LOGICAL,「여신전문금융업법」에 따른 신용카드업을 영위하지 아니하는 여신전문금융회사 중 최근 사업연도 말 현재 자산총액이 2조원 이상인 자,제12조,1.0,신용카드업 미영위 시|자산총액 2조원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제12조,근거함,STRUCTURE,금융회사의 지배구조에 관한 법률 제12조제2항 단서,제12조,0.95,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지배구조내부규범,구성함,LOGICAL,이사회의 구성과 운영에 관한 사항,제13조 ① 1호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+이사회의 구성과 운영에 관한 사항,구성함,LOGICAL,이사회의 구성 방법 및 절차,제13조 ① 1호 가목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+이사회의 구성과 운영에 관한 사항,구성함,LOGICAL,이사회의 소집절차 및 의결권 행사 방법,제13조 ① 1호 나목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+이사회의 구성과 운영에 관한 사항,구성함,LOGICAL,이사회 운영 실적 등의 평가에 관한 사항,제13조 ① 1호 다목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+이사회의 구성과 운영에 관한 사항,구성함,LOGICAL,이사회 및 이사의 권한과 책임,제13조 ① 1호 라목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+이사회의 구성과 운영에 관한 사항,구성함,LOGICAL,이사의 자격요건,제13조 ① 1호 마목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+이사회의 구성과 운영에 관한 사항,구성함,LOGICAL,이사의 선임과 퇴임에 관한 기준 및 절차,제13조 ① 1호 바목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+지배구조내부규범,구성함,LOGICAL,이사회내 위원회의 설치와 운영에 관한 사항,제13조 ① 2호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+이사회내 위원회의 설치와 운영에 관한 사항,구성함,LOGICAL,이사회내 위원회의 종류와 그 위원회의 구성ㆍ기능ㆍ운영 절차,제13조 ① 2호 가목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+이사회내 위원회의 설치와 운영에 관한 사항,구성함,LOGICAL,이사회내 위원회 운영 실적 등의 평가에 관한 사항,제13조 ① 2호 나목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+지배구조내부규범,구성함,LOGICAL,임원에 관한 사항,제13조 ① 3호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+임원에 관한 사항,구성함,LOGICAL,임원의 자격요건,제13조 ① 3호 가목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+임원에 관한 사항,구성함,LOGICAL,임원의 권한과 책임,제13조 ① 3호 나목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+임원에 관한 사항,구성함,LOGICAL,경영승계 계획을 포함한 임원의 선임과 퇴임에 관한 기준 및 절차,제13조 ① 3호 다목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+임원에 관한 사항,구성함,LOGICAL,임원 및 임원 후보에 대한 교육제도,제13조 ① 3호 라목,1.0,임원 후보는 해당 금융회사의 임직원에 한함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+임원에 관한 사항,구성함,LOGICAL,임원에 대한 성과평가 및 보수지급 방법에 관한 사항,제13조 ① 3호 마목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+지배구조내부규범,구성함,LOGICAL,최고경영자의 자격 등 경영승계에 관한 사항,제13조 ① 4호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+최고경영자의 자격 등 경영승계에 관한 사항,구성함,LOGICAL,최고경영자의 경영승계 원칙,제13조 ① 4호 가목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+최고경영자의 자격 등 경영승계에 관한 사항,구성함,LOGICAL,최고경영자의 자격,제13조 ① 4호 나목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+최고경영자의 자격 등 경영승계에 관한 사항,구성함,LOGICAL,최고경영자 후보의 추천절차,제13조 ① 4호 다목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+최고경영자의 자격 등 경영승계에 관한 사항,구성함,LOGICAL,최고경영자 추천 관련 공시,제13조 ① 4호 라목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+최고경영자의 자격 등 경영승계에 관한 사항,구성함,LOGICAL,책임경영체제 확립,제13조 ① 4호 마목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+금융지주회사,정함,LOGICAL,소속 자회사등이 지배구조내부규범에 반영하여야 할 원칙과 절차 등,제13조②,1.0,이사회 심의·의결을 거쳐,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융지주회사,절차를따름,ACTION,이사회 심의·의결,제13조②,0.9,원칙과 절차 등을 정하기 위한 사전 절차,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,정함,LOGICAL,지배구조내부규범에 관한 사항,제13조제3항,1.0,제1항에서 규정한 사항 외에 필요한 사항|고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,공고함,ACTION,지배구조내부규범에 관한 사항,제13조제3항,0.9,제1항에서 규정한 사항 외에 필요한 사항|고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 금융회사,정의함,LOGICAL,최근 사업연도 말 현재 자산총액이 5조원 이상인 금융회사,제14조,1.0,최근 사업연도 말 현재|자산총액 5조원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사의 지배구조에 관한 법률 제16조제2항 단서,근거함,STRUCTURE,대통령령으로 정하는 금융회사,제14조,0.95,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 회계 또는 재무 전문가,정의함,LOGICAL,법 제19조제1항 후단의 회계 또는 재무 전문가,제16조제1항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 회계 또는 재무 전문가,구성함,LOGICAL,공인회계사 자격 취득 후 관련 업무 5년 이상 종사자,제16조제1항제1호,1.0,자격과 관련된 업무 5년 이상 종사 경력,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 회계 또는 재무 전문가,구성함,LOGICAL,재무 또는 회계 분야 석사 이상 학위 소지자로서 연구기관·대학에서 연구원 또는 조교수 이상으로 5년 이상 근무한 경력자,제16조제1항제2호,1.0,석사 이상의 학위|연구원 또는 조교수 이상의 직|5년 이상 근무 경력,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 회계 또는 재무 전문가,구성함,LOGICAL,주권상장법인에서 재무 또는 회계 관련 업무 임원 5년 이상 또는 임직원 10년 이상 근무 경력자,제16조제1항제3호,1.0,임원 5년 이상|임직원 10년 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 회계 또는 재무 전문가,구성함,LOGICAL,"국가, 지방자치단체, 공공기관, 금융감독원, 한국거래소 또는 금융투자업관계기관에서 재무·회계 또는 감독업무 5년 이상 종사 경력자",제16조제1항제4호,1.0,5년 이상 종사 경력|금융투자 관계 단체는 제외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 회계 또는 재무 전문가,구성함,LOGICAL,검사대상기관(외국금융기관 포함)에서 재무 또는 회계 관련 업무 5년 이상 종사 경력자,제16조제1항제5호,1.0,5년 이상 종사 경력,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,정함,LOGICAL,제1호부터 제5호까지의 규정에 준하는 사람으로서 갖추어야 할 자격,제16조제1항제6호,1.0,고시로 정함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+감사위원의 자격요건 중 대통령령으로 정하는 자,정의함,LOGICAL,금융회사의 지배구조에 관한 법 제19조제7항 본문,제16조②,1.0,대통령령으로 정하는 자의 범위 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+감사위원의 자격요건 중 대통령령으로 정하는 자,구성함,LOGICAL,최대주주 또는 그 특수관계인의 계산으로 주식을 보유하는 자,제16조②제1호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+감사위원의 자격요건 중 대통령령으로 정하는 자,구성함,LOGICAL,최대주주 또는 그 특수관계인에게 의결권(의결권의 행사를 지시할 수 있는 권한을 포함한다)을 위임한 자,제16조②제2호,1.0,해당 위임분만 해당,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제17조제1항의 대통령령으로 정하는 임직원,구성함,LOGICAL,임원,제17조①,1.0,사외이사 제외|비상임이사 제외|감사위원 제외|준법감시인 제외|위험관리책임자 제외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제17조제1항의 대통령령으로 정하는 임직원,구성함,LOGICAL,금융투자업무담당자,제17조①,1.0,「자본시장과 금융투자업에 관한 법률」에 따른 증권 또는 파생상품의 설계ㆍ판매ㆍ운용 업무를 담당하는 직원|법 제22조제1항에 따라 보수위원회가 심의ㆍ의결한 사람,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+"사외이사, 비상임이사, 감사위원, 준법감시인 및 위험관리책임자",제외함,LOGICAL,제17조제1항제1호의 임원,제17조①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보수위원회,심의·의결함,ACTION,금융투자업무담당자,제17조①,1.0,법 제22조제1항에 따라,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+연차보고서,구성함,LOGICAL,"보수위원회의 구성, 심의ㆍ의결 절차 등 보수체계에 대한 의사결정 절차",제17조④제1호,1.0,작성 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+연차보고서,구성함,LOGICAL,"임직원에 대한 성과측정, 성과와 보수의 연계방식, 성과보수의 이연 등 보수체계의 주요 내용",제17조④제2호,1.0,작성 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,정함,LOGICAL,연차보고서 작성에 필요한 세부 기준,제17조④제3호,1.0,고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+연차보고서,준수함,ACTION,금융위원회가 정하여 고시하는 연차보고서 작성에 필요한 세부 기준,제17조④제3호,0.9,작성 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,정함,LOGICAL,성과보수 산정 및 연차보고서 작성에 필요한 사항,제17조⑤,1.0,고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,공시함,ACTION,성과보수 산정 및 연차보고서 작성에 필요한 사항,제17조⑤,0.9,고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+내부통제위원회 점검 사항,정의함,LOGICAL,법 제22조의2제2항에 따른 관리 조치와 보고를 적절하게 수행하고 있는지 여부에 대한 점검ㆍ평가와 미흡한 사항에 대한 개선 등 필요한 조치의 요구,제17조의2,1.0,법 제22조의2제3항의 위임 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+금융지주회사의 완전자회사등의 경영 투명성 등 대통령령으로 정하는 요건,정의함,LOGICAL,다음 각 호의 요건을 모두 충족하는 경우,제18조,1.0,법 제23조제1항 관련,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+해당 이사회 또는 해당 감사위원회,준수함,ACTION,금융위원회가 정하여 고시하는 기준,제18조,1.0,완전자회사등의 경영의 투명성 확보를 위한 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융지주회사의 이사회,요구함,ACTION,완전자회사등,제18조,0.95,조언|시정권고|필요한 자료의 제출,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+완전자회사등,준수함,ACTION,금융지주회사의 이사회의 요구,제18조,0.9,특별한 사정이 없으면 요구에 성실히 응할 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융지주회사의 감사위원회,요구함,ACTION,완전자회사등,제18조,0.95,업무·재무구조 등에 대한 감사|필요한 자료의 제출,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+완전자회사등,준수함,ACTION,금융지주회사의 감사위원회의 요구,제18조,0.9,특별한 사정이 없으면 요구에 성실히 응할 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융회사,구성함,LOGICAL,내부통제기준,제19조 ①,1.0,법 제24조제1항에 따른 사항을 포함하여야 함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+내부통제기준,구성함,LOGICAL,업무의 분장 및 조직구조,제19조 ① 1호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+내부통제기준,구성함,LOGICAL,임직원이 업무를 수행할 때 준수하여야 하는 절차,제19조 ① 2호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+내부통제기준,구성함,LOGICAL,"이사회, 임원 및 준법감시인이 수행하여야 하는 역할",제19조 ① 3호,1.0,내부통제와 관련하여,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+내부통제기준,구성함,LOGICAL,전문성을 갖춘 인력과 지원조직,제19조 ① 4호,1.0,내부통제 수행 관련,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+내부통제기준,구성함,LOGICAL,경영의사결정에 필요한 정보가 효율적으로 전달될 수 있는 체제의 구축,제19조 ① 5호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+내부통제기준,구성함,LOGICAL,임직원의 내부통제기준 준수 여부 확인 절차·방법 및 위반 임직원 처리,제19조 ① 6호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+내부통제기준,구성함,LOGICAL,임직원의 금융관계법령 위반행위 등을 방지하기 위한 절차나 기준,제19조 ① 7호,1.0,임직원의 금융투자상품 거래내용의 보고 등 불공정행위 방지 절차 포함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+내부통제기준,구성함,LOGICAL,내부통제기준의 제정 또는 변경 절차,제19조 ① 8호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+내부통제기준,구성함,LOGICAL,준법감시인의 임면절차,제19조 ① 9호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+이해상충을 관리하는 방법 및 절차 등,예외로함,LOGICAL,금융회사가 금융지주회사인 경우,제19조 ① 10호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상품 또는 서비스에 대한 광고의 제작 및 내용과 관련한 준수사항,조건임,LOGICAL,금융지주회사,제19조 ① 11호,1.0,금융지주회사만 해당,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+내부통제기준,구성함,LOGICAL,임직원 겸직이 법 제11조제1항에 따른 요건을 충족하는지에 대한 평가·관리,제19조 ① 12호,1.0,법 제11조제1항 및 제11조제4항제4호 관련,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,공시함,ACTION,내부통제기준에서 정하여야 할 세부적인 사항,제19조 ① 13호,1.0,고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제19조제2항,제외함,LOGICAL,내부통제기준 등,제19조②,1.0,삭제됨|2024. 6. 18. 삭제,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사,준수함,ACTION,금융위원회가 정하여 고시하는 바,제19조제3항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사,요구함,ACTION,내부통제 전담 조직,제19조제3항,1.0,내부통제를 전담하는 조직을 마련하여야 함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,내부통제기준에 관한 사항,제19조④,1.0,제1항 및 제3항에서 규정한 사항 외에 필요한 사항|고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+내부통제기준에 관한 사항,공시함,ACTION,금융위원회,제19조④,0.8,금융위원회가 정하여 고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제20조제1항에 따른 대통령령으로 정하는 투자자문업자 및 투자일임업자,정의함,LOGICAL,투자자문업자 및 투자일임업자,제20조①,1.0,「자본시장과 금융투자업에 관한 법률」에 따른 투자자문업이나 투자일임업 외의 다른 금융투자업을 겸영하지 아니할 것|최근 사업연도 말 현재 운용하는 투자일임재산의 합계액이 5천억원 미만일 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+투자자문업자 및 투자일임업자,조건임,LOGICAL,다른 금융투자업 겸영 금지,제20조①,1.0,「자본시장과 금융투자업에 관한 법률」에 따른 투자자문업이나 투자일임업 외의 다른 금융투자업을 겸영하지 아니함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+투자자문업자 및 투자일임업자,조건임,LOGICAL,투자일임재산 합계액 5천억원 미만,제20조①,1.0,최근 사업연도 말 현재 운용하는 투자일임재산의 합계액이 5천억원 미만,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 금융회사,정의함,LOGICAL,법 제25조제2항 단서의 금융회사,제20조②,1.0,법 제25조제2항 단서 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+주권상장법인(최근 사업연도 말 현재 자산총액 2조원 이상),제외함,LOGICAL,대통령령으로 정하는 금융회사,제20조②,1.0,최근 사업연도 말 현재 자산총액 2조원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+상호저축은행(최근 사업연도 말 현재 자산총액 7천억원 미만),구성함,LOGICAL,대통령령으로 정하는 금융회사,제20조②,1.0,최근 사업연도 말 현재 자산총액 7천억원 미만,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융투자업자(최근 사업연도 말 현재 자산총액 5조원 미만),구성함,LOGICAL,대통령령으로 정하는 금융회사,제20조②,1.0,최근 사업연도 말 현재 자산총액 5조원 미만,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+"금융투자업자(최근 사업연도 말 현재 운용하는 집합투자재산, 투자일임재산 및 신탁재산의 전체 합계액 20조원 이상)",제외함,LOGICAL,대통령령으로 정하는 금융회사,제20조②,1.0,"최근 사업연도 말 현재 운용하는 집합투자재산, 투자일임재산 및 신탁재산의 전체 합계액 20조원 이상",2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+보험회사(최근 사업연도 말 현재 자산총액 5조원 미만),구성함,LOGICAL,대통령령으로 정하는 금융회사,제20조②,1.0,최근 사업연도 말 현재 자산총액 5조원 미만,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+여신전문금융회사(최근 사업연도 말 현재 자산총액 5조원 미만),구성함,LOGICAL,대통령령으로 정하는 금융회사,제20조②,1.0,최근 사업연도 말 현재 자산총액 5조원 미만,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융위원회,정함,LOGICAL,대통령령으로 정하는 금융회사,제20조②,1.0,"자산규모, 영위하는 금융업무 등을 고려하여 고시함",2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+법 제26조제1항제1호의 대통령령으로 정하는 기관,정의함,LOGICAL,제21조제1항 각 호의 기관,제21조①,1.0,준법감시인의 자격요건 관련 기관 범위,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제21조제1항제1호의 기관,구성함,LOGICAL,해당 임직원이 소속되어 있거나 소속되었던 기관,제21조①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제21조제1항제2호의 기관,구성함,LOGICAL,금융위원회와 금융감독원장이 아닌 자로서 금융관계법령에서 조치 권한을 가진 자,제21조①,1.0,금융위원회 제외|금융감독원장 제외|금융관계법령상 조치 권한 보유,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+위험관리기준,구성함,LOGICAL,위험관리의 기본방침,제22조①제1호,1.0,법 제27조제1항에 따른 위험관리기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위험관리기준,구성함,LOGICAL,"금융회사의 자산 운용 등과 관련하여 발생할 수 있는 위험의 종류, 인식, 측정 및 관리",제22조①제2호,1.0,법 제27조제1항에 따른 위험관리기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위험관리기준,구성함,LOGICAL,금융회사가 부담 가능한 위험 수준의 설정,제22조①제3호,1.0,법 제27조제1항에 따른 위험관리기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위험관리기준,구성함,LOGICAL,적정투자한도 또는 손실허용한도의 승인,제22조①제4호,1.0,법 제27조제1항에 따른 위험관리기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위험관리기준,구성함,LOGICAL,위험관리를 전담하는 조직의 구조 및 업무 분장,제22조①제5호,1.0,법 제27조제1항에 따른 위험관리기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위험관리기준,구성함,LOGICAL,임직원이 업무를 수행할 때 준수하여야 하는 위험관리 절차,제22조①제6호,1.0,법 제27조제1항에 따른 위험관리기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위험관리기준,구성함,LOGICAL,임직원의 위험관리기준 준수 여부를 확인하는 절차ㆍ방법과 위험관리기준을 위반한 임직원의 처리,제22조①제7호,1.0,법 제27조제1항에 따른 위험관리기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위험관리기준,구성함,LOGICAL,위험관리기준의 제정이나 변경,제22조①제8호,1.0,법 제27조제1항에 따른 위험관리기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위험관리기준,구성함,LOGICAL,위험관리책임자의 임면,제22조①제9호,1.0,법 제27조제1항에 따른 위험관리기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위험관리기준,구성함,LOGICAL,금융위원회가 정하여 고시하는 세부적인 사항,제22조①제10호,1.0,법 제27조제1항에 따른 위험관리기준|금융위원회가 정하여 고시하는 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사,요구함,ACTION,위험관리 전담 조직,제22조②,1.0,금융위원회가 정하여 고시하는 바에 따라,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 투자자문업자 및 투자일임업자,정의함,LOGICAL,제20조제1항에 해당하는 자,제23조①,1.0,금융회사의 지배구조에 관한 법률 시행령에 따른 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 기관,정의함,LOGICAL,제21조제1항 각 호의 기관,제23조②,1.0,금융회사의 지배구조에 관한 법률 시행령 제28조제3항제1호 관련,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 사람,정의함,LOGICAL,위험관리 관련 업무에 7년 이상 종사한 사람,제23조제3항,1.0,제21조제2항제2호 각 목의 기관|위험관리 관련 업무 7년 이상 종사,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사의 지배구조에 관한 법률 제28조제3항제2호라목,근거함,STRUCTURE,대통령령으로 정하는 사람,제23조제3항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제24조제1항의 대통령령으로 정하는 업무,구성함,LOGICAL,「은행법」 제27조에 따른 은행업무,제24조제1항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제24조제1항의 대통령령으로 정하는 업무,구성함,LOGICAL,「자본시장과 금융투자업에 관한 법률」에 따라 해당 금융투자업자가 영위하고 있는 업무로서 같은 법 시행령 제47조제1항에 따른 금융투자업의 종류별로 정한 업무,제24조제1항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제24조제1항의 대통령령으로 정하는 업무,구성함,LOGICAL,「보험업법」에 따라 해당 보험회사가 취급하는 보험에 관한 업무,제24조제1항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+「보험업법」에 따라 해당 보험회사가 취급하는 보험에 관한 업무,구성함,LOGICAL,보험상품 개발에 관한 업무,제24조제1항제3호가목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험계리에 관한 업무,예외로함,LOGICAL,「보험업법」에 따라 해당 보험회사가 취급하는 보험에 관한 업무,제24조제1항제3호나목,1.0,위험관리책임자가 해당 업무를 수행하는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+「보험업법」에 따라 해당 보험회사가 취급하는 보험에 관한 업무,구성함,LOGICAL,모집 및 보험계약 체결에 관한 업무,제24조제1항제3호다목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"「보험업법""에 따라 해당 보험회사가 취급하는 보험에 관한 업무",구성함,LOGICAL,보험계약 인수에 관한 업무,제24조제1항제3호라목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"「보험업법""에 따라 해당 보험회사가 취급하는 보험에 관한 업무",구성함,LOGICAL,보험계약 관리에 관한 업무,제24조제1항제3호마목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"「보험업법""에 따라 해당 보험회사가 취급하는 보험에 관한 업무",구성함,LOGICAL,보험금 지급에 관한 업무,제24조제1항제3호바목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"「보험업법""에 따라 해당 보험회사가 취급하는 보험에 관한 업무",구성함,LOGICAL,재보험에 관한 업무,제24조제1항제3호사목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"「보험업법""에 따라 해당 보험회사가 취급하는 보험에 관한 업무",구성함,LOGICAL,그 밖에 보험에 관한 업무로서 금융위원회가 정하여 고시하는 업무,제24조제1항제3호아목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제24조제1항의 대통령령으로 정하는 업무,구성함,LOGICAL,「상호저축은행법」 제11조에 따른 상호저축은행의 업무,제24조제1항제4호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제24조제1항의 대통령령으로 정하는 업무,구성함,LOGICAL,「여신전문금융업법」 제46조제1항에 따른 여신전문금융회사의 업무,제24조제1항제5호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,정함,LOGICAL,제25조제1항에 따른 보고의 방법 및 절차 등,제25조②,1.0,고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 임원,정의함,LOGICAL,사외이사,제25조의2①,1.0,법 제30조의2제1항 각 호 외의 부분,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+법 제13조제1항에 따른 이사회 의장인 사외이사,제외함,LOGICAL,대통령령으로 정하는 임원,제25조의2①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 직원,정의함,LOGICAL,금융회사의 지배구조에 관한 법 제30조의2제1항 각 호 외의 부분,제25조의2②,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 직원,구성함,LOGICAL,법 제25조제2항 단서에 따라 선임되는 준법감시인,제25조의2②,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령 정하는 직원,구성함,LOGICAL,법 제28조제2항에서 준용하는 법 제25조제2항 단서에 따라 선임되는 위험관리책임자,제25조의2②,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,"금융회사의 자산규모, 담당하는 직책의 특성 등을 고려하여 고시하는 자",제25조의2②,1.0,금융회사의 자산규모 고려|담당하는 직책의 특성 고려|고시를 통해 정함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 관리조치,구성함,LOGICAL,법 제30조의2제1항제5호에 따른 조치,제25조의2③,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 관리조치,구성함,LOGICAL,법 제30조의2제1항제4호에 따른 조치의 이행 여부에 대한 점검,제25조의2③제1호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 관리조치,구성함,LOGICAL,임직원의 법령 또는 내부통제기준등 준수를 위한 교육ㆍ훈련 등의 지원,제25조의2③제2호,1.0,법 제30조의2제1항제1호에 따른 내부통제기준등,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 관리조치,구성함,LOGICAL,소속 금융회사에 대한 조사 및 제재조치 요구,제25조의2③제3호,1.0,법 제30조의2제1항제1호부터 제3호까지의 규정에 따른 점검 과정|임직원의 법령 또는 내부통제기준등의 위반 사항을 알게 된 경우|내부통제 및 위험관리에 관한 미흡한 사항을 알게 된 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 관리조치,요구함,ACTION,소속 금융회사,제25조의2③제3호,0.9,임직원의 법령 또는 내부통제기준등의 위반 사항이나 내부통제 및 위험관리에 관한 미흡한 사항을 알게 된 경우|해당 임직원에 대한 조사 및 제재조치,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융회사의 지배구조에 관한 법률 시행령 제25조의3제1항,정의함,LOGICAL,금융 관련 법령,제25조의3①,1.0,법 제30조의3제1항에 따른 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융 관련 법령,구성함,LOGICAL,「개인정보 보호법」,제25조의3①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융 관련 법령,구성함,LOGICAL,「공익신고자 보호법」,제25조의3①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융 관련 법령,구성함,LOGICAL,「독점규제 및 공정거래에 관한 법률」,제25조의3①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융 관련 법령,구성함,LOGICAL,「마약류 불법거래 방지에 관한 특례법」,제25조의3①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융 관련 법령,구성함,LOGICAL,「범죄수익은닉의 규제 및 처벌 등에 관한 법률」,제25조의3①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융 관련 법령,구성함,LOGICAL,「약관의 규제에 관한 법률」,제25조의3①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융 관련 법령,구성함,LOGICAL,「전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법」,제25조의3①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융 관련 법령,구성함,LOGICAL,「특정경제범죄 가중처벌 등에 관한 법률」,제25조의3①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,정함,LOGICAL,금융 관련 법령,제25조의3①,1.0,고시를 통해 정함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+책무,정의함,LOGICAL,별표 1에 따른 책무,제25조의3②,1.0,금융회사의 지배구조에 관한 법률 제30조의3제1항에 따른 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+책무 배분 요건,정의함,LOGICAL,제25조의3제2항에 따른 책무 배분 시 특정 임원에게 편중되지 않을 것,제25조의3③,1.0,법 제30조의3제2항제3호에 따른 요건,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+책무 배분,조건임,LOGICAL,특정 임원에게 편중되지 않을 것,제25조의3③,0.9,제25조의3제2항에 따른 책무 배분 시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국금융회사의 국내지점,절차를따름,ACTION,내부 의사결정기구의 의결,제25조의3④,1.0,책무구조도를 마련하려는 경우|해당 외국금융회사의 국내지점의 대표자가 참여하는 내부 의사결정기구의 의결을 거칠 것|금융회사의 지배구조에 관한 법 제30조의3제3항 단서에 따름,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+내부 의사결정기구의 의결,조건임,LOGICAL,책무구조도 마련,제25조의3④,0.9,외국금융회사의 국내지점의 대표자가 참여해야 함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법 제30조의3제6항의 변경,정의함,LOGICAL,대통령령으로 정하는 변경,제25조의3⑤,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+책무구조도에서 정하는 책무를 배분받은 임원의 변경,구성함,LOGICAL,대통령령으로 정하는 변경,제25조의3⑤,1.0,제1호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+책무구조도에서 정하는 임원 직책의 변경,구성함,LOGICAL,대통령령으로 정하는 변경,제25조의3⑤,1.0,제2호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+책무구조도에서 정하는 임원 책무의 변경 또는 추가,구성함,LOGICAL,대통령령으로 정하는 변경,제25조의3⑤,1.0,제3호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 변경,제외함,LOGICAL,법 제30조의3제1항에 따른 책무구조도에서 정하는 임원 직책 명칭의 변경,제25조의3⑤,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 변경,제외함,LOGICAL,금융위원회가 정하여 고시하는 경미한 사항의 변경,제25조의3⑤,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제25조의4제1항,정의함,LOGICAL,잠재적 위험요인 또는 취약분야,제25조의4제1항,1.0,법 제30조의4제1항제5호에 따른 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+잠재적 위험요인 또는 취약분야,구성함,LOGICAL,금융회사의 업무가 신규로 추가되는 등의 사유로 해당 업무와 관련된 내부통제기준등의 제정ㆍ개정이 필요한 사항,제25조의4제1항제1호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+잠재적 위험요인 또는 취약분야,구성함,LOGICAL,내부통제등과 관련하여 임원이 담당하는 업무 간 또는 임직원과 소속 금융회사 간의 이해상충이 발생했거나 발생할 우려가 있는 사항,제25조의4제1항제2호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+잠재적 위험요인 또는 취약분야,구성함,LOGICAL,금융회사의 특정 사업 부문 또는 취급 상품과 관련된 자산 또는 영업수익의 급격한 변동 또는 이상 징후가 있는 사항,제25조의4제1항제3호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+잠재적 위험요인 또는 취약분야,구성함,LOGICAL,복수의 임원이 법 제30조의2제2항에 따라 보고한 동일하거나 유사한 내부통제등에 관한 사항,제25조의4제1항제4호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+잠재적 위험요인 또는 취약분야,구성함,LOGICAL,금융회사가 특정 사업 부문 또는 취급 상품과 관련하여 임직원의 성과보수체계 또는 성과평가지표를 신설하거나 상당한 수준으로 변경 또는 조정하는 경우 해당 성과보수체계 또는 성과평가지표에 관한 사항,제25조의4제1항제5호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 조치,정의함,LOGICAL,법 제30조의4제1항제6호,제25조의4②,1.0,대표이사등의 내부통제등 총괄 관리의무와 관련된 조치,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 조치,구성함,LOGICAL,해당 위반행위와 연관된 다른 임직원이 있는지에 대한 점검,제25조의4②1.가,1.0,임직원의 법령 또는 내부통제기준등 위반사항을 알게 된 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 조치,구성함,LOGICAL,동일하거나 유사한 위반행위가 발생할 가능성에 대한 점검,제25조의4②1.나,1.0,임직원의 법령 또는 내부통제기준등 위반사항을 알게 된 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 조치,구성함,LOGICAL,동일하거나 유사한 위반행위의 발생을 방지하기 위한 조치,제25조의4②1.다,1.0,임직원의 법령 또는 내부통제기준등 위반사항을 알게 된 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 조치,구성함,LOGICAL,특정 임직원이 동일하거나 유사한 업무를 장기간 수행함에 따라 발생할 수 있는 법령 또는 내부통제기준등의 위반행위를 방지하기 위한 조치,제25조의4②2,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 조치,구성함,LOGICAL,법령 또는 내부통제기준등의 위반행위가 금융회사 본점의 여러 부서 또는 지점이나 그 밖의 영업소에 걸쳐 발생할 가능성에 대한 점검,제25조의4②3,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 조치,구성함,LOGICAL,"임직원의 법령 또는 내부통제기준등 위반이 장기적, 반복적 또는 조직적으로 이루어지거나 광범위하게 이루어지는 것을 방지하기 위한 조치로서 금융위원회가 정하여 고시하는 조치",제25조의4②4,1.0,금융위원회가 정하여 고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 조치,정의함,LOGICAL,같은 항 제7호에 따른 조치의 이행 여부에 대한 점검,제25조의4③,1.0,법 제30조의4제1항제8호에 따른 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제26조제1항제1호에 따른 대통령령으로 정하는 자,구성함,LOGICAL,최대주주인 법인의 최대주주,제26조제1항제1호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제26조제1항제1호에 따른 대통령령으로 정하는 자,구성함,LOGICAL,최대주주인 법인의 주요 경영사항을 사실상 지배하는 자,제26조제1항제1호,1.0,최대주주인 법인의 최대주주와 명백히 다른 경우에 한함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제26조제1항제2호에 따른 대통령령으로 정하는 자,구성함,LOGICAL,최대주주인 법인의 대표자,제26조제1항제2호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융관련법령,정의함,LOGICAL,법 제31조제1항 본문의 대통령령으로 정하는 법령,제26조제2항,1.0,법 제31조제1항 본문 참조,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 요건,정의함,LOGICAL,별표 1의2의 요건,제26조제3항,1.0,금융회사의 지배구조에 관한 법률 제31조제1항 본문 근거,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+법 제31조제1항 단서에서 “대통령령으로 정하는 자”,정의함,LOGICAL,제26조제4항 각 호의 어느 하나에 해당하는 자,제26조제4항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제26조제4항제1호,정의함,LOGICAL,국가,제26조제4항제1호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제26조제4항제2호,정의함,LOGICAL,예금보험공사,제26조제4항제2호,1.0,「예금자보호법」에 따른,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제26조제4항제3호,정의함,LOGICAL,한국산업은행,제26조제4항제3호,1.0,「한국산업은행법」에 따른|「금융산업의 구조개선에 관한 법률」에 따라 설치된 금융안정기금의 부담으로 주식을 취득하는 경우만 해당,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제26조제4항제4호,정의함,LOGICAL,일반 사모집합투자업자 및 온라인소액투자중개업자의 대주주가 되려는 자,제26조제4항제4호,1.0,「자본시장과 금융투자업에 관한 법률」에 따른,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+「자본시장과 금융투자업에 관한 법률 시행령」 별표 1에 따른 금융투자업 인가를 받은 자의 대주주가 되려는 자,제외함,LOGICAL,제26조제4항제4호의 일반 사모집합투자업자 및 온라인소액투자중개업자의 대주주가 되려는 자,제26조제4항제4호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제26조제4항제5호,정의함,LOGICAL,최대주주 또는 그의 특수관계인인 주주로서 금융회사의 의결권 있는 발행주식 총수 또는 지분의 100분의 1 미만을 소유하는 자,제26조제4항제5호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제4조 각 호의 어느 하나에 해당하는 자,제외함,LOGICAL,제26조제4항제5호의 최대주주 또는 그의 특수관계인인 주주,제26조제4항제5호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제26조제4항제6호,정의함,LOGICAL,한국자산관리공사,제26조제4항제6호,1.0,「한국자산관리공사 설립 등에 관한 법률」에 따른,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제26조제4항제7호,정의함,LOGICAL,국민연금공단,제26조제4항제7호,1.0,「국민연금법」에 따른,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제26조제4항제8호,정의함,LOGICAL,회사의 합병ㆍ분할에 대하여 금융관련법령에 따라 금융위원회의 승인을 받은 금융회사의 신주를 배정받아 대주주가 된 자,제26조제4항제8호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+승인을 받으려는 자,제출함,ACTION,금융위원회,제26조⑥,1.0,대주주 변경승인신청서 제출|신청인에 관한 사항 포함|주식 소유현황 포함|주식 취득계획 포함|금융위원회가 정하여 고시하는 사항 포함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대주주 변경승인신청서,구성함,LOGICAL,신청인에 관한 사항,제26조⑥,0.9,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대주주 변경승인신청서,구성함,LOGICAL,금융회사가 발행한 주식의 소유현황,제26조⑥,0.9,대주주가 되려고 금융회사의 주식을 취득하려는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대주주 변경승인신청서,구성함,LOGICAL,주식 취득계획,제26조⑥,0.9,법 제31조제1항에 따라 대주주가 되려는 자가 주식취득대상 금융회사가 발행하였거나 발행할 주식을 취득하려는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대주주 변경승인신청서,구성함,LOGICAL,금융위원회가 정하여 고시하는 사항,제26조⑥,0.9,승인요건 심사에 필요한 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+변경승인신청인,제출함,ACTION,변경승인신청서 첨부 서류,제26조제7항,1.0,변경승인신청서에 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대주주가 되려는 법인,제출함,ACTION,정관,제26조제7항제1호가목,1.0,변경승인신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대주주가 되려는 법인,제출함,ACTION,최근 사업연도 말 현재의 재무제표,제26조제7항제1호나목,1.0,최근 사업연도 말 이후 6개월이 지난 경우에는 해당 연도의 반기재무제표,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대주주가 되려는 법인,제출함,ACTION,재무제표에 대한 회계감사인의 감사보고서 및 검토보고서,제26조제7항제1호다목,1.0,나목에 따른 재무제표 대상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국 법인,제출함,ACTION,법인 등기사항증명서에 준하는 서류,제26조제7항제2호가목,1.0,변경승인신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관,제출함,ACTION,재무건전성 기준에 따라 산출한 재무상태 및 회계감사인의 검토보고서,제26조제7항제2호나목,1.0,금융감독원의 검사를 받는 기관|기관전용 사모집합투자기구등 및 기금등은 제외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호출자제한기업집단등 또는 주채무계열,제출함,ACTION,부채비율 산출명세서 및 회계법인의 확인서,제26조제7항제2호다목,1.0,변경승인신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,정함,LOGICAL,승인요건의 심사에 필요한 서류,제26조제7항제3호,1.0,고시를 통해 정함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,심사함,ACTION,변경승인신청서,제26조제9항,1.0,제6항에 따라 제출받은 경우|60일 이내에 승인 여부 결정,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,통보함,REPORT,신청인,제26조제9항,1.0,변경승인 결과와 이유|지체 없이|문서로 통지,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,요구함,ACTION,변경승인신청서의 보완,제26조제9항,0.9,변경승인신청서에 흠결이 있는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,정함,LOGICAL,변경승인신청서의 흠결 보완기간 등 금융위원회가 정하여 고시하는 기간,제26조⑩,1.0,고시를 통해 정함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+변경승인신청서의 흠결 보완기간 등 금융위원회가 정하여 고시하는 기간,제외함,LOGICAL,제26조⑨에 따른 심사기간,제26조⑩,1.0,심사기간 계산 시 포함하지 아니함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,요구함,ACTION,"처분대상 주식의 수, 처분 기한 등을 명시한 서면",제26조제11항,1.0,법 제31조제3항에 따른 처분 명령 시|서면으로 명시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융위원회,공고함,ACTION,변경승인에 필요한 사항,제26조제12항,1.0,제1항부터 제11항까지에서 규정한 사항 외의 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 법령,정의함,LOGICAL,금융관계법령,제27조제3항,1.0,금융회사의 지배구조에 관한 법률 제32조제1항 관련,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+최대주주의 자격 요건,정의함,LOGICAL,법 제32조제1항의 대통령령으로 정하는 요건,제27조④,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+최대주주의 자격 요건,구성함,LOGICAL,법 제5조제1항제1호ㆍ제2호ㆍ제5호ㆍ제6호ㆍ제7호의 비해당 요건,제27조④제1호,1.0,해당하지 아니할 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+최대주주의 자격 요건,구성함,LOGICAL,제27조④제2호 각 목의 요건,제27조④제2호,1.0,모두 충족할 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제27조④제2호 각 목의 요건,예외로함,LOGICAL,위반 등의 정도가 경미하다고 인정되거나 해당 금융회사의 건전한 업무 수행을 어렵게 한다고 볼 수 없는 경우,제27조④제2호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+최대주주의 자격 요건,구성함,LOGICAL,"최근 5년간 금융관계법령, 「독점규제 및 공정거래에 관한 법률」 또는 「조세범 처벌법」 위반에 따른 벌금형 이상의 형사처벌 사실 없음",제27조④제2호가목,1.0,최근 5년간|벌금형 이상에 상당하는 형사처벌 사실이 없을 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+최대주주의 자격 요건,구성함,LOGICAL,「금융산업의 구조개선에 관한 법률」에 따른 부실금융기관 지정 또는 금융관계법령에 따른 인허가 취소 금융기관의 대주주 또는 특수관계인 아님,제27조④제2호나목,1.0,부실금융기관 대주주 또는 특수관계인이 아닐 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제27조④제2호나목의 요건,예외로함,LOGICAL,법원의 판결에 따라 부실책임이 없다고 인정된 자 또는 금융위원회가 정하여 고시하는 기준에 해당하는 자,제27조④제2호나목,1.0,금융위원회가 정하여 고시하는 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+최대주주의 자격 요건,구성함,LOGICAL,최근 5년간 부도발생 및 이에 준하는 사유로 인한 은행거래정지처분 사실 없음,제27조④제2호다목,1.0,최근 5년간|은행거래정지처분을 받은 사실이 없을 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+최대주주의 자격 요건,구성함,LOGICAL,최근 3년간 「신용정보의 이용 및 보호에 관한 법률」 제25조제2항제1호에 따른 종합신용정보집중기관에 금융질서 문란정보 거래처 또는 채무 미변제자로 등록된 사실 없음,제27조④제2호라목,1.0,최근 3년간|종합신용정보집중기관 등록 사실이 없을 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+최대주주의 자격 요건,구성함,LOGICAL,최근 5년간 「채무자 회생 및 파산에 관한 법률」에 따른 회생·파산절차 진행 기업의 최대주주/주요주주로서 해당 기업을 절차에 이르게 한 책임이 인정되지 아니하고 관련된 사실 없음,제27조④제2호마목,1.0,최근 5년간|회생절차 또는 파산절차를 진행 중인 기업의 최대주주 또는 주요주주,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융회사의 지배구조에 관한 법률 제32조제4항제3호에서 대통령령으로 정하는 조치,구성함,LOGICAL,적격성 심사대상의 적격성 유지조건 미충족 사유 및 법 제32조제4항제1호 및 제2호의 조치 관련 사항의 공시,제27조⑥제1호,1.0,인터넷 홈페이지 등|금융회사의 주주 및 금융소비자가 알 수 있도록,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+적격성 심사대상의 적격성 유지조건 미충족 사유 및 법 제32조제4항제1호 및 제2호의 조치 관련 사항,공시함,ACTION,금융회사의 주주 및 금융소비자,제27조⑥제1호,1.0,인터넷 홈페이지 등,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,정함,LOGICAL,금융회사의 경영건전성을 위하여 필요하다고 인정되는 조치로서 고시하는 조치,제27조⑥제2호,1.0,고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사의 지배구조에 관한 법률 제32조제4항제3호에서 대통령령으로 정하는 조치,구성함,LOGICAL,금융위원회가 정하여 고시하는 조치,제27조⑥제2호,1.0,금융회사의 경영건전성을 위하여 필요하다고 인정되는 조치,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법 제32조제5항 각 호 외의 부분에서 대통령령으로 정하는 기간,정의함,LOGICAL,5년,제27조⑦,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,허용함,ACTION,법 제32조제5항 각 호 외의 부분에서 대통령령으로 정하는 기간,제27조⑦,1.0,적격성 심사대상의 법령 위반 정도를 고려하여|기간을 줄일 수 있음,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 경우,정의함,LOGICAL,법 제32조제5항제2호,제27조제8항,1.0,최대주주의 자격 심사 관련 사유,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제4항제2호나목의 요건 미충족,구성함,LOGICAL,대통령령으로 정하는 경우,제27조제8항제1호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+최근 5년간 부도발생 및 그 밖에 이에 준하는 사유로 인한 은행거래정지처분,구성함,LOGICAL,대통령령으로 정하는 경우,제27조제8항제2호,1.0,최근 5년간,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+최근 3년간 종합신용정보집중기관에 금융질서 문란정보 거래처 또는 채무불이행자로 등록된 경우,구성함,LOGICAL,대통령령으로 정하는 경우,제27조제8항제3호,1.0,최근 3년간|「신용정보의 이용 및 보호에 관한 법률」 제25조제2항제1호에 따른 종합신용정보집중기관,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제2호 및 제3호의 사유,예외로함,LOGICAL,대통령령으로 정하는 경우,제27조제8항,1.0,그 사실이 발생한 날부터 1개월 이내에 그 사실이 해소된 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회,정함,LOGICAL,적격성 심사에 필요한 세부사항,제27조제10항,1.0,고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,공시함,ACTION,적격성 심사에 필요한 세부사항,제27조제10항,0.9,고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주식을 소유한 자,허용함,ACTION,금융회사의 지배구조에 관한 법률 제33조제1항부터 제6항까지의 규정에 따른 주주의 권리,제28조제1항제1호,1.0,주식의 소유,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+주주권 행사에 관한 위임장을 취득한 자,허용함,ACTION,금융회사의 지배구조에 관한 법률 제33조제1항부터 제6항까지의 규정에 따른 주주의 권리,제28조제1항제2호,1.0,주주권 행사에 관한 위임장의 취득,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+주주 2인 이상의 주주권을 공동행사하는 자,허용함,ACTION,금융회사의 지배구조에 관한 법률 제33조제1항부터 제6항까지의 규정에 따른 주주의 권리,제28조제1항제3호,1.0,주주 2인 이상의 주주권 공동행사,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+대통령령으로 정하는 금융회사,정의함,LOGICAL,금융회사,제28조제2항,1.0,법 제33조제2항 전단|법 제33조제3항|법 제33조제4항|법 제33조제6항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금융회사,구성함,LOGICAL,자산총액이 5조원 이상인 은행,제28조제2항제1호,1.0,최근 사업연도 말 현재 자산총액 5조원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금융회사,구성함,LOGICAL,자본금이 1천억원 이상인 금융투자업자,제28조제2항제2호,1.0,최근 사업연도 말 현재 자본금 1천억원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금융회사,구성함,LOGICAL,자산총액이 5조원 이상이고 자본금이 1천억원 이상인 보험회사,제28조제2항제3호,1.0,최근 사업연도 말 현재 자산총액 5조원 이상|최근 사업연도 말 현재 자본금 1천억원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금융회사,구성함,LOGICAL,자산총액이 7천억원 이상인 상호저축은행,제28조제2항제4호,1.0,최근 사업연도 말 현재 자산총액 7천억원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금융회사,구성함,LOGICAL,자본금이 1천억원 이상인 신용카드업자,제28조제2항제5호,1.0,최근 사업연도 말 현재 자본금 1천억원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금융회사,구성함,LOGICAL,자산총액 5조원 이상이며 자산총액 2조원 이상의 자회사를 둘 이상 지배하는 금융지주회사,제28조제2항제6호,1.0,최근 사업연도 말 현재 자산총액 5조원 이상|최근 사업연도 말 현재 자산총액 2조원 이상인 자회사를 둘 이상 지배,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사의 지배구조에 관한 법률 시행령 제29조,정의함,LOGICAL,금융회사의 지배구조에 관한 법률 제34조제1항제5호에 따른 대통령령으로 정하는 조치,제29조,1.0,대통령령으로 정하는 조치의 내용 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+금융회사의 지배구조에 관한 법률 제34조제1항제5호에 따른 대통령령으로 정하는 조치,구성함,LOGICAL,위법행위로 인하여 조치를 받았다는 사실의 공표명령 또는 게시명령,제29조,1.0,제1호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+금융회사에 대한 조치,정의함,LOGICAL,경영이나 업무방법의 개선요구 또는 개선권고,제29조,1.0,금융회사의 지배구조에 관한 법률 제34조제1항제5호에 따른 조치,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제29조,정의함,LOGICAL,대통령령으로 정하는 조치,제29조,1.0,법 제34조제1항제5호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+대통령령으로 정하는 조치,구성함,LOGICAL,수사기관에의 고발 또는 통보,제29조,1.0,법을 위반한 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+수사기관에의 고발 또는 통보,대상임,SCOPE,법을 위반한 경우,제29조,0.9,수사기관,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+금융위원회,위임함,STRUCTURE,금융감독원장,제30조 ①,1.0,법 제40조에 근거함|업무의 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제7조제2항 및 제3항에 따른 보고의 접수,제30조 ① 1호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제11조제1항 각 호 외의 부분 본문에 따른 임직원 겸직 승인의 심사 및 같은 항 각 호 외의 부분 단서에 따른 임직원 겸직 보고의 접수,제30조 ① 2호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제11조제2항에 따른 임원 겸직 보고의 접수,제30조 ① 3호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제20조제3항에 따른 보고서의 접수,제30조 ① 4호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제30조제2항에 따른 준법감시인 및 위험관리책임자 임면사실 보고의 접수,제30조 ① 5호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제30조의3제4항에 따른 책무구조도의 접수,제30조 ① 5의2호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제30조의3제5항에 따른 책무구조도의 기재내용에 대한 정정 또는 보완 요구,제30조 ① 5의3호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,"법 제31조제1항 본문에 따른 대주주의 변경승인의 심사, 같은 조 제2항에 따른 승인의 심사 및 같은 조 제5항 전단에 따른 보고의 접수",제30조 ① 6호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제32조제1항에 따른 적격성 심사대상의 적격성 유지요건 부합 여부 심사 및 같은 조 제2항에 따른 보고의 접수,제30조 ① 7호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제32조제3항에 따른 자료 또는 정보의 제공 요구,제30조 ① 8호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제32조제4항 각 호 외의 부분에 따른 명령의 이행 여부 점검,제30조 ① 9호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제34조제1항제3호 또는 제4호의 조치,제30조 ① 10호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제35조제1항제3호(상호저축은행인 경우)부터 제5호까지의 조치 및 같은 조 제2항제2호부터 제5호까지의 조치 요구,제30조 ① 11호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제35조제6항에 따른 조치 내용의 결정 및 통보,제30조 ① 11의2호,1.0,금융감독원장에게 위탁|조치 요구를 받았을 것으로 인정되는 경우에 한정,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,법 제37조에 따른 이의신청의 접수,제30조 ① 12호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,"법 제38조제1항에 따른 조치 내용의 기록·유지·관리, 같은 조 제3항에 따른 조회요청의 접수, 같은 조 제4항에 따른 조회요청자에 대한 통보",제30조 ① 13호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,제26조제9항 전단에 따른 변경승인신청서 내용의 심사 및 같은 항 후단에 따른 변경승인신청서 흠결에 대한 보완 요구,제30조 ① 14호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,"제27조제2항 단서에 따른 심사기간 설정, 같은 조 제9항에 따른 자료 또는 정보의 제출 요구",제30조 ① 15호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,위임함,STRUCTURE,제29조제2호의 조치,제30조 ① 16호,1.0,금융감독원장에게 위탁,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융감독원장,보고함,REPORT,금융위원회,제30조제2항,1.0,제1항에 따라 위탁받은 업무의 처리 결과|금융위원회가 정하는 바에 따라,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,허용함,ACTION,범죄경력자료에 해당하는 정보 및 개인식별번호가 포함된 자료의 처리,제31조,1.0,제30조제1항에 따라 금융위원회의 업무를 위탁받은 자 포함|사무 수행을 위하여 불가피한 경우|「개인정보 보호법 시행령」 제18조제2호에 따른 범죄경력자료|「신용정보의 이용 및 보호에 관한 법률」 제2조제1호의2가목2)에 따른 개인식별번호 포함 자료,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,허용함,ACTION,범죄경력자료에 해당하는 정보 및 개인식별번호가 포함된 자료의 처리,제31조,1.0,사무 수행을 위하여 불가피한 경우|「개인정보 보호법 시행령」 제18조제2호에 따른 범죄경력자료|「신용정보의 이용 및 보호에 관한 법률」 제2조제1호의2가목2)에 따른 개인식별번호 포함 자료,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+범죄경력자료 및 개인식별번호 포함 자료의 처리,조건임,LOGICAL,법 제6조에 따른 사외이사의 자격요건 확인에 관한 사무,제31조,0.9,사무 수행을 위하여 불가피한 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,허용함,ACTION,범죄경력자료에 해당하는 정보 및 개인식별번호가 포함된 자료,제31조,1.0,제30조제1항에 따라 금융위원회의 업무를 위탁받은 자 포함|사무 수행을 위하여 불가피한 경우|「개인정보 보호법 시행령」 제18조제2호에 따른 범죄경력자료|「신용정보의 이용 및 보호에 관한 법률」 제2조제1호의2가목2)에 따른 개인식별번호 포함 자료,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융감독원장,허용함,ACTION,범죄경력자료에 해당하는 정보 및 개인식별번호가 포함된 자료,제31조,1.0,사무 수행을 위하여 불가피한 경우|「개인정보 보호법 시행령」 제18조제2호에 따른 범죄경력자료|「신용정보의 이용 및 보호에 관한 법률」 제2조제1호의2가목2)에 따른 개인식별번호 포함 자료,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+범죄경력자료 및 개인식별번호 포함 자료의 처리,조건임,LOGICAL,법 제7조에 따른 임원의 자격요건 적합 여부 보고에 관한 사무,제31조,0.9,사무 수행을 위하여 불가피한 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회(제30조제1항에 따라 금융위원회의 업무를 위탁받은 자를 포함한다),허용함,ACTION,범죄경력자료에 해당하는 정보 및 개인식별번호가 포함된 자료,제31조,1.0,각 호의 사무를 수행하기 위하여 불가피한 경우|「개인정보 보호법 시행령」 제18조제2호에 따른 범죄경력자료|「신용정보의 이용 및 보호에 관한 법률」 제2조제1호의2가목2)에 따른 개인식별번호가 포함된 자료,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+범죄경력자료 및 개인식별번호 포함 자료의 처리,조건임,LOGICAL,금융위원회 및 금융감독원의 각 호의 사무 수행,제31조,0.9,불가피한 경우|법 제11조에 따른 임직원의 겸직 승인 및 보고 등에 관한 사무,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+금융위원회 및 금융감독원장,허용함,ACTION,범죄경력자료에 해당하는 정보 및 개인식별번호가 포함된 자료,제31조,1.0,불가피한 경우|금융위원회의 업무를 위탁받은 자 포함|사무 수행 목적,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회 및 금융감독원장,점검함,ACTION,내부통제기준의 준수 여부,제31조,1.0,"금융회사의 지배구조에 관한 법률 제24조, 제25조, 제26조에 따른 사무|불가피한 경우",2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회 및 금융감독원장,점검함,ACTION,준법감시인의 임면과 자격요건,제31조,1.0,불가피한 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회 업무를 위탁받은 자,허용함,ACTION,범죄경력자료에 해당하는 정보 및 개인식별번호가 포함된 자료,제31조,1.0,제30조제1항에 따라 금융위원회의 업무를 위탁받은 경우|불가피한 경우|법 제27조 및 제28조에 따른 위험관리기준의 준수 여부 확인 및 위험관리책임자의 임면 사무 수행을 위하여,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회의 업무를 위탁받은 자,허용함,ACTION,범죄경력자료에 해당하는 정보 및 개인식별번호가 포함된 자료,제31조,1.0,제12호 사무(법 제34조에 따른 금융회사에 대한 조치에 관한 사무) 수행을 위하여 불가피한 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융회사,공시함,ACTION,발행주식 총수,제32조,1.0,주주총회가 종료된 날부터 7영업일 이내|해당 금융회사의 인터넷 홈페이지를 통하여,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융회사,공시함,ACTION,의결권 행사 주식 수,제32조,1.0,주주총회가 종료된 날부터 7영업일 이내|해당 금융회사의 인터넷 홈페이지를 통하여,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+과태료의 부과기준,정함,LOGICAL,별표 2,제34조,1.0,금융회사의 지배구조에 관한 법 제43조제1항부터 제3항까지의 규정에 따름,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0

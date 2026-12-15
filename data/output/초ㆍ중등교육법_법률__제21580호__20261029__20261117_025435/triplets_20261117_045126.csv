@@ -1,0 +1,496 @@
+﻿subject,relation,relation_category,object,article_number,confidence,concepts,created_at,pipeline_version,generator_model,evaluator_model,eval_score,retry_count
+초ㆍ중등교육법,근거함,STRUCTURE,「교육기본법」 제9조,제1조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+초ㆍ중등교육법,정함,LOGICAL,초ㆍ중등교육에 관한 사항,제1조,,법의 목적,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+초ㆍ중등교육,조건임,LOGICAL,제2조의 학교,제2조,,초ㆍ중등교육을 실시하기 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제2조의 학교,구성함,LOGICAL,특수학교,제2조,,제2조 제4호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제2조의 학교,정의함,LOGICAL,학교의 종류,제2조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제3조,구성함,LOGICAL,국립학교,제3조,,설립주체에 따른 구분,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+제2조 각 호의 학교,준용함,STRUCTURE,제3조,제3조,,"이하 ""학교""라 함",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+국립학교,정의함,LOGICAL,국가가 설립ㆍ경영하는 학교 또는 국립대학법인이 부설하여 경영하는 학교,제3조,,제3조 제1호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+국가,준수함,ACTION,국립학교의 설립ㆍ경영,제3조,,국립학교의 주체,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+국립대학법인,준수함,ACTION,국립학교의 부설 및 경영,제3조,,국립학교의 주체,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+제3조,참조함,STRUCTURE,제2조,제3조,,제2조 각 호의 학교를 '학교'로 약칭함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+학교,정의함,LOGICAL,"국립학교, 공립학교, 사립학교",제3조,,설립주체에 따라 구분함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+국가 또는 국립대학법인,구성함,LOGICAL,국립학교,제3조,,국가가 설립·경영하거나 국립대학법인이 부설하여 경영함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+지방자치단체,구성함,LOGICAL,공립학교,제3조,,지방자치단체가 설립·경영함|설립주체에 따라 시립학교·도립학교로 구분 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+법인이나 개인,구성함,LOGICAL,사립학교,제3조,,법인이나 개인이 설립·경영함|국립대학법인이 부설하여 경영하는 학교는 제외함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+국립대학법인이 부설하여 경영하는 학교,제외함,LOGICAL,사립학교,제3조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+학교를 설립하려는 자,충족함,ACTION,시설ㆍ설비 등 대통령령으로 정하는 설립 기준,제4조 제1항,,대통령령으로 정하는 설립 기준,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+사립학교를 설립하려는 자,제출함,ACTION,교육감,제4조②,,사립학교 설립 인가,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+사립학교 설립·경영자,절차를따름,ACTION,교육감,제4조제3항,,학교 폐교 시 인가 필요|대통령령으로 정하는 중요 사항 변경 시 인가 필요,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사립학교 설립·경영자,요구함,ACTION,학교 폐교 또는 중요 사항 변경에 대한 인가,제4조제3항,,교육감으로부터 인가를 받아야 함|대통령령으로 정하는 중요 사항 변경 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국립학교,준수함,ACTION,교육부장관의 지도ㆍ감독,제6조,,지도ㆍ감독을 받음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+공립ㆍ사립 학교,준수함,ACTION,교육감의 지도ㆍ감독,제6조,,지도ㆍ감독을 받음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육감,권한을가짐,ACTION,학교에 대한 장학지도,제7조,,관할 구역 내|교육과정 운영|교수·학습방법 등,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 장(학교를 설립하는 경우에는 그 학교를 설립하려는 자를 포함한다),권한을가짐,ACTION,학교 규칙(학칙),제8조 제1항,,법령의 범위 내에서|제정 또는 개정,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령,정함,LOGICAL,학칙의 기재 사항과 제정ㆍ개정 절차 등에 관한 필요한 사항,제8조 ②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육부장관,허용함,ACTION,학생 대상 학업성취도 측정 평가,제9조 ①,,학교에 재학 중인 학생 대상|학업성취도 측정,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,권한을가짐,ACTION,특별시ㆍ광역시ㆍ특별자치시ㆍ도ㆍ특별자치도 교육청 및 그 관할하는 학교,제9조②,,교육행정의 효율적 수행을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,권한을가짐,ACTION,교육행정기관 및 학교,제9조③,,교육행정의 효율적 수행을 위하여|학교 교육능력 향상을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,제9조 제2항 및 제3항에 따른 평가의 대상ㆍ기준ㆍ절차 및 평가 결과의 공개 등에 필요한 사항,제9조 ④,,제2항에 따른 평가|제3항에 따른 평가,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제9조 제2항 및 제3항에 따른 평가의 대상ㆍ기준ㆍ절차 및 평가 결과의 공개 등에 필요한 사항,참조함,STRUCTURE,제9조 ②,제9조 ④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제9조 제2항 및 제3항에 따른 평가의 대상ㆍ기준ㆍ절차 및 평가 결과의 공개 등에 필요한 사항,참조함,STRUCTURE,제9조 ③,제9조 ④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+평가 대상 기관의 장,준수함,ACTION,제9조제1항부터 제3항까지의 규정에 따른 평가,제9조제5항,,특별한 사유가 있는 경우가 아니면,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,허용함,ACTION,교육감에 대한 필요한 지원,제9조⑥,,교육감이 관할 구역에서 제9조제3항에 따른 평가를 실시하려는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 설립자ㆍ경영자,허용함,ACTION,수업료와 그 밖의 납부금,제10조 ①,,수업료 및 납부금 수취 권한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국립학교의 수업료와 그 밖의 납부금을 거두는 방법 등,정함,LOGICAL,교육부령,제10조 ②,,제1항에 따른 수업료와 그 밖의 납부금,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+공립·사립 학교의 수업료와 그 밖의 납부금을 거두는 방법 등,정함,LOGICAL,시·도 조례,제10조 ②,,제1항에 따른 수업료와 그 밖의 납부금|특별시·광역시·특별자치시·도·특별자치도,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+시·도 조례,제한함,ACTION,국민의 교육을 받을 권리,제10조 ②,,본질적으로 침해하는 내용을 정하여서는 아니 된다,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+학교의 설립자ㆍ경영자,금지함,ACTION,학생과 보호자로부터 제10조의2 제1항 각 호의 비용을 받는 행위,제10조의2 제2항,,수업료 및 납부금 수취 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사립학교의 설립자ㆍ경영자,허용함,ACTION,학생과 보호자로부터 제1항 각 호의 비용,제10조의2 ③,,대통령령으로 정하는 사립학교|제1항 및 제2항에도 불구하고,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제10조의2 ③,예외로함,LOGICAL,제10조의2 ①,제10조의2 ③,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제10조의2 ③,예외로함,LOGICAL,제10조의2 ②,제10조의2 ③,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,요구함,ACTION,교육통계조사,제11조의2 ①,,매년|초ㆍ중등교육 정책의 효율적인 추진과 초ㆍ중등교육 연구에 필요한 기초자료 수집을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+교육통계조사,구성함,LOGICAL,학생ㆍ교원ㆍ직원ㆍ학교ㆍ교육행정기관 등에 대한 기초자료,제11조의2 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+교육부장관,공시함,ACTION,교육통계조사 결과,제11조의2 ①,,매년,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+교육감,요구함,ACTION,관할 학교 및 교육행정기관의 장 등,제11조의2 ④,,제11조의2 ③에 따른 자료 제출을 위하여|자료 제출 요청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관할 학교 및 교육행정기관의 장 등,준수함,ACTION,교육감의 자료 제출 요청,제11조의2 ④,,특별한 사유가 없으면 이에 따라야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,준수함,ACTION,관할 학교 및 교육행정기관 등의 부담 최소화,제11조의2 ④,,부담을 최소화하기 위하여 노력하여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,요구함,ACTION,"관계 기관의 장(중앙행정기관의 장, 지방자치단체의 장, 교육감, 공공기관의 장 등)",제11조의2제5항,,교육통계조사와 교육 관련 지표 및 예측통계 작성의 정확성 제고 및 업무 경감 목적|자료 간 연계 요청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+"관계 기관의 장(중앙행정기관의 장, 지방자치단체의 장, 교육감, 공공기관의 장 등)",준수함,ACTION,교육부장관의 자료 간 연계 요청,제11조의2제5항,,특별한 사유가 없으면,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교육부장관,허용함,ACTION,교육통계조사 자료를 이용하고자 하는 자,제11조의2 제7항,,교육통계조사에 의하여 수집된 자료,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+교육통계조사 자료,조건임,LOGICAL,특정의 개인이나 법인 또는 단체를 식별할 수 없는 형태,제11조의2 제7항,,비식별화 형태 제공,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+「교육관련기관의 정보공개에 관한 특례법」에 따라 공개되는 항목,제외함,LOGICAL,특정의 개인이나 법인 또는 단체를 식별할 수 없는 형태,제11조의2 제7항,,비식별화 의무의 예외 항목,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+교육부장관,허용함,ACTION,국가교육통계센터 지정 및 교육통계조사 등의 업무 위탁,제11조의2⑧,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교육부장관,허용함,ACTION,국가교육통계센터 지정이나 업무 위탁에 필요한 경비 지원,제11조의2⑧,,선택적 권한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,"교육통계조사와 교육 관련 지표 및 예측통계 작성의 대상, 절차 및 결과 공개 등에 필요한 사항",제11조의2제9항,,제1항부터 제8항까지에서 규정한 사항 외의 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국가,준수함,ACTION,「교육기본법」 제8조제1항에 따른 의무교육,제12조 ①,,의무교육 실시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국가,요구함,ACTION,의무교육을 위한 시설 확보 등 필요한 조치,제12조 ①,,시설 확보|필요한 조치 강구,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지방자치단체,요구함,ACTION,"초등학교, 중학교 및 초등학교ㆍ중학교의 과정을 교육하는 특수학교",제12조 ②,,관할 구역의 의무교육대상자를 모두 취학시키는 데 필요함|설립ㆍ경영 의무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국립ㆍ공립 학교의 설립자ㆍ경영자,금지함,ACTION,의무교육 비용,제12조④,,제10조의2제1항 각 호의 비용|의무교육을 받는 사람으로부터 수취 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제3항에 따라 의무교육대상자의 교육을 위탁받은 사립학교의 설립자ㆍ경영자,금지함,ACTION,의무교육 비용,제12조④,,제10조의2제1항 각 호의 비용|의무교육을 받는 사람으로부터 수취 금지|제12조③에 따른 위탁,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+모든 국민,요구함,ACTION,중학교 입학,제13조③,,보호하는 자녀 또는 아동|초등학교를 졸업한 학년의 다음 학년 초,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+모든 국민,요구함,ACTION,중학교 재학 유지,제13조③,,보호하는 자녀 또는 아동|중학교를 졸업할 때까지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,제13조 제1항부터 제3항까지의 규정에 따른 취학 의무의 이행과 이행 독려 등에 필요한 사항,제13조 ④,,취학 의무의 이행|이행 독려,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,허용함,ACTION,의무교육대상자의 취학 의무 면제 및 유예,제14조 ①,,질병ㆍ발육 상태 등 부득이한 사유로 취학이 불가능한 경우|제13조에 따른 취학 의무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+의무교육대상자의 취학 의무 면제 및 유예,조건임,LOGICAL,질병ㆍ발육 상태 등 부득이한 사유,제14조 ①,,취학이 불가능한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+취학 의무를 면제받거나 유예받은 사람,조건임,LOGICAL,다시 취학하려는 의사,제14조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+취학 의무를 면제받거나 유예받은 사람,절차를따름,ACTION,대통령령으로 정하는 바에 따른 학습능력 평가,제14조②,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 바에 따른 학습능력 평가,조건임,LOGICAL,학년 결정,제14조②,,평가 후 학년을 정함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 바에 따른 학습능력 평가 후 학년을 정하는 주체,허용함,ACTION,취학 의무를 면제받거나 유예받은 사람,제14조②,,학년을 정하여 취학하게 할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+고용자,금지함,ACTION,의무교육대상자의 의무교육 수강,제15조,,의무교육 방해 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국가와 지방자치단체,허용함,ACTION,의무교육대상자의 친권자나 후견인에 대한 교육비 보조,제16조,,경제적 사유로 의무교육대상자를 취학시키기 곤란한 경우|교육비 보조,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학칙,정함,LOGICAL,학생의 자치활동의 조직과 운영에 관한 기본적인 사항,제17조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+학교의 장,절차를따름,ACTION,학생 징계 절차,제18조 ②,,학생이나 보호자에게 의견을 진술할 기회 부여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 장,요구함,ACTION,학생이나 보호자의 의견 진술,제18조 ②,,징계 시 의견 진술 기회 부여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,"제18조의2제1항에 따른 재심청구, 제18조의2제2항에 따른 심사 절차와 결정 통보 등에 필요한 사항",제18조의2④,,재심청구|심사 절차|결정 통보,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육감,구성함,LOGICAL,시ㆍ도학생징계조정위원회,제18조의3 ①,,교육감 소속|제18조의2제1항에 따른 재심청구를 심사·결정하기 위한 목적,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+시ㆍ도학생징계조정위원회,참조함,STRUCTURE,제18조의2제1항,제18조의3 ①,,재심청구 심사·결정 목적,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,시ㆍ도학생징계조정위원회의 조직ㆍ운영 등에 필요한 사항,제18조의3제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교의 설립자·경영자와 학교의 장,보장함,ACTION,학생의 인권,제18조의4①,,「헌법」에 명시된 인권|국제인권조약에 명시된 인권,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학생,금지함,ACTION,교직원 또는 다른 학생의 인권 침해 행위,제18조의4제2항,,인권 침해 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교의 장,허용함,ACTION,해당 학생에 대한 치료 권고 또는 상담ㆍ학습지원 등 필요한 지원,제18조의5②,,제1항에 따른 상담 결과를 반영하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보호자,협조함,ACTION,제18조의5제1항에 따른 상담 및 제18조의5제2항에 따른 치료 또는 필요한 지원,제18조의5제3항,,상담 및 치료 또는 필요한 지원이 원활히 이루어질 수 있도록,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육감,허용함,ACTION,상담ㆍ치료 등에 필요한 비용,제18조의5제5항,,제1항ㆍ제2항 및 제4항에 따른 상담ㆍ치료 등,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,"제18조의5제1항에 따른 상담 권고, 제18조의5제2항에 따른 치료 권고ㆍ지원 및 제18조의5제4항에 따른 상담ㆍ치료의 기준ㆍ내용 및 절차와 전문가의 기준ㆍ자격 등에 필요한 사항",제18조의5제6항,,상담 권고|치료 권고 및 지원|상담·치료의 기준·내용 및 절차|전문가의 기준 및 자격,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보호자,금지함,ACTION,교직원 또는 다른 학생의 인권 침해 행위,제18조의6 ①,,인권 침해 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국가와 지방자치단체,요구함,ACTION,보호자 지원을 위한 시책,제18조의7 ①,,제18조의6에 따른 보호자의 권리와 책임 이행 지원|「교육기본법」 제17조의4에 따른 보호자의 권리와 책임 이행 지원|보호자의 역량 함양 지원|교육정책 이해 및 소통 지원|시책 수립 및 시행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+"보호자 지원을 위한 시책의 수립 절차, 시행 방법 및 그 밖에 필요한 사항",위임함,STRUCTURE,대통령령,제18조의7 ①,,시책 수립 절차|시행 방법|그 밖에 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+교육부장관,점검함,ACTION,보호자 지원 시책 실태조사,제18조의7제2항,,제1항에 따른 시책을 수립·시행하기 위하여 필요한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보호자 지원 시책 실태조사의 내용과 방법,위임함,STRUCTURE,대통령령,제18조의7제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국가와 지방자치단체,허용함,ACTION,제18조의7제1항에 따른 시책 및 제18조의7제2항에 따른 실태조사 시행을 위한 행정적ㆍ재정적 지원,제18조의7④,,행정적 지원 가능|재정적 지원 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육부장관,설치함,ACTION,전국학부모지원센터,제18조의8 ①,,제18조의7에 따른 시책의 수립ㆍ시행을 지원하기 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,허용함,ACTION,전국학부모지원센터 업무 위탁,제18조의8 ①,,제18조의7에 따른 시책의 수립ㆍ시행을 지원하기 위하여|지정하여 업무를 위탁할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,설치함,ACTION,지역학부모지원센터,제18조의8 ①,,제18조의7에 따른 시책의 수립ㆍ시행을 지원하기 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,허용함,ACTION,지역학부모지원센터 업무 위탁,제18조의8 ①,,제18조의7에 따른 시책의 수립ㆍ시행을 지원하기 위하여|지정하여 업무를 위탁할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전국학부모지원센터,수행함,ACTION,보호자의 역량 함양 지원을 위한 정보 제공,제18조의8 ② 1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전국학부모지원센터,수행함,ACTION,보호자와 관련된 교육정책의 이해 및 소통 지원,제18조의8 ② 2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전국학부모지원센터,수행함,ACTION,지역학부모지원센터와의 상호 협력 및 운영 지원,제18조의8 ② 3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전국학부모지원센터,수행함,ACTION,대통령령으로 정하는 사항,제18조의8 ② 4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지역학부모지원센터가 수행하는 업무,위임함,STRUCTURE,대통령령,제18조의8 ②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,전국학부모지원센터와 지역학부모지원센터의 설치ㆍ운영 및 지정에 관한 사항,제18조의8제3항,,구체적인 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제18조의8제3항,위임함,STRUCTURE,대통령령,제18조의8제3항,,전국학부모지원센터와 지역학부모지원센터의 설치ㆍ운영 및 지정에 관한 구체적인 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교,구성함,LOGICAL,교원,제19조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+초등학교ㆍ중학교ㆍ고등학교ㆍ고등공민학교ㆍ고등기술학교 및 특수학교,구성함,LOGICAL,교장ㆍ교감ㆍ수석교사 및 교사,제19조 ① 제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교감,제외함,LOGICAL,학생 수가 100명 이하인 학교나 학급 수가 5학급 이하인 학교 중 대통령령으로 정하는 규모 이하의 학교,제19조 ① 제1호,,학생 수 100명 이하|5학급 이하|대통령령으로 정하는 규모 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+각종학교,준용함,STRUCTURE,제19조 ① 제1호,제19조 ① 제2호,,필요한 교원을 둠,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교,허용함,ACTION,교사 중 교무를 분담하는 보직교사,제19조제3항,,원활한 학교 운영을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+교직원의 정원에 필요한 사항,정함,LOGICAL,대통령령,제19조④,,교원과 직원의 정원,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+관할청,정함,LOGICAL,학교급별 구체적인 배치기준,제19조④,,제6조에 따른 지도·감독기관,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+교육부장관,보고함,REPORT,국회,제19조④,,매년|교원의 정원에 관한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+교직원,정의함,LOGICAL,학교에 두는 교원과 직원,제19조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+전문상담순회교사의 정원ㆍ배치 기준 등에 필요한 사항,위임함,STRUCTURE,대통령령,제19조의2제2항,,제1항의 전문상담순회교사 관련 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+행정직원 등 직원,준수함,ACTION,법령에서 정하는 바,제20조제5항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+행정직원 등 직원,요구함,ACTION,학교의 행정사무 및 그 밖의 사무,제20조제5항,,사무를 담당함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,허용함,ACTION,학생생활지도에 필요한 인력 및 시설 등에 소요되는 경비,제20조의2②,,예산의 범위에서|제1항에 따른 학생생활지도,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+교육감,허용함,ACTION,학생생활지도에 필요한 인력 및 시설 등에 소요되는 경비,제20조의2②,,예산의 범위에서|제1항에 따른 학생생활지도,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+학교의 장 및 교원,허용함,ACTION,학생의 행위에 대한 방어 및 보호를 위한 제지,제20조의2제3항,,교육활동 중|학생 자신 또는 타인의 생명·신체에 위해를 끼칠 우려가 있는 경우|재산에 중대한 손해를 끼칠 우려가 있는 경우|긴급한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+방어 및 보호를 위한 제지의 방법 등 필요한 사항,위임함,STRUCTURE,대통령령,제20조의2제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제20조의2제3항에 따른 방어 및 보호를 위한 제지,조건임,LOGICAL,위험성의 제거 또는 긴급 상황 종료 시까지 필요한 최소한도,제20조의2④,,위험성의 제거 시까지|긴급 상황 종료 시까지|필요한 최소한도 내 사용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+학교의 장과 교원,요구함,ACTION,교직원,제20조의2④,,도움을 요청할 수 있음|제3항에 따른 방어 및 보호를 위한 제지 상황 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+교원,보고함,REPORT,학교의 장,제20조의2⑤,,제3항에 따른 방어 및 보호를 위한 제지가 있는 경우|지체 없이,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 장,통보함,REPORT,보호자,제20조의2⑤,,제3항에 따른 방어 및 보호를 위한 제지 사실|신속히,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,정함,LOGICAL,"제20조의2제3항의 긴급 상황의 예방, 대응, 후속 조치 등을 위한 지침",제20조의2제6항,,지침 마련,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+교육감,요구함,ACTION,"제20조의2제3항의 긴급 상황의 예방, 대응, 후속 조치에 대한 행정적ㆍ재정적 지원",제20조의2제6항,,행정적 지원|재정적 지원,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+학교와 학교의 장,준수함,ACTION,「개인정보 보호법」 및 「공공기관의 정보공개에 관한 법률」 등 관계 법률,제20조의3,,교원의 개인정보가 보호될 수 있도록,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교와 학교의 장,요구함,ACTION,"교원의 전화번호, 주민등록번호 등 개인정보 보호를 위한 필요한 조치",제20조의3,,교원의 개인정보 보호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 장과 교원,허용함,ACTION,개별학생교육지원,제20조의4 ①,,학생이 수업 진행이 불가능할 정도로 교육활동을 방해하여 다른 학생들의 학습권 보호가 필요하다고 판단하는 경우|해당 학생을 일시적으로 분리하여 개별적으로 교육지원,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+개별학생교육지원,정의함,LOGICAL,해당 학생을 일시적으로 분리하여 개별적으로 교육지원하는 것,제20조의4 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+개별학생교육지원,조건임,LOGICAL,"수업 상황, 해당 학생의 특수성 등을 종합적으로 고려하여 필요한 최소한도에서 사용",제20조의4 ①,,수업 상황 고려|해당 학생의 특수성 고려|필요한 최소한도 사용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+개별학생교육지원의 적용 기준 및 방법 등 세부사항,위임함,STRUCTURE,대통령령,제20조의4 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+학교의 장,요구함,ACTION,개별학생교육지원에 필요한 공간 및 인력,제20조의4 ②,,확보,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교의 장,요구함,ACTION,학습지원 방법 또는 개별학생교육지원계획,제20조의4 ②,,마련,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육감,요구함,ACTION,개별학생교육지원에 필요한 경비 및 인력,제20조의4 제6항,,경비 및 인력 지원,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육감,조사함,ACTION,개별학생교육지원 운영실태,제20조의4제7항,,매년,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+교육감,요구함,ACTION,제6항에 따른 지원방안,제20조의4제7항,,매년|마련하여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령,정함,LOGICAL,제1항부터 제7항까지에서 규정한 사항 외의 개별학생교육지원에 필요한 사항,제20조의4 제8항,,제1항부터 제7항까지에서 규정한 사항 외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학생,금지함,ACTION,수업 중 스마트기기 사용,제20조의5 ①,,수업 중|휴대전화 등 스마트기기,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 장과 교원,허용함,ACTION,수업 중 스마트기기 사용,제20조의5 ①,,예외적 허용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+장애가 있거나 특수교육이 필요한 학생 등의 보조기기 사용,조건임,LOGICAL,수업 중 스마트기기 사용,제20조의5 ①,,제1호|학교의 장과 교원의 허용 필요,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교육의 목적을 위한 사용,조건임,LOGICAL,수업 중 스마트기기 사용,제20조의5 ①,,제2호|학교의 장과 교원의 허용 필요,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+긴급한 상황 대응 등을 위한 사용,조건임,LOGICAL,수업 중 스마트기기 사용,제20조의5 ①,,제3호|학교의 장과 교원의 허용 필요,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 장 및 교원,제한함,ACTION,교내 스마트기기의 사용 및 소지,제20조의5 ②,,학생의 학습권 보호를 위하여|교원의 교육활동을 위하여|필요한 경우에는,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학칙,정함,LOGICAL,교내 스마트기기의 사용·소지 제한 기준·방법 및 스마트기기의 유형 등 필요한 사항,제20조의5 제3항,,제2항에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교의 장과 교원의 제20조의2제1항에 따른 학생생활지도,예외로함,LOGICAL,"「아동복지법」 제17조제3호, 제5호 및 제6호의 금지행위",제20조의6,,정당한 행위로 보지 아니함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 장과 교원의 정당한 행위,제외함,LOGICAL,"「아동복지법」 제17조제3호, 제5호 및 제6호의 금지행위",제20조의6,,정당한 행위로 보지 아니함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제20조의2제3항에 따른 방어 및 보호를 위한 제지,구성함,LOGICAL,학교의 장과 교원의 정당한 행위,제20조의6,,제20조의6 제2호에 따른 구체적 행위,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 장과 교원의 개별학생교육지원,제외함,LOGICAL,"아동복지법 제17조제3호, 제5호 및 제6호의 금지행위",제20조의6,,정당한 행위,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+학교의 장,요구함,ACTION,올바른 스마트기기 사용에 관한 소양교육,제20조의7,,학교교육과정에서|「교육기본법」 제22조의5에 따른,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+교장과 교감,충족함,ACTION,별표 1의 자격 기준,제21조 제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교장과 교감,준수함,ACTION,대통령령으로 정하는 바,제21조 제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,권한을가짐,ACTION,자격증 검정 및 수여,제21조 제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교장과 교감,요구함,ACTION,자격증,제21조 제1항,,교육부장관이 검정·수여하는 자격증을 받은 사람이어야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교사,구성함,LOGICAL,"정교사(1급ㆍ2급), 준교사, 전문상담교사(1급ㆍ2급), 사서교사(1급ㆍ2급), 실기교사, 보건교사(1급ㆍ2급) 및 영양교사(1급ㆍ2급)",제21조 제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+교사,충족함,ACTION,별표 2의 자격 기준,제21조 제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+교육부장관,요구함,ACTION,자격증 검정 및 수여,제21조 제2항,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+교사,준수함,ACTION,교육부장관이 검정ㆍ수여하는 자격증,제21조 제2항,,자격증을 받은 사람이어야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+수석교사,충족함,ACTION,제21조제2항의 자격증,제21조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+수석교사,충족함,ACTION,15년 이상의 교육경력,제21조제3항,,「교육공무원법」 제2조제1항제2호 및 제3호에 따른 교육전문직원 근무 경력 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+수석교사,충족함,ACTION,교수ㆍ연구에 우수한 자질과 능력,제21조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+교육부장관,권한을가짐,ACTION,수석교사 자격증 검정 및 수여,제21조제3항,,대통령령으로 정하는 바에 따라|정하는 연수 이수 결과를 바탕으로,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+마약ㆍ대마ㆍ향정신성의약품 중독자,제한함,ACTION,제21조제2항에 따른 교사의 자격,제21조의2,,교사 자격 취득 결격사유,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제21조의2(교사 자격 취득의 결격사유),조건임,LOGICAL,제21조제2항에 따른 교사의 자격 취득,제21조의2,,마약ㆍ대마ㆍ향정신성의약품 중독자,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+사람,제한함,ACTION,제21조제2항에 따른 교사의 자격,제21조의2,,제21조제2항에 해당하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+미성년자에 대한 성폭력범죄(「성폭력범죄의 처벌 등에 관한 특례법」 제2조) 또는 아동ㆍ청소년대상 성범죄(「아동ㆍ청소년의 성보호에 관한 법률」 제2조제2호) 행위로 형 또는 치료감호를 선고받아 그 형 또는 치료감호가 확정된 사람,제한함,ACTION,제21조제2항에 따른 교사의 자격,제21조의2,,제2호|집행유예를 선고받은 후 그 집행유예기간이 경과한 사람 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제21조의2제3호에 해당하는 죄와 다른 죄의 경합범,우선함,LOGICAL,「형법」 제38조,제21조의3,,「형법」 제38조에도 불구하고,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+법원,요구함,ACTION,벌금형의 분리 선고,제21조의3,,제21조의2제3호에 해당하는 죄와 다른 죄의 경합범에 대하여|벌금형을 선고하는 경우|분리하여 선고하여야 한다,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+제21조에 따라 받은 교원자격증,금지함,ACTION,다른 사람에게 교원자격증을 빌려주는 행위,제21조의4,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제21조에 따라 받은 교원자격증,금지함,ACTION,다른 사람으로부터 교원자격증을 빌리는 행위,제21조의4,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교원자격증 대여 및 알선,금지함,ACTION,교원자격증의 대여 또는 알선 행위,제21조의4,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교육부장관,취소함,ACTION,자격증,제21조의5 제1항,,제21조에 따라 자격증을 받은 사람이 다음 각 호의 어느 하나에 해당하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+거짓이나 그 밖의 부정한 방법으로 자격증을 받은 경우,조건임,LOGICAL,자격취소,제21조의5 제1항 제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제21조의4를 위반하여 자격증을 다른 사람에게 빌려준 경우,조건임,LOGICAL,자격취소,제21조의5 제1항 제2호,,제21조의4 위반,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제21조의5제1항에 따라 자격이 취소된 후 2년이 지나지 아니한 사람,제한함,ACTION,제21조에 따른 검정,제21조의5②,,자격취소 후 2년이 지나지 아니한 경우|검정 응시 제한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+학교,허용함,ACTION,산학겸임교사·명예교사 또는 강사 등,제22조 ①,,교육과정 운영을 위하여 필요하면|제19조제1항에 따른 교원 외의 인력|학생의 교육을 담당하게 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국립·공립 학교,준용함,STRUCTURE,「교육공무원법」 제10조의3제1항 및 제10조의4,제22조 ①,,산학겸임교사·명예교사 또는 강사 등을 두는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사립학교,준용함,STRUCTURE,「사립학교법」 제54조의3제4항 및 제5항,제22조 ①,,산학겸임교사·명예교사 또는 강사 등을 두는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,산학겸임교사 등의 종류ㆍ자격기준 및 임용 등에 필요한 사항,제22조 ②,,제22조 제1항에 따른 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+학교,준수함,ACTION,교육과정,제23조 ①,,교육과정 운영,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국가교육위원회,정함,LOGICAL,제23조 제1항에 따른 교육과정의 기준과 내용에 관한 기본적인 사항,제23조 ②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+교육감,정함,LOGICAL,지역의 실정에 맞는 교육과정의 기준과 내용,제23조 ②,,국가교육위원회가 정한 교육과정의 범위 내에서|임의적 사항(정할 수 있다),2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+후속지원 계획,절차를따름,ACTION,대통령령,제23조제3항,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령,정함,LOGICAL,학교의 교과,제23조제4항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,제23조의2제1항에 따른 사전협의의 범위 및 방법 등에 필요한 사항,제23조의2제2항,,제1항에 따른 사전협의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교,정함,LOGICAL,3월 1일부터 다음 해 2월 말일까지의 기간,제24조 ①,,학년도 기간,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+학교의 장,허용함,ACTION,방송ㆍ정보통신 매체 등을 활용한 원격수업,제24조제3항제1호,,교육상 필요한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 장,허용함,ACTION,현장실습 운영 등 학교 밖에서 이루어지는 활동,제24조제3항제2호,,교육상 필요한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,정함,LOGICAL,수업 운영에 관한 사항,제24조제3항,,교육부장관이 정하는 범위 내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+수업 운영에 관한 사항,조건임,LOGICAL,교육부장관이 정하는 범위,제24조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,학교의 학기ㆍ수업일수ㆍ학급편성ㆍ휴업일과 반의 편성ㆍ운영 및 그 밖에 수업에 필요한 사항,제24조 ④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제25조제1항에 따른 자료,금지함,ACTION,영업 목적으로 거래하거나 이용하는 행위,제25조의2,,영업 목적|거래 및 이용 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학년제,정함,LOGICAL,학생의 진급이나 졸업,제26조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 장,허용함,ACTION,학년제 외의 제도 채택,제26조 ②,,관할청의 승인을 받아,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학년제 외의 제도 채택,조건임,LOGICAL,관할청의 승인,제26조 ②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+초등학교ㆍ중학교ㆍ고등학교 및 이에 준하는 각종학교의 장,허용함,ACTION,재능이 우수한 학생에 대한 수업연한 단축 및 조기진급·조기졸업·상급학교 조기입학 자격 부여,제27조 ①,,"수업연한 단축(수업상의 특례 포함)|조기진급|조기졸업|상급학교 조기입학 자격 부여|제23조, 제24조, 제26조, 제39조, 제42조 및 제46조에도 불구하고",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상급학교 조기입학 자격을 얻어 상급학교에 입학한 경우,간주함,LOGICAL,조기졸업,제27조②,,제27조제1항에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+대통령령,정함,LOGICAL,"재능이 우수한 학생의 선정, 조기진급, 조기졸업 및 상급학교 조기입학자격 등에 필요한 사항",제27조제3항,,제1항 및 제2항에 따른 재능이 우수한 학생의 선정|조기진급|조기졸업|상급학교 조기입학자격,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제2조에 따른 학교의 교육과정을 마치지 아니한 사람,충족함,ACTION,대통령령으로 정하는 시험,제27조의2 ①,,시험에 합격하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제2조에 따른 학교의 교육과정을 마치지 아니한 사람,허용함,ACTION,초등학교ㆍ중학교 또는 고등학교를 졸업한 사람과 동등한 학력,제27조의2 ①,,대통령령으로 정하는 시험에 합격 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육부령,정함,LOGICAL,초등학교ㆍ중학교 및 고등학교를 졸업한 사람과 동등한 학력이 인정되는 시험에 필요한 사항,제27조의2제3항,,학력인정 시험에 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국가와 지방자치단체,요구함,ACTION,학업에 어려움을 겪는 학생을 위한 교육상 필요한 시책 마련,제28조 ①,,대통령령으로 정하는 바에 따라|수업일수와 교육과정의 신축적 운영 등,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학업에 어려움을 겪는 학생,정의함,LOGICAL,다음 각 호의 구분에 따른 학생,제28조 ①,,"1. 성격장애, 정서·행동 문제, 지적 기능 저하 등으로 학습에 제약을 받으나 「장애인 등에 대한 특수교육법」 제15조에 따른 학습장애 특수교육대상자로 선정되지 아니한 학생|2. 학업 중단 학생|3. 학업 중단 징후가 발견되거나 의사를 밝힌 학업 중단 위기 학생",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학업에 어려움을 겪는 학생을 위한 교육상 필요한 시책,조건임,LOGICAL,수업일수와 교육과정의 신축적 운영,제28조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국가 및 지방자치단체,요구함,ACTION,학업에 어려움을 겪는 학생에 대한 교육의 체계적 실시를 위한 실태조사,제28조 ②,,매년|학업에 어려움을 겪는 학생에 대한 교육의 체계적 실시를 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교육부장관,요구함,ACTION,교재와 프로그램,제28조제5항,,학업에 어려움을 겪는 학생을 위하여|개발ㆍ보급,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+교육감,요구함,ACTION,교재와 프로그램,제28조제5항,,학업에 어려움을 겪는 학생을 위하여|개발ㆍ보급,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+교원,준수함,ACTION,학업에 어려움을 겪는 학생의 학습능력 향상을 위한 관련 연수,제28조⑥,,대통령령으로 정하는 바에 따라|연수 이수 의무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,점검함,ACTION,교원의 학업에 어려움을 겪는 학생의 학습능력 향상을 위한 관련 연수 이수,제28조⑥,,지도·감독,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,요구함,ACTION,학업에 어려움을 겪는 학생의 학습능력 향상을 위한 관련 연수 이수 지원,제28조⑥,,지원 의무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 장,요구함,ACTION,학업에 어려움을 겪는 학생,제28조 제7항,,제1항제3호에 해당하는 학생|학업 중단에 대하여 충분히 생각할 기회 제공,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 장,허용함,ACTION,학업 중단 고려 기간의 출석 인정,제28조 제7항,,학업 중단에 대하여 충분히 생각할 기회를 준 기간,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,정함,LOGICAL,학업에 어려움을 겪는 학생에 대한 판단기준 및 제28조제7항에 따른 충분히 생각할 기간과 그 기간 동안의 출석일수 인정 범위 등에 필요한 사항,제28조제8항,,제1항제3호에 해당하는 학업에 어려움을 겪는 학생,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,"제28조 제3항에 따른 데이터베이스의 구축 및 운용에 필요한 정보 수집 범위, 방법, 절차, 보존기간 등",제28조 제10항,,데이터베이스 구축 및 운용 관련 정보,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국가와 지방자치단체,요구함,ACTION,교육상 필요한 시책,제28조의2제1항,,이주배경학생등의 동등한 교육기회 보장 등,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+이주배경학생등,정의함,LOGICAL,다음 각 호의 구분에 따른 아동 또는 학생,제28조의2제1항,,제1호: 「다문화가족지원법」 제2조제1호에 따른 다문화가족의 구성원인 아동 또는 학생|제2호: 국내에 거주하는 외국인이면서 제2조 각 호의 학교에 입학 예정이거나 재학 중인 아동 또는 학생,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+이주배경학생등,구성함,LOGICAL,다문화가족의 구성원인 아동 또는 학생,제28조의2제1항제1호,,「다문화가족지원법」 제2조제1호에 따름,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+이주배경학생등,구성함,LOGICAL,국내 거주 외국인 중 제2조 각 호의 학교에 입학 예정이거나 재학 중인 아동 또는 학생,제28조의2제1항제2호,,"제2조 각 호의 학교(초등학교, 중학교, 고등공민학교, 특수학교, 각종학교) 대상",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+교육부장관,허용함,ACTION,다문화교육 실태조사,제28조의2②,,제1항에 따른 시책을 수립·시행하기 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+다문화교육 실태조사의 범위와 방법 등에 필요한 사항,위임함,STRUCTURE,대통령령,제28조의2②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 장,준수함,ACTION,이주배경학생등의 동등한 교육기회 보장 및 다양성을 존중하며 조화롭게 생활하는 학교 환경 조성,제28조의2 제3항,,이주배경학생등의 동등한 교육기회 보장|모든 학교 구성원이 다양성을 존중하며 조화롭게 생활하는 학교 환경 조성|노력하여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+교육감,허용함,ACTION,특별학급 설치ㆍ운영,제28조의2④,,이주배경학생등의 한국어교육 등을 위하여 필요한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,허용함,ACTION,특별학급 운영에 필요한 경비와 인력 등의 지원,제28조의2④,,특별학급의 운영에 필요한 경비와 인력 등을 지원할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,허용함,ACTION,특별학급 운영에 필요한 경비와 인력 등의 지원,제28조의2④,,특별학급의 운영에 필요한 경비와 인력 등을 지원할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,허용함,ACTION,다문화교육지원센터 설치ㆍ운영 또는 지정하여 그 업무를 위탁함,제28조의2제5항,,대통령령으로 정하는 바에 따라|이주배경학생등의 교육지원을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육감,허용함,ACTION,다문화교육지원센터 설치ㆍ운영 또는 지정하여 그 업무를 위탁함,제28조의2제5항,,대통령령으로 정하는 바에 따라|이주배경학생등의 교육지원을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+다문화교육지원센터 설치ㆍ운영 또는 지정하여 그 업무를 위탁함,조건임,LOGICAL,대통령령,제28조의2제5항,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육감,요구함,ACTION,이주배경학생등에 대한 교육 지원대책,제28조의2제6항,,지역의 여건 및 이주배경학생등의 특성 고려|학교별 이주배경학생등의 수를 적정하게 관리|교육환경 개선,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+이주배경학생등에 대한 교육 지원대책,구성함,LOGICAL,지역의 여건 및 이주배경학생등의 특성 고려,제28조의2제6항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+이주배경학생등에 대한 교육 지원대책,구성함,LOGICAL,학교별 이주배경학생등의 수를 적정하게 관리,제28조의2제6항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+이주배경학생등에 대한 교육 지원대책,구성함,LOGICAL,교육환경 개선,제28조의2제6항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+교과용 도서,구성함,LOGICAL,교과서,제29조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+교과용 도서,구성함,LOGICAL,지도서,제29조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+교과서,정의함,LOGICAL,학교에서 학생들의 교육을 위하여 사용하는 학생용의 도서,제29조 ① 1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+교과서,조건임,LOGICAL,국가가 저작권을 가짐,제29조 ① 1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+교과서,조건임,LOGICAL,교육부장관이 검정 또는 인정한 것,제29조 ① 1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+지도서,정의함,LOGICAL,학교에서 학생들의 교육을 위하여 사용하는 교사용의 도서,제29조 ① 2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+지도서,조건임,LOGICAL,국가가 저작권을 가짐,제29조 ① 2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+지도서,조건임,LOGICAL,교육부장관이 검정 또는 인정한 것,제29조 ① 2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+교육부장관,허용함,ACTION,전자책등을 교과용 도서로 검정ㆍ인정하거나 편찬함,제29조 ②,,"필요한 경우|전자적 매체에 실어 학생이 컴퓨터 등 정보처리장치를 이용하여 그 내용을 읽거나 보거나 들을 수 있게 발행한 전자책, 음반 또는 영상",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제29조의2제1항제2호에 따른 학습지원 소프트웨어,제외함,LOGICAL,전자책등을 교과용 도서로 검정ㆍ인정하거나 편찬하는 행위,제29조 ②,,교과용 도서로 검정ㆍ인정하거나 편찬할 수 없음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,요구함,ACTION,장애인 학생 및 장애인 교원을 위한 교과용 도서의 점자 등 접근 가능한 방식 제작·보급,제29조④,,학기 시작 전 적시에|점자 등 접근 가능한 방식,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,요구함,ACTION,장애인 학생 및 장애인 교원을 위한 교과용 도서의 점자 등 접근 가능한 방식 제작·보급,제29조④,,학기 시작 전 적시에|점자 등 접근 가능한 방식,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,"교과용 도서의 저작·검정·인정·발행·공급·선정 및 가격 사정, 제29조제5항에 따른 디지털 파일의 제출 형식 및 절차 등",제29조제6항,,교과용 도서 관련 사항 위임,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교과용 도서의 저작·검정·인정·발행·공급·선정 및 가격 사정,위임함,STRUCTURE,대통령령,제29조제6항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제29조제5항에 따른 디지털 파일의 제출 형식 및 절차 등,위임함,STRUCTURE,대통령령,제29조제6항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교의 장,준수함,ACTION,교육부장관이 개인정보 보호위원회와 협의하여 정하는 학습지원 소프트웨어 선정 기준,제29조의2제2항,,제1항제2호에 따른 학습지원 소프트웨어|「개인정보 보호법」 제7조에 따른 개인정보 보호위원회와 협의하여 정하는 기준,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+학교의 장,절차를따름,ACTION,학교운영위원회,제29조의2제2항,,제32조제1항에 따른 학교운영위원회의 심의를 거칠 것|학습지원 소프트웨어를 교육 자료로 선정하려는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+학교의 설립자ㆍ경영자,허용함,ACTION,"초등학교ㆍ중학교, 중학교ㆍ고등학교 또는 초등학교ㆍ중학교ㆍ고등학교의 시설ㆍ설비 및 교원 등의 통합 운영",제30조 ①,,효율적인 학교 운영을 위하여 필요하면|지역 실정에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 설립자ㆍ경영자,요구함,ACTION,해당 학교의 학생 및 학부모의 의견 수렴,제30조 ①,,학교의 통합·운영 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+관할청,조사함,ACTION,학교의 통합·운영 여건,제30조 ②,,학생 및 학부모의 요구가 있는 경우|실태조사 실시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관할청,공시함,ACTION,학교의 통합·운영 여건에 관한 실태조사 결과,제30조 ②,,인터넷 홈페이지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,ACTION,"통합ㆍ운영하는 학교의 시설ㆍ설비 기준, 교원배치기준, 의견 수렴 절차, 제30조제2항에 따른 실태조사 실시 기준 및 결과 공개 등에 필요한 사항",제30조제3항,,제30조제1항에 따른 통합ㆍ운영 학교 관련 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"통합ㆍ운영하는 학교의 시설ㆍ설비 기준, 교원배치기준, 의견 수렴 절차, 제30조제2항에 따른 실태조사 실시 기준 및 결과 공개 등에 필요한 사항",근거함,STRUCTURE,제30조제1항,제30조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"통합ㆍ운영하는 학교의 시설ㆍ설비 기준, 교원배치기준, 의견 수렴 절차, 제30조제2항에 따른 실태조사 실시 기준 및 결과 공개 등에 필요한 사항",근거함,STRUCTURE,제30조제2항,제30조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국립ㆍ공립의 초등학교ㆍ중학교ㆍ고등학교ㆍ특수학교 및 제60조의3에 따른 대안학교,설치함,ACTION,학교회계,제30조의2 ①,,각 학교별로 설치,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교회계,구성함,LOGICAL,국가의 일반회계나 지방자치단체의 교육비특별회계로부터 받은 전입금,제30조의2 제2항 제1호,,세입 구성,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교회계,구성함,LOGICAL,제32조제1항에 따라 학교운영위원회 심의를 거쳐 학부모가 부담하는 경비,제30조의2 제2항 제2호,,세입 구성|제32조제1항에 따른 학교운영위원회 심의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교회계,구성함,LOGICAL,제33조의 학교발전기금으로부터 받은 전입금,제30조의2 제2항 제3호,,세입 구성|제33조의 학교발전기금,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교회계,구성함,LOGICAL,국가나 지방자치단체의 보조금 및 지원금,제30조의2 제2항 제4호,,세입 구성,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교회계,구성함,LOGICAL,사용료 및 수수료,제30조의2 제2항 제5호,,세입 구성,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교회계,구성함,LOGICAL,이월금,제30조의2 제2항 제6호,,세입 구성,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교회계,구성함,LOGICAL,물품매각대금,제30조의2 제2항 제7호,,세입 구성,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교회계,구성함,LOGICAL,그 밖의 수입,제30조의2 제2항 제8호,,세입 구성,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육부령,정함,ACTION,학교회계의 설치에 필요한 사항,제30조의2 제5항,,국립학교의 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+시ㆍ도의 교육규칙,정함,ACTION,학교회계의 설치에 필요한 사항,제30조의2 제5항,,공립학교의 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교회계의 회계연도,정함,LOGICAL,매년 3월 1일에 시작하여 다음 해 2월 말일에 끝나는 기간,제30조의3 ①,,시작일: 3월 1일|종료일: 다음 해 2월 말일,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+학교운영위원회,심의·의결함,ACTION,학교회계 세입세출예산안,제30조의3 ③,,회계연도가 시작되기 5일 전까지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 장,허용함,ACTION,"교직원 등의 인건비, 학교교육에 직접 사용되는 교육비, 학교시설의 유지관리비, 법령상 지급 의무가 있는 경비, 이미 예산으로 확정된 경비",제30조의3④,,제3항에 따른 예산안이 새로운 회계연도가 시작될 때까지 확정되지 아니한 경우|전년도 예산에 준하여 집행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+전년도 예산에 준하여 집행된 예산,간주함,LOGICAL,해당 연도의 예산이 확정되면 그 확정된 예산에 따라 집행된 것,제30조의3④,,해당 연도의 예산이 확정되면,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+학교회계의 운영에 필요한 사항,정함,LOGICAL,교육부령,제30조의3 제6항,,국립학교의 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교회계의 운영에 필요한 사항,정함,LOGICAL,시ㆍ도의 교육규칙,제30조의3 제6항,,공립학교의 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,허용함,ACTION,교육정보시스템,제30조의4 ①,,학교와 교육행정기관의 업무를 전자적으로 처리할 수 있도록 구축·운영,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,허용함,ACTION,교육정보시스템,제30조의4 ①,,학교와 교육행정기관의 업무를 전자적으로 처리할 수 있도록 구축·운영,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,허용함,ACTION,정보시스템의 운영 및 지원업무를 교육의 정보화를 지원하는 법인이나 기관에 위탁함,제30조의4제2항,,정보시스템의 운영과 지원을 위하여|정보시스템운영센터를 설치ㆍ운영할 수 있음|정보시스템의 효율적 운영을 위하여 필요하다고 인정하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+교육감,허용함,ACTION,정보시스템의 운영 및 지원업무를 교육의 정보화를 지원하는 법인이나 기관에 위탁함,제30조의4제2항,,정보시스템의 운영과 지원을 위하여|정보시스템운영센터를 설치ㆍ운영할 수 있음|정보시스템의 효율적 운영을 위하여 필요하다고 인정하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+교육부령,정함,LOGICAL,정보시스템의 구축ㆍ운영ㆍ접속방법 및 제30조의4제2항에 따른 정보시스템운영센터의 설치ㆍ운영 등에 필요한 사항,제30조의4제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+교육부장관,준수함,ACTION,소관 업무의 전부 또는 일부를 정보시스템을 이용하여 처리함,제30조의5 ①,,정보시스템 이용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육감,준수함,ACTION,소관 업무의 전부 또는 일부를 정보시스템을 이용하여 처리함,제30조의5 ①,,정보시스템 이용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교의 장,준수함,ACTION,제25조에 따른 학교생활기록,제30조의5②,,정보시스템을 이용하여 처리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+학교의 장,준수함,ACTION,「학교보건법」 제7조의3에 따른 건강검사기록,제30조의5②,,정보시스템을 이용하여 처리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+학교의 장,준수함,ACTION,소관 업무의 전부 또는 일부,제30조의5②,,정보시스템을 이용하여 처리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+자료를 받은 자,금지함,ACTION,자료를 받은 본래 목적 외의 용도로 자료를 이용하는 행위,제30조의6제3항,,제1항 단서에 따라 자료를 받은 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,권한을가짐,ACTION,제30조의5에 따른 업무처리 및 제27조의2ㆍ제30조의6에 따른 자료 제공 또는 이용에 관한 사항,제30조의7,,필요하다고 인정하는 경우|정보시스템을 이용한 업무처리 등에 대한 지도·감독,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,권한을가짐,ACTION,제30조의5에 따른 업무처리 및 제27조의2ㆍ제30조의6에 따른 자료 제공 또는 이용에 관한 사항,제30조의7,,필요하다고 인정하는 경우|정보시스템을 이용한 업무처리 등에 대한 지도·감독,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국립학교의 학교의 장,요구함,ACTION,학생 안전대책,제30조의8 ①,,학교시설(학교담장 포함)을 설치·변경하는 경우|외부인의 무단출입 예방|학교폭력 및 범죄의 예방|시·도의 교육규칙으로 정하는 바에 따라|수립하여 시행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+공립 및 사립 학교의 교육감,요구함,ACTION,학생 안전대책,제30조의8 ①,,학교시설(학교담장 포함)을 설치·변경하는 경우|외부인의 무단출입 예방|학교폭력 및 범죄의 예방|시·도의 교육규칙으로 정하는 바에 따라|수립하여 시행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+학생 안전대책 수립 및 시행,조건임,LOGICAL,학교시설(학교담장 포함)의 설치·변경,제30조의8 ①,,외부인의 무단출입 예방 목적|학교폭력 및 범죄의 예방 목적,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+학교의 장,준수함,ACTION,학생의 안전을 위한 사항,제30조의8②,,학생의 안전을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 장,요구함,ACTION,학교 내 출입자의 신분확인 절차 등의 세부기준수립에 관한 사항,제30조의8②제1호,,학생의 안전을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 장,요구함,ACTION,영상정보처리기기의 설치 및 운영에 관한 사항,제30조의8②제2호,,"학생의 안전을 위하여|출입문, 복도, 계단 등 대통령령으로 정하는 학교 건물 내외부|교실은 필수 설치 장소에서 제외",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 장,요구함,ACTION,학교주변에 대한 순찰ㆍ감시 활동계획에 관한 사항,제30조의8②제3호,,학생의 안전을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교의 장,요구함,ACTION,방과 후 학교에 남아 교육 및 돌봄 활동에 참여하는 학생의 안전 확보에 관한 사항,제30조의8②제4호,,학생의 안전을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,제30조의8제1항 및 제2항에 따른 학생의 안전대책 등에 필요한 사항,제30조의8제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국가 및 지방자치단체,허용함,ACTION,행정적ㆍ재정적 지원,제30조의8④,,제2항에 따른 학생 안전 확보에 필요한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교의 장,점검함,ACTION,학교의 시설ㆍ설비ㆍ교구,제30조의9 ①,,정기적으로|적절하게 관리되고 있는지 여부,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 장,요구함,ACTION,시설ㆍ설비ㆍ교구의 보수 또는 교체 등 필요한 조치,제30조의9 ②,,제1항에 따른 점검 결과|시설ㆍ설비ㆍ교구가 노후화되거나 훼손되었을 때|지체 없이,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국가 및 지방자치단체,허용함,ACTION,제30조의9제2항에 따른 조치에 필요한 비용,제30조의9제3항,,비용 지원 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부령,정함,LOGICAL,제30조의9제1항에 따른 점검의 대상 및 시기 등 필요한 사항,제30조의9제4항,,점검의 대상|점검의 시기|필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+초등학교,구성함,ACTION,학교운영위원회,제31조 ①,,학교운영의 자율성 제고|지역 실정과 특성에 맞는 창의적 교육,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중학교,구성함,ACTION,학교운영위원회,제31조 ①,,학교운영의 자율성 제고|지역 실정과 특성에 맞는 창의적 교육,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+고등학교,구성함,ACTION,학교운영위원회,제31조 ①,,학교운영의 자율성 제고|지역 실정과 특성에 맞는 창의적 교육,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+특수학교,구성함,ACTION,학교운영위원회,제31조 ①,,학교운영의 자율성 제고|지역 실정과 특성에 맞는 창의적 교육,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+각종학교,구성함,ACTION,학교운영위원회,제31조 ①,,학교운영의 자율성 제고|지역 실정과 특성에 맞는 창의적 교육,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국립ㆍ공립 학교의 학교운영위원회,구성함,LOGICAL,"교원 대표, 학부모 대표 및 지역사회 인사",제31조 ②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+「국가공무원법」 제33조 각 호의 어느 하나에 해당하는 사람,제한함,ACTION,학교운영위원회 위원 선출,제31조의2 ①,,결격사유,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+관계 기관의 장,준수함,ACTION,제31조의3제1항 및 제2항에 따른 범죄경력 등의 조회 요청,제31조의3제3항,,정당한 사유가 없으면|조회 요청에 따라야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,제31조의3제1항 및 제2항에 따른 범죄경력 등 조회 요청의 절차ㆍ범위 등에 필요한 사항,제31조의3제5항,,범죄경력 등 조회 요청의 절차|범죄경력 등 조회 요청의 범위,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제32조 제2항,제외함,LOGICAL,제32조(기능)의 기존 규정,제32조 ②,,2021.9.24 삭제,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교운영위원회,심의·의결함,ACTION,학교발전기금의 조성ㆍ운용 및 사용에 관한 사항,제32조 ③,,제33조에 따른 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교운영위원회,허용함,ACTION,학교발전기금,제33조 ①,,학교발전기금 조성,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,제33조 제1항에 따른 학교발전기금의 조성과 운용방법 등,제33조 ②,,조성 및 운용방법 등 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,국립학교에 두는 학교운영위원회의 구성과 운영에 필요한 사항,제34조 ①,,제31조에 따른 학교운영위원회,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+시ㆍ도의 조례,정함,LOGICAL,공립학교에 두는 학교운영위원회의 구성과 운영에 필요한 사항,제34조 ①,,제31조에 따른 학교운영위원회|대통령령으로 정하는 범위 내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,허용함,ACTION,학교운영위원회 위원의 자질과 직무수행능력 향상을 위한 연수 실시,제34조의2 ①,,학교운영위원회 위원의 자질과 직무수행능력 향상,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육감,허용함,ACTION,연수기관 또는 민간기관에 대한 연수 위탁,제34조의2②,,제34조의2①에 따른 연수|연수 위탁 실시 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,허용함,ACTION,연수 위탁 기관에 대한 행정적ㆍ재정적 지원,제34조의2 제3항,,제34조의2 제2항에 따라 연수를 위탁받은 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+학교운영위원회 위원의 연수 등 필요한 사항,위임함,STRUCTURE,대통령령,제34조의2④,,그 밖에 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교민원,정의함,LOGICAL,학생 또는 보호자 등이 학교에 대하여 다음 각 호의 어느 하나에 해당하는 행위를 하는 것,제35조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교민원,구성함,LOGICAL,제18조의5에 따른 학생의 정서ㆍ행동 지원에 관련된 요구,제35조 ① 제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교민원,구성함,LOGICAL,제20조의2에 따른 학생생활지도에 관련된 요구,제35조 ① 제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교민원,구성함,LOGICAL,「학교안전사고 예방 및 보상에 관한 법률」 제2조제4호의 교육활동에 관련된 요구,제35조 ① 제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교민원,구성함,LOGICAL,그 밖에 학교의 운영에 관련된 요구,제35조 ① 제4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교민원을 제기하는 자,준수함,ACTION,「교육기본법」 제12조제3항 및 제13조제3항,제35조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교민원을 제기하는 자,금지함,ACTION,「교원의 지위 향상 및 교육활동 보호를 위한 특별법」 제19조에서 정한 교육활동 침해행위,제35조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교민원을 제기하는 자,금지함,ACTION,직원에 대한 「형법」 제314조에 따른 업무방해행위,제35조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+학교민원 처리 계획,구성함,LOGICAL,학교 현장의 실정과 특성에 맞춘 학교민원 처리의 방법 및 절차,제36조①제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+학교민원 처리 계획,구성함,LOGICAL,학교민원을 전자적으로 처리하기 위한 정보시스템 구축,제36조①제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+학교민원 처리 계획,구성함,LOGICAL,학교민원 처리를 위한 행정적ㆍ재정적 지원 방안,제36조①제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+학교민원 처리 계획,구성함,LOGICAL,그 밖에 학교민원 처리를 위하여 필요하다고 교육부장관이 인정한 사항,제36조①제4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+학교민원 처리 지원계획,구성함,LOGICAL,학교민원을 처리하는 교직원 등에 대한 보호 방안,제36조②,,제1호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교민원 처리 지원계획,구성함,LOGICAL,학교민원 처리를 위한 행정적ㆍ재정적 세부지원 방안,제36조②,,제2호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교민원 처리 지원계획,구성함,LOGICAL,그 밖에 학교민원 처리를 위하여 필요하다고 교육감이 인정한 사항,제36조②,,제3호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+학교,구성함,LOGICAL,민원대응팀,제37조 ①,,학교민원의 접수·처리를 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+관할청,구성함,LOGICAL,학교민원대응기구(학교민원대응지원팀 등),제37조 ①,,학교민원의 접수·분류와 처리를 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교육부장관,요구함,ACTION,학교민원의 접수와 처리 또는 그 지원을 위한 조직과 인력 확보,제37조 제2항,,조직과 인력 확보를 위한 노력,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,요구함,ACTION,학교민원의 접수와 처리 또는 그 지원을 위한 조직과 인력 확보,제37조 제2항,,조직과 인력 확보를 위한 노력,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 장,요구함,ACTION,관할청,제37조제3항,,학교민원의 처리 지원 또는 직접 처리 요청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+교육감,정함,LOGICAL,제37조제1항 및 제3항에 따른 학교민원의 처리 절차 및 방법,제37조④,,학교민원 처리 절차 및 방법 등에 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+초등학교,정함,LOGICAL,국민생활에 필요한 기초적인 초등교육을 하는 것,제38조,,초등학교의 목적,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+초등학교의 수업연한,정함,LOGICAL,6년,제39조,,초등학교 수업연한 6년,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중학교,정함,LOGICAL,중학교의 목적,제41조,,중등교육을 하는 것,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+중학교의 목적,조건임,LOGICAL,초등학교에서 받은 교육의 기초,제41조,,초등학교에서 받은 교육의 기초 위에,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+중학교,수행함,ACTION,중등교육,제41조,,교육 단계: 중등교육,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+중학교의 수업연한,정함,LOGICAL,3년,제42조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중학교 입학 자격,구성함,LOGICAL,초등학교 졸업자,제43조 제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중학교 입학 자격,구성함,LOGICAL,제27조의2제1항에 따라 초등학교를 졸업한 사람과 동등한 학력이 인정되는 시험에 합격한 사람,제43조 제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중학교 입학 자격,구성함,LOGICAL,법령에 따라 초등학교 졸업자와 이와 같은 수준 이상의 학력이 있다고 인정된 사람,제43조 제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,중학교의 입학 방법과 절차 등,제43조 제2항,,중학교 입학 방법 및 절차에 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중학교 또는 고등학교,허용함,ACTION,방송통신중학교 부설,제43조의2①,,방송통신중학교를 부설할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,"방송통신중학교의 설치ㆍ교육방법ㆍ수업연한, 그 밖에 운영에 필요한 사항",제43조의2제2항,,방송통신중학교 운영에 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등공민학교의 수업연한,정함,LOGICAL,1년 이상 3년 이하,제44조 ②,,1년 이상 3년 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등공민학교,정함,LOGICAL,고등공민학교 입학 자격,제44조 ③,,입학할 수 있는 사람의 범위,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등공민학교 입학 자격,구성함,LOGICAL,초등학교를 졸업한 사람,제44조 ③,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등공민학교 입학 자격,구성함,LOGICAL,제27조의2제1항에 따라 초등학교를 졸업한 사람과 동등한 학력이 인정되는 시험에 합격한 사람,제44조 ③,,제27조의2제1항 참조,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등공민학교 입학 자격,구성함,LOGICAL,법령에 따라 이와 같은 수준 이상의 학력이 있다고 인정된 사람,제44조 ③,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등학교,정함,LOGICAL,고등학교의 목적,제45조,,중학교에서 받은 교육의 기초 위에|중등교육 및 기초적인 전문교육을 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+고등학교,수행함,ACTION,중등교육 및 기초적인 전문교육,제45조,,중학교에서 받은 교육의 기초 위에,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+고등학교의 수업연한,정함,LOGICAL,3년,제46조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제49조에 따른 시간제 및 통신제 과정의 수업연한,정함,LOGICAL,4년,제46조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+고등학교 입학자격,구성함,LOGICAL,중학교를 졸업한 사람,제47조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등학교 입학자격,구성함,LOGICAL,제27조의2제1항에 따라 중학교를 졸업한 사람과 동등한 학력이 인정되는 시험에 합격한 사람,제47조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등학교 입학자격,구성함,LOGICAL,법령에 따라 중학교 졸업자와 이와 같은 수준 이상의 학력이 있다고 인정된 사람,제47조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,고등학교의 입학방법과 절차 등,제47조 ②,,고등학교 입학방법 및 절차에 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+고등학교,허용함,ACTION,학과,제48조 ①,,학과 설치 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등학교의 교과 및 교육과정,정함,LOGICAL,학생의 진로 선택 가능성,제48조 ②,,학생의 개인적 필요·적성 및 능력에 따라|진로를 선택할 수 있도록,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+고등학교,허용함,ACTION,고교학점제,제48조제3항,,제55조에 따라 고등학교에 준하는 교육을 실시하는 특수학교 포함|교육과정 이수를 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+고교학점제를 운영하는 학교의 학생,충족함,ACTION,고등학교 졸업 기준,제48조 ④,,취득 학점 수 등이 일정 기준에 도달,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,고교학점제의 운영 및 졸업 등에 필요한 사항,제48조 제5항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육부장관,허용함,ACTION,고교학점제 지원센터,제48조의2 ①,,고교학점제 운영과 지원을 위하여|설치ㆍ운영할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,허용함,ACTION,고교학점제 지원센터,제48조의2 ①,,고교학점제 운영과 지원을 위하여|설치ㆍ운영할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,위탁함,ACTION,교육정책을 연구ㆍ지원하는 법인이나 기관,제48조의2②,,고교학점제 지원센터의 효율적 운영을 위하여 필요하다고 인정하는 경우|고교학점제 지원 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교육감,위탁함,ACTION,교육정책을 연구ㆍ지원하는 법인이나 기관,제48조의2②,,고교학점제 지원센터의 효율적 운영을 위하여 필요하다고 인정하는 경우|고교학점제 지원 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국가와 지방자치단체,요구함,ACTION,고교학점제 운영을 위한 행정적ㆍ재정적 지원,제48조의2 제3항,,고교학점제 운영을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령,정함,LOGICAL,"고교학점제 지원센터의 설치ㆍ운영, 위탁 및 행정적ㆍ재정적 지원 등에 필요한 사항",제48조의2제4항,,제48조의2제1항부터 제3항까지에 따른 사항 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+고등학교,허용함,ACTION,시간제 또는 통신제 과정,제49조 제1항,,관할청의 인가를 받아|전일제 과정 외에,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령,정함,LOGICAL,고등학교과정의 설치에 필요한 사항,제49조 ②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+고등학교,허용함,ACTION,방송통신고등학교 부설,제51조 ①,,방송통신고등학교를 부설할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,ACTION,"방송통신고등학교의 설치, 교육방법, 수업연한, 그 밖에 그 운영에 필요한 사항",제51조②,,방송통신고등학교 운영 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+시ㆍ도,정함,ACTION,제52조제1항부터 제3항까지의 규정에 따른 특별학급 및 산업체 부설 중ㆍ고등학교의 설립 기준과 입학방법 등에 필요한 사항,제52조④,,시ㆍ도의 조례로 정함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지방자치단체,권한을가짐,ACTION,특별학급 또는 산업체 부설 중ㆍ고등학교에 다니는 학생의 교육비 중 일부,제52조 제6항,,시ㆍ도의 조례로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+산업체 경영자,금지함,ACTION,청소년의 등교와 수업에 지장을 주는 행위,제53조 ②,,고용하는 청소년이 제52조에 따른 특별학급 또는 산업체 부설 중·고등학교에 입학하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+고등기술학교,정함,LOGICAL,국민생활에 직접 필요한 직업기술교육을 하는 것,제54조 ①,,국민생활에 직접 필요한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+고등기술학교의 수업연한,정함,LOGICAL,1년 이상 3년 이하,제54조 ②,,1년 이상 3년 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+고등기술학교 입학 자격,구성함,LOGICAL,중학교 또는 고등공민학교(3년제)를 졸업한 사람,제54조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등기술학교 입학 자격,구성함,LOGICAL,제27조의2제1항에 따라 중학교를 졸업한 사람과 동등한 학력이 인정되는 시험에 합격한 사람,제54조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등기술학교 입학 자격,구성함,LOGICAL,그 밖에 법령에 따라 이와 같은 수준 이상의 학력이 있다고 인정된 사람,제54조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고등기술학교,허용함,ACTION,전공과,제54조 ④,,고등학교 졸업자 또는 법령에 따라 이와 같은 수준 이상의 학력이 있다고 인정된 사람 대상|특수한 전문기술교육 목적|수업연한 1년 이상,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+전공과,조건임,LOGICAL,수업연한 1년 이상,제54조 ④,,특수한 전문기술교육을 하기 위한 조건,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+전공과,조건임,LOGICAL,고등학교 졸업자 또는 법령에 따라 이와 같은 수준 이상의 학력이 있다고 인정된 사람,제54조 ④,,교육 대상자 조건,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+공장이나 사업장을 설치ㆍ경영하는 자,허용함,ACTION,고등기술학교,제54조 제5항,,고등기술학교 설립ㆍ경영 권한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+특수학교,정의함,LOGICAL,특수학교의 목적,제55조,,신체적ㆍ정신적ㆍ지적 장애 등으로 인하여 특수교육이 필요한 사람을 대상으로 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+특수학교의 목적,구성함,LOGICAL,초등학교ㆍ중학교 또는 고등학교에 준하는 교육,제55조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+특수학교의 목적,구성함,LOGICAL,실생활에 필요한 지식ㆍ기능 및 사회적응 교육,제55조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+특수학교,준수함,ACTION,특수교육이 필요한 사람에 대한 교육 목적 수행,제55조,,대상: 신체적ㆍ정신적ㆍ지적 장애 등으로 인하여 특수교육이 필요한 사람,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+고등학교 이하의 각급 학교,허용함,ACTION,특수학급,제56조,,특수교육이 필요한 학생을 위한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+특수학교나 특수학급에서 초등학교ㆍ중학교 또는 고등학교 과정에 상응하는 교육과정을 마친 사람,간주함,LOGICAL,그에 상응하는 학교를 졸업한 사람과 같은 수준의 학력,제58조,,특수학교 또는 특수학급에서의 교육과정 이수,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+각종학교,정의함,LOGICAL,제2조제1호부터 제4호까지의 학교와 유사한 교육기관,제60조제1항,,"초등학교, 중학교, 고등공민학교, 특수학교와 유사한 교육기관",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+각종학교,금지함,ACTION,제2조제1호부터 제4호까지의 학교와 유사한 이름,제60조제2항,,학교의 이름 사용 제한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관계 법령에 따라 학력이 인정되는 각종학교(제60조의2에 따른 외국인학교와 제60조의3에 따른 대안학교를 포함한다),예외로함,LOGICAL,각종학교의 유사한 이름 사용 금지,제60조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제60조의4에 따른 온라인학교,예외로함,LOGICAL,각종학교의 유사한 이름 사용 금지,제60조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육부령,정함,LOGICAL,"각종학교의 수업연한, 입학자격, 학력인정, 그 밖에 운영에 필요한 사항",제60조 제3항,,각종학교 운영 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국인학교,허용함,ACTION,유치원ㆍ초등학교ㆍ중학교ㆍ고등학교의 과정,제60조의2,,과정 통합 운영 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,"외국인학교의 설립기준, 교육과정, 수업연한, 학력인정, 그 밖에 설립ㆍ운영에 필요한 사항",제60조의2③,,외국인학교 설립 및 운영 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육부장관,권한을가짐,ACTION,대안학교의 교육과정 및 여건에 맞는 정보시스템 구축ㆍ운영 또는 대안학교의 정보시스템을 이용한 업무처리에 관한 사항,제60조의3제3항,,제1항에도 불구하고|지도ㆍ감독할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육감,권한을가짐,ACTION,대안학교의 교육과정 및 여건에 맞는 정보시스템 구축ㆍ운영 또는 대안학교의 정보시스템을 이용한 업무처리에 관한 사항,제60조의3제3항,,제1항에도 불구하고|지도ㆍ감독할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대안학교,허용함,ACTION,초등학교ㆍ중학교ㆍ고등학교의 과정 통합 운영,제60조의3 제4항,,과정 통합 운영 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,"대안학교의 설립기준, 교육과정, 수업연한, 학력인정, 그 밖에 설립ㆍ운영에 필요한 사항",제60조의3제5항,,대안학교의 설립 및 운영에 관한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+온라인학교,정의함,LOGICAL,소속된 학교에 개설된 과목 외의 과목을 이수하고자 하는 학생을 대상으로 방송ㆍ정보통신 매체 등을 활용한 시간제수업을 원격으로 제공하기 위한 공립학교로서 각종학교에 해당하는 학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제4조제1항,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제8조제2항,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제17조,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제18조,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제24조제4항,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제25조제1항,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제26조,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제27조,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제31조제2항ㆍ제3항,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제32조제1항,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제34조제1항,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제60조제3항,제외함,LOGICAL,온라인학교,제60조의4제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령,정함,LOGICAL,"온라인학교의 설립 기준, 학칙, 학기ㆍ휴업일ㆍ수업운영방법ㆍ수업시각, 학생생활기록의 작성ㆍ관리, 학교운영위원회의 구성ㆍ운영, 그 밖에 설립ㆍ운영에 필요한 사항",제60조의4제2항,,온라인학교의 설립 및 운영 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"온라인학교의 설립 기준, 학칙, 학기ㆍ휴업일ㆍ수업운영방법ㆍ수업시각, 학생생활기록의 작성ㆍ관리, 학교운영위원회의 구성ㆍ운영, 그 밖에 설립ㆍ운영에 필요한 사항",위임함,STRUCTURE,대통령령,제60조의4제2항,,온라인학교의 설립 및 운영 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국가 및 지방자치단체,허용함,ACTION,교육비,제60조의5 ①,,"입학금, 수업료, 급식비 등 대통령령으로 정하는 비용의 전부 또는 일부|예산의 범위에서",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육비,정의함,LOGICAL,"입학금, 수업료, 급식비 등 대통령령으로 정하는 비용",제60조의5 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육비 지원 대상 학생,구성함,LOGICAL,본인 또는 그 보호자가 「국민기초생활 보장법」 제12조제3항 및 제12조의2에 따른 수급권자인 학생,제60조의5 ① 1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육비 지원 대상 학생,구성함,LOGICAL,「한부모가족지원법」 제5조 및 제5조의2에 따른 지원대상자인 학생,제60조의5 ① 2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육비 지원 대상 학생,구성함,LOGICAL,가구 소득 등을 고려하여 교육비 지원이 필요하다고 인정되는 학생으로서 대통령령으로 정하는 학생,제60조의5 ① 3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"「국민기초생활 보장법」, 「한부모가족지원법」 등 다른 법령에 따라 제1항과 동일한 내용의 지원을 받고 있는 자",제한함,ACTION,제60조의5제1항에 따른 교육비 지원,제60조의5제3항,,동일한 내용의 지원을 받는 경우|그 범위에서 지원 제외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제60조의5제1항에 따른 교육비 지원,예외로함,LOGICAL,"「국민기초생활 보장법」, 「한부모가족지원법」 등 다른 법령에 따른 동일 내용의 지원",제60조의5제3항,,중복 지원 제한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+신청인,제출함,ACTION,지원 대상 학생 및 그 가구원의 동의 서면,제60조의6제2항,,제1항에 따른 신청을 하는 경우|금융정보 제공 동의|신용정보 제공 동의|보험정보 제공 동의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융정보,정의함,LOGICAL,「금융실명거래 및 비밀보장에 관한 법률」 제2조제2호에 따른 금융자산 및 제3호에 따른 금융거래의 내용 중 예금의 평균잔액과 그 밖에 대통령령으로 정하는 자료 또는 정보,제60조의6제2항제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+신용정보,정의함,LOGICAL,「신용정보의 이용 및 보호에 관한 법률」 제2조제1호에 따른 신용정보 중 채무액과 그 밖에 대통령령으로 정하는 자료 또는 정보,제60조의6제2항제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험정보,정의함,LOGICAL,「보험업법」 제4조제1항 각 호에 따른 보험에 가입하여 납부한 보험료와 그 밖에 대통령령으로 정하는 보험 관련 자료 또는 정보,제60조의6제2항제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부령,정함,LOGICAL,제60조의6제1항에 따른 교육비 지원의 신청 방법ㆍ절차 및 제60조의6제2항에 따른 동의의 방법ㆍ절차 등에 필요한 사항,제60조의6제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사 등의 장,제출함,ACTION,명의인의 금융정보등,제60조의7제2항,,제1항에 따른 제공 요청을 받은 경우|「금융실명거래 및 비밀보장에 관한 법률」 제4조제1항에도 불구하고|「신용정보의 이용 및 보호에 관한 법률」 제32조제1항 및 제3항에도 불구하고,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융회사 등의 장,통보함,REPORT,명의인,제60조의7제3항,,금융정보등의 제공사실|제2항에 따라 금융정보등을 제공한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융정보등의 제공사실 통보 의무,예외로함,LOGICAL,명의인의 동의가 있는 경우,제60조의7제3항,,명의인의 동의가 있는 경우|「금융실명거래 및 비밀보장에 관한 법률」 제4조의2제1항 및 「신용정보의 이용 및 보호에 관한 법률」 제32조제7항에도 불구하고,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제60조의7제1항 및 제2항에 따른 금융정보등의 제공요청 및 제공,절차를따름,ACTION,「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제2조제1항제1호에 따른 정보통신망,제60조의7④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+정보통신망의 손상 등 불가피한 경우,예외로함,LOGICAL,제60조의7제1항 및 제2항에 따른 금융정보등의 제공요청 및 제공 시 정보통신망 이용 의무,제60조의7④,,정보통신망의 손상 등 불가피한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제60조의7제1항 및 제2항에 따른 업무에 종사하거나 종사하였던 자와 제62조에 따라 권한 등을 위임 또는 위탁받거나 받았던 자,금지함,ACTION,업무를 수행하면서 취득한 금융정보등을 이 법에서 정한 목적 외의 다른 용도로 사용하거나 다른 사람 또는 기관에 제공하거나 누설하는 행위,제60조의7제5항,,업무를 수행하면서 취득한 금융정보등,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융정보등의 사용 및 제공 제한,구성함,LOGICAL,제60조의7제5항,제60조의7제5항,,목적 외 사용 금지|제공 금지|누설 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,"제60조의7제1항, 제2항 및 제4항에 따른 금융정보등의 제공요청 및 제공 등에 필요한 사항",제60조의7제6항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관 및 교육감,요구함,ACTION,관계 기관의 장,제60조의8②,,제1항에 따른 업무 수행을 위해 필요한 자료|국세|지방세|토지|건물|건강보험|국민연금|고용보험|산업재해보상보험|가족관계증명,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관계 기관의 장,준수함,ACTION,교육부장관 및 교육감의 자료 제공 요청,제60조의8②,,특별한 사유가 없으면 이에 따라야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제60조의8제1항에 따라 출입ㆍ조사 또는 질문을 하는 사람,준수함,ACTION,증표를 지니고 관계인에게 내보여야 하는 의무,제60조의8제3항,,권한을 표시하는 증표|관계인에게 내보여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제60조의8제1항에 따라 출입ㆍ조사 또는 질문을 하는 사람,공시함,ACTION,권한을 표시하는 증표,제60조의8제3항,,증표를 지니고 관계인에게 내보여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육비지원정보시스템,정의함,LOGICAL,제60조의5에 따른 교육비 지원 업무를 전자적으로 처리하기 위한 정보시스템,제60조의9 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관 및 교육감,허용함,ACTION,제30조의4제1항에 따른 교육정보시스템,제60조의9②,,교육비지원정보시스템을 구축ㆍ운영하는 경우|활용할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육비 지원 업무의 전자화,구성함,LOGICAL,제60조의9제3항,제60조의9제3항,,교육비 지원 업무의 전자화에 관한 규정,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+교육비지원정보시스템,허용함,ACTION,「사회복지사업법」 제6조의2제2항에 따른 정보시스템,제60조의9제3항,,연계하여 활용 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+교육부장관 및 교육감,허용함,ACTION,제60조의5에 따른 교육비 지원을 위하여 필요한 자료 또는 정보,제60조의10,,수집ㆍ관리ㆍ보유ㆍ활용할 수 있음|제60조의5에 따른 교육비 지원 목적,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교육부장관 및 교육감,허용함,ACTION,이 법에 따른 업무를 수행하는 데에 필요한 자료 또는 정보로서 교육부령으로 정하는 자료 또는 정보,제60조의10,,수집ㆍ관리ㆍ보유ㆍ활용할 수 있음|제60조의10 제2호에 따른 자료 또는 정보|교육부령으로 정함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교육감,허용함,ACTION,학생 통학 지원,제60조의12①,,학생이 안전하고 편리하게 통학할 수 있도록 필요한 지원,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+해당 시ㆍ도의 조례,정함,LOGICAL,제60조의12제1항에 따른 통학 지원에 필요한 사항,제60조의12②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교원과 학생 등,보장함,ACTION,불이익을 받지 않을 권리,제61조 ②,,제61조 제1항에 따라 운영되는 학교 또는 교육과정 참여|이로 인하여(인과성),2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제61조 제1항에 따른 학교 및 교육과정 운영,조건임,LOGICAL,교원과 학생 등의 불이익 방지,제61조 ②,,특례 운영에 따른 인과관계,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교육부장관,위임함,ACTION,교육감,제62조 ①,,대통령령으로 정하는 바에 따라|초ㆍ중등교육법에 따른 교육부장관의 권한 일부,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,위탁함,ACTION,국립대학법인 서울대학교,제62조 ①,,대통령령으로 정하는 바에 따라|초ㆍ중등교육법에 따른 교육부장관의 권한 일부,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,위탁함,ACTION,국립대학법인 인천대학교,제62조 ①,,대통령령으로 정하는 바에 따라|초ㆍ중등교육법에 따른 교육부장관의 권한 일부,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,위임함,ACTION,관계 중앙행정기관의 장,제62조 제2항,,대통령령으로 정하는 바에 따라|국립학교의 설립·운영에 관한 권한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+교육부장관 및 교육감,위임함,ACTION,보건복지부장관 또는 지방자치단체의 장,제62조제3항,,대통령령으로 정하는 바에 따라|제60조의6부터 제60조의8까지에 따른 교육지원 업무의 일부,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+교육지원 업무,근거함,STRUCTURE,대통령령,제62조제3항,,제60조의6부터 제60조의8까지에 따른 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+위반행위가 이미 종료되는 등 위반행위의 성질상 시정·변경할 수 없는 것이 명백한 경우,조건임,LOGICAL,관할청의 제63조제3항에 따른 조치 권한,제63조④,,위반행위 종료|시정·변경 불가능 명백,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+관할청,권한을가짐,ACTION,제63조제3항에 따른 조치,제63조④,,위반행위가 이미 종료되는 등 위반행위의 성질상 시정·변경할 수 없는 것이 명백한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+관할청,제외함,LOGICAL,제63조제1항에 따른 시정 또는 변경 명령,제63조④,,위반행위가 이미 종료되는 등 위반행위의 성질상 시정·변경할 수 없는 것이 명백한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+외국인학교,위반함,SANCTION,제60조의2제1항,제63조⑤,,"허위, 거짓 등 부정한 방법|이 법에서 정한 사람 이외의 사람을 입학시킨 경우",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+관할청,요구함,ACTION,제1항에 따른 시정·변경 명령,제63조⑤,,제1항부터 제3항까지에도 불구하고|외국인학교가 부정한 방법으로 제60조의2제1항을 위반하여 부적절한 입학을 시킨 경우|위반횟수에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+관할청,제한함,ACTION,내국인학생 모집정지,제63조⑤,,제1항부터 제3항까지에도 불구하고|외국인학교가 부정한 방법으로 제60조의2제1항을 위반하여 부적절한 입학을 시킨 경우|위반횟수에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+위반횟수에 따른 행정처분의 기준,정함,LOGICAL,대통령령,제63조⑤,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+관할청,권한을가짐,ACTION,휴교처분,제64조 ③,,학교의 장이 제64조 제1항에 따른 명령에도 불구하고 휴업을 하지 아니하는 경우|특별히 긴급한 사유가 있는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+휴교처분,조건임,LOGICAL,학교의 장이 제64조 제1항에 따른 명령에도 불구하고 휴업을 하지 아니하는 경우,제64조 ③,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+휴교처분,조건임,LOGICAL,특별히 긴급한 사유가 있는 경우,제64조 ③,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+휴업한 학교,제한함,ACTION,수업,제64조④,,제2항에 따라 휴업한 경우|휴업기간 중,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+휴업한 학교,제한함,ACTION,학생의 등교,제64조④,,제2항에 따라 휴업한 경우|휴업기간 중,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+휴교한 학교,제한함,ACTION,학교의 모든 기능,제64조④,,제3항에 따라 휴교한 경우|휴교기간 중|단순한 관리 업무 외에는,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+단순한 관리 업무,예외로함,LOGICAL,학교의 모든 기능의 정지,제64조④,,제3항에 따라 휴교한 경우|휴교기간 중,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+관할청,권한을가짐,ACTION,학교의 폐쇄를 명함,제65조 ①,,정상적인 학사운영이 불가능한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 폐쇄를 명함,조건임,LOGICAL,학교의 장 또는 설립자·경영자가 고의 또는 중과실로 초ㆍ중등교육법 또는 이 법에 따른 명령을 위반한 경우,제65조 ① 1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 폐쇄를 명함,조건임,LOGICAL,학교의 장 또는 설립자·경영자가 이 법 또는 그 밖의 교육 관계 법령에 따른 관할청의 명령을 여러 번 위반한 경우,제65조 ① 2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+학교의 폐쇄를 명함,조건임,LOGICAL,휴업 및 휴교 기간을 제외하고 계속하여 3개월 이상 수업을 하지 아니한 경우,제65조 ① 3호,,3개월 이상 수업 미실시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관할청,요구함,ACTION,시설의 폐쇄,제65조 ②,,제4조제2항에 따른 학교설립인가를 받지 아니함|제50조에 따른 분교설치인가를 받지 아니함|학교의 명칭을 사용함|학생을 모집함|시설을 사실상 학교의 형태로 운영함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제4조제2항에 따른 학교설립인가 또는 제50조에 따른 분교설치인가를 받지 아니하고 학교의 명칭을 사용하거나 학생을 모집하여 시설을 사실상 학교의 형태로 운영하는 자,대상임,SCOPE,시설의 폐쇄 명령,제65조 ②,,학교설립인가 미취득|분교설치인가 미취득|학교 명칭 사용|학생 모집|사실상 학교 형태로 운영,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,절차를따름,ACTION,청문,제66조 ①,,제21조의5제1항에 따른 자격 취소 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육부장관,요구함,ACTION,자격 취소,제66조 ①,,제21조의5제1항에 따라|자격 취소 시 청문을 실시하여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관할청,절차를따름,ACTION,청문,제66조 ②,,제65조에 따른 학교 또는 시설의 폐쇄를 명하려는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제25조의2를 위반하여 제25조제1항에 따른 자료를 취득하여 이를 영업 목적으로 거래하거나 이용한 자,처벌대상임,SANCTION,5년 이하의 징역 또는 5천만원 이하의 벌금,제67조 ① 1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제60조의7제5항을 위반하여 금융정보등을 이 법에서 정한 목적 외의 다른 용도로 사용하거나 다른 사람 또는 기관에 제공하거나 누설한 자,처벌대상임,SANCTION,5년 이하의 징역 또는 5천만원 이하의 벌금,제67조 ① 2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제4조제2항에 따른 학교설립인가 또는 제50조에 따른 분교설치인가를 받지 아니하고 학교의 명칭을 사용하거나 학생을 모집하여 시설을 사실상 학교의 형태로 운영한 자,처벌대상임,SANCTION,3년 이하의 징역 또는 3천만원 이하의 벌금,제67조②제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제4조제3항을 위반하여 폐교인가나 변경인가를 받지 아니한 자,처벌대상임,SANCTION,3년 이하의 징역 또는 3천만원 이하의 벌금,제67조②제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+거짓이나 그 밖의 부정한 방법으로 제4조제2항 또는 제4조제3항에 따른 학교의 설립인가ㆍ폐교인가 또는 변경인가를 받거나 제50조에 따른 분교설치인가를 받은 자,처벌대상임,SANCTION,3년 이하의 징역 또는 3천만원 이하의 벌금,제67조②제3호,,거짓이나 그 밖의 부정한 방법,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제30조의6제1항 또는 제3항을 위반하여 동의권자의 동의 없이 제3자에게 학생 관련 자료를 제공하거나 제공받은 자료를 그 본래의 목적 외의 용도로 이용한 자,처벌대상임,SANCTION,3년 이하의 징역 또는 3천만원 이하의 벌금,제67조②제4호,,동의권자의 동의 없이|제3자에게 학생 관련 자료 제공|제공받은 자료를 본래 목적 외 용도로 이용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제21조의4를 위반하여 자격증을 다른 사람에게 빌려주거나 빌린 사람 또는 이를 알선한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제67조제3항제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제63조제1항에 따른 시정 또는 변경 명령을 위반한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제67조제3항제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제65조제1항에 따른 폐쇄명령을 위반한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제67조제3항제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+속임수나 그 밖의 부정한 방법으로 제60조의5제1항에 따른 교육비를 지원받거나 학생으로 하여금 지원받게 한 자,처벌대상임,SANCTION,"1년 이하의 징역, 1천만원 이하의 벌금, 구류 또는 과료",제67조 ④,,속임수나 그 밖의 부정한 방법|제60조의5제1항에 따른 교육비 지원,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+교육감,부과함,ACTION,제68조 제1항에 따른 과태료,제68조 ②,,대통령령으로 정하는 바에 따라|징수함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령,정함,LOGICAL,제68조 제1항에 따른 과태료의 부과·징수 방식,제68조 ②,,교육감의 부과·징수 절차 규율,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2

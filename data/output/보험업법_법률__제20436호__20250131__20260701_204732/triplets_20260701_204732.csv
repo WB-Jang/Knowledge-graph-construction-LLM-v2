@@ -1,0 +1,962 @@
+﻿subject,relation,relation_category,object,article_number,confidence,concepts,created_at,pipeline_version,generator_model,evaluator_model,eval_score,retry_count
+보험업법,정함,LOGICAL,보험업법의 목적,제1조,1.0,보험업법의 목적,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험업법의 목적,구성함,LOGICAL,보험업을 경영하는 자의 건전한 경영 도모,제1조,0.95,건전한 경영 도모,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험업법의 목적,구성함,LOGICAL,"보험계약자, 피보험자, 그 밖의 이해관계인의 권익 보호",제1조,0.95,권익 보호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험업법의 목적,조건임,LOGICAL,보험업의 건전한 육성과 국민경제의 균형 있는 발전,제1조,0.9,보험업의 건전한 육성|국민경제의 균형 있는 발전,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험업법 제2조,정의함,LOGICAL,보험상품,제2조,1.0,보험상품의 정의|위험보장 목적,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험상품,예외로함,LOGICAL,"대통령령으로 정하는 보험(건강보험, 고용보험 등)",제2조,1.0,보험상품 제외 대상|대통령령 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험상품,구성함,LOGICAL,생명보험상품,제2조,1.0,보험상품의 분류|생명보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험상품,구성함,LOGICAL,손해보험상품,제2조,1.0,보험상품의 분류|손해보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험상품,구성함,LOGICAL,제3보험상품,제2조,1.0,보험상품의 분류|제3보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험업법 제2조,정의함,LOGICAL,보험업,제2조,1.0,보험업의 정의|영업 범위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험업,구성함,LOGICAL,생명보험업,제2조,1.0,보험업의 구성요소,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험업,구성함,LOGICAL,손해보험업,제2조,1.0,보험업의 구성요소,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험업,구성함,LOGICAL,제3보험업,제2조,1.0,보험업의 구성요소,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험회사,조건임,LOGICAL,보험업법 제4조에 따른 허가,제2조,1.0,보험회사의 요건|허가 제도,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험업법 제2조,정의함,LOGICAL,상호회사,제2조,1.0,상호회사의 정의|보험계약자의 사원성,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험업법 제2조,정의함,LOGICAL,외국보험회사,제2조,1.0,외국보험회사의 정의,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험설계사,조건임,LOGICAL,보험업법 제84조에 따른 등록,제2조,1.0,보험설계사의 자격|등록 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험대리점,조건임,LOGICAL,보험업법 제87조에 따른 등록,제2조,1.0,보험대리점의 자격|등록 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험중개사,조건임,LOGICAL,보험업법 제89조에 따른 등록,제2조,1.0,보험중개사의 자격|등록 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험업법 제2조,정의함,LOGICAL,신용공여,제2조,1.0,신용공여의 정의|금융위원회 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대주주,참조함,STRUCTURE,금융회사의 지배구조에 관한 법률 제2조제6호,제2조,1.0,대주주의 정의 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+자회사,조건임,LOGICAL,의결권 있는 발행주식 총수의 100분의 15 초과 소유,제2조,1.0,자회사의 정의|지분율 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전문보험계약자,조건임,LOGICAL,서면 통지 및 보험회사의 동의,제2조,0.9,전문보험계약자의 지위 전환|일반보험계약자 간주,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전문보험계약자,간주함,LOGICAL,일반보험계약자,제2조,0.9,보험계약자 지위의 변경,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+일반보험계약자,제외함,LOGICAL,전문보험계약자,제2조,1.0,보험계약자의 분류,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+누구든지,금지함,ACTION,보험회사가 아닌 자와의 보험계약 체결·중개 또는 대리,제3조,1.0,보험계약 체결 금지|중개 및 대리 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 및 중개·대리의 제한,예외로함,LOGICAL,대통령령으로 정하는 경우,제3조,0.95,단서 조항|예외 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험업을 경영하려는 자,요구함,ACTION,금융위원회,제4조제1항,1.0,보험업의 허가|허가 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+생명보험업의 보험종목,구성함,LOGICAL,생명보험,제4조제1항제1호가,1.0,생명보험업의 보험종목|생명보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+생명보험업의 보험종목,구성함,LOGICAL,연금보험,제4조제1항제1호나,1.0,생명보험업의 보험종목|연금보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+생명보험업의 보험종목,구성함,LOGICAL,대통령령으로 정하는 보험종목,제4조제1항제1호다,0.9,생명보험업의 보험종목|대통령령,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+손해보험업의 보험종목,구성함,LOGICAL,화재보험,제4조제1항제2호가,1.0,손해보험업의 보험종목|화재보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+손해보험업의 보험종목,구성함,LOGICAL,해상보험,제4조제1항제2호나,1.0,손해보험업의 보험종목|해상보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+손해보험업의 보험종목,구성함,LOGICAL,자동차보험,제4조제1항제2호다,1.0,손해보험업의 보험종목|자동차보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+손해보험업의 보험종목,구성함,LOGICAL,보증보험,제4조제1항제2호라,1.0,손해보험업의 보험종목|보증보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+손해보험업의 보험종목,구성함,LOGICAL,재보험,제4조제1항제2호마,1.0,손해보험업의 보험종목|재보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+손해보험업의 보험종목,구성함,LOGICAL,대통령령으로 정하는 보험종목,제4조제1항제2호바,0.9,손해보험업의 보험종목|대통령령,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제3보험업의 보험종목,구성함,LOGICAL,상해보험,제4조제1항제3호가,1.0,제3보험업의 보험종목|상해보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제3보험업의 보험종목,구성함,LOGICAL,질병보험,제4조제1항제3호나,1.0,제3보험업의 보험종목|질병보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제3보험업의 보험종목,구성함,LOGICAL,간병보험,제4조제1항제3호다,1.0,제3보험업의 보험종목|간병보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제3보험업의 보험종목,구성함,LOGICAL,대통령령으로 정하는 보험종목,제4조제1항제3호라,0.9,제3보험업의 보험종목|대통령령,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제4조제1항에 따른 허가를 받은 자,간주함,LOGICAL,해당 보험종목의 재보험에 대한 허가,제4조②,1.0,보험업 허가|재보험 허가 간주,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제9조제2항제2호의 보험회사,예외로함,LOGICAL,제4조제2항의 재보험 허가 간주 규정,제4조②,0.95,보험회사 예외|재보험 허가 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+생명보험업이나 손해보험업에 해당하는 보험종목의 전부(보증보험 및 재보험 제외)에 관하여 제4조제1항에 따른 허가를 받은 자,간주함,LOGICAL,제3보험업에 해당하는 보험종목에 대한 허가,제4조제3항,1.0,보험업 허가의 간주|보험종목의 확장,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제4조제1항제2호라목에 따른 보증보험 및 같은 호 마목에 따른 재보험,제외함,LOGICAL,생명보험업이나 손해보험업에 해당하는 보험종목의 전부,제4조제3항,1.0,허가 대상 제외|보증보험 및 재보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+허가를 받은 자,간주함,LOGICAL,신설되는 보험종목에 대한 허가,제4조④,1.0,보험종목 허가의 간주|경제질서의 건전성 유지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신설되는 보험종목에 대한 허가,제외함,LOGICAL,보증보험 및 재보험,제4조④,0.95,허가 간주 범위 제외|보증보험|재보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+허가를 받은 자,충족함,ACTION,경제질서의 건전성을 해친 사실이 없음,제4조④,0.9,간주 요건|경제질서의 건전성,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험종목 허가의 간주,조건임,LOGICAL,경제질서의 건전성을 해친 사실이 없음,제4조④,0.9,허가 간주 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험업 허가를 받은 자,허용함,ACTION,제10조제3호에 따른 보험종목,제4조⑤,1.0,제3보험업 취급 권한|보험종목 취급,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제3보험업 취급 권한,조건임,LOGICAL,제4조제1항에 따른 허가,제4조⑤,0.9,보험업 허가|취급 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험업의 허가를 받을 수 있는 자,제한함,ACTION,"주식회사, 상호회사 및 외국보험회사",제4조⑥,1.0,보험업 허가 대상의 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제1항에 따라 허가를 받은 외국보험회사의 국내지점,간주함,LOGICAL,보험회사,제4조⑥,1.0,외국보험회사국내지점의 지위|보험회사 간주,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국보험회사국내지점,정의함,LOGICAL,제1항에 따라 허가를 받은 외국보험회사의 국내지점,제4조⑥,0.9,용어의 정의,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,권한을가짐,ACTION,제4조제1항에 따른 보험업의 허가에 조건을 붙이는 행위,제4조⑦,1.0,보험업 허가|조건 부과 권한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제4조제1항에 따른 보험업의 허가,조건임,LOGICAL,금융위원회가 부과하는 조건,제4조⑦,0.9,허가 조건|조건부 허가,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험업 허가를 받은 자,권한을가짐,ACTION,보험업 허가 조건의 취소 또는 변경 신청,제4조⑧,1.0,조건의 취소 신청|조건의 변경 신청,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험업 허가 조건의 취소 또는 변경 신청,조건임,LOGICAL,"사정의 변경, 그 밖의 정당한 사유",제4조⑧,1.0,신청 요건|사정의 변경,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험업 허가 조건의 취소 또는 변경 신청,참조함,STRUCTURE,제4조⑦,제4조⑧,1.0,조건부 허가|제7항의 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,조건의 취소 또는 변경 여부 결정,제4조⑧,1.0,결정 기한|2개월 이내,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,통보함,REPORT,조건의 취소 또는 변경 여부 결정 결과,제4조⑧,1.0,지체 없이 문서로 통보|신청인 대상,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+허가를 받으려는 자,준수함,ACTION,제4조제1항에 따른 허가신청서 및 첨부서류 제출,제5조,1.0,허가신청서 제출|금융위원회 제출 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+허가를 받으려는 자,절차를따름,ACTION,금융위원회,제5조,0.9,신청서 제출처|금융위원회,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제4조제1항,근거함,STRUCTURE,제5조의 허가신청서 제출,제5조,1.0,허가 절차의 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험종목을 추가하려는 보험회사,예외로함,LOGICAL,제1호의 서류(정관) 제출,제5조,1.0,보험종목 추가 시 서류 제출 면제|정관 제출 예외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+허가신청서 및 첨부서류,구성함,LOGICAL,"정관, 사업계획서, 기초서류, 대통령령으로 정하는 서류",제5조,1.0,첨부서류의 구성|제출 서류 목록,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험업의 허가를 받으려는 자,준수함,ACTION,제6조제1항 각 호의 요건,제6조제1항,1.0,보험업 허가 요건|허가 신청 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험업의 허가를 받으려는 자(외국보험회사 및 제3항에 따라 보험종목을 추가하려는 보험회사는 제외한다),제외함,LOGICAL,제6조제1항의 요건 충족 의무,제6조제1항,0.95,적용 제외 대상|외국보험회사|보험종목 추가 보험회사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제6조제1항제1호,정함,LOGICAL,제9조제1항 및 제2항에 따른 자본금 또는 기금 보유 요건,제6조제1항제1호,1.0,자본금 요건|기금 보유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제6조제1항제2호,정함,LOGICAL,전문 인력 및 물적 시설 요건,제6조제1항제2호,1.0,전문 인력|물적 시설|전산설비,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+업무의 일부를 외부에 위탁하는 경우,간주함,LOGICAL,위탁한 업무와 관련된 전문 인력과 물적 시설을 갖춘 것,제6조제1항제2호,0.95,업무 위탁|시설 보유 간주,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제6조제1항제3호,정함,LOGICAL,사업계획의 타당성 및 건전성 요건,제6조제1항제3호,1.0,사업계획|타당성|건전성,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제6조제1항제4호,정함,LOGICAL,대주주의 자격 요건,제6조제1항제4호,1.0,대주주|출자능력|재무상태|경제질서,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대주주,준수함,ACTION,「금융회사의 지배구조에 관한 법률」 제5조제1항 각 호의 결격사유 미해당,제6조제1항제4호,0.95,대주주 요건|지배구조법 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사,준수함,ACTION,제6조제2항 각 호의 요건,제6조제2항,1.0,보험업 허가 요건|외국보험회사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제6조제2항제1호,조건임,LOGICAL,제9조제3항에 따른 영업기금 보유,제6조제2항제1호,0.95,영업기금|보험업 허가 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제6조제2항제2호,조건임,LOGICAL,외국 법령에 따른 동일 보험업 경영,제6조제2항제2호,0.95,외국 법령|보험업 경영,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제6조제2항제3호,조건임,LOGICAL,자산상황·재무건전성 및 영업건전성의 충분성 및 국제적 인정,제6조제2항제3호,0.95,재무건전성|영업건전성,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제6조제2항제4호,준용함,STRUCTURE,제6조제1항제2호 및 제3호의 요건,제6조제2항제4호,1.0,보험업 허가 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사,준수함,ACTION,보험종목 추가 허가 요건,제6조③,1.0,보험종목 추가 허가|허가 요건 충족,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험종목 추가 허가 요건,구성함,LOGICAL,제6조①의 요건,제6조③제1호,0.95,요건의 구성|제1항 요건 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험종목 추가 허가 요건,구성함,LOGICAL,제6조②의 요건,제6조③제1호,0.95,요건의 구성|제2항 요건 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제6조①제4호의 허가 요건,예외로함,LOGICAL,대통령령으로 정하는 완화된 요건,제6조③제1호,1.0,요건 완화|대통령령 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험종목 추가 허가 요건,구성함,LOGICAL,건전한 재무상태와 사회적 신용,제6조③제2호,1.0,재무 건전성|사회적 신용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,준수함,ACTION,제6조제1항제2호의 요건,제6조④,1.0,보험업 허가 요건 유지 의무|허가 이후 계속 유지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제6조제1항제2호의 요건 유지 의무,조건임,LOGICAL,대통령령으로 정하는 바에 따른 유지,제6조④,0.95,유지 방식|대통령령 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제6조제1항제2호의 요건 유지 의무,예외로함,LOGICAL,금융위원회의 승인을 받은 대통령령으로 정하는 경우,제6조④,1.0,의무 면제 조건|경영건전성 확보 및 보험가입자 이익 보호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험업법 제6조제5항,제외함,LOGICAL,삭제됨,제6조⑤,1.0,삭제조항|법률 효력 상실,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+보험업법 제6조 제6항,제외함,LOGICAL,허가의 요건 등,제6조⑥,1.0,조항 삭제|법률 효력 상실,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험업법 제6조 제7항,제외함,LOGICAL,허가의 요건 등,제6조⑦,1.0,조항 삭제|법률 효력 상실,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,제6조제1항부터 제4항까지의 규정에 따른 허가 및 승인의 세부 요건에 관한 필요한 사항,제6조⑧,1.0,허가 및 승인의 세부 요건|위임사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제6조제1항부터 제4항까지의 규정에 따른 허가 및 승인의 세부 요건,근거함,STRUCTURE,제6조제1항부터 제4항까지의 규정,제6조⑧,0.9,허가 및 승인|세부 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제4조에 따른 허가,정의함,LOGICAL,본허가,제7조①,1.0,본허가 정의|용어의 정의,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제4조에 따른 허가를 신청하려는 자,허용함,ACTION,금융위원회에 대한 예비허가 신청,제7조①,0.95,예비허가 신청권|신청 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제4조에 따른 허가,근거함,STRUCTURE,제7조①의 예비허가 신청,제7조①,0.9,본허가와 예비허가의 관계,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회,절차를따름,ACTION,제7조제1항에 따른 신청,제7조②,1.0,예비허가 신청 접수|심사 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,심의·의결함,ACTION,예비허가 여부,제7조②,1.0,2개월 이내 심사|예비허가 심사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,통보함,REPORT,예비허가 여부,제7조②,1.0,2개월 이내 통지|심사 결과 통보,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+심사 및 통지 기간,조건임,LOGICAL,총리령으로 정하는 바에 따른 기간 연장,제7조②,0.95,기간 연장 가능성|총리령 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,허용함,ACTION,제7조제2항에 따른 예비허가에 조건을 붙이는 행위,제7조③,1.0,예비허가 조건 부과|금융위원회의 권한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제7조제2항에 따른 예비허가,참조함,STRUCTURE,제7조제2항,제7조③,1.0,예비허가|절차적 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+총리령,정함,LOGICAL,예비허가의 기준과 그 밖에 예비허가에 관하여 필요한 사항,제7조⑤,1.0,예비허가 기준|예비허가 필요 사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사,준수함,ACTION,상호 또는 명칭 중 주로 경영하는 보험업의 종류 표시 의무,제8조제1항,1.0,상호 또는 명칭 표시 의무|보험업의 종류 표시,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+보험회사,정함,LOGICAL,상호 또는 명칭,제8조제1항,0.9,상호 또는 명칭|표시 대상,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+보험회사가 아닌 자,금지함,ACTION,상호 또는 명칭 중 보험회사임을 표시하는 글자,제8조②,1.0,보험회사 명칭 사용 제한|명칭 사용 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사,충족함,ACTION,300억원 이상의 자본금 또는 기금 납입,제9조①,1.0,자본금 또는 기금 납입|보험업 시작 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,권한을가짐,ACTION,보험업 시작,제9조①,0.9,보험업 개시|자본금 요건 충족 시,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험종목의 일부만을 취급하는 보험회사,조건임,LOGICAL,대통령령으로 정하는 50억원 이상의 자본금 또는 기금,제9조①,0.95,자본금 액수 예외|보험종목 일부 취급,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,보험종목 일부 취급 시 자본금 또는 기금의 액수,제9조①,0.9,자본금 하한액 규정|위임 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제9조②에 따른 보험회사,우선함,LOGICAL,제9조①,제9조②,1.0,제1항의 예외|적용 우선순위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제9조②제1호에 해당하는 보험회사,허용함,ACTION,보험업 시작,제9조②제1호,0.95,통신수단 모집 보험회사|보험업 개시 허용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제9조②제1호에 해당하는 보험회사,충족함,ACTION,제1항에 따른 자본금 또는 기금의 3분의 2에 상당하는 금액 이상의 납입,제9조②제1호,0.95,자본금 납입 요건|3분의 2 상당액,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제9조②제2호에 해당하는 소액단기전문보험회사,허용함,ACTION,보험업 시작,제9조②제2호,0.95,소액단기전문보험회사|보험업 개시 허용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제9조②제2호에 해당하는 소액단기전문보험회사,충족함,ACTION,10억원 이상의 범위에서 대통령령으로 정하는 금액 이상의 자본금 또는 기금 납입,제9조②제2호,0.95,자본금 납입 요건|소액단기전문보험회사 기준,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소액단기전문보험회사,제외함,LOGICAL,제9조②제1호에 따른 보험회사,제9조②제1호,1.0,적용 범위 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 영업기금,간주함,LOGICAL,제9조제1항 또는 제2항의 자본금 또는 기금,제9조③,1.0,영업기금의 자본금 간주|대통령령에 따른 영업기금,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+외국보험회사가 대한민국에서 보험업을 경영하려는 경우,조건임,LOGICAL,대통령령으로 정하는 영업기금을 제9조제1항 또는 제2항의 자본금 또는 기금으로 간주함,제9조③,0.95,보험업 경영 조건|외국보험회사의 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사,금지함,ACTION,생명보험업과 손해보험업의 겸영,제10조,1.0,보험업 겸영의 제한|겸영 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+생명보험의 재보험 및 제3보험의 재보험,예외로함,LOGICAL,보험회사의 생명보험업과 손해보험업 겸영 금지,제10조제1호,0.95,겸영 예외|재보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+다른 법령에 따라 겸영할 수 있는 보험종목으로서 대통령령으로 정하는 보험종목,예외로함,LOGICAL,보험회사의 생명보험업과 손해보험업 겸영 금지,제10조제2호,0.95,겸영 예외|대통령령 정함,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 기준에 따라 제3보험의 보험종목에 부가되는 보험,예외로함,LOGICAL,보험회사의 생명보험업과 손해보험업 겸영 금지,제10조제3호,0.95,겸영 예외|제3보험 부가보험,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사,허용함,ACTION,금융업무,제11조,1.0,보험회사의 겸영업무|경영건전성 유지|보험계약자 보호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융업무,조건임,LOGICAL,경영건전성을 해치거나 보험계약자 보호 및 건전한 거래질서를 해칠 우려가 없는 것,제11조,0.95,겸영업무의 요건|경영건전성|보험계약자 보호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,절차를따름,ACTION,금융위원회에 대한 신고,제11조,1.0,제1호 또는 제3호 업무의 신고 의무|업무 시작 7일 전 신고,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제1호 또는 제3호의 금융업무,조건임,LOGICAL,금융위원회에 대한 신고,제11조,1.0,신고 대상 업무|대통령령으로 정하는 금융업무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제1호의 금융업무,정의함,LOGICAL,대통령령으로 정하는 금융 관련 법령에서 정하고 보험회사가 할 수 있도록 한 업무,제11조,0.95,겸영업무의 범위|금융 관련 법령,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제2호의 금융업무,정의함,LOGICAL,대통령령으로 정하는 금융업으로서 인가ㆍ허가ㆍ등록 등이 필요한 금융업무,제11조,0.95,겸영업무의 범위|인가·허가·등록 필요 업무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제3호의 금융업무,정의함,LOGICAL,경영건전성 및 보험계약자 보호를 해칠 우려가 없다고 인정되는 대통령령으로 정하는 금융업무,제11조,0.95,겸영업무의 범위|포괄적 허용 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,절차를따름,ACTION,보험업에 부수하는 업무의 금융위원회 신고,제11조의2①,1.0,보험회사의 부수업무 신고 의무|7일 전 신고,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+보험업에 부수하는 업무,조건임,LOGICAL,업무를 하려는 날의 7일 전까지 금융위원회 신고,제11조의2①,0.9,신고 시기 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+제5항에 따라 공고된 다른 보험회사의 부수업무,예외로함,LOGICAL,보험회사의 부수업무 신고 의무,제11조의2①,0.95,신고 면제 예외|공고된 부수업무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+제3항에 따라 제한명령 또는 시정명령을 받은 부수업무,제외함,LOGICAL,신고 면제 대상,제11조의2①,1.0,명령을 받은 업무의 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+금융위원회,절차를따름,ACTION,제11조의2제1항 본문에 따른 신고,제11조의2제2항,1.0,부수업무 신고|신고 수리 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,점검함,ACTION,제11조의2제1항 본문에 따른 신고의 내용,제11조의2제2항,0.95,내용 검토|적합성 판단,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신고 수리,조건임,LOGICAL,보험업법에 적합함,제11조의2제2항,0.9,수리 요건|법적 적합성,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,제한함,ACTION,부수업무,제11조의2제3항,1.0,부수업무 제한|금융위원회의 권한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,시정함,ACTION,부수업무,제11조의2제3항,1.0,시정명령|금융위원회의 권한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+부수업무,조건임,LOGICAL,보험회사의 경영건전성을 해치는 경우,제11조의2제3항제1호,0.95,제한 및 시정 사유|경영건전성,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+부수업무,조건임,LOGICAL,보험계약자 보호에 지장을 가져오는 경우,제11조의2제3항제2호,0.95,제한 및 시정 사유|보험계약자 보호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+부수업무,조건임,LOGICAL,금융시장의 안정성을 해치는 경우,제11조의2제3항제3호,0.95,제한 및 시정 사유|금융시장 안정성,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제11조의2제3항에 따른 제한명령 또는 시정명령,정함,LOGICAL,내용 및 사유가 구체적으로 적힌 문서,제11조의2④,1.0,제한명령의 문서화|시정명령의 문서화|절차적 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제11조의2제3항에 따른 제한명령 또는 시정명령,참조함,STRUCTURE,제11조의2제3항,제11조의2④,0.95,명령의 근거|상위 항 참조,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,절차를따름,ACTION,대통령령으로 정하는 공고 방법,제11조의2⑤,0.95,공고 방법|대통령령 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+부수업무 공고,근거함,STRUCTURE,제11조의2제1항 본문,제11조의2⑤,0.9,신고된 부수업무|법적 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+부수업무 공고,근거함,STRUCTURE,제11조의2제3항,제11조의2⑤,0.9,제한명령 부수업무|시정명령 부수업무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험회사,준수함,ACTION,제11조 및 제11조의2에 따른 다른 금융업 또는 부수업무의 회계처리,제11조의3,0.95,겸영업무|부수업무|회계처리,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험회사가 하는 다른 금융업 또는 부수업무,조건임,LOGICAL,보험업과 구분하여 회계처리함,제11조의3,0.9,회계구분|대통령령,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제11조의3의 회계처리 방식,근거함,STRUCTURE,대통령령,제11조의3,0.95,회계처리 기준|대통령령,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제11조의3,참조함,STRUCTURE,제11조,제11조의3,1.0,금융업|부수업무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제11조의3,참조함,STRUCTURE,제11조의2,제11조의3,1.0,금융업|부수업무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+외국보험회사등,허용함,ACTION,국내사무소 설치,제12조 ①,1.0,외국보험회사등|국내사무소 설치|보험시장 조사 및 정보 수집,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+외국보험회사등,절차를따름,ACTION,국내사무소 설치 신고,제12조②,1.0,국내사무소 설치|신고 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국내사무소 설치 신고,조건임,LOGICAL,설치한 날부터 30일 이내,제12조②,1.0,신고 기한|30일 이내,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+외국보험회사등,보고함,REPORT,금융위원회,제12조②,0.95,신고 대상|금융위원회,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국내사무소 설치,참조함,STRUCTURE,제12조①,제12조②,1.0,제1항에 따른 설치,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국내사무소,금지함,ACTION,보험업 경영,제12조③제1호,1.0,보험업 경영 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국내사무소,금지함,ACTION,보험계약의 체결 중개 및 대리,제12조③제2호,1.0,보험계약 중개·대리 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국내사무소,금지함,ACTION,국내 관련 법령에 저촉되는 방법에 의한 보험시장 조사 및 정보 수집,제12조③제3호,1.0,불법적 시장 조사 및 정보 수집 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국내사무소,금지함,ACTION,국내사무소의 설치 목적에 위반되는 행위로서 대통령령으로 정하는 행위,제12조③제4호,1.0,설치 목적 위반 행위 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국내사무소,준수함,ACTION,명칭 내 '사무소' 글자 포함 규정,제12조④,1.0,국내사무소 명칭 사용 규정|명칭 표기 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국내사무소 명칭 사용 규정,정함,LOGICAL,명칭 중에 '사무소'라는 글자를 포함할 것,제12조④,0.95,명칭 구성 요건|사무소 명칭 필수 포함,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,조건임,LOGICAL,국내사무소의 보험업법 위반,제12조⑤,1.0,위반 조건|보험업법 또는 명령·처분 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융위원회,권한을가짐,ACTION,업무의 정지 명령,제12조⑤,1.0,업무정지 명령권|6개월 이내의 기간,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융위원회,권한을가짐,ACTION,국내사무소의 폐쇄 명령,제12조⑤,1.0,폐쇄 명령권,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+업무의 정지 명령,정함,LOGICAL,6개월 이내의 기간,제12조⑤,1.0,업무정지 기간|6개월 이내,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+보험회사인 주식회사,절차를따름,ACTION,자본감소 결의 공고,제18조①,1.0,자본감소 결의|공고 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+자본감소 결의 공고,구성함,LOGICAL,결의의 요지,제18조①,1.0,공고 내용|결의 요지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+자본감소 결의 공고,구성함,LOGICAL,재무상태표,제18조①,1.0,공고 내용|재무상태표,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+자본감소 결의 공고,조건임,LOGICAL,결의를 한 날부터 2주 이내,제18조①,0.95,공고 기한|2주 이내,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+자본감소,준용함,STRUCTURE,제141조제2항,제18조③,1.0,자본감소 준용 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+자본감소,준용함,STRUCTURE,제141조제3항,제18조③,1.0,자본감소 준용 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+자본감소,준용함,STRUCTURE,제149조,제18조③,1.0,자본감소 준용 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+자본감소,준용함,STRUCTURE,제151조제3항,제18조③,1.0,자본감소 준용 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주식회사,허용함,ACTION,조직 변경을 통한 상호회사로의 전환,제20조①,1.0,조직 변경|상호회사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+조직 변경,정함,LOGICAL,주식회사가 상호회사로 변경하는 사항,제20조①,0.9,조직 변경|주식회사|상호회사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사,허용함,ACTION,기금의 총액을 300억원 미만으로 하거나 설정하지 아니함,제20조②,1.0,기금 설정의 자율성|기금 총액 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제20조②,참조함,STRUCTURE,제20조①,제20조②,1.0,조직 변경 절차|상호회사 전환,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제20조②,예외로함,LOGICAL,제9조,제20조②,0.95,기금 설정 규정의 예외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+주식회사,절차를따름,ACTION,주주총회의 결의,제21조①,1.0,조직 변경|주주총회 결의 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+조직 변경,조건임,LOGICAL,주주총회의 결의,제21조①,0.9,조직 변경 결의 요건|주주총회 결의,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제21조제1항의 결의,절차를따름,ACTION,「상법」 제434조,제21조②,1.0,조직 변경 결의 방식|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제21조제1항의 결의,참조함,STRUCTURE,「상법」 제434조,제21조②,0.9,조직 변경 결의|상법 참조,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주식회사,절차를따름,ACTION,조직 변경 결의의 공고와 통지,제22조①,1.0,조직 변경 결의|공고 및 통지 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+주식회사,준수함,ACTION,결의를 한 날부터 2주 이내에 결의 요지와 재무상태표를 공고함,제22조①,1.0,공고 기한|공고 대상,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+주식회사,통보함,REPORT,주주명부에 적힌 질권자,제22조①,1.0,개별 통지|질권자,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+조직 변경 결의의 공고와 통지,조건임,LOGICAL,주식회사가 조직 변경을 결의한 경우,제22조①,0.9,발생 요건|조직 변경 결의,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제22조제1항,준용함,STRUCTURE,제141조제2항 및 제3항,제22조②,1.0,조직 변경 결의의 공고와 통지|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제22조제1항,준용함,STRUCTURE,「상법」 제232조,제22조②,1.0,조직 변경 결의의 공고와 통지|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+주식회사,준수함,ACTION,제22조제1항에 따른 공고 후의 보험계약 체결 절차,제23조①,1.0,조직 변경 결의 공고 후의 보험계약 체결|절차 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+주식회사,통보함,REPORT,보험계약자가 될 자,제23조①,0.95,조직 변경 절차 진행 중임을 알림,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+주식회사,요구함,ACTION,보험계약자가 될 자의 승낙,제23조①,0.95,보험계약 체결을 위한 승낙 획득,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제23조제1항의 보험계약 체결,조건임,LOGICAL,제22조제1항에 따른 공고,제23조①,1.0,공고 후 체결 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제23조제1항에 따른 승낙을 한 보험계약자,예외로함,LOGICAL,보험계약자,제23조②,1.0,조직 변경 절차 진행 중의 지위|보험계약자 지위의 일시적 상실,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+조직 변경 절차를 진행하는 중인 보험계약자,정함,LOGICAL,보험계약자가 아닌 자,제23조②,0.95,조직 변경 중의 법적 지위|보험계약자 지위의 간주,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제23조제2항,근거함,STRUCTURE,제23조제1항,제23조②,0.9,승낙 조건의 참조|조항 간의 논리적 연결,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험계약자 총회 소집,조건임,LOGICAL,제22조제1항의 공고에 대하여 제141조제2항에서 규정하는 기간에 이의를 제출한 보험계약자의 수와 그 보험금이 제141조제3항에서 규정하는 비율을 초과하지 아니하는 경우,제24조①,0.95,소집 요건|이의제기 비율 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험계약자 총회 소집,조건임,LOGICAL,「상법」 제232조에 따른 절차가 끝난 후 7일 이내,제24조①,0.95,소집 시한|상법 절차 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험계약자 총회 소집,참조함,STRUCTURE,제22조제1항,제24조①,1.0,공고 규정 참조,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제24조제1항의 보험계약자 총회 소집 통지,준용함,STRUCTURE,「상법」 제353조,제24조②,1.0,보험계약자 총회 소집 통지|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주식회사,정함,LOGICAL,보험계약자 총회를 갈음하는 기관에 관한 사항,제25조①,1.0,조직 변경 결의 시|보험계약자 총회 대행기관 결정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+조직 변경 결의,조건임,LOGICAL,보험계약자 총회를 갈음하는 기관에 관한 사항을 정함,제25조①,0.9,주식회사의 권한|대행기관 결정 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제25조제1항에 따른 기관,준용함,STRUCTURE,보험계약자 총회에 관한 규정,제25조②,1.0,보험계약자 총회 대행기관|규정 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제25조제1항에 따른 기관에 관한 사항,조건임,LOGICAL,기관의 구성방법을 제22조제1항에 따른 공고의 내용에 포함함,제25조③,0.95,조건부 규정|공고 내용 포함 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+기관의 구성방법,준수함,ACTION,제22조제1항에 따른 공고의 내용,제25조③,0.9,공고 내용|구성방법 포함,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+제22조제1항에 따른 공고의 내용,근거함,STRUCTURE,제22조제1항,제25조③,0.95,공고 근거|절차적 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+보험계약자 총회,준용함,STRUCTURE,보험업법 제55조,제26조②,1.0,보험계약자 총회 결의방법|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약자 총회,준용함,STRUCTURE,상법 제363조제1항,제26조②,1.0,보험계약자 총회 결의방법|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약자 총회,준용함,STRUCTURE,상법 제363조제2항,제26조②,1.0,보험계약자 총회 결의방법|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약자 총회,준용함,STRUCTURE,상법 제364조,제26조②,1.0,보험계약자 총회 결의방법|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약자 총회,준용함,STRUCTURE,상법 제367조,제26조②,1.0,보험계약자 총회 결의방법|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약자 총회,준용함,STRUCTURE,상법 제368조제3항,제26조②,1.0,보험계약자 총회 결의방법|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약자 총회,준용함,STRUCTURE,상법 제368조제4항,제26조②,1.0,보험계약자 총회 결의방법|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약자 총회,준용함,STRUCTURE,상법 제371조제2항,제26조②,1.0,보험계약자 총회 결의방법|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약자 총회,준용함,STRUCTURE,상법 제372조,제26조②,1.0,보험계약자 총회 결의방법|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약자 총회,준용함,STRUCTURE,상법 제373조,제26조②,1.0,보험계약자 총회 결의방법|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약자 총회,준용함,STRUCTURE,상법 제376조부터 제381조까지,제26조②,1.0,보험계약자 총회 결의방법|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+주식회사의 이사,보고함,REPORT,조직 변경에 관한 사항,제27조,1.0,보험계약자 총회 보고 의무|조직 변경 사항 보고,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제28조 제2항에 따른 변경,조건임,LOGICAL,주주에게 손해를 입히는 경우,제28조 ③,1.0,변경 조건|주주 손해 발생,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+보험계약자 총회,요구함,ACTION,주주총회의 동의,제28조 ③,0.95,의무 이행|주주총회 동의,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제28조 제2항에 따른 변경으로 주주에게 손해를 입히는 경우,준용함,STRUCTURE,보험업법 제21조 제2항,제28조 ③,1.0,준용 규정|절차 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제28조제1항의 결의,준용함,STRUCTURE,「상법」 제316조제2항,제28조④,1.0,보험계약자 총회 결의의 준용|상법 규정의 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+주식회사,절차를따름,ACTION,조직 변경의 등기,제29조①,1.0,조직 변경 시 등기 의무|변경한 날부터 2주일 이내|주된 사무소의 소재지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+주식회사,준수함,ACTION,해산의 등기,제29조①,1.0,조직 변경 시 해산 등기 의무|변경한 날부터 2주일 이내|주된 사무소의 소재지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호회사,절차를따름,ACTION,제40조제2항에 따른 등기,제29조①,1.0,조직 변경 시 상호회사 등기 의무|변경한 날부터 2주일 이내|주된 사무소의 소재지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+조직 변경의 등기,조건임,LOGICAL,변경한 날부터 2주일 이내,제29조①,0.95,등기 기한|2주일 이내,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+조직 변경의 등기,조건임,LOGICAL,주된 사무소의 소재지,제29조①,0.95,등기 장소|주된 사무소 소재지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제29조제1항에 따른 등기의 신청서,구성함,LOGICAL,정관,제29조②,1.0,조직 변경의 등기 신청|첨부 서류,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제29조제1항에 따른 등기의 신청서,구성함,LOGICAL,제21조제1항의 결의 사항이 적힌 서류,제29조②,1.0,조직 변경의 등기 신청|첨부 서류,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제29조제1항에 따른 등기의 신청서,구성함,LOGICAL,제22조제1항의 공고 사항이 적힌 서류,제29조②,1.0,조직 변경의 등기 신청|첨부 서류,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제29조제1항에 따른 등기의 신청서,구성함,LOGICAL,제28조의 결의 및 동의 사항이 적힌 서류,제29조②,1.0,조직 변경의 등기 신청|첨부 서류,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제29조제1항에 따른 등기의 신청서,구성함,LOGICAL,제141조제3항의 이의 사항이 적힌 서류,제29조②,1.0,조직 변경의 등기 신청|첨부 서류,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제29조제1항에 따른 등기의 신청서,구성함,LOGICAL,상법 제232조에 따른 절차를 마쳤음을 증명하는 서류,제29조②,1.0,조직 변경의 등기 신청|첨부 서류,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+주식회사의 보험계약자,조건임,LOGICAL,조직 변경,제30조,1.0,조직 변경에 따른 입사 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+주식회사의 보험계약자,구성함,LOGICAL,상호회사의 사원,제30조,1.0,조직 변경에 따른 신분 변화|사원 자격 취득,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+주식회사의 조직 변경,준용함,STRUCTURE,보험업법 제145조,제31조,1.0,주식회사의 조직 변경|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주식회사의 조직 변경,준용함,STRUCTURE,상법 제40조,제31조,1.0,주식회사의 조직 변경|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주식회사의 조직 변경,준용함,STRUCTURE,상법 제339조,제31조,1.0,주식회사의 조직 변경|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주식회사의 조직 변경,준용함,STRUCTURE,상법 제340조제1항 및 제2항,제31조,1.0,주식회사의 조직 변경|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주식회사의 조직 변경,준용함,STRUCTURE,상법 제439조제1항,제31조,1.0,주식회사의 조직 변경|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주식회사의 조직 변경,준용함,STRUCTURE,상법 제445조,제31조,1.0,주식회사의 조직 변경|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주식회사의 조직 변경,준용함,STRUCTURE,상법 제446조,제31조,1.0,주식회사의 조직 변경|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상법 제446조,정함,LOGICAL,상법 제446조 중 “제192조”를 “제238조”로 간주함,제31조,1.0,조문 수정|준용 시 적용 기준,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약자 또는 보험금을 취득할 자,우선함,LOGICAL,피보험자를 위하여 적립한 금액,제32조①,1.0,우선취득권|자산의 우선적 취득,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+피보험자를 위하여 적립한 금액,조건임,LOGICAL,다른 법률에 특별한 규정이 없는 경우,제32조①,0.95,우선취득의 전제조건|타 법령의 특별규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+피보험자를 위하여 적립한 금액,근거함,STRUCTURE,주식회사의 자산,제32조①,0.9,취득 대상 자산의 출처|주식회사 자산,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+특별계정 설정,조건임,LOGICAL,제32조제1항의 구분 적용,제32조제2항,1.0,제108조에 따른 특별계정 설정|적용 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+제32조제1항,절차를따름,ACTION,특별계정과 그 밖의 계정의 구분 적용,제32조제2항,0.95,계정별 구분 적용|우선취득권 적용 방식,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+보험계약자 또는 보험금을 취득할 자,권한을가짐,ACTION,예탁자산에 대한 우선변제권,제33조①,1.0,보험계약자|보험금 취득자|우선변제권,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+예탁자산에 대한 우선변제권,조건임,LOGICAL,주식회사가 금융위원회의 명령에 따라 예탁한 자산,제33조①,0.95,예탁자산|금융위원회 명령|우선변제 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+예탁자산에 대한 우선변제권,우선함,LOGICAL,다른 채권자의 권리,제33조①,0.9,우선변제|채권자 관계,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제33조제1항의 경우,준용함,STRUCTURE,제32조제2항,제33조제2항,1.0,예탁자산에 대한 우선변제권|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+상호회사의 발기인,준수함,ACTION,제34조(정관기재사항),제34조,1.0,정관 작성 의무|기명날인 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 발기인,정함,LOGICAL,취급하려는 보험종목과 사업의 범위,제34조,1.0,정관 기재사항|보험종목,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 발기인,정함,LOGICAL,명칭,제34조,1.0,정관 기재사항|회사 명칭,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 발기인,정함,LOGICAL,사무소 소재지,제34조,1.0,정관 기재사항|사무소 소재지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 발기인,정함,LOGICAL,기금의 총액,제34조,1.0,정관 기재사항|기금 총액,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 발기인,정함,LOGICAL,기금의 갹출자가 가질 권리,제34조,1.0,정관 기재사항|갹출자 권리,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 발기인,정함,LOGICAL,기금과 설립비용의 상각 방법,제34조,1.0,정관 기재사항|상각 방법,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 발기인,정함,LOGICAL,잉여금의 분배 방법,제34조,1.0,정관 기재사항|잉여금 분배,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 발기인,정함,LOGICAL,회사의 공고 방법,제34조,1.0,정관 기재사항|공고 방법,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 발기인,정함,LOGICAL,양수할 자산의 가격과 양도인의 성명,제34조,1.0,정관 기재사항|양수 자산 정보,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 발기인,정함,LOGICAL,존립시기 또는 해산사유,제34조,1.0,정관 기재사항|존립 및 해산,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사,준수함,ACTION,명칭 내 '상호회사' 글자 포함 의무,제35조,1.0,상호회사의 명칭 사용|명칭 표기 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 명칭,구성함,LOGICAL,상호회사라는 글자,제35조,0.95,명칭 구성 요소|필수 포함 문구,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,금지함,ACTION,기금의 금전 이외의 자산 납입,제36조①,1.0,기금의 납입 방식 제한|금전 이외의 자산 납입 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사의 기금,조건임,LOGICAL,금전으로 납입,제36조①,0.9,기금 납입 수단 제한|금전 납입 원칙,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+기금의 납입,준용함,STRUCTURE,"「상법」 제295조제1항, 제305조제1항ㆍ제2항 및 제318조",제36조제2항,1.0,기금의 납입에 대한 상법 규정 준용|상법 조문 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호회사,준수함,ACTION,100명 이상의 사원,제37조,1.0,설립 요건|사원의 수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 설립,조건임,LOGICAL,100명 이상의 사원,제37조,0.95,설립 조건|사원 수 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+발기인이 아닌 자,절차를따름,ACTION,입사청약서 작성 및 기명날인,제38조①,1.0,상호회사 사원 가입 절차|입사청약서 작성 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입사청약서 작성 및 기명날인,구성함,LOGICAL,입사청약서,제38조①,0.9,입사청약서 기재 사항|보험의 목적 및 보험금액,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사가 성립한 후 사원이 되려는 자,예외로함,LOGICAL,입사청약서 작성 및 기명날인,제38조①,1.0,입사청약서 작성 의무 면제|성립 후 사원 가입,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+발기인,준수함,ACTION,제38조제1항에 따른 입사청약서 작성 및 비치 의무,제38조②,1.0,입사청약서 작성|입사청약서 비치,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입사청약서,구성함,LOGICAL,정관의 인증 연월일 및 공증인 성명,제38조②제1호,0.95,입사청약서 기재사항|정관 인증 정보,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입사청약서,구성함,LOGICAL,제34조 각 호의 사항,제38조②제2호,0.95,입사청약서 기재사항|제34조 참조,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입사청약서,구성함,LOGICAL,"기금 갹출자의 이름, 주소 및 갹출 금액",제38조②제3호,0.95,입사청약서 기재사항|기금 갹출 정보,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입사청약서,구성함,LOGICAL,발기인의 이름과 주소,제38조②제4호,0.95,입사청약서 기재사항|발기인 정보,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입사청약서,구성함,LOGICAL,발기인의 보수액,제38조②제5호,0.95,입사청약서 기재사항|발기인 보수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입사청약서,구성함,LOGICAL,설립 시 모집하려는 사원의 수,제38조②제6호,0.95,입사청약서 기재사항|모집 사원 수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입사청약서,구성함,LOGICAL,창립총회 미종료 시 입사청약 취소 가능성 고지,제38조②제7호,0.95,입사청약서 기재사항|입사청약 취소권,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사 성립 전의 입사청약,예외로함,LOGICAL,「민법」 제107조제1항 단서,제38조제3항,1.0,상호회사 성립 전 입사청약|민법 적용 배제,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+창립총회 소집,조건임,LOGICAL,상호회사의 기금 납입 완료 및 사원의 수가 예정된 수가 됨,제39조①,0.95,소집 요건|기금 납입|사원 수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+창립총회 소집,조건임,LOGICAL,기금 납입 완료 및 사원 수 충족일로부터 7일 이내,제39조①,0.95,소집 기한|7일 이내,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+창립총회,절차를따름,ACTION,사원 과반수의 출석과 의결권의 4분의 3 이상의 찬성,제39조②,1.0,창립총회 결의 요건|의결 정족수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+창립총회 결의,조건임,LOGICAL,사원 과반수의 출석,제39조②,0.95,출석 정족수|결의 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+창립총회 결의,조건임,LOGICAL,의결권의 4분의 3 이상의 찬성,제39조②,0.95,의결 정족수|결의 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 창립총회,준용함,STRUCTURE,제55조,제39조제3항,1.0,상호회사의 창립총회|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사의 창립총회,준용함,STRUCTURE,"「상법」 제363조제1항ㆍ제2항, 제364조, 제368조제3항ㆍ제4항, 제371조제2항, 제372조, 제373조 및 제376조부터 제381조까지의 규정",제39조제3항,1.0,상호회사의 창립총회|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사의 설립등기,조건임,LOGICAL,창립총회가 끝난 날부터 2주 이내,제40조①,1.0,설립등기 기한|창립총회 종료일,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호회사의 설립등기,절차를따름,ACTION,제40조①에 따른 설립등기 기한,제40조①,0.9,설립등기 의무|기한 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제40조제1항에 따른 설립등기,구성함,LOGICAL,제34조 각 호의 사항,제40조②,1.0,설립등기 사항|등기 필수 항목,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제40조제1항에 따른 설립등기,구성함,LOGICAL,이사와 감사의 이름 및 주소,제40조②,1.0,설립등기 사항|임원 정보,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제40조제1항에 따른 설립등기,구성함,LOGICAL,대표이사의 이름,제40조②,1.0,설립등기 사항|대표자 정보,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제40조제1항에 따른 설립등기,구성함,LOGICAL,여러 명의 대표이사가 공동으로 회사를 대표할 것을 정한 경우의 규정,제40조②,1.0,설립등기 사항|대표권 제한 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+이사 및 감사,절차를따름,ACTION,제40조제1항 및 제2항에 따른 설립등기,제40조③,1.0,설립등기 신청 방식|공동신청 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제40조제1항 및 제2항에 따른 설립등기,조건임,LOGICAL,이사 및 감사의 공동신청,제40조③,0.95,설립등기 신청 방식|공동신청,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+이사,책임이있음,SANCTION,상호회사에 입힌 손해에 대한 배상책임,제42조,1.0,이사의 배상책임|손해배상,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사에 입힌 손해에 대한 배상책임 면제,제한함,ACTION,사원총회의 동의,제42조,0.95,배상책임 면제 제한|사원총회 동의 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+이사,위반함,SANCTION,위법한 이익 배당 의안 제출,제42조,0.9,위법한 이익 배당|배상책임 발생 사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+이사,위반함,SANCTION,다른 이사에 대한 금전 대부,제42조,0.9,금전 대부 금지|배상책임 발생 사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+이사,위반함,SANCTION,부당한 거래,제42조,0.9,부당한 거래 금지|배상책임 발생 사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사의 발기인에 관한 사항,준용함,STRUCTURE,「금융회사의 지배구조에 관한 법률」 제33조,제43조,1.0,상호회사 발기인 소송|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 발기인에 관한 사항,준용함,STRUCTURE,「상법」 제 400조,제43조,1.0,상호회사 발기인 소송|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준용함,STRUCTURE,"「상법」 제10조부터 제15조까지, 제17조, 제22조, 제23조, 제26조, 제27조, 제29조부터 제33조까지, 제37조, 제39조, 제40조, 제87조부터 제89조까지, 제91조, 제92조, 제171조부터 제173조까지, 제176조, 제177조, 제181조부터 제183조까지, 제288조, 제289조제3항, 제292조, 제310조부터 제316조까지 및 제322조부터 제327조까지의 규정",제44조,1.0,상법 규정의 준용|상호회사 운영 관련 상법 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사에 관한 사항,준용함,STRUCTURE,"「비송사건절차법」 제72조제1항ㆍ제2항, 제73조, 제77조, 제78조, 제80조, 제81조, 제84조, 제85조, 제90조부터 제100조까지, 제117조부터 제121조까지 및 제123조부터 제127조까지의 규정",제45조,1.0,상호회사|비송사건절차법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호회사,준용함,STRUCTURE,「상업등기법」 제3조,제45조의2,1.0,상업등기법 준용|상호회사 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사,준용함,STRUCTURE,「상업등기법」 제5조제2항ㆍ제3항,제45조의2,1.0,상업등기법 준용|상호회사 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사,준용함,STRUCTURE,「상업등기법」 제6조부터 제11조까지,제45조의2,1.0,상업등기법 준용|상호회사 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사,준용함,STRUCTURE,「상업등기법」 제14조,제45조의2,1.0,상업등기법 준용|상호회사 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사,준용함,STRUCTURE,「상업등기법」 제17조부터 제30조까지,제45조의2,1.0,상업등기법 준용|상호회사 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사,준용함,STRUCTURE,「상업등기법」 제53조부터 제55조까지,제45조의2,1.0,상업등기법 준용|상호회사 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사,준용함,STRUCTURE,「상업등기법」 제61조제2항,제45조의2,1.0,상업등기법 준용|상호회사 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사,준용함,STRUCTURE,"「상업등기법」 제66조, 제67조, 제94조, 제95조, 제102조",제45조의2,1.0,상업등기법 준용|상호회사 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사,준용함,STRUCTURE,「상업등기법」 제114조부터 제128조까지,제45조의2,1.0,상업등기법 준용|상호회사 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사,준용함,STRUCTURE,「상업등기법」 제131조,제45조의2,1.0,상업등기법 준용|상호회사 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사의 사원,제한함,ACTION,회사의 채권자에 대한 직접적인 의무,제46조,1.0,간접책임|의무의 부존재,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+상호회사의 채무에 관한 사원의 책임,제한함,ACTION,보험료,제47조,1.0,사원의 책임 범위|유한책임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+상호회사의 사원,책임이있음,SANCTION,상호회사의 채무,제47조,0.95,사원의 책임|채무에 관한 책임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+상호회사의 사원,금지함,ACTION,보험료의 납입에 관한 상계로써 회사에 대항하는 행위,제48조,1.0,상계의 금지|대항 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상계,제한함,ACTION,보험료의 납입,제48조,0.9,상계의 금지|보험료 납입,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,정함,LOGICAL,보험금액의 삭감에 관한 사항,제49조,1.0,보험금액의 삭감|정관에 의한 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험금액의 삭감에 관한 사항,조건임,LOGICAL,정관,제49조,0.9,정관 규정 사항|보험금액 삭감,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+생명보험 및 제3보험을 목적으로 하는 상호회사의 사원,허용함,ACTION,타인으로 하여금 그 권리와 의무를 승계하게 하는 것,제50조,1.0,사원의 권리·의무 승계|승계 허용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+생명보험 및 제3보험을 목적으로 하는 상호회사의 사원이 타인에게 권리와 의무를 승계하게 하는 행위,조건임,LOGICAL,회사의 승낙,제50조,1.0,회사의 승낙|승계의 전제조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+생명보험 및 제3보험을 목적으로 하는 상호회사의 사원,권한을가짐,ACTION,권리와 의무의 승계,제50조,0.9,승계 권한|권리 및 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+양수인,허용함,ACTION,양도인의 권리와 의무 승계,제51조,1.0,손해보험 목적의 양도|권리·의무 승계,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+양수인,절차를따름,ACTION,회사의 승낙,제51조,0.95,승낙 조건|승계 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상호회사의 사원,구성함,LOGICAL,손해보험 목적의 양도,제51조,0.9,양도 행위|보험의 목적 양도,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상호회사,준수함,ACTION,사원명부 기재 사항,제52조,1.0,사원명부 작성 의무|기재 사항 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사원명부,구성함,LOGICAL,사원의 이름과 주소,제52조,1.0,사원명부 구성 요소|인적 사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사원명부,구성함,LOGICAL,"각 사원의 보험계약의 종류, 보험금액 및 보험료",제52조,1.0,사원명부 구성 요소|보험계약 정보,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사,준용함,STRUCTURE,「상법」 제353조,제53조,1.0,입사청약서|사원에 대한 통지 및 최고,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험관계에 속하는 사항의 통지 및 최고,예외로함,LOGICAL,「상법」 제353조의 준용,제53조,0.95,보험관계 사항|준용 예외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사,정함,LOGICAL,사원총회를 갈음할 기관,제54조제1항,1.0,사원총회 대행기관 지정|정관을 통한 결정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+사원총회를 갈음할 기관,조건임,LOGICAL,정관,제54조제1항,0.9,정관에 의한 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제54조제1항에 따른 기관,준용함,STRUCTURE,사원총회에 관한 규정,제54조제2항,1.0,사원총회 대행기관|규정 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 사원,권한을가짐,ACTION,의결권,제55조,1.0,상호회사의 사원|의결권 보유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+정관의 특별한 규정,예외로함,LOGICAL,상호회사의 사원의 의결권,제55조,0.95,정관|의결권 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상호회사의 100분의 5 이상의 사원,요구함,ACTION,사원총회의 소집,제56조①,1.0,사원총회 소집청구권|소집 청구,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+상호회사의 100분의 5 이상의 사원,절차를따름,ACTION,회의의 목적과 그 소집의 이유를 적은 서면을 이사에게 제출,제56조①,0.95,소집 청구 절차|서면 제출,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+정관,정함,LOGICAL,사원총회 소집청구권 행사에 관한 다른 기준,제56조①,0.9,정관의 위임|권리 행사 기준,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제56조제1항의 총회소집청구권,준용함,STRUCTURE,상법 제366조제2항 및 제3항,제56조제2항,1.0,제1항의 경우|총회소집청구권 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호회사의 이사,준수함,ACTION,정관의 비치 의무,제57조①,1.0,서류의 비치 의무|정관,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사의 이사,준수함,ACTION,사원총회 및 이사회의 의사록의 비치 의무,제57조①,1.0,서류의 비치 의무|의사록,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사의 이사,준수함,ACTION,사원명부의 비치 의무,제57조①,1.0,서류의 비치 의무|사원명부,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+정관,절차를따름,ACTION,각 사무소,제57조①,0.9,비치 장소|각 사무소,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+사원총회 및 이사회의 의사록,절차를따름,ACTION,각 사무소,제57조①,0.9,비치 장소|각 사무소,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+사원명부,절차를따름,ACTION,주된 사무소,제57조①,0.9,비치 장소|주된 사무소,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호회사의 사원,허용함,ACTION,제57조제1항의 서류 열람 및 복사,제57조②,1.0,서류의 열람|서류의 복사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+채권자,허용함,ACTION,제57조제1항의 서류 열람 및 복사,제57조②,1.0,서류의 열람|서류의 복사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사의 사원,요구함,ACTION,제57조제1항의 서류 등본 또는 초본의 발급,제57조②,1.0,등본 발급 청구|초본 발급 청구|비용 납부,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+채권자,요구함,ACTION,제57조제1항의 서류 등본 또는 초본의 발급,제57조②,1.0,등본 발급 청구|초본 발급 청구|비용 납부,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사가 정한 비용,조건임,LOGICAL,제57조제1항의 서류 등본 또는 초본의 발급,제57조②,0.9,비용 납부 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사의 소수사원권의 행사,준용함,STRUCTURE,「금융회사의 지배구조에 관한 법률」 제33조,제58조,1.0,상호회사의 소수사원권|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 소수사원권의 행사,정함,LOGICAL,「금융회사의 지배구조에 관한 법률」 제33조 적용 시 “발행주식 총수”를 “사원 총수”로 간주함,제58조,0.95,용어의 해석|간주,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 소수사원권의 행사,정함,LOGICAL,「금융회사의 지배구조에 관한 법률」 제33조 적용 시 “주식을 대통령령으로 정하는 바에 따라 보유한 자”를 “사원”으로 간주함,제58조,0.95,용어의 해석|간주,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제59조①,준용함,STRUCTURE,"「상법」 제362조, 제363조제1항ㆍ제2항, 제364조, 제365조제1항ㆍ제3항, 제367조, 제368조제1항ㆍ제3항ㆍ제4항, 제371조제2항, 제372조, 제373조 및 제375조부터 제381조까지의 규정",제59조①,1.0,상호회사의 사원총회|상법 규정 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호회사의 사원총회,준용함,STRUCTURE,"「상법」 제362조, 제363조제1항ㆍ제2항, 제364조, 제365조제1항ㆍ제3항, 제367조, 제368조제1항ㆍ제3항ㆍ제4항, 제371조제2항, 제372조, 제373조 및 제375조부터 제381조까지의 규정",제59조①,0.95,사원총회 운영|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호회사의 이사,준용함,STRUCTURE,"「상법」 제382조, 제383조제2항ㆍ제3항, 제385조, 제386조, 제388조, 제389조, 제393조, 제395조, 제398조, 제399조제1항, 제401조제1항, 제407조 및 제408조",제59조②,1.0,상호회사 이사의 상법 준용|상법 규정의 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「금융회사의 지배구조에 관한 법률」 제33조,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제382조,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제385조,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제386조,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제388조,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제394조,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제399조제1항,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제401조제1항,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제407조,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제410조부터 제412조까지,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제412조의2부터 제412조의 4까지,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제413조,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제413조의2,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 감사,준용함,STRUCTURE,「상법」 제414조제3항,제59조제3항,1.0,상호회사 감사 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준수함,ACTION,손실보전준비금 적립,제60조①,1.0,손실보전준비금|잉여금 적립 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+손실보전준비금 적립,조건임,LOGICAL,각 사업연도의 잉여금,제60조①,0.95,잉여금|적립 재원,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+손실보전준비금,정의함,LOGICAL,손실을 보전하기 위한 준비금,제60조①,0.9,손실보전|준비금의 목적,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+정관,정함,LOGICAL,제60조제1항에 따른 손실보전준비금의 총액 및 매년 적립할 최저액,제60조②,1.0,손실보전준비금 적립 기준|준비금 총액|연간 최저 적립액,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제60조제1항에 따른 손실보전준비금의 총액 및 매년 적립할 최저액,근거함,STRUCTURE,제60조①,제60조②,0.95,손실보전준비금|적립 기준,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,금지함,ACTION,기금이자의 지급,제61조①,1.0,기금이자 지급 제한|손실보전 전 지급 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+기금이자의 지급,조건임,LOGICAL,손실보전,제61조①,0.95,손실보전 선행 조건|기금이자 지급 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,금지함,ACTION,기금의 상각 또는 잉여금의 분배,제61조②,1.0,기금이자 지급 제한|잉여금 분배 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+기금의 상각 또는 잉여금의 분배,조건임,LOGICAL,설립비용과 사업비의 전액 상각 및 제60조제1항에 따른 준비금 공제,제61조②,0.95,지급 제한 조건|선행 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+기금의 상각 또는 잉여금의 분배,참조함,STRUCTURE,제60조제1항,제61조②,1.0,준비금 공제 기준|준용 조항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사,위반함,SANCTION,제61조제1항 또는 제61조제2항,제61조③,1.0,기금이자의 지급|기금의 상각|잉여금의 분배,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사의 채권자,권한을가짐,ACTION,"기금이자의 지급, 기금의 상각 또는 잉여금의 분배에 대한 반환 청구",제61조③,1.0,반환 청구권|채권자 권리,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"기금이자의 지급, 기금의 상각 또는 잉여금의 분배",조건임,LOGICAL,상호회사의 제61조제1항 또는 제61조제2항 위반,제61조③,0.9,위반 행위|반환 청구 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사,준수함,ACTION,기금상각적립금 적립 의무,제62조,1.0,상호회사|기금상각적립금|적립 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,절차를따름,ACTION,기금 상각 시 상각 금액과 동일한 금액의 적립,제62조,0.95,기금 상각|적립 금액,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+기금 상각,조건임,LOGICAL,기금상각적립금 적립,제62조,0.9,기금 상각|적립 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 계산,준용함,STRUCTURE,「상법」 제447조,제64조,1.0,상법의 준용|상호회사의 계산,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 계산,준용함,STRUCTURE,「상법」 제447조의2부터 제447조의4까지,제64조,1.0,상법의 준용|상호회사의 계산,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 계산,준용함,STRUCTURE,「상법」 제448조부터 제450조까지,제64조,1.0,상법의 준용|상호회사의 계산,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 계산,준용함,STRUCTURE,「상법」 제452조,제64조,1.0,상법의 준용|상호회사의 계산,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 계산,준용함,STRUCTURE,「상법」 제468조,제64조,1.0,상법의 준용|상호회사의 계산,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,절차를따름,ACTION,사원총회의 결의,제65조제1항,1.0,정관 변경 절차|사원총회 결의 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 정관 변경,조건임,LOGICAL,사원총회의 결의,제65조제1항,0.95,정관 변경 요건|의사결정 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제65조제1항의 정관 변경,준용함,STRUCTURE,제55조,제65조제2항,1.0,정관 변경 절차|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제65조제1항의 정관 변경,준용함,STRUCTURE,상법 제363조제1항ㆍ제2항,제65조제2항,1.0,정관 변경 절차|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제65조제1항의 정관 변경,준용함,STRUCTURE,상법 제364조,제65조제2항,1.0,정관 변경 절차|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제65조제1항의 정관 변경,준용함,STRUCTURE,상법 제368조제3항ㆍ제4항,제65조제2항,1.0,정관 변경 절차|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제65조제1항의 정관 변경,준용함,STRUCTURE,상법 제371조제2항,제65조제2항,1.0,정관 변경 절차|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제65조제1항의 정관 변경,준용함,STRUCTURE,상법 제372조,제65조제2항,1.0,정관 변경 절차|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제65조제1항의 정관 변경,준용함,STRUCTURE,상법 제373조,제65조제2항,1.0,정관 변경 절차|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제65조제1항의 정관 변경,준용함,STRUCTURE,상법 제376조부터 제381조까지,제65조제2항,1.0,정관 변경 절차|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제65조제1항의 정관 변경,준용함,STRUCTURE,상법 제433조제2항,제65조제2항,1.0,정관 변경 절차|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 사원,준수함,ACTION,제66조 제1항 각 호의 퇴사 사유,제66조①,1.0,사원의 퇴사 사유|퇴사 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제66조 제1항 제1호,정함,LOGICAL,정관으로 정하는 사유의 발생,제66조①1,0.95,정관에 따른 퇴사 사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제66조 제1항 제2호,정함,LOGICAL,보험관계의 소멸,제66조①2,0.95,보험관계 소멸에 따른 퇴사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상호회사의 사원 사망,준용함,STRUCTURE,「상법」 제283조,제66조②,1.0,사원 사망 시 퇴사 처리|상법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사에서 퇴사한 사원,권한을가짐,ACTION,환급청구권,제67조①,1.0,사원의 퇴사|환급청구권,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+환급청구권,조건임,LOGICAL,정관이나 보험약관,제67조①,0.95,정관|보험약관,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상호회사에서 퇴사한 사원,요구함,ACTION,권리에 따른 금액의 환급,제67조①,1.0,금액 환급|청구권 행사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+회사,허용함,ACTION,제67조제1항의 금액에서 채무액을 공제함,제67조②,1.0,환급금 채무 공제|공제권,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+퇴사한 사원이 회사에 대하여 부담한 채무,조건임,LOGICAL,회사의 환급금 채무 공제,제67조②,0.95,채무 존재|공제 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제67조제1항의 금액,참조함,STRUCTURE,제67조①,제67조②,1.0,환급금 산정 기준,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준수함,ACTION,퇴사한 사원의 권리에 따른 금액의 환급기한,제68조①,1.0,상호회사|환급기한|사원 퇴사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사,절차를따름,ACTION,퇴사한 날이 속하는 사업연도가 종료한 날부터 3개월 이내 환급,제68조①,0.95,환급기한|사업연도 종료일|3개월 이내,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+환급기한,정함,LOGICAL,퇴사한 날이 속하는 사업연도가 종료한 날부터 3개월 이내,제68조①,0.9,환급기한|사업연도 종료,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+퇴사원의 환급청구권,조건임,LOGICAL,제68조제1항의 기간이 지난 후 2년 동안 행사하지 아니함,제68조②,1.0,환급청구권의 소멸시효|행사 기간 미충족,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제68조제1항의 기간이 지난 후 2년 동안 행사하지 아니한 퇴사원의 환급청구권,정함,LOGICAL,시효로 소멸함,제68조②,1.0,소멸시효 완성|권리 소멸,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+상호회사,절차를따름,ACTION,해산 결의 공고,제69조①,1.0,해산 결의|공고 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+해산 결의 공고,구성함,LOGICAL,결의의 요지 및 재무상태표,제69조①,0.95,공고 내용|결의 요지|재무상태표,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+해산 결의 공고,조건임,LOGICAL,제139조에 따른 인가,제69조①,0.9,인가 후 2주 이내|공고 시점 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제69조제1항의 해산 공고,준용함,STRUCTURE,제141조제2항부터 제4항까지,제69조②,1.0,해산 공고|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제69조제1항의 해산 공고,준용함,STRUCTURE,제145조,제69조②,1.0,해산 공고|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제69조제1항의 해산 공고,준용함,STRUCTURE,제149조,제69조②,1.0,해산 공고|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준용함,STRUCTURE,「상법」 제174조제3항,제70조①,1.0,상법 준용|상호회사 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준용함,STRUCTURE,「상법」 제175조제1항,제70조①,1.0,상법 준용|상호회사 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준용함,STRUCTURE,「상법」 제228조,제70조①,1.0,상법 준용|상호회사 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준용함,STRUCTURE,「상법」 제232조,제70조①,1.0,상법 준용|상호회사 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준용함,STRUCTURE,「상법」 제234조부터 제240조까지,제70조①,1.0,상법 준용|상호회사 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준용함,STRUCTURE,「상법」 제522조제1항ㆍ제2항,제70조①,1.0,상법 준용|상호회사 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준용함,STRUCTURE,「상법」 제526조제1항,제70조①,1.0,상법 준용|상호회사 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준용함,STRUCTURE,「상법」 제527조제1항ㆍ제2항,제70조①,1.0,상법 준용|상호회사 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준용함,STRUCTURE,「상법」 제528조제1항,제70조①,1.0,상법 준용|상호회사 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준용함,STRUCTURE,「상법」 제529조,제70조①,1.0,상법 준용|상호회사 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+「상법」 제528조제1항 중 “제317조”,간주함,LOGICAL,「보험업법」 제40조,제70조①,1.0,조문 갈음|준용 규정의 수정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상법 제175조제1항에 따른 선임,준용함,STRUCTURE,보험업법 제39조제2항,제70조제2항,1.0,상법상 선임 절차|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+상호회사,준수함,ACTION,이 관의 청산 규정,제71조,1.0,상호회사의 청산 의무|해산 시 청산 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사의 해산,조건임,LOGICAL,청산 의무 발생,제71조,0.9,해산 조건|청산 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+합병과 파산,예외로함,LOGICAL,이 관의 규정에 따른 청산,제71조,1.0,청산 예외 사유|합병|파산,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호회사의 청산인,절차를따름,ACTION,자산 처분의 순위,제72조①,1.0,자산 처분 절차|청산 순위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 청산인,준수함,ACTION,회사자산 처분 순위,제72조①,0.95,자산 처분|의무 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자산 처분의 순위,구성함,LOGICAL,일반채무의 변제,제72조①,1.0,제1순위|채무 변제,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자산 처분의 순위,구성함,LOGICAL,사원의 보험금액 및 제158조제2항에 따른 환급금 지급,제72조①,1.0,제2순위|사원 환급,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자산 처분의 순위,구성함,LOGICAL,기금의 상각,제72조①,1.0,제3순위|기금 상각,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,절차를따름,ACTION,제72조제1항에 따른 자산 처분,제72조②,1.0,자산 처분|선행 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 잔여 자산,조건임,LOGICAL,상호회사의 정관에 특별한 규정이 없는 경우,제72조②,0.95,정관의 특별 규정|분배 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사,준수함,ACTION,잉여금 분배 비율에 따른 사원 대상 잔여 자산 분배,제72조②,1.0,잔여 자산 분배|잉여금 분배 비율|사원,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 정관,우선함,LOGICAL,제72조제2항의 분배 방식,제72조②,0.9,정관의 특별 규정|분배 우선순위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호회사의 청산,준용함,STRUCTURE,상법 제56조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제57조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,금융회사의 지배구조에 관한 법률 제33조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제245조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제253조부터 제255조까지,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제259조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제260조 단서,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제264조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제328조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제362조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제367조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제373조 제2항,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제376조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제377조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제382조제2항,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제386조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제388조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제389조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제394조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제398조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제399조제1항,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제401조제1항,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제407조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제408조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제411조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제412조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제412조의2부터 제412조의4까지,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제413조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제414조제3항,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제448조부터 제450조까지,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제531조부터 제537조까지,제73조,1.0,상호회사의 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제539조제1항,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제540조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호회사의 청산,준용함,STRUCTURE,상법 제541조,제73조,1.0,상호회사 청산|준용규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,권한을가짐,ACTION,외국보험회사국내지점의 보험업의 허가취소,제74조①,1.0,금융위원회의 허가취소 권한|외국보험회사국내지점,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"외국보험회사의 본점이 합병, 영업양도 등으로 소멸한 경우",조건임,LOGICAL,금융위원회의 외국보험회사국내지점에 대한 보험업의 허가취소,제74조①제1호,0.95,허가취소 사유|본점 소멸,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"외국보험회사의 본점이 위법행위, 불건전한 영업행위 등으로 외국감독기관으로부터 제134조제2항에 따른 처분에 상당하는 조치를 받은 경우",조건임,LOGICAL,금융위원회의 외국보험회사국내지점에 대한 보험업의 허가취소,제74조①제2호,0.95,허가취소 사유|외국감독기관의 조치,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국보험회사의 본점이 휴업하거나 영업을 중지한 경우,조건임,LOGICAL,금융위원회의 외국보험회사국내지점에 대한 보험업의 허가취소,제74조①제3호,0.95,허가취소 사유|휴업 및 영업중지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,절차를따름,ACTION,청문,제74조①,1.0,허가취소 전 청문 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,권한을가짐,ACTION,외국보험회사국내지점의 영업정지 또는 그 밖에 필요한 조치,제74조②,1.0,영업정지|필요한 조치|공익 또는 보험계약자 보호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,권한을가짐,ACTION,외국보험회사국내지점의 보험업 허가취소,제74조②,1.0,청문|허가취소|공익 또는 보험계약자 보호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사국내지점,위반함,SANCTION,보험업법 또는 보험업법에 따른 명령이나 처분,제74조②제1호,1.0,법령 위반|명령 위반|처분 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사국내지점,위반함,SANCTION,금융소비자 보호에 관한 법률 또는 같은 법에 따른 명령이나 처분,제74조②제2호,1.0,금융소비자 보호법 위반|명령 위반|처분 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사 본점,위반함,SANCTION,본국의 법령,제74조②제3호,1.0,본국 법령 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사국내지점의 보험업 수행의 어려움,조건임,LOGICAL,"금융위원회의 영업정지, 조치 또는 허가취소",제74조②,0.9,보험업 수행의 어려움|인정 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사국내지점,보고함,REPORT,금융위원회,제74조제3항,1.0,외국보험회사 본점의 사유 발생 사실|7일 이내 보고 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사국내지점의 보고 의무,조건임,LOGICAL,외국보험회사의 본점이 제74조제1항 각 호의 어느 하나에 해당함,제74조제3항,0.95,본점의 결격사유 발생|보고 의무 발생 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사국내지점,준수함,ACTION,제74조제1항 각 호의 어느 하나에 해당하는 사유 발생 시 7일 이내 통보 절차,제74조제3항,0.9,보고 기한 준수|사유 발생일로부터 7일 이내,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사국내지점,준수함,ACTION,국내자산 보유의무,제75조①,1.0,국내자산 보유의무|자산 보유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+책임준비금 및 비상위험준비금에 상당하는 자산,근거함,STRUCTURE,제120조,제75조①,0.95,적립|준비금 산정 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+대통령령,정함,LOGICAL,대한민국에서 보유하여야 하는 자산의 종류 및 범위,제75조②,1.0,국내자산 보유의무 세부사항|자산의 종류 및 범위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제75조②,근거함,STRUCTURE,제75조①,제75조②,0.95,제1항에 따른 자산 보유의무|상위 조항 참조,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사국내지점,준용함,STRUCTURE,「상법」 제209조,제76조①,1.0,국내 대표자|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사국내지점의 대표자,권한을가짐,ACTION,대표자의 권리와 의무,제76조②,1.0,퇴임 후 권리와 의무의 지속|후임 대표자 등기 전까지 유효,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대표자의 권리와 의무,조건임,LOGICAL,「상법」 제614조제3항에 따른 후임 대표자의 이름 및 주소 등기,제76조②,0.95,등기 시까지 권한 유지|종기조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+외국보험회사국내지점의 대표자,간주함,LOGICAL,보험회사의 임원,제76조③,1.0,외국보험회사국내지점 대표자의 지위|임원 간주,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험회사의 임원,구성함,LOGICAL,외국보험회사국내지점의 대표자,제76조③,0.8,보험회사의 임원 구성|지위 정의,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,권한을가짐,ACTION,잔무를 처리할 자의 선임 또는 해임,제77조①,1.0,잔무처리자 선임 및 해임 권한|금융위원회의 재량권,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회가 필요하다고 인정하는 경우,조건임,LOGICAL,금융위원회의 잔무를 처리할 자의 선임 또는 해임,제77조①,1.0,선임 및 해임의 전제 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제4조에 따라 허가를 받은 외국보험회사의 본점,조건임,LOGICAL,"보험업의 폐업, 해산 또는 대한민국에서의 보험업 폐업 및 허가 취소",제77조①,0.95,잔무처리자 선임 사유|외국보험회사 본점의 상태 변화,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+잔무를 처리할 자,적용대상임,SCOPE,제77조①에 따른 선임 또는 해임,제77조①,0.9,잔무처리자의 지위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제77조제1항의 잔무처리자,준용함,STRUCTURE,제76조제1항,제77조②,1.0,잔무처리자|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제77조제1항의 잔무처리자,준용함,STRUCTURE,제157조,제77조②,1.0,잔무처리자|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제77조제1항의 잔무처리자 관련 규정,준용함,STRUCTURE,제160조,제77조③,1.0,잔무처리 시 준용 규정|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국상호회사 국내지점,준용함,STRUCTURE,제41조,제78조①,1.0,외국상호회사 국내지점의 등기|제41조 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국상호회사 국내지점의 대표자,절차를따름,ACTION,제78조 제2항에 따른 등기 신청 절차,제78조②,1.0,등기 신청|의무 이행,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국상호회사 국내지점의 대표자,준수함,ACTION,신청서에 대한민국에서의 주된 영업소와 대표자의 이름 및 주소를 기재할 의무,제78조②,1.0,신청서 작성|기재 사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국상호회사 국내지점의 대표자,충족함,ACTION,대한민국에 주된 영업소가 있다는 것을 인정할 수 있는 서류,제78조②제1호,1.0,첨부 서류|영업소 증빙,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국상호회사 국내지점의 대표자,충족함,ACTION,대표자의 자격을 인정할 수 있는 서류,제78조②제2호,1.0,첨부 서류|대표자 자격 증빙,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국상호회사 국내지점의 대표자,충족함,ACTION,회사의 정관이나 그 밖에 회사의 성격을 판단할 수 있는 서류,제78조②제3호,1.0,첨부 서류|회사 성격 증빙,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제78조제2항 각 호의 서류,조건임,LOGICAL,외국상호회사 본국의 관할 관청의 증명,제78조제3항,0.95,서류의 유효성 요건|증명 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국상호회사 국내지점,준용함,STRUCTURE,"「상법」 제1편제3장(제16조 제외), 제22조ㆍ제23조 및 제24조, 제26조, 제1편제5장ㆍ제6장, 제2편제5장(제90조 제외) 및 제177조",제79조①,1.0,상법의 준용|외국상호회사 국내지점의 법적 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국보험회사국내지점,준수함,ACTION,상법 제619조,제79조②,1.0,영업소 설치 시 상법 준용|상법 제619조 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+외국보험회사국내지점,준수함,ACTION,상법 제620조제1항,제79조②,1.0,영업소 설치 시 상법 준용|상법 제620조제1항 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+외국보험회사국내지점,준수함,ACTION,상법 제620조제2항,제79조②,1.0,영업소 설치 시 상법 준용|상법 제620조제2항 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+모집을 하는 자,준수함,ACTION,상법 제619조,제79조②,1.0,영업소 설치 시 상법 준용|상법 제619조 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+모집을 하는 자,준수함,ACTION,상법 제620조제1항,제79조②,1.0,영업소 설치 시 상법 준용|상법 제620조제1항 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+모집을 하는 자,준수함,ACTION,상법 제620조제2항,제79조②,1.0,영업소 설치 시 상법 준용|상법 제620조제2항 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상법의 준용,조건임,LOGICAL,외국보험회사국내지점 또는 모집을 하는 자의 영업소 설치,제79조②,0.9,영업소 설치 시 준용 조건 성립,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+외국상호회사 국내지점,준용함,STRUCTURE,"「비송사건절차법」 제72조제3항, 제101조제2항 및 제128조",제80조,1.0,비송사건절차법의 준용|절차적 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"「비송사건절차법」 제72조제3항, 제101조제2항 및 제128조",준용함,STRUCTURE,외국상호회사 국내지점,제80조,0.9,비송사건절차법의 준용|적용 범위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국상호회사의 국내지점,준용함,STRUCTURE,「상업등기법」 제3조,제80조의2,1.0,상업등기법 준용|등기 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외국상호회사의 국내지점,준용함,STRUCTURE,「상업등기법」 제5조제2항·제3항,제80조의2,1.0,상업등기법 준용|등기 사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외국상호회사의 국내지점,준용함,STRUCTURE,「상업등기법」 제7조부터 제11조까지,제80조의2,1.0,상업등기법 준용|등기 신청,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외국상호회사의 국내지점,준용함,STRUCTURE,「상업등기법」 제14조,제80조의2,1.0,상업등기법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외국상호회사의 국내지점,준용함,STRUCTURE,「상업등기법」 제17조부터 제19조까지,제80조의2,1.0,상업등기법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외국상호회사의 국내지점,준용함,STRUCTURE,「상업등기법」 제22조부터 제24조까지,제80조의2,1.0,상업등기법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외국상호회사의 국내지점,준용함,STRUCTURE,「상업등기법」 제26조부터 제30조까지,제80조의2,1.0,상업등기법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외국상호회사의 국내지점,준용함,STRUCTURE,"「상업등기법」 제53조, 제55조, 제61조제2항, 제66조, 제67조",제80조의2,1.0,상업등기법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외국상호회사의 국내지점,준용함,STRUCTURE,「상업등기법」 제113조부터 제119조까지,제80조의2,1.0,상업등기법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외국상호회사의 국내지점,준용함,STRUCTURE,「상업등기법」 제121조부터 제128조까지,제80조의2,1.0,상업등기법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외국상호회사의 국내지점,준용함,STRUCTURE,「상업등기법」 제131조,제80조의2,1.0,상업등기법 준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제81조의 적용 시 제141조제1항의 결의일,간주함,LOGICAL,이전계약서를 작성한 날,제81조,1.0,제141조제1항의 결의일 의제|이전계약서 작성 시점,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제81조의 적용 시 제142조 및 제144조제1항의 결의 시점,간주함,LOGICAL,이전계약서를 작성한 때,제81조,1.0,주주 총회등의 결의 시점 의제|이전계약서 작성 시점,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제81조의 적용 시 제146조제2항의 결의 후 시점,간주함,LOGICAL,이전계약서를 작성한 후,제81조,1.0,보험계약 이전의 결의 후 시점 의제|이전계약서 작성 시점,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제81조,준용함,STRUCTURE,"제141조, 제142조, 제144조제1항 및 제146조제2항",제81조,0.95,외국보험회사국내지점에 대한 적용|총회 결의 의제,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제81조의 적용 대상,적용대상임,SCOPE,외국보험회사국내지점,제81조,1.0,적용 주체|외국보험회사국내지점,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+외국보험회사 국내지점,예외로함,LOGICAL,제8조,제82조제1항,1.0,적용 제외|외국보험회사 국내지점,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사 국내지점,예외로함,LOGICAL,제138조 및 제139조 중 해산 및 합병에 관한 부분,제82조제1항,1.0,적용 제외|해산 및 합병,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사 국내지점,예외로함,LOGICAL,제141조제4항,제82조제1항,1.0,적용 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사 국내지점,예외로함,LOGICAL,제148조,제82조제1항,1.0,적용 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사 국내지점,예외로함,LOGICAL,제149조,제82조제1항,1.0,적용 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사 국내지점,예외로함,LOGICAL,제151조부터 제154조까지,제82조제1항,1.0,적용 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사 국내지점,예외로함,LOGICAL,제156조,제82조제1항,1.0,적용 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사 국내지점,예외로함,LOGICAL,제157조,제82조제1항,1.0,적용 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사 국내지점,예외로함,LOGICAL,제159조부터 제161조까지,제82조제1항,1.0,적용 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국보험회사국내지점,예외로함,LOGICAL,제8장 중 총회의 결의에 관한 규정,제82조②,1.0,외국보험회사국내지점|총회 결의 규정 적용 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험 모집 자격,정함,LOGICAL,모집할 수 있는 자의 요건,제83조①,1.0,보험 모집 자격|모집 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+모집할 수 있는 자,구성함,LOGICAL,보험설계사,제83조①,1.0,보험 모집 자격|모집 주체,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+모집할 수 있는 자,구성함,LOGICAL,보험대리점,제83조①,1.0,보험 모집 자격|모집 주체,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+모집할 수 있는 자,구성함,LOGICAL,보험중개사,제83조①,1.0,보험 모집 자격|모집 주체,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+모집할 수 있는 자,구성함,LOGICAL,보험회사의 임원 또는 직원,제83조①,1.0,보험 모집 자격|모집 주체,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사의 임원,제외함,LOGICAL,"대표이사, 사외이사, 감사 및 감사위원",제83조①,1.0,임원 범위 제외|보험 모집 자격,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관보험대리점등,금지함,ACTION,금융기관 소속 임직원이 아닌 자로 하여금 모집을 하게 하는 행위,제83조②,1.0,금융기관보험대리점등의 모집 행위 제한|모집 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관보험대리점등,금지함,ACTION,금융기관 소속 임직원이 아닌 자로 하여금 보험계약 체결과 관련한 상담 또는 소개를 하게 하는 행위,제83조②,1.0,금융기관보험대리점등의 모집 행위 제한|상담 및 소개 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관보험대리점등,금지함,ACTION,금융기관 소속 임직원이 아닌 자에게 상담 또는 소개의 대가를 지급하는 행위,제83조②,1.0,금융기관보험대리점등의 모집 행위 제한|대가 지급 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관보험대리점등의 모집 행위 제한,조건임,LOGICAL,대통령령으로 정하는 바,제83조②,0.9,대통령령 준수|행위 제한의 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관보험대리점등,준수함,ACTION,제91조에 따른 금융기관보험대리점등의 규정,제83조②,0.9,제91조 참조|금융기관보험대리점등의 지위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사등,절차를따름,ACTION,금융위원회,제84조①,0.95,등록 기관|금융위원회 등록 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+보험회사등,준수함,ACTION,제84조①에 따른 보험설계사 등록 의무,제84조①,0.9,법적 의무|보험설계사 등록,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+보험설계사 등록 결격사유,정함,LOGICAL,보험설계사가 되지 못하는 자,제84조②,1.0,보험설계사 등록 결격사유|등록 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+피성년후견인 또는 피한정후견인,제한함,ACTION,보험설계사 등록,제84조②제1호,1.0,결격사유|피성년후견인|피한정후견인,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+파산선고를 받은 자로서 복권되지 아니한 자,제한함,ACTION,보험설계사 등록,제84조②제2호,1.0,결격사유|파산선고|미복권자,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험업법 또는 금융소비자 보호에 관한 법률에 따라 벌금 이상의 형을 선고받고 그 집행이 끝나거나 면제된 날부터 2년이 지나지 아니한 자,제한함,ACTION,보험설계사 등록,제84조②제3호,1.0,결격사유|벌금형|집행 종료/면제,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험업법 또는 금융소비자 보호에 관한 법률에 따라 금고 이상의 형의 집행유예를 선고받고 그 유예기간 중에 있는 자,제한함,ACTION,보험설계사 등록,제84조②제4호,1.0,결격사유|금고 이상의 형|집행유예,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험업법에 따라 보험설계사·보험대리점 또는 보험중개사의 등록이 취소된 후 2년이 지나지 아니한 자,제한함,ACTION,보험설계사 등록,제84조②제5호,1.0,결격사유|등록취소|취소 후 경과기간,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험업법에 따라 보험설계사·보험대리점 또는 보험중개사 등록취소 처분을 2회 이상 받고 최종 등록취소 처분을 받은 날부터 3년이 지나지 아니한 자,제한함,ACTION,보험설계사 등록,제84조②제6호,1.0,결격사유|2회 이상 등록취소|누적 취소,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험업법 또는 금융소비자 보호에 관한 법률에 따른 과태료·과징금·업무정지 및 등록취소 처분을 받은 보험대리점·보험중개사 소속의 임직원(책임 있는 자)으로서 처분일로부터 2년이 지나지 아니한 자,제한함,ACTION,보험설계사 등록,제84조②제7호,1.0,결격사유|소속 임직원 책임|행정처분,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+영업에 관하여 성년자와 같은 능력을 가지지 아니한 미성년자로서 그 법정대리인이 제84조②제1호부터 제7호에 해당하는 자,제한함,ACTION,보험설계사 등록,제84조②제8호,1.0,결격사유|미성년자|법정대리인 결격,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+법인 또는 법인이 아닌 사단이나 재단으로서 그 임원이나 관리인 중에 제84조②제1호부터 제7호에 해당하는 자가 있는 자,제한함,ACTION,보험설계사 등록,제84조②제9호,1.0,결격사유|법인/단체|임원 결격,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"모집과 관련하여 받은 보험료, 대출금 또는 보험금을 다른 용도로 유용한 후 3년이 지나지 아니한 자",제한함,ACTION,보험설계사 등록,제84조②제10호,1.0,결격사유|자금 유용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,보험설계사의 구분ㆍ등록요건ㆍ영업기준 및 영업범위 등에 관한 사항,제84조③,1.0,보험설계사 등록 관련 사항 위임|대통령령에 의한 세부사항 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험설계사의 구분ㆍ등록요건ㆍ영업기준 및 영업범위 등에 관한 사항,위임함,STRUCTURE,대통령령,제84조③,0.95,위임 규정|보험설계사 운영 기준,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사등,금지함,ACTION,다른 보험회사등에 소속된 보험설계사에 대한 모집 위탁,제85조①,1.0,보험설계사 모집 위탁 제한|모집 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험설계사,금지함,ACTION,자기가 소속된 보험회사등 이외의 자를 위한 모집,제85조②,1.0,보험설계사의 모집 제한|소속 외 모집 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험설계사,위반함,SANCTION,자기가 소속된 보험회사등 이외의 자를 위한 모집,제85조②,0.9,보험설계사의 모집 제한|위반 행위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+다음 각 호의 어느 하나에 해당하는 경우,예외로함,LOGICAL,제85조제1항 및 제85조제2항,제85조제3항,1.0,보험설계사의 모집 제한 예외|적용 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+생명보험회사 또는 제3보험업을 전업으로 하는 보험회사에 소속된 보험설계사가 1개의 손해보험회사를 위하여 모집을 하는 경우,예외로함,LOGICAL,제85조제1항 및 제85조제2항,제85조제3항제1호,1.0,보험설계사의 모집 제한 예외|교차모집,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+손해보험회사 또는 제3보험업을 전업으로 하는 보험회사에 소속된 보험설계사가 1개의 생명보험회사를 위하여 모집을 하는 경우,예외로함,LOGICAL,제85조제1항 및 제85조제2항,제85조제3항제2호,1.0,보험설계사의 모집 제한 예외|교차모집,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+생명보험회사나 손해보험회사에 소속된 보험설계사가 1개의 제3보험업을 전업으로 하는 보험회사를 위하여 모집을 하는 경우,예외로함,LOGICAL,제85조제1항 및 제85조제2항,제85조제3항제3호,1.0,보험설계사의 모집 제한 예외|교차모집,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제3항을 적용받는 보험회사 및 보험설계사,준수함,ACTION,대통령령으로 정하는 모집 시 준수 사항,제85조④,1.0,보험설계사에 의한 모집 제한|모집 시 준수 사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험설계사에 의한 모집 제한 사항,위임함,STRUCTURE,대통령령,제85조④,0.95,모집 시 준수 사항|위임 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사등,금지함,ACTION,보험설계사에 대한 불공정 행위,제85조의3①,1.0,보험설계사 모집 위탁 시 불공정 행위 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사등,금지함,ACTION,보험모집 위탁계약서 미교부,제85조의3①1호,1.0,위탁계약서 교부 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사등,금지함,ACTION,위탁계약서상 계약사항 미이행,제85조의3①2호,1.0,위탁계약 내용 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사등,금지함,ACTION,위탁계약서상 해지요건 외 사유로 인한 위탁계약 해지,제85조의3①3호,1.0,임의적 위탁계약 해지 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사등,금지함,ACTION,정당한 사유 없는 보험설계사의 위탁계약 해지 요청 거부,제85조의3①4호,1.0,보험설계사의 해지권 보장,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사등,금지함,ACTION,위탁계약서 외 업무 강요,제85조의3①5호,1.0,위탁업무 범위 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사등,금지함,ACTION,정당한 사유 없는 수수료 미지급 또는 지연 지급,제85조의3①6호,1.0,수수료 지급 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사등,금지함,ACTION,정당한 사유 없는 지급 수수료 환수,제85조의3①7호,1.0,수수료 환수 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사등,금지함,ACTION,보험료 대납 강요,제85조의3①8호,1.0,보험료 대납 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+불공정한 행위,정함,LOGICAL,대통령령,제85조의3①9호,0.9,위임 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험협회,권한을가짐,ACTION,보험회사등이 지켜야 할 규약,제85조의3②,1.0,보험협회|규약 제정 권한|불공정한 모집위탁행위 방지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험협회,정함,LOGICAL,보험회사등이 지켜야 할 규약,제85조의3②,0.95,보험협회|규약 정함|보험회사등의 준수 사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사등이 지켜야 할 규약,근거함,STRUCTURE,보험설계사에 대한 보험회사등의 불공정한 모집위탁행위 방지,제85조의3②,0.9,규약의 목적|불공정 모집위탁행위 방지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험협회,절차를따름,ACTION,금융위원회가 정하여 고시하는 의견 수렴 절차,제85조의3③,1.0,보험협회|의견 수렴 절차|금융위원회 고시,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험협회,준수함,ACTION,제85조의3제2항에 따른 규약의 제정·개정 또는 폐지 시 의견 수렴 의무,제85조의3③,0.95,규약 제·개정·폐지|의견 수렴,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제85조의3제2항에 따른 규약,근거함,STRUCTURE,제85조의3③,제85조의3③,1.0,규약|상위 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험회사,준수함,ACTION,고객응대직원에 대한 보호 조치 의무,제85조의4①,1.0,고객응대직원 보호|의무 이행,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+보험회사,보장함,ACTION,고객으로부터의 분리 및 업무담당자 교체,제85조의4①제1호,1.0,직원 요청 시 조치|고객 분리|업무담당자 교체,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+보험회사,보장함,ACTION,직원에 대한 치료 및 상담 지원,제85조의4①제2호,1.0,치료 지원|상담 지원,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+보험회사,정함,LOGICAL,고객을 직접 응대하는 직원을 위한 상시적 고충처리 기구 마련,제85조의4①제3호,1.0,고충처리 기구|상시적 운영,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+고충처리위원을 두는 경우,조건임,LOGICAL,전담 고충처리위원의 선임 또는 위촉,제85조의4①제3호 단서,0.95,근로자참여 및 협력증진에 관한 법률 제26조 준용|전담 위원 선임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+대통령령,위임함,STRUCTURE,그 밖에 직원의 보호를 위하여 필요한 조치,제85조의4①제4호,1.0,법적 조치 위임|추가 보호 조치,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+직원,요구함,ACTION,보험회사에 대한 제85조의4제1항 각 호의 조치,제85조의4②,1.0,고객응대직원의 보호 조치 요구권|보호 조치 요구,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제85조의4제1항 각 호의 조치,근거함,STRUCTURE,제85조의4,제85조의4②,0.9,보호 조치 내용|법적 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,금지함,ACTION,제85조의4제2항에 따른 직원의 요구를 이유로 직원에게 불이익을 주는 행위,제85조의4③,1.0,고객응대직원 불이익 금지|보호 조치 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제85조의4제2항에 따른 직원의 요구,조건임,LOGICAL,보험회사의 직원 불이익 금지,제85조의4③,0.9,불이익 금지의 조건|직원의 요구권,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험설계사 등록 취소,조건임,LOGICAL,제84조제2항 각 호의 어느 하나에 해당하는 경우,제86조①제1호,0.95,등록 취소 사유|결격사유 발생,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험설계사 등록 취소,조건임,LOGICAL,등록 당시 제84조제2항 각 호의 어느 하나에 해당하는 자이었음이 밝혀진 경우,제86조①제2호,0.95,등록 취소 사유|결격사유 존재,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험설계사 등록 취소,조건임,LOGICAL,거짓이나 그 밖의 부정한 방법으로 보험업법에 따른 등록을 한 경우,제86조①제3호,0.95,등록 취소 사유|부정한 등록,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험설계사 등록 취소,조건임,LOGICAL,보험업법에 따라 업무정지 처분을 2회 이상 받은 경우,제86조①제4호,0.95,등록 취소 사유|업무정지 누적,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,권한을가짐,ACTION,보험설계사 업무정지,제86조②,1.0,보험설계사 업무정지|금융위원회의 권한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,권한을가짐,ACTION,보험설계사 등록 취소,제86조②,1.0,보험설계사 등록 취소|금융위원회의 권한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험설계사 업무정지,조건임,LOGICAL,보험설계사의 보험업법 규정 위반,제86조②제1호,0.95,업무정지 사유|보험업법 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험설계사 업무정지,조건임,LOGICAL,보험계약자 등의 제102조의2 위반,제86조②제2호,0.95,업무정지 사유|제102조의2 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험설계사 업무정지,조건임,LOGICAL,제102조의3 위반,제86조②제3호,0.95,업무정지 사유|제102조의3 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험설계사 업무정지,조건임,LOGICAL,보험업법에 따른 명령 또는 처분 위반,제86조②제4호,0.95,업무정지 사유|명령 및 처분 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험설계사 업무정지,조건임,LOGICAL,보험업법에 따른 과태료 처분 2회 이상,제86조②제5호,0.95,업무정지 사유|과태료 누적,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험설계사 등록 취소,조건임,LOGICAL,금융소비자 보호에 관한 법률 제51조제1항제3호부터 제5호 위반,제86조②제6호,0.9,등록 취소 사유|금융소비자보호법 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험설계사 업무정지,조건임,LOGICAL,금융소비자 보호에 관한 법률 제51조제2항 대통령령 정하는 경우,제86조②제7호,0.9,업무정지 사유|금융소비자보호법 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+청문,조건임,LOGICAL,제86조제1항 또는 제2항에 따른 등록 취소 및 업무정지,제86조③,0.95,선행 절차|행정 처분 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제86조제1항 또는 제2항에 따른 등록 취소 및 업무정지,근거함,STRUCTURE,제86조③,제86조③,0.9,처분 근거|등록 취소 및 업무정지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,통보함,REPORT,보험설계사,제86조④,1.0,등록 취소 이유 통지|업무 정지 이유 통지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,통보함,REPORT,보험회사등,제86조④,1.0,등록 취소 이유 통지|업무 정지 이유 통지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,절차를따름,ACTION,보험설계사의 등록 취소 또는 업무의 정지,제86조④,0.9,지체 없이 문서로 통지|이유를 적은 문서,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험대리점이 되려는 자,절차를따름,ACTION,대통령령으로 정하는 등록 절차,제87조①,1.0,보험대리점 등록|등록 절차 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험대리점이 되려는 자,요구함,ACTION,금융위원회,제87조①,0.95,보험대리점 등록|등록 신청,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험대리점 등록,조건임,LOGICAL,개인과 법인의 구분,제87조①,0.9,보험대리점 등록|등록 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험대리점 등록 결격사유,정함,LOGICAL,보험대리점이 되지 못하는 자,제87조②,1.0,보험대리점 등록 결격사유|결격사유의 범위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제84조제2항 각 호의 어느 하나에 해당하는 자,적용대상임,SCOPE,보험대리점 등록 결격사유,제87조②제1호,1.0,제84조제2항 해당자|결격사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험설계사 또는 보험중개사로 등록된 자,적용대상임,SCOPE,보험대리점 등록 결격사유,제87조②제2호,1.0,보험설계사|보험중개사|결격사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+다른 보험회사등의 임직원,적용대상임,SCOPE,보험대리점 등록 결격사유,제87조②제3호,1.0,보험회사 임직원|결격사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+외국의 법령에 따라 제84조제2항 각 호의 어느 하나에 해당하는 것으로 취급되는 자,적용대상임,SCOPE,보험대리점 등록 결격사유,제87조②제4호,1.0,외국 법령상 결격자|결격사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+경쟁을 실질적으로 제한하는 등 불공정한 모집행위를 할 우려가 있는 자로서 대통령령으로 정하는 자,적용대상임,SCOPE,보험대리점 등록 결격사유,제87조②제5호,1.0,불공정 모집행위 우려자|대통령령 정함,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험대리점이 되고자 하는 자,위반함,SANCTION,보험대리점 등록 결격사유,제87조②,0.9,보험대리점 등록 제한|결격사유 해당,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,권한을가짐,ACTION,보험대리점의 영업보증금 예탁,제87조③,1.0,금융위원회의 영업보증금 예탁 요구 권한|보험대리점 등록 관련 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+보험대리점의 영업보증금 예탁,조건임,LOGICAL,제87조①에 따른 보험대리점 등록,제87조③,0.9,등록된 보험대리점의 의무|영업보증금 예탁 대상,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+보험대리점,준수함,ACTION,금융위원회가 지정하는 기관에 영업보증금을 예탁함,제87조③,0.95,보험대리점의 영업보증금 예탁 의무|지정기관 예탁,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+대통령령,위임함,STRUCTURE,"보험대리점의 구분, 등록요건, 영업기준 및 영업보증금의 한도액 등에 관한 사항",제87조④,1.0,보험대리점 등록 사항의 위임|대통령령에 의한 세부사항 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+"보험대리점의 구분, 등록요건, 영업기준 및 영업보증금의 한도액 등에 관한 사항",정함,LOGICAL,대통령령,제87조④,0.9,보험대리점 등록 세부사항|위임된 규정 내용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+법인보험대리점 임원 자격 제한 대상자,금지함,ACTION,법인보험대리점 임원,제87조의2①,1.0,임원 임용 제한|결격사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법인보험대리점 임원 자격 제한 대상자,조건임,LOGICAL,「금융회사의 지배구조에 관한 법률」 제5조제1항제1호·제2호 및 제4호에 해당하는 자,제87조의2①제1호,1.0,금융회사 지배구조법상 결격사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법인보험대리점 임원 자격 제한 대상자,조건임,LOGICAL,보험업법 제84조제2항제5호부터 제7호까지에 해당하는 자,제87조의2①제2호,1.0,보험업법상 결격사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법인보험대리점 임원 자격 제한 대상자,조건임,LOGICAL,금고 이상의 실형 선고 후 집행 종료 또는 면제된 날부터 3년이 지나지 아니한 자,제87조의2①제3호,1.0,형사처벌 기록에 따른 결격사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법인보험대리점 임원 자격 제한 대상자,조건임,LOGICAL,보험업법 또는 「금융소비자 보호에 관한 법률」에 따라 벌금 이상의 형을 선고받고 그 집행이 끝나거나 면제된 날부터 3년이 지나지 아니한 자,제87조의2①제4호,1.0,보험업법 및 금융소비자보호법 위반에 따른 결격사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법인보험대리점,정의함,LOGICAL,법인인 보험대리점,제87조의2①,1.0,용어의 정의,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,위임함,STRUCTURE,제87조의2제1항에 따른 법인보험대리점 임원의 자격요건에 관한 구체적인 사항,제87조의2②,1.0,법인보험대리점 임원의 자격요건|위임 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제87조의2제1항에 따른 법인보험대리점 임원의 자격요건,정함,LOGICAL,대통령령,제87조의2②,0.9,자격요건의 구체적 사항|법적 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+법인보험대리점,준수함,ACTION,대통령령으로 정하는 바에 따른 공시 및 통보 절차,제87조의3②,1.0,공시 의무|통보 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법인보험대리점,보고함,REPORT,금융위원회,제87조의3②,1.0,경영현황 등 업무상 주요 사항|통보,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+경영현황 등 업무상 주요 사항,조건임,LOGICAL,대통령령으로 정하는 바,제87조의3②,0.9,공시 대상|대통령령,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,경영현황 등 업무상 주요 사항,제87조의3②,0.95,공시 대상 범위|위임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,시정함,ACTION,보험대리점 등록,제88조①,1.0,보험대리점 등록취소|등록취소 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험대리점 등록취소,조건임,LOGICAL,제87조제2항 각 호의 어느 하나에 해당하는 경우,제88조①1,0.95,등록취소 사유|자격요건 미달,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험대리점 등록취소,조건임,LOGICAL,등록 당시 제87조제2항 각 호의 어느 하나에 해당하는 자이었음이 밝혀진 경우,제88조①2,0.95,등록취소 사유|결격사유 발견,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험대리점 등록취소,조건임,LOGICAL,거짓이나 그 밖에 부정한 방법으로 제87조에 따른 등록을 한 경우,제88조①3,0.95,등록취소 사유|부정한 등록,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험대리점 등록취소,조건임,LOGICAL,제87조의3제1항을 위반한 경우,제88조①4,0.95,등록취소 사유|업무범위 제한 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험대리점 등록취소,조건임,LOGICAL,제101조를 위반한 경우,제88조①5,0.95,등록취소 사유|법령 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,권한을가짐,ACTION,보험대리점의 업무정지 및 등록취소,제88조②,1.0,금융위원회의 권한|업무정지|등록취소,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,조건임,LOGICAL,보험대리점이 다음 각 호의 어느 하나에 해당하는 경우,제88조②,1.0,업무정지 및 등록취소의 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험대리점의 업무정지 및 등록취소,정함,LOGICAL,6개월 이내의 기간,제88조②,0.95,업무정지 기간의 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험대리점,위반함,SANCTION,보험업법의 모집 관련 규정,제88조②제1호,1.0,모집 규정 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"보험계약자, 피보험자 또는 보험금을 취득할 자",위반함,SANCTION,보험업법 제102조의2,제88조②제2호,1.0,제102조의2 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험대리점,위반함,SANCTION,보험업법 제102조의3,제88조②제3호,1.0,제102조의3 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험대리점,위반함,SANCTION,보험업법에 따른 명령 또는 처분,제88조②제4호,1.0,명령 및 처분 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험대리점,위반함,SANCTION,금융소비자 보호에 관한 법률 제51조제1항제3호부터 제5호,제88조②제5호,1.0,금융소비자보호법 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,제한함,ACTION,금융소비자 보호에 관한 법률 제51조제2항 관련 업무정지,제88조②제6호,0.9,업무정지 명령으로 한정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험대리점 소속 보험설계사,위반함,SANCTION,"보험업법 모집 규정, 명령/처분 위반, 금융소비자보호법 위반 등",제88조②제7호,0.95,소속 설계사의 위반 행위로 인한 대리점 제재,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험대리점의 등록취소,준용함,STRUCTURE,제86조제3항 및 제4항,제88조제3항,1.0,보험대리점 등록취소 준용|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험중개사가 되려는 자,절차를따름,ACTION,금융위원회,제89조①,1.0,보험중개사 등록|등록 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험중개사가 되려는 자의 등록,조건임,LOGICAL,대통령령으로 정하는 바,제89조①,0.95,등록 기준|대통령령 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험중개사가 되려는 자의 등록,구성함,LOGICAL,개인과 법인의 구분,제89조①,0.9,등록 구분|개인 및 법인,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제89조제2항 각 호의 어느 하나에 해당하는 자,금지함,ACTION,보험중개사 등록,제89조②,1.0,보험중개사 등록 결격사유|보험중개사 등록 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제89조제2항제1호,참조함,STRUCTURE,제84조제2항 각 호,제89조②,1.0,보험중개사 등록 결격사유|제84조제2항 참조,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제89조제2항제2호,정함,LOGICAL,보험설계사 또는 보험대리점으로 등록된 자,제89조②,0.95,보험중개사 등록 결격사유|중복 등록 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제89조제2항제3호,정함,LOGICAL,다른 보험회사등의 임직원,제89조②,0.95,보험중개사 등록 결격사유|겸직 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제89조제2항제4호,참조함,STRUCTURE,제87조제2항제4호 및 제5호,제89조②,1.0,보험중개사 등록 결격사유|제87조제2항 참조,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제89조제2항제5호,정함,LOGICAL,부채가 자산을 초과하는 법인,제89조②,0.95,보험중개사 등록 결격사유|재무 건전성 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,권한을가짐,ACTION,보험중개사의 영업보증금 예탁 요구,제89조③,1.0,영업보증금 예탁|손해배상 보장,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+금융위원회,권한을가짐,ACTION,보험 가입 조치 요구,제89조③,1.0,보험 가입|손해배상 보장,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+금융위원회,권한을가짐,ACTION,그 밖에 필요한 조치,제89조③,1.0,기타 필요 조치|손해배상 보장,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+보험중개사,준수함,ACTION,제89조①에 따른 등록,제89조③,0.9,보험중개사 등록|등록된 보험중개사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+영업보증금 예탁,조건임,LOGICAL,보험계약 체결 중개 관련 손해 배상 보장,제89조③,0.9,손해배상 보장|영업보증금,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+대통령령,정함,LOGICAL,"보험중개사의 구분, 등록요건, 영업기준 및 영업보증금의 한도액 등",제89조④,1.0,보험중개사 등록 세부사항|위임사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+"보험중개사의 구분, 등록요건, 영업기준 및 영업보증금의 한도액 등",근거함,STRUCTURE,대통령령,제89조④,0.9,보험중개사 등록 규정|위임 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+다음 각 호의 어느 하나에 해당하는 자,금지함,ACTION,법인보험중개사의 임원,제89조의2①,1.0,법인보험중개사 임원 자격 제한|임원 임용 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+다음 각 호의 어느 하나에 해당하는 자,제한함,ACTION,법인보험중개사의 임원,제89조의2①,0.9,자격 제한|결격사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+「금융회사의 지배구조에 관한 법률」 제5조제1항제1호ㆍ제2호 및 제4호에 해당하는 자,제한함,ACTION,법인보험중개사의 임원,제89조의2①제1호,1.0,금융회사 지배구조법상 결격사유|임원 자격 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제84조제2항제5호부터 제7호까지에 해당하는 자,제한함,ACTION,법인보험중개사의 임원,제89조의2①제2호,1.0,보험업법상 결격사유|임원 자격 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금고 이상의 실형을 선고받고 그 집행이 끝나거나 집행이 면제된 날부터 3년이 지나지 아니한 자,제한함,ACTION,법인보험중개사의 임원,제89조의2①제3호,1.0,형사처벌에 따른 결격사유|임원 자격 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험업법 또는 「금융소비자 보호에 관한 법률」에 따라 벌금 이상의 형을 선고받고 그 집행이 끝나거나 집행이 면제된 날부터 3년이 지나지 아니한 자,제한함,ACTION,법인보험중개사의 임원,제89조의2①제4호,1.0,법률 위반에 따른 결격사유|임원 자격 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,제89조의2제1항에 따른 법인보험중개사 임원의 자격요건에 관한 구체적인 사항,제89조의2②,1.0,법인보험중개사 임원의 자격요건|구체적 사항 위임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제89조의2제1항에 따른 법인보험중개사 임원의 자격요건,위임함,STRUCTURE,대통령령,제89조의2②,0.95,자격요건 세부사항|위임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+법인보험중개사,금지함,ACTION,보험계약의 모집 업무 이외의 업무,제89조의3①,1.0,업무범위 제한|금지업무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 업무,예외로함,LOGICAL,보험계약의 모집 업무 이외의 업무에 대한 금지,제89조의3①,0.95,보험계약자 보호|허용업무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 업무,조건임,LOGICAL,보험계약자 보호 등을 해칠 우려가 없는 업무,제89조의3①,0.9,업무 허용 요건|보험계약자 보호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+법인보험중개사,준수함,ACTION,대통령령으로 정하는 바,제89조의3②,1.0,공시 절차 준수|대통령령 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법인보험중개사,보고함,REPORT,금융위원회,제89조의3②,1.0,업무상 주요사항 통보|금융위원회 보고,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+경영현황 등 대통령령으로 정하는 업무상 주요사항,정함,LOGICAL,대통령령,제89조의3②,0.9,공시 대상 사항의 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험중개사 등록취소,조건임,LOGICAL,제89조제2항 각 호의 어느 하나에 해당하는 경우,제90조제1항제1호,0.95,등록취소 사유|자격요건 미달,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험중개사 등록취소,조건임,LOGICAL,등록 당시 제89조제2항 각 호의 어느 하나에 해당하는 자이었음이 밝혀진 경우,제90조제1항제2호,0.95,등록취소 사유|허위 등록,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험중개사 등록취소,조건임,LOGICAL,거짓이나 그 밖의 부정한 방법으로 제89조에 따른 등록을 한 경우,제90조제1항제3호,0.95,등록취소 사유|부정한 방법,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험중개사 등록취소,조건임,LOGICAL,제89조의3제1항을 위반한 경우,제90조제1항제3의2호,0.95,등록취소 사유|업무범위 제한 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험중개사 등록취소,조건임,LOGICAL,제101조를 위반한 경우,제90조제1항제4호,0.95,등록취소 사유|법령 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험중개사 등록취소,예외로함,LOGICAL,일시적으로 부채가 자산을 초과하는 법인으로서 대통령령으로 정하는 법인,제90조제1항제1호 단서,0.9,등록취소 예외|자산부채 비율,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,권한을가짐,ACTION,보험중개사의 업무정지(6개월 이내의 기간),제90조②,1.0,업무정지 명령|6개월 이내의 기간,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,권한을가짐,ACTION,보험중개사의 등록취소,제90조②,1.0,등록취소,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험중개사의 업무정지 또는 등록취소,조건임,LOGICAL,보험중개사가 모집에 관한 보험업법 규정을 위반한 경우,제90조②제1호,1.0,모집 관련 규정 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험중개사의 업무정지 또는 등록취소,조건임,LOGICAL,"보험계약자, 피보험자 또는 보험금을 취득할 자로서 제102조의2를 위반한 경우",제90조②제2호,1.0,제102조의2 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험중개사의 업무정지 또는 등록취소,조건임,LOGICAL,제102조의3을 위반한 경우,제90조②제3호,1.0,제102조의3 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험중개사의 업무정지 또는 등록취소,조건임,LOGICAL,보험업법에 따른 명령이나 처분을 위반한 경우,제90조②제4호,1.0,명령 및 처분 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험중개사의 업무정지 또는 등록취소,조건임,LOGICAL,금융소비자 보호에 관한 법률 제51조제1항제3호부터 제5호까지에 해당하는 경우,제90조②제5호,1.0,금융소비자 보호법 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험중개사의 업무정지,조건임,LOGICAL,금융소비자 보호에 관한 법률 제51조제2항 각 호 외의 부분 본문 중 대통령령으로 정하는 경우,제90조②제6호,1.0,업무정지 한정 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험중개사의 업무정지 또는 등록취소,조건임,LOGICAL,"해당 보험중개사 소속 보험설계사가 제1호, 제4호부터 제6호까지에 해당하는 경우",제90조②제7호,1.0,소속 보험설계사의 위반 행위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험중개사,준용함,STRUCTURE,제86조제3항 및 제4항,제90조제3항,1.0,보험중개사 등록취소|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험중개사의 등록취소 등,준용함,STRUCTURE,제86조제3항 및 제4항,제90조제3항,0.9,보험중개사|준용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관,허용함,ACTION,보험대리점 또는 보험중개사 등록,제91조①,1.0,금융기관의 보험대리점 및 보험중개사 등록,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관,준수함,ACTION,제87조,제91조①,0.9,보험대리점 등록 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관,준수함,ACTION,제89조,제91조①,0.9,보험중개사 등록 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관,정의함,LOGICAL,"은행, 투자매매업자, 투자중개업자, 상호저축은행, 대통령령으로 정하는 금융업무 수행 기관",제91조①,1.0,금융기관의 범위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,금융기관보험대리점등이 모집할 수 있는 보험상품의 범위,제91조②,1.0,보험상품의 범위|판매 용이성|불공정거래 가능성,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관보험대리점등,참조함,STRUCTURE,제91조①,제91조②,0.95,금융기관보험대리점등의 정의|등록된 금융기관,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융기관보험대리점등,준수함,ACTION,대통령령으로 정하는 보험상품의 범위,제91조②,0.9,보험상품 모집 범위|영업기준,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,"금융기관보험대리점등의 모집방법, 모집에 종사하는 모집인의 수, 영업기준 등과 그 밖에 필요한 사항",제91조③,1.0,금융기관보험대리점등의 영업기준|모집방법|모집인 수|영업기준,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등의 영업기준,구성함,LOGICAL,"금융기관보험대리점등의 모집방법, 모집에 종사하는 모집인의 수, 영업기준 등과 그 밖에 필요한 사항",제91조③,0.9,영업기준의 구성요소|모집방법|모집인 수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등,예외로함,LOGICAL,제87조의2제1항 및 제87조의3,제91조의2,1.0,금융기관보험대리점등에 대한 특례|적용 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험중개사,준수함,ACTION,대통령령으로 정하는 바에 따른 장부 기록 및 고지 의무,제92조①,1.0,보험계약 체결 중개 내용 기록|보험계약자 고지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험중개사,준수함,ACTION,수수료 사항 비치 및 열람 허용 의무,제92조①,1.0,수수료 사항 비치|보험계약자의 열람권 보장,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 중개 내용,절차를따름,ACTION,대통령령,제92조①,0.9,장부 기록 방식|대통령령 규정 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험중개사,금지함,ACTION,보험회사의 임직원,제92조②,1.0,보험중개사의 겸직 금지|임직원 겸직 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험중개사,금지함,ACTION,보험회사ㆍ보험설계사ㆍ보험 대리점ㆍ보험계리사 및 손해사정사의 업무,제92조②,1.0,보험중개사의 겸직 금지|타 업무 겸업 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험중개사,조건임,LOGICAL,보험계약의 체결을 중개하는 경우,제92조②,0.9,겸업 금지의 적용 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험설계사·보험대리점 또는 보험중개사,보고함,REPORT,금융위원회,제93조①,1.0,신고사항|지체 없는 신고 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험설계사·보험대리점 또는 보험중개사,준수함,ACTION,제93조①에 따른 신고 의무,제93조①,0.9,신고사항|변경사항 발생,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신고사항,구성함,LOGICAL,등록사항의 변경,제93조①제1호,1.0,제84조|제87조|제89조|등록서류 변경,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신고사항,구성함,LOGICAL,제84조제2항 각 호의 해당 사항,제93조①제2호,1.0,제84조제2항|결격사유 등,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신고사항,구성함,LOGICAL,모집업무 폐지,제93조①제3호,1.0,모집업무 폐지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신고사항,구성함,LOGICAL,개인의 사망,제93조①제4호,1.0,개인|사망,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신고사항,구성함,LOGICAL,법인의 해산,제93조①제5호,1.0,법인|해산,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신고사항,구성함,LOGICAL,사단 또는 재단의 소멸,제93조①제6호,1.0,사단|재단|단체 소멸,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신고사항,구성함,LOGICAL,보험모집 위탁 해지,제93조①제7호,1.0,보험대리점|보험중개사|위탁 해지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신고사항,구성함,LOGICAL,타 보험회사 모집 또는 겸업,제93조①제8호,1.0,제85조제3항|타 보험회사 모집|생명보험 및 손해보험 겸업,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상속인,준수함,ACTION,제93조제1항제4호에 따른 신고사항,제93조②,1.0,상속인의 신고 의무|제93조제1항제4호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+청산인,준수함,ACTION,제93조제1항제5호에 따른 신고사항,제93조②,1.0,청산인의 신고 의무|제93조제1항제5호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+업무집행임원이었던 자,준수함,ACTION,제93조제1항제5호에 따른 신고사항,제93조②,1.0,전직 업무집행임원의 신고 의무|제93조제1항제5호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+파산관재인,준수함,ACTION,제93조제1항제5호에 따른 신고사항,제93조②,1.0,파산관재인의 신고 의무|제93조제1항제5호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+관리인이었던 자,준수함,ACTION,제93조제1항제6호에 따른 신고사항,제93조②,1.0,전직 관리인의 신고 의무|제93조제1항제6호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험회사,보고함,REPORT,금융위원회,제93조③,1.0,신고사항|모집 위탁 보험설계사 또는 보험대리점의 사실 인지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험회사,조건임,LOGICAL,모집을 위탁한 보험설계사 또는 보험대리점이 제93조① 각 호의 어느 하나에 해당하는 사실을 알게 된 경우,제93조③,0.95,신고 의무 발생 조건|사실 인지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제93조③,우선함,LOGICAL,제93조① 및 제93조②,제93조③,1.0,법적 우선순위|신고 절차의 예외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험대리점 및 보험중개사,준용함,STRUCTURE,제93조제3항,제93조④,1.0,준용 규정|신고사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"제93조제4항의 준용 시 ""보험설계사 또는 보험대리점""",간주함,LOGICAL,"""보험설계사""",제93조④,1.0,문구의 해석|준용 시 명칭 변경,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험설계사·보험대리점 또는 보험중개사가 되려는 자,준수함,ACTION,등록수수료 납부,제94조,1.0,등록수수료|등록신청,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+등록수수료 납부,조건임,LOGICAL,보험설계사·보험대리점 또는 보험중개사가 되려는 자의 등록 신청,제94조,0.9,등록신청|수수료납부의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+등록수수료 납부,절차를따름,ACTION,총리령,제94조,1.0,총리령|납부방법,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+등록수수료 납부,근거함,STRUCTURE,"제84조, 제87조 및 제89조",제94조,1.0,법적근거|등록절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험안내자료,구성함,LOGICAL,보험회사의 상호나 명칭 또는 보험설계사ㆍ보험대리점 또는 보험중개사의 이름ㆍ상호나 명칭,제95조①제1호,1.0,보험안내자료 기재 사항|식별 정보,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험안내자료,구성함,LOGICAL,보험 가입에 따른 권리ㆍ의무에 관한 주요 사항,제95조①제2호,1.0,보험안내자료 기재 사항|권리 및 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험안내자료,구성함,LOGICAL,보험약관으로 정하는 보장에 관한 사항,제95조①제3호,1.0,보험안내자료 기재 사항|보장 내용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험안내자료,구성함,LOGICAL,보험금 지급제한 조건에 관한 사항,제95조①제3의2호,1.0,보험안내자료 기재 사항|지급제한 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험안내자료,구성함,LOGICAL,해약환급금에 관한 사항,제95조①제4호,1.0,보험안내자료 기재 사항|해약환급금,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험안내자료,구성함,LOGICAL,「예금자보호법」에 따른 예금자보호와 관련된 사항,제95조①제5호,1.0,보험안내자료 기재 사항|예금자보호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험안내자료,구성함,LOGICAL,대통령령으로 정하는 보험계약자 보호 사항,제95조①제6호,1.0,보험안내자료 기재 사항|보험계약자 보호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험안내자료,준수함,ACTION,명백하고 알기 쉽게 적어야 함,제95조①,0.9,보험안내자료 작성 방식|기재 원칙,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,금지함,ACTION,보험안내자료에 제118조에 따라 금융위원회에 제출한 서류와 다른 내용의 사항을 적는 행위,제95조②,1.0,보험안내자료 기재 사항의 일치 의무|허위 기재 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험안내자료에 적는 보험회사의 자산과 부채에 관한 사항,조건임,LOGICAL,제118조에 따라 금융위원회에 제출한 서류에 적힌 사항,제95조②,0.95,자산 및 부채 사항의 일치성|제출 서류와의 동일성,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험안내자료에 적는 보험회사의 자산과 부채에 관한 사항,준수함,ACTION,제118조에 따라 금융위원회에 제출한 서류에 적힌 사항,제95조②,0.9,기재 사항의 일치 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험안내자료,금지함,ACTION,보험회사의 장래의 이익 배당 또는 잉여금 분배에 대한 예상에 관한 사항,제95조③,1.0,보험안내자료 기재 제한|기재 금지 사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,허용함,ACTION,보험회사의 장래의 이익 배당 또는 잉여금 분배에 대한 예상에 관한 사항의 기재,제95조③,0.95,예외적 허용|금융위원회 인정 사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,정함,LOGICAL,보험계약자의 이해를 돕기 위하여 필요한 기재 사항,제95조③,0.9,금융위원회 권한|예외 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+방송·인터넷 홈페이지 등 그 밖의 방법으로 모집을 위하여 보험회사의 자산 및 부채와 이익 배당 등에 관한 사항을 불특정다수인에게 알리는 경우,준용함,STRUCTURE,제95조제2항,제95조④,1.0,보험안내자료 공시 방법|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+방송·인터넷 홈페이지 등 그 밖의 방법으로 모집을 위하여 보험회사의 자산 및 부채와 이익 배당 등에 관한 사항을 불특정다수인에게 알리는 경우,준용함,STRUCTURE,제95조제3항,제95조④,1.0,보험안내자료 공시 방법|준용 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험회사,준수함,ACTION,제95조제2항 및 제3항,제95조④,0.9,보험안내자료 기재 사항의 일치 의무|보험안내자료 기재 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험업법 제95조의2 제1항,제외함,LOGICAL,설명의무 등,제95조의2①,1.0,조항 삭제|법률 효력 상실,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험업법 제95조의2 제2항,제외함,LOGICAL,설명의무 등,제95조의2②,1.0,조항 삭제|법률 효력 상실,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사,준수함,ACTION,보험계약의 체결 시부터 보험금 지급 시까지의 주요 과정 설명의무,제95조의2③,1.0,보험계약 주요 과정 설명의무|설명의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,절차를따름,ACTION,대통령령으로 정하는 바에 따른 설명 방법,제95조의2③,0.95,대통령령|설명 방법,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+일반보험계약자의 설명 거부,예외로함,LOGICAL,보험회사의 보험계약 주요 과정 설명의무,제95조의2③,1.0,설명 거부|설명의무 예외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사 또는 보험의 모집에 종사하는 자,준수함,ACTION,중복계약 체결 확인 의무,제95조의5①,1.0,중복계약 체결 확인|보험계약 모집,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사 또는 보험의 모집에 종사하는 자,점검함,ACTION,보험계약자가 되려는 자의 중복계약 체결 여부,제95조의5①,0.95,동일한 위험 보장 보험계약|체결 여부 확인,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사 또는 보험의 모집에 종사하는 자,통보함,REPORT,중복계약 체결 확인 내용,제95조의5①,0.95,보험계약자가 되려는 자|즉시 고지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중복계약 체결 확인 의무,조건임,LOGICAL,보험계약자의 동의,제95조의5①,0.9,모집 전 절차|동의 획득,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,제95조의5제1항에 따른 중복계약 체결의 확인 절차 등에 관한 사항,제95조의5②,1.0,중복계약 체결 확인 절차|위임사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제95조의5제1항의 중복계약 체결의 확인 절차 등,위임함,STRUCTURE,대통령령,제95조의5②,0.95,중복계약 체결 확인 절차|법령위임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+통신수단을 이용하여 모집을 하는 자,충족함,ACTION,제83조에 따라 모집을 할 수 있는 자의 자격,제96조①,1.0,모집 자격 요건|제83조 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+통신수단을 이용하여 모집을 하는 자,금지함,ACTION,다른 사람의 평온한 생활을 침해하는 방법으로 모집하는 행위,제96조①,1.0,모집 방법의 제한|사생활 침해 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,허용함,ACTION,통신수단을 이용한 보험계약 청약 내용의 확인·정정 요청 및 철회,제96조②제1호,1.0,통신수단 이용|청약 확인 및 철회,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,허용함,ACTION,통신수단을 이용한 보험계약 내용의 확인,제96조②제2호,1.0,통신수단 이용|계약 내용 확인,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,허용함,ACTION,통신수단을 이용한 보험계약의 해지,제96조②제3호,1.0,통신수단 이용|계약 해지|본인 확인,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약 해지,조건임,LOGICAL,안전성 및 신뢰성이 확보되는 방법을 통한 보험계약자 본인 확인,제96조②제3호,0.95,해지 조건|본인 확인 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,제96조제1항에 따른 통신수단을 이용한 모집 방법 및 제96조제2항에 따른 통신수단을 이용한 청약 철회 등의 방법,제96조제3항,1.0,통신수단을 이용한 모집 방법|통신수단을 이용한 청약 철회 방법,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제96조제3항,위임함,STRUCTURE,대통령령,제96조제3항,0.95,필요한 사항의 위임|대통령령에 의한 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,보험계약의 체결 또는 모집에 관한 금지행위,제97조①,1.0,보험계약 체결 및 모집 금지행위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,기존보험계약을 부당하게 소멸시켜 새로운 보험계약을 청약하게 하는 행위,제97조①제5호,1.0,부당한 기존보험계약 소멸|새로운 보험계약 청약 유도,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,실제 명의인이 아닌 자의 보험계약을 모집하거나 실제 명의인의 동의가 없는 보험계약을 모집하는 행위,제97조①제6호,1.0,명의도용 모집|무단 모집,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,보험계약자 또는 피보험자의 자필서명을 대신하거나 타인으로 하여금 서명하게 하는 행위,제97조①제7호,1.0,자필서명 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,다른 모집 종사자의 명의를 이용하여 보험계약을 모집하는 행위,제97조①제8호,1.0,명의 대여 모집,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,보험계약자 또는 피보험자와의 금전대차 관계를 이용하여 보험계약을 청약하게 하거나 요구하는 행위,제97조①제9호,1.0,금전대차 관계 이용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,정당한 이유 없이 장애인의 보험가입을 거부하는 행위,제97조①제10호,1.0,장애인 차별 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,보험계약의 청약철회 또는 계약 해지를 방해하는 행위,제97조①제11호,1.0,청약철회 및 해지 방해,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험업법 제97조 제2항,제외함,LOGICAL,2020년 3월 24일,제97조②,1.0,조항 삭제|법령 개정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+보험계약의 체결 또는 모집에 종사하는 자,위반함,SANCTION,제97조제1항제5호,제97조③,1.0,보험계약의 부당한 소멸 금지 위반|금지행위 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 또는 모집에 종사하는 자,위반함,SANCTION,기존보험계약을 부당하게 소멸시키거나 소멸하게 하는 행위,제97조③,1.0,기존보험계약의 부당한 소멸|금지행위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+기존보험계약이 소멸된 날부터 1개월 이내에 새로운 보험계약을 청약하게 하거나 새로운 보험계약을 청약하게 한 날부터 1개월 이내에 기존보험계약을 소멸하게 하는 행위,구성함,LOGICAL,기존보험계약을 부당하게 소멸시키거나 소멸하게 하는 행위,제97조③제1호,0.95,부당한 소멸 행위의 구체적 유형|단기 계약 교체,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+기존보험계약이 소멸된 날부터 6개월 이내에 새로운 보험계약을 청약하게 하거나 새로운 보험계약을 청약하게 한 날부터 6개월 이내에 기존보험계약을 소멸하게 하는 행위로서 중요한 사항을 비교하여 알리지 아니하는 행위,구성함,LOGICAL,기존보험계약을 부당하게 소멸시키거나 소멸하게 하는 행위,제97조③제2호,0.95,부당한 소멸 행위의 구체적 유형|설명의무 위반을 동반한 계약 교체,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약자의 본인 의사에 따른 행위임이 명백히 증명되는 경우,예외로함,LOGICAL,제97조제3항제1호의 행위,제97조③제1호 단서,0.9,자필서명 등 증명|예외적 허용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 또는 모집에 종사하는 자,제외함,LOGICAL,보험중개사,제97조④,1.0,보험계약 체결 및 모집 종사자 범위|보험중개사 제외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+보험계약의 체결 또는 모집에 종사하는 자,위반함,SANCTION,제97조①제5호,제97조④,1.0,금지행위 위반|기존보험계약 소멸 유도,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+보험계약자,조건임,LOGICAL,보험계약의 체결 또는 모집에 종사하는 자의 제97조①제5호 위반,제97조④,0.95,권리 구제 요건|보험계약 소멸 발생,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+보험계약자,요구함,ACTION,보험회사,제97조④,1.0,보험계약 부활 청구|6개월 이내 청구권,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+보험계약자,허용함,ACTION,새로운 보험계약의 취소,제97조④,1.0,신규 계약 취소권|권리 구제,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+보험계약의 부활 청구,조건임,LOGICAL,보험계약이 소멸한 날부터 6개월 이내,제97조④,1.0,청구 기간 제한|제척 기간,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+보험회사,준수함,ACTION,제97조제4항에 따른 보험계약의 부활 청구 시 승낙 의무,제97조⑤,1.0,보험계약 부활 승낙 의무|보험계약의 부활,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,절차를따름,ACTION,제97조제4항,제97조⑤,0.95,보험계약의 부활 청구|권리 구제 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 부활 승낙 의무,조건임,LOGICAL,특별한 사유가 없는 경우,제97조⑤,0.9,승낙 조건|특별한 사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,보험계약의 부활을 청구하는 절차 및 방법,제97조⑥,1.0,보험계약의 부활 절차|대통령령 위임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,보험계약의 부활에 관하여 필요한 사항,제97조⑥,1.0,보험계약의 부활|대통령령 위임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 부활을 청구하는 절차 및 방법,근거함,STRUCTURE,보험업법 제97조제4항,제97조⑥,0.95,보험계약 소멸 시 권리 구제|절차적 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 부활을 청구하는 절차 및 방법,근거함,STRUCTURE,보험업법 제97조제5항,제97조⑥,0.95,보험계약 부활 승낙 의무|절차적 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,보험계약자 또는 피보험자에 대한 특별이익의 제공 및 약속,제98조,1.0,특별이익 제공 금지|보험계약 체결 및 모집,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,대통령령으로 정하는 금액을 초과하는 금품의 제공,제98조 제1호,1.0,금품 제공 금지|금액 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,기초서류에서 정한 사유에 근거하지 아니한 보험료의 할인 또는 수수료의 지급,제98조 제2호,1.0,보험료 할인 금지|수수료 지급 금지|기초서류 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,기초서류에서 정한 보험금액보다 많은 보험금액의 지급 약속,제98조 제3호,1.0,초과 보험금 지급 약속 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,보험계약자나 피보험자를 위한 보험료의 대납,제98조 제4호,1.0,보험료 대납 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,보험계약자나 피보험자가 해당 보험회사로부터 받은 대출금에 대한 이자의 대납,제98조 제5호,1.0,대출 이자 대납 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,보험료로 받은 수표 또는 어음에 대한 이자 상당액의 대납,제98조 제6호,1.0,수표·어음 이자 대납 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험계약의 체결 또는 모집에 종사하는 자,금지함,ACTION,상법 제682조에 따른 제3자에 대한 청구권 대위행사의 포기,제98조 제7호,1.0,대위권 행사 포기 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금품,예외로함,LOGICAL,대통령령으로 정하는 금액을 초과하지 아니하는 금품,제98조 제1호,0.9,금품 제공 예외,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사,금지함,ACTION,제83조에 따라 모집할 수 있는 자 이외의 자에게 모집을 위탁하는 행위,제99조①,1.0,모집 위탁 금지|모집 자격 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사,금지함,ACTION,"제83조에 따라 모집할 수 있는 자 이외의 자에게 수수료, 보수, 그 밖의 대가를 지급하는 행위",제99조①,1.0,수수료 지급 금지|대가 지급 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+수수료 지급 등의 금지,예외로함,LOGICAL,기초서류에서 정하는 방법에 따른 경우,제99조①,1.0,예외 규정|기초서류 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+수수료 지급 등의 금지,예외로함,LOGICAL,보험회사가 대한민국 밖에서 외국보험사와 공동으로 원보험계약을 인수하거나 외국의 모집조직을 이용하여 원보험계약 또는 재보험계약을 인수하는 경우,제99조①,1.0,예외 규정|해외 모집 및 인수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+수수료 지급 등의 금지,예외로함,LOGICAL,대통령령으로 정하는 경우,제99조①,1.0,예외 규정|대통령령 위임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험업법 제99조 제2항,제외함,LOGICAL,수수료 지급 등의 금지 규정,제99조②,1.0,조항 삭제|법률 개정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험중개사,금지함,ACTION,보험계약 체결의 중개와 관련한 수수료나 그 밖의 대가를 보험계약자에게 청구하는 행위,제99조제3항,1.0,수수료 청구 금지|보험중개사의 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험중개사의 수수료 청구 금지,조건임,LOGICAL,대통령령으로 정하는 경우,제99조제3항,0.95,예외 규정|대통령령,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등,금지함,ACTION,모집 시 다음 각 호의 어느 하나에 해당하는 행위,제100조①,1.0,금융기관보험대리점등의 금지행위|모집 행위 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등,금지함,ACTION,대출 등 해당 금융기관이 제공하는 용역을 받는 자의 동의를 미리 받지 아니하고 보험료를 대출등의 거래에 포함시키는 행위,제100조①제2호,1.0,대출등|동의 없는 보험료 포함 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등,금지함,ACTION,해당 금융기관의 임직원(제83조에 따라 모집할 수 있는 자는 제외한다)에게 모집을 하도록 하거나 이를 용인하는 행위,제100조①제3호,1.0,임직원 모집 금지|제83조 참조,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등,금지함,ACTION,해당 금융기관의 점포 외의 장소에서 모집을 하는 행위,제100조①제4호,1.0,장소 제한|점포 외 모집 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등,금지함,ACTION,모집과 관련이 없는 금융거래를 통하여 취득한 개인정보를 미리 그 개인의 동의를 받지 아니하고 모집에 이용하는 행위,제100조①제5호,1.0,개인정보 보호|무단 개인정보 이용 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제100조①제6호의 행위,위임함,STRUCTURE,대통령령,제100조①제6호,1.0,유사 행위의 범위|대통령령 위임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등,준수함,ACTION,모집 시 준수사항,제100조②,1.0,금융기관보험대리점등의 금지행위|모집 시 준수사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등,준수함,ACTION,대출등 이용자에게 보험계약 미체결 시 대출 영향 없음을 고지할 의무,제100조②제1호,0.95,대출 연계 판매 방지|고지의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등,준수함,ACTION,보험회사가 아닌 사실 및 보험회사의 지급책임 고지 의무,제100조②제2호,0.95,신분 고지|지급책임 소재 고지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등,준수함,ACTION,보험 모집 장소와 대출 취급 장소의 분리 의무,제100조②제3호,0.95,장소 분리|혼동 방지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+모집 시 준수사항,위임함,STRUCTURE,대통령령,제100조②제4호,0.9,대통령령 위임|유사 사항 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등이나 금융기관보험대리점등이 되려는 자,금지함,ACTION,보험계약 체결을 대리하거나 중개하는 조건으로 보험회사에 대하여 다음 각 호의 어느 하나의 행위를 하는 것,제100조③,1.0,금융기관보험대리점등의 금지행위|보험계약 체결 대리·중개 조건부 행위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등이나 금융기관보험대리점등이 되려는 자,금지함,ACTION,"해당 금융기관을 계약자로 하는 보험계약의 할인을 요구하거나 그 금융기관에 대한 신용공여, 자금지원 및 보험료 등의 예탁을 요구하는 행위",제100조③제1호,1.0,할인 요구 금지|신용공여 및 자금지원 요구 금지|보험료 예탁 요구 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등이나 금융기관보험대리점등이 되려는 자,금지함,ACTION,보험계약 체결을 대리하거나 중개하면서 발생하는 비용 또는 손실을 보험회사에 부당하게 떠넘기는 행위,제100조③제2호,1.0,비용 및 손실 전가 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관보험대리점등이나 금융기관보험대리점등이 되려는 자,금지함,ACTION,금융기관의 우월적 지위를 이용하여 부당한 요구 등을 하는 행위로서 대통령령으로 정하는 행위,제100조③제3호,1.0,우월적 지위 남용 금지|부당한 요구 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융기관의 우월적 지위를 이용하여 부당한 요구 등을 하는 행위,위임함,STRUCTURE,대통령령,제100조③제3호,0.9,대통령령 위임,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,정함,LOGICAL,제100조제3항에 따른 행위의 구체적 기준,제100조④,1.0,금융기관보험대리점등의 금지행위|행위 기준 결정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제100조제3항에 따른 행위의 구체적 기준,절차를따름,ACTION,대통령령,제100조④,0.95,대통령령에 따른 기준 결정|위임된 절차,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험대리점 또는 보험중개사,금지함,ACTION,자기 또는 자기를 고용하고 있는 자를 보험계약자 또는 피보험자로 하는 보험을 모집하는 것을 주된 목적으로 하는 행위,제101조①,1.0,자기계약의 금지|모집 목적 제한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자기계약의 금지,정함,LOGICAL,보험대리점 또는 보험중개사의 보험 모집 목적 제한,제101조①,0.9,자기계약|모집 목적,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험대리점 또는 보험중개사가 모집한 자기 또는 자기를 고용하고 있는 자를 보험계약자나 피보험자로 하는 보험의 보험료 누계액이 그 보험대리점 또는 보험중개사가 모집한 보험의 보험료의 100분의 50을 초과하는 경우,조건임,LOGICAL,제101조제1항의 적용,제101조②,1.0,보험료 누계액 초과 조건|자기계약 모집 목적 간주,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험대리점 또는 보험중개사,간주함,LOGICAL,자기 또는 자기를 고용하고 있는 자를 보험계약자 또는 피보험자로 하는 보험을 모집하는 것을 그 주된 목적으로 한 것,제101조②,0.95,자기계약 모집 목적 간주|주된 목적 간주,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제101조제1항의 적용,조건임,LOGICAL,보험대리점 또는 보험중개사가 자기 또는 자기를 고용하고 있는 자를 보험계약자나 피보험자로 하는 보험을 모집하는 행위,제101조②,0.9,자기계약 모집 금지 적용|조건부 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제101조의2,준용함,STRUCTURE,「금융소비자 보호에 관한 법률」 제19조제1항ㆍ제2항 및 제21조,제101조의2①,1.0,금융소비자 보호법 준용|설명의무 및 부당권유행위 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제101조의2,정함,LOGICAL,금융상품판매업자등을 보험회사 임직원으로 간주함,제101조의2①,0.95,간주 규정|용어의 해석,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험회사 임직원,준수함,ACTION,「금융소비자 보호에 관한 법률」 제19조제1항ㆍ제2항 및 제21조,제101조의2①,0.9,설명의무|부당권유행위 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보험회사 임직원의 광고 관련 준수사항,준용함,STRUCTURE,「금융소비자 보호에 관한 법률」 제22조제2항부터 제7항의 규정,제101조의2②,1.0,광고 관련 준수사항 준용|금융소비자 보호법 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+"「금융소비자 보호에 관한 법률」 제22조제2항부터 제7항의 규정 중 ""금융상품판매업자등""",간주함,LOGICAL,보험회사 임직원,제101조의2②,1.0,주체 간주|의제 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사 임직원의 제3자에 대한 모집위탁,준용함,STRUCTURE,「금융소비자 보호에 관한 법률」 제25조제1항 각 호 외의 부분 및 같은 항 제2호,제101조의2③,1.0,모집위탁 준용|금융소비자 보호법 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+「금융소비자 보호에 관한 법률」 제25조제1항 중 “금융상품판매대리ㆍ중개업자는”,정함,LOGICAL,보험회사 임직원은,제101조의2③,1.0,용어의 의제|주체 변경,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+「금융소비자 보호에 관한 법률」 제25조제1항 중 “금융상품판매대리ㆍ중개업자가 대리ㆍ중개하는 업무”,정함,LOGICAL,보험회사 임직원의 모집 업무,제101조의2③,1.0,용어의 의제|업무 범위 변경,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+"보험계약자, 피보험자, 보험금을 취득할 자, 그 밖에 보험계약에 관하여 이해관계가 있는 자",금지함,ACTION,보험사기행위,제102조의2,1.0,보험계약자 등의 의무|보험사기행위 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약자 등의 의무,구성함,LOGICAL,보험사기행위 금지,제102조의2,0.9,보험계약자 등의 의무|보험사기행위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험 관계 업무 종사자,금지함,ACTION,"보험계약자, 피보험자, 보험금을 취득할 자 등에게 고의로 보험사고를 발생시키거나 조작하여 보험금을 수령하도록 하는 행위",제102조의3제1호,1.0,보험금 부정 수령 유도 금지|보험사고 조작 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험 관계 업무 종사자,금지함,ACTION,"보험계약자, 피보험자, 보험금을 취득할 자 등에게 보험사고의 원인, 시기, 내용 조작 또는 피해 정도 과장을 통해 보험금을 수령하도록 하는 행위",제102조의3제2호,1.0,보험금 부정 수령 유도 금지|보험사고 내용 조작 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험 관계 업무 종사자,위반함,SANCTION,제102조의3 각 호의 금지행위,제102조의3,0.9,보험 관계 업무 종사자의 의무 위반,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험 관계 업무 종사자,정의함,LOGICAL,"보험회사의 임직원, 보험설계사, 보험대리점, 보험중개사, 손해사정사, 그 밖에 보험 관계 업무에 종사하는 자",제102조의3,1.0,의무 주체의 범위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"실손의료보험계약의 보험계약자, 피보험자, 보험금을 취득할 자 또는 그 대리인",요구함,ACTION,요양기관,제102조의6①,1.0,보험금 청구 서류 전송 요청|전자적 형태의 서류 전송,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험금 청구에 필요한 서류,정함,LOGICAL,금융위원회,제102조의6①,1.0,"금융위원회가 정하여 고시하는 서류|진료비 계산서·영수증, 진료비 세부산정내역 등",2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+실손의료보험,정의함,LOGICAL,실제로 부담한 의료비만을 지급하는 제3보험상품,제102조의6①,1.0,실손의료보험의 정의,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+요양기관,준수함,ACTION,제102조의6제1항의 서류 전송 요청,제102조의6②,1.0,서류 전송 요청 준수 의무|요양기관의 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 정당한 사유,예외로함,LOGICAL,요양기관의 서류 전송 요청 준수 의무,제102조의6②,0.95,의무의 예외 조건|정당한 사유,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+요양기관의 서류 전송 요청 준수 의무,우선함,LOGICAL,「의료법」 제21조 및 「약사법」 제30조,제102조의6②,0.9,타 법령의 우선 적용 배제|법률 적용의 우선순위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,"제102조의6제1항 및 제2항에 따른 요청 방법, 절차, 전송방식 등 세부사항",제102조의6③,1.0,실손의료보험계약 보험금 청구 서류 전송 세부사항|위임규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"제102조의6제1항 및 제2항에 따른 요청 방법, 절차, 전송방식 등 세부사항",근거함,STRUCTURE,제102조의6제1항 및 제2항,제102조의6③,0.9,실손의료보험계약 보험금 청구 서류 전송 세부사항|참조관계,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제102조의6,정의함,LOGICAL,의원급 의료기관 및 약국에 대한 개정규정,제102조의6,1.0,의원급 의료기관|약국|개정규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+의원급 의료기관 및 약국에 대한 개정규정,근거함,STRUCTURE,「의료법」 제3조제2항제1호,제102조의6,0.95,의료법상 의원급 의료기관|법적 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+의원급 의료기관 및 약국에 대한 개정규정,근거함,STRUCTURE,「약사법」 제2조제3호,제102조의6,0.95,약사법상 약국|법적 근거,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사,허용함,ACTION,전산시스템의 구축ㆍ운영 업무를 전송대행기관에 위탁함,제102조의7②,1.0,전산시스템 구축 및 운영 위탁|공공성·보안성·전문성 고려,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험회사,허용함,ACTION,전산시스템의 구축ㆍ운영 업무를 직접 수행함,제102조의7②,1.0,전산시스템 직접 수행|공공성·보안성·전문성 고려,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령,정함,LOGICAL,전송대행기관,제102조의7②,1.0,전송대행기관의 지정|대통령령에 의한 규정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+전산시스템의 구축ㆍ운영 업무,조건임,LOGICAL,공공성ㆍ보안성ㆍ전문성 등,제102조의7②,0.9,업무 수행의 고려사항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+보험회사,준수함,ACTION,제102조의7제1항 및 제2항에 따른 전산시스템의 구축ㆍ운영에 관한 비용 부담,제102조의7제3항,1.0,비용 부담 의무|전산시스템 구축·운영 비용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제102조의7제3항,정함,LOGICAL,전산시스템의 구축ㆍ운영에 관한 비용 부담 주체,제102조의7제3항,0.95,비용 부담 주체|보험회사,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+전산시스템의 구축ㆍ운영에 관한 비용,조건임,LOGICAL,제102조의7제1항 및 제2항에 따른 전산시스템의 구축ㆍ운영,제102조의7제3항,0.9,비용 발생 근거|전산시스템 구축·운영,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+보험회사,권한을가짐,ACTION,위원회,제102조의7④,1.0,위원회 구성·운영|실손의료보험계약 서류 전송 전산시스템 협의,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+보험회사,준수함,ACTION,대통령령으로 정하는 바,제102조의7④,0.9,위원회 구성·운영 절차|대통령령 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+전송대행기관,적용대상임,SCOPE,보험회사,제102조의7④,0.95,업무 위탁 시 보험회사의 범위 포함,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+위원회,구성함,LOGICAL,제1항에 따른 전산시스템의 구축ㆍ운영에 관한 사항 협의,제102조의7④,0.85,전산시스템 구축·운영 협의|위원회 목적,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제102조의7제2항에 따른 전산시스템의 구축ㆍ운영에 관한 업무에 종사하거나 종사한 사람,금지함,ACTION,업무 수행 과정에서 알게 된 정보 또는 자료를 누설하는 행위,제102조의7⑤,1.0,정보 누설 금지|업무 종사자 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제102조의7제2항에 따른 전산시스템의 구축ㆍ운영에 관한 업무에 종사하거나 종사한 사람,금지함,ACTION,제102조의6제1항에 따른 서류 전송 업무 외의 용도로 정보 또는 자료를 사용 또는 보관하는 행위,제102조의7⑤,1.0,목적 외 사용 금지|목적 외 보관 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제102조의7제2항에 따른 전산시스템의 구축ㆍ운영에 관한 업무에 종사하거나 종사한 사람,준수함,ACTION,제102조의6제1항에 따른 서류 전송 업무 목적,제102조의7⑤,0.9,용도 제한|업무 범위 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,정함,LOGICAL,"제1항 및 제2항에 따른 전산시스템의 구축ㆍ운영, 업무위탁의 범위ㆍ방법 및 절차 등에 관하여 필요한 사항",제102조의7⑥,1.0,전산시스템 구축·운영|업무위탁 범위·방법 및 절차|고시,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제102조의7⑥,참조함,STRUCTURE,제102조의7제1항,제102조의7⑥,0.95,전산시스템 구축·운영,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제102조의7⑥,참조함,STRUCTURE,제102조의7제2항,제102조의7⑥,0.95,전산시스템 구축·운영,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약자 또는 보험금을 취득할 자,권한을가짐,ACTION,영업보증금에 대한 우선변제권,제103조,1.0,보험계약자|보험금 취득자|우선변제권,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+영업보증금에 대한 우선변제권,근거함,STRUCTURE,제89조제3항,제103조,0.95,영업보증금|우선변제|제89조제3항,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험계약자 또는 보험금을 취득할 자,조건임,LOGICAL,보험중개사의 보험계약체결 중개행위와 관련한 손해 발생,제103조,0.9,손해 발생|보험중개사|중개행위,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사,준수함,ACTION,자산운용의 원칙,제104조제1항,1.0,자산운용|보험회사의 의무,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사의 자산운용,조건임,LOGICAL,안정성ㆍ유동성ㆍ수익성 및 공익성 확보,제104조제1항,0.95,안정성|유동성|수익성|공익성,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자산운용의 원칙,구성함,LOGICAL,안정성ㆍ유동성ㆍ수익성 및 공익성,제104조제1항,0.9,자산운용의 요소|운용 원칙,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+보험회사,절차를따름,ACTION,선량한 관리자의 주의,제104조②,0.95,선량한 관리자의 주의의무|자산운용 방식,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,금지함,ACTION,대통령령으로 정하는 업무용 부동산이 아닌 부동산의 소유(저당권 등 담보권의 실행으로 취득하는 부동산은 제외),제105조제1호,1.0,자산운용의 제한|부동산 소유 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사,금지함,ACTION,제108조제1항제2호에 따라 설정된 특별계정을 통한 부동산의 소유,제105조제2호,1.0,자산운용의 제한|특별계정 부동산 소유 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사,금지함,ACTION,상품이나 유가증권에 대한 투기를 목적으로 하는 자금의 대출,제105조제3호,1.0,자산운용의 제한|투기 목적 대출 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사,금지함,ACTION,직접ㆍ간접을 불문하고 해당 보험회사의 주식을 사도록 하기 위한 대출,제105조제4호,1.0,자산운용의 제한|자기주식 취득 목적 대출 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사,금지함,ACTION,직접ㆍ간접을 불문하고 정치자금의 대출,제105조제5호,1.0,자산운용의 제한|정치자금 대출 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사,금지함,ACTION,해당 보험회사의 임직원에 대한 대출(보험약관에 따른 대출 및 금융위원회가 정하는 소액대출은 제외),제105조제6호,1.0,자산운용의 제한|임직원 대출 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사,금지함,ACTION,자산운용의 안정성을 크게 해칠 우려가 있는 행위로서 대통령령으로 정하는 행위,제105조제7호,1.0,자산운용의 제한|안정성 저해 행위 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+보험회사,준수함,ACTION,자산운용비율,제106조①,1.0,자산운용의 방법 및 비율|자산운용비율 초과 금지,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+일반계정,구성함,LOGICAL,제108조제1항제1호 및 제4호의 특별계정,제106조①,0.95,일반계정의 범위|특별계정 포함,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+대통령령으로 정하는 특별계정 자산,예외로함,LOGICAL,자산운용비율 적용 시 일반계정 포함,제106조① 단서,1.0,자산운용의 손실이 일반계정에 영향을 미치는 자산|일반계정 합산 적용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+동일한 개인 또는 법인에 대한 신용공여,정함,LOGICAL,일반계정 총자산의 100분의 3 및 특별계정 자산의 100분의 5,제106조①제1호,1.0,신용공여 한도|자산운용비율,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+동일한 법인이 발행한 채권 및 주식 소유의 합계액,정함,LOGICAL,일반계정 총자산의 100분의 7 및 특별계정 자산의 100분의 10,제106조①제2호,1.0,채권 및 주식 소유 한도|자산운용비율,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+동일차주에 대한 신용공여 또는 그 동일차주가 발행한 채권 및 주식 소유의 합계액,정함,LOGICAL,일반계정 총자산의 100분의 12 및 특별계정 자산의 100분의 15,제106조①제3호,1.0,동일차주 신용공여 한도|자산운용비율,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+거액 신용공여의 합계액,정함,LOGICAL,일반계정 총자산의 100분의 20 및 특별계정 자산의 100분의 20,제106조①제4호,1.0,거액 신용공여 한도|자산운용비율,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+대주주 및 대통령령으로 정하는 자회사에 대한 신용공여,정함,LOGICAL,일반계정 자기자본의 100분의 40(또는 총자산의 100분의 2) 및 특별계정 자산의 100분의 2,제106조①제5호,1.0,대주주 신용공여 한도|자산운용비율,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+대주주 및 대통령령으로 정하는 자회사가 발행한 채권 및 주식 소유의 합계액,정함,LOGICAL,일반계정 자기자본의 100분의 60(또는 총자산의 100분의 3) 및 특별계정 자산의 100분의 3,제106조①제6호,1.0,대주주 발행 채권/주식 한도|자산운용비율,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+동일한 자회사에 대한 신용공여,정함,LOGICAL,일반계정 자기자본의 100분의 10 및 특별계정 자산의 100분의 4,제106조①제7호,1.0,자회사 신용공여 한도|자산운용비율,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+부동산의 소유,정함,LOGICAL,일반계정 총자산의 100분의 25 및 특별계정 자산의 100분의 15,제106조①제8호,1.0,부동산 소유 한도|자산운용비율,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외국환이나 외국부동산의 소유,정함,LOGICAL,일반계정 총자산의 100분의 50 및 특별계정 자산의 100분의 50,제106조①제9호,1.0,외국환/외국부동산 소유 한도|자산운용비율,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+외화표시 보험에 대하여 지급보험금과 같은 외화로 보유하는 자산,예외로함,LOGICAL,자산운용비율 산정 대상 제외(책임준비금 한도),제106조①제9호 괄호,1.0,외화자산 산정 제외|책임준비금 한도,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+대통령령,정함,LOGICAL,제106조제1항 각 호에 따른 자산운용비율의 인하,제106조②,1.0,자산운용비율 인하|100분의 50 범위 내,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,발행주체 및 투자수단 등을 구분한 자산운용비율의 별도 결정,제106조②,1.0,자산운용비율 별도 정함|발행주체 및 투자수단 구분,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+자산운용비율의 인하 및 별도 결정,조건임,LOGICAL,자산운용의 건전성 향상 또는 보험계약자 보호,제106조②,0.95,자산운용 건전성 향상|보험계약자 보호,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+자산운용비율의 인하 및 별도 결정,근거함,STRUCTURE,제106조제1항 각 호,제106조②,1.0,자산운용비율|제106조제1항 참조,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+자산운용 제한의 예외 사유,예외로함,LOGICAL,보험업법 제106조,제107조①,1.0,자산운용 제한의 예외|제106조 적용 배제,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사의 자산가격 변동 등 의사와 관계없는 사유,예외로함,LOGICAL,보험업법 제106조,제107조①제1호,0.95,자산상태 변동|비의도적 자산변동,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+회계처리기준의 변경으로 인한 자산 또는 자기자본 상태의 변동,예외로함,LOGICAL,보험업법 제106조,제107조①제2호,0.95,회계처리기준 변경|자산상태 변동,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회의 승인을 받은 경우,조건임,LOGICAL,자산운용 제한의 예외 적용,제107조①제3호,0.9,금융위원회 승인|예외 적용 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사가 제123조에 따라 재무건전성 기준을 지키기 위하여 필요한 경우,조건임,LOGICAL,금융위원회의 승인,제107조①제3호가목,0.9,재무건전성 유지|승인 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+「기업구조조정 촉진법」에 따른 출자전환 또는 채무재조정 등 기업의 구조조정을 지원하기 위하여 필요한 경우,조건임,LOGICAL,금융위원회의 승인,제107조①제3호나목,0.9,기업 구조조정 지원|승인 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험계약자의 이익을 보호하기 위하여 필수적인 경우,조건임,LOGICAL,금융위원회의 승인,제107조①제3호다목,0.9,보험계약자 이익 보호|승인 요건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제107조제2항,예외로함,LOGICAL,제107조제1항,제107조②,1.0,제107조제2항의 적용 예외|제107조제1항의 적용 배제,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,준수함,ACTION,제106조,제107조②,1.0,자산운용비율 초과 시 조치 의무|제106조 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,조건임,LOGICAL,제1항제1호 또는 제2호의 사유로 자산운용비율을 초과하는 경우,제107조②,0.95,자산운용비율 초과 사유|조치 의무 발생 조건,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제107조제2항제1호,정함,LOGICAL,제1항제1호의 사유로 자산운용비율을 초과하게 된 경우의 조치 기간(1년),제107조②,1.0,자산운용비율 초과 조치 기간|1년,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제107조제2항제2호,정함,LOGICAL,제1항제2호의 사유로 자산운용비율을 초과하게 된 경우의 조치 기간(3년),제107조②,1.0,자산운용비율 초과 조치 기간|3년,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,허용함,ACTION,대통령령으로 정하는 사유에 해당하는 경우의 조치 기간 연장,제107조②,0.9,기간 연장 권한|금융위원회 결정,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보험회사,허용함,ACTION,특별계정,제108조①,1.0,특별계정의 설정 및 운용|보험회사의 권한,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+특별계정,정의함,LOGICAL,준비금에 상당하는 자산의 전부 또는 일부를 그 밖의 자산과 구별하여 이용하기 위한 계정,제108조①,1.0,특별계정의 정의|자산의 구별 운용,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+특별계정의 설정 및 운용,절차를따름,ACTION,대통령령,제108조①,0.95,대통령령에 따른 운용 방식|절차적 준수,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+특별계정,구성함,LOGICAL,연금저축계좌를 설정하는 계약,제108조①제1호,0.9,특별계정 설정 대상|연금저축계좌,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+특별계정,구성함,LOGICAL,「근로자퇴직급여 보장법」 제29조제2항에 따른 보험계약,제108조①제2호,0.9,특별계정 설정 대상|퇴직급여 관련 보험계약,2026-07-01,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0

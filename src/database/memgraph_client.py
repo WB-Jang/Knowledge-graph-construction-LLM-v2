@@ -153,6 +153,7 @@ class MemgraphClient:
                     MERGE (o:Entity {name: $object})
                     CREATE (s)-[r:RELATION {
                         type:              $relation,
+                        doc_id:            $doc_id,
                         relation_category: $relation_category,
                         confidence:        $confidence,
                         article_number:    $article_number,
@@ -165,6 +166,7 @@ class MemgraphClient:
                         retry_count:       $retry_count
                     }]->(o)
                 """,
+                    doc_id=document.doc_id,
                     subject=triplet.subject,
                     object=triplet.object,
                     relation=triplet.relation,
@@ -201,6 +203,7 @@ class MemgraphClient:
             result = session.run("""
                 MATCH (s:Entity)-[r:RELATION {article_number: $number}]->(o:Entity)
                 RETURN s.name              AS subject,
+                       r.doc_id            AS doc_id,
                        r.type              AS relation,
                        r.relation_category AS relation_category,
                        o.name              AS object,

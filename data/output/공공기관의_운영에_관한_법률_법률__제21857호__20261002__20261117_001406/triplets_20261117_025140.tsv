@@ -1,0 +1,358 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+정부	보장함	ACTION	공공기관의 자율적 운영	제3조		공공기관의 책임경영체제를 확립하기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관운영위원회	권한을가짐	ACTION	공공기관	제4조①		제8조에 따른 공공기관운영위원회|국가ㆍ지방자치단체가 아닌 법인ㆍ단체 또는 기관	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	조건임	LOGICAL	다른 법률에 따라 직접 설립되고 정부가 출연한 기관	제4조①		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	조건임	LOGICAL	정부지원액이 총수입액의 2분의 1을 초과하는 기관	제4조①		제2호|정부지원액에는 법령에 따라 직접 정부의 업무를 위탁받거나 독점적 사업권을 부여받은 기관의 위탁업무나 독점적 사업으로 인한 수입액 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	조건임	LOGICAL	정부가 100분의 50 이상의 지분을 가지고 있거나 100분의 30 이상의 지분을 가지고 임원 임명권한 행사 등을 통하여 해당 기관의 정책 결정에 사실상 지배력을 확보하고 있는 기관	제4조①		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	조건임	LOGICAL	정부와 제1호부터 제3호까지의 어느 하나에 해당하는 기관이 합하여 100분의 50 이상의 지분을 가지고 있거나 100분의 30 이상의 지분을 가지고 임원 임명권한 행사 등을 통하여 해당 기관의 정책 결정에 사실상 지배력을 확보하고 있는 기관	제4조①		제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	조건임	LOGICAL	제1호부터 제4호까지의 어느 하나에 해당하는 기관이 단독으로 또는 두개 이상의 기관이 합하여 100분의 50 이상의 지분을 가지고 있거나 100분의 30 이상의 지분을 가지고 임원 임명권한 행사 등을 통하여 해당 기관의 정책 결정에 사실상 지배력을 확보하고 있는 기관	제4조①		제5호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	조건임	LOGICAL	제1호부터 제4호까지의 어느 하나에 해당하는 기관이 설립하고, 정부 또는 설립 기관이 출연한 기관	제4조①		제6호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관운영위원회	제외함	LOGICAL	공공기관	제4조②		제1항에도 불구하고|제8조에 따른 공공기관운영위원회	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관운영위원회	제외함	LOGICAL	구성원 상호 간의 상호부조ㆍ복리증진ㆍ권익향상 또는 영업질서 유지 등을 목적으로 설립된 기관	제4조②		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관운영위원회	제외함	LOGICAL	지방자치단체가 설립하고 그 운영에 관여하는 기관	제4조②		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관운영위원회	제외함	LOGICAL	한국방송공사 및 한국교육방송공사	제4조②		제3호|「방송법」에 따른 한국방송공사|「한국교육방송공사법」에 따른 한국교육방송공사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제4조제1항제2호에 따른 정부지원액과 총수입액의 산정 기준·방법	제4조③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제4조제1항제3호부터 제5호까지의 규정에 따른 사실상 지배력 확보의 기준	제4조③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관운영위원회	허용함	ACTION	기타공공기관의 세분 지정	제5조⑤		제1항 및 제2항에 따라 기타공공기관을 지정하는 경우|기관의 성격 및 업무 특성 등을 고려|연구개발을 목적으로 하는 기관 등으로 세분	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기타공공기관의 세분 지정	조건임	LOGICAL	기관의 성격 및 업무 특성	제5조⑤		고려사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제5조제3항 및 제4항에 따른 자체수입액 및 총수입액의 구체적인 산정 기준과 방법	제5조⑥		제5조제3항 및 제4항의 규정에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제5조제5항에 따른 기타공공기관의 종류와 분류의 세부 기준	제5조⑥		제5조제5항에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관운영위원회	요구함	ACTION	공공기관의 신규 지정, 지정 해제 또는 구분 변경 지정	제6조①		매 회계연도 개시 후 1개월 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공공기관운영위원회	허용함	ACTION	회계연도 중 공공기관의 신규 지정, 지정 해제 또는 구분 변경 지정	제6조①		회계연도 중이라도	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공공기관의 신규 지정	조건임	LOGICAL	제4조제1항 각 호의 요건에 해당하는 기관이 신설된 경우	제6조①		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공공기관의 지정 해제 또는 구분 변경 지정	조건임	LOGICAL	공공기관으로 지정된 기관이 민영화, 기관의 통합·폐지·분할 또는 관련 법령의 개정·폐지 등에 따라 공공기관의 운영에 관한 법률의 적용을 받을 필요가 없게 되거나 그 지정을 변경할 필요가 발생한 경우	제6조①		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공공기관운영위원회	협조함	REPORT	주무기관의 장	제6조②		공기업ㆍ준정부기관과 기타공공기관을 새로 지정하거나 지정해제 또는 변경지정하는 때|관계 법령에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관운영위원회	심의·의결함	ACTION	공기업ㆍ준정부기관과 기타공공기관의 지정·해제 또는 변경지정	제6조②		제8조에 따른|제1항의 규정에 따라|주무기관의 장과 협의한 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관운영위원회	공고함	ACTION	공기업ㆍ준정부기관과 기타공공기관의 신규 지정, 지정해제 또는 변경지정 내용	제6조③		제8조에 따른 공공기관운영위원회|제1항 및 제2항의 규정에 따라|고시하여야 한다(의무)	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공공기관운영위원회	공고함	ACTION	기존의 공기업ㆍ준정부기관과 기타공공기관	제6조③		필요하다고 인정하는 때에는|함께 고시할 수 있다(임의)	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	공기업ㆍ준정부기관과 기타공공기관의 지정(변경지정을 포함한다)ㆍ지정해제와 고시 절차 등에 관한 사항	제6조④		공기업ㆍ준정부기관과 기타공공기관의 지정|변경지정|지정해제|고시 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공공기관운영위원회	심의·의결함	ACTION	기관 신설 및 재정지원 등의 필요성과 효과	제7조②		제1항에 따라 심사를 요청받은 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관운영위원회	통보함	REPORT	주무기관의 장	제7조②		심사 및 심의·의결 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관운영위원회	근거함	STRUCTURE	제8조	제7조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제7조제1항 및 제2항에 따른 기관 신설의 타당성 심사 등에 관한 필요한 사항	제7조③		제7조제1항 및 제2항의 규정에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+재정경제부장관	설치함	ACTION	공공기관운영위원회	제8조		공공기관의 운영에 관한 업무를 수행하기 위하여|재정경제부장관 소속	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+운영위원회	수행함	ACTION	공공기관 정책 수립에 관한 사항	제8조의2		운영위원회의 소관 사무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+운영위원회	수행함	ACTION	공공기관의 지정, 유형 구분, 변경지정 및 지정해제에 관한 사항	제8조의2		운영위원회의 소관 사무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+운영위원회	수행함	ACTION	공공기관의 경영공시에 관한 사항	제8조의2		소관 사무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+운영위원회	수행함	ACTION	공공기관의 고객헌장과 고객만족도 조사에 관한 사항	제8조의2			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+운영위원회	수행함	ACTION	공공기관의 기능조정 및 혁신에 관한 사항	제8조의2		운영위원회의 소관 사무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	수행함	ACTION	공기업ㆍ준정부기관 임원의 임면과 보수 등에 관한 사항	제8조의2		운영위원회의 소관 사무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+운영위원회	수행함	ACTION	공기업ㆍ준정부기관의 예산, 회계와 자금 운영에 관한 사항	제8조의2		운영위원회의 소관 사무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+운영위원회	수행함	ACTION	공기업ㆍ준정부기관의 조직 운영과 정원ㆍ인사 관리에 관한 사항	제8조의2		운영위원회의 소관 사무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	수행함	ACTION	공기업ㆍ준정부기관의 경영평가와 감독에 관한 사항	제8조의2		운영위원회의 소관 사무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+운영위원회	수행함	ACTION	공공기관의 운영에 관한 사항	제8조의2		제8조의2 제12호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+운영위원회	심의·의결함	심의·의결함	공기업ㆍ준정부기관과 기타공공기관의 지정, 지정해제와 변경지정	제8조의3		제4조부터 제6조까지의 규정에 따른 지정, 지정해제 및 변경지정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	심의·의결함	ACTION	제7조의 규정에 따른 기관의 신설 심사	제8조의3		제7조의 규정에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+운영위원회	심의·의결함	심의·의결함	제11조제1항제16호에 따른 공공기관의 경영공시	제8조의3		제11조제1항제16호에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+운영위원회	심의·의결함	ACTION	제15조의 규정에 따른 공공기관의 혁신지원 등	제8조의3		제15조 규정 근거	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+운영위원회	심의·의결함	ACTION	제21조제2항 단서에 따른 시장형 공기업과 준시장형 공기업의 선임비상임이사 임명	제8조의3		제21조제2항 단서에 따른 시장형 공기업 및 준시장형 공기업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+운영위원회	심의·의결함	ACTION	제25조 및 제26조의 규정에 따른 공기업·준정부기관의 임원 임명 등	제8조의3			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+운영위원회	심의·의결함	ACTION	제33조에 따른 보수지침	제8조의3		제33조에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+운영위원회	심의·의결함	ACTION	제35조제2항, 같은 조 제3항 단서 및 제52조의3제3항의 규정에 따른 공기업ㆍ준정부기관의 임원에 대한 해임이나 해임 건의	제8조의3제10호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+운영위원회	심의·의결함	ACTION	제36조에 따른 비상임이사·감사에 대한 직무수행실적 평가 등	제8조의3		제36조 규정 준용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+운영위원회	심의·의결함	심의·의결함	제48조의 규정에 따른 공기업ㆍ준정부기관의 경영실적 평가 등	제8조의3		제48조의 규정에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+운영위원회	심의·의결함	ACTION	제50조의 규정에 따른 공기업·준정부기관의 경영지침	제8조의3			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+운영위원회	심의·의결함	심의·의결함	제51조제4항의 규정에 따른 공기업ㆍ준정부기관에 대한 감독의 적정성의 점검과 개선	제8조의3		제51조제4항 규정 참조	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	심의·의결함	ACTION	제52조의4제1항에 따른 명단의 공개	제8조의3		심의·의결 사항 목록	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+재정경제부장관이 지명한 위원	요구함	ACTION	운영위원회 위원장의 직무	제9조③		위원장 모두가 부득이한 사유로 직무를 수행할 수 없을 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제9조제1항제5호에 따른 위원	정함	LOGICAL	위원의 임기	제9조④		3년	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제9조제1항제5호에 따른 위원	허용함	ACTION	연임	제9조④		연임 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령	정함	LOGICAL	운영위원회의 구성에 관한 사항	제9조⑧		운영위원회의 구성에 관하여 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+운영위원회 회의	구성함	LOGICAL	위원장 포함 20인 이내의 위원	제10조①		위원장 포함 20인 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+위원장	위촉함	ACTION	제9조제1항제3호 및 제4호에 해당하는 위원 중 운영위원회 회의에 참석하는 위원	제10조①		안건별로 지명	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제9조제1항제5호에 해당하는 위원	조건임	LOGICAL	운영위원회 회의 구성원의 과반수	제10조①		회의 구성원의 과반수가 되도록 하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+공공기관의 운영에 관한 법률 제10조제4항	제외함	LOGICAL	제10조제4항의 내용	제10조④		삭제|삭제일: 2026.9.29	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+운영위원회	작성함	ACTION	운영위원회 회의록	제10조⑥		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+운영위원회	공시함	ACTION	운영위원회 회의록	제10조⑥		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+「공공기관의 정보공개에 관한 법률」 제9조제1항에 따른 비공개 대상 정보	예외로함	LOGICAL	운영위원회 회의록 공개	제10조⑥		공개하지 아니할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령	정함	LOGICAL	운영위원회의 운영 및 사무기구의 조직 등에 필요한 사항	제10조의2②		공공기관의 운영에 관한 법률에서 정한 것 외의 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공공기관	공시함	ACTION	경영목표와 예산 및 운영계획	제11조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	공시함	ACTION	결산서	제11조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	공시함	ACTION	임원 및 운영인력 현황	제11조①		임원의 성별 포함|임직원의 성별 임금 현황 포함|근로자의 고용형태 현황 포함|비정규직 근로자의 정규직 전환비율 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	공시함	ACTION	인건비 및 복리후생비 예산과 집행 현황	제11조①		각종 수당 등을 항목별로 공시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	공시함	ACTION	자회사ㆍ출자회사ㆍ재출자회사와의 거래내역 및 인력교류 현황	제11조①		최근 5년간 퇴임하거나 퇴직한 임직원의 자회사ㆍ출자회사ㆍ재출자회사 취업 현황 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	공시함	ACTION	제13조제2항에 따라 실시된 고객만족도 조사 결과	제11조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	공시함	ACTION	제36조제1항에 따른 감사나 감사위원회 감사위원의 직무수행실적 평가 결과	제11조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	공시함	ACTION	제48조의 규정에 따른 경영실적 평가 결과	제11조①		공기업ㆍ준정부기관에 한정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	공시함	ACTION	정관ㆍ사채원부, 지침ㆍ예규 등 내부 규정 및 이사회 회의록	제11조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	공시함	ACTION	감사 또는 감사위원회의 감사보고서	제11조①		지적사항 및 처분요구사항과 그에 대한 조치계획 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	공시함	ACTION	주무기관의 장의 공공기관에 대한 감사결과	제11조①		지적사항 및 처분요구사항과 그에 대한 조치계획 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	공시함	ACTION	「감사원법」 제31조 관련 사항	제11조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+「공공기관의 정보공개에 관한 법률」 제9조에 따른 비공개 사유	예외로함	LOGICAL	공공기관의 경영공시 의무	제11조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+주무기관의 장이 국가안보를 위하여 필요하다고 인정하여 운영위원회와 협의한 경우	예외로함	LOGICAL	공공기관의 경영공시 의무	제11조①		해당되는 부분을 공시하지 아니할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+운영위원회	공시함	ACTION	주요사항	제12조①		제11조제1항의 규정에 따라|각 공공기관이 공시하는 사항 중|별도로 표준화|통합하여 공시할 수 있음|통합공시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+통합공시	정의함	LOGICAL	운영위원회가 각 공공기관의 공시 사항 중 주요사항을 별도로 표준화하고 이를 통합하여 공시하는 것	제12조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	요구함	ACTION	공공기관	제12조②		통합공시를 하기 위하여 필요한 자료의 제출 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관	준수함	ACTION	운영위원회의 통합공시 관련 자료 제출 요청	제12조②		특별한 사정이 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령	정함	LOGICAL	공공기관의 운영에 관한 법률 제12조 제4항에 따른 통합공시의 기준과 방법 등에 관한 사항	제12조④			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국민에게 직접 서비스를 제공하는 공공기관	공시함	ACTION	고객헌장	제13조①		제정하여 공표	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+고객헌장	구성함	LOGICAL	기본 임무	제13조①		제13조제1항제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+고객헌장	구성함	LOGICAL	제공하는 서비스의 내용과 바람직한 서비스의 수준	제13조①		제13조제1항제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+고객헌장	구성함	LOGICAL	제공하는 서비스에 대한 불만처리, 시정 절차 및 배상 등의 책임	제13조①		제13조제1항제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+고객헌장	구성함	LOGICAL	제공하는 서비스의 향상을 위한 노력 및 계획 등	제13조①		제13조제1항제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	고객헌장을 제정하여 공표하거나 고객만족도 조사를 실시하여야 하는 공공기관의 범위, 고객헌장의 제정·공표, 고객만족도 조사의 절차·범위 등 필요한 사항	제13조③		제13조① 및 제13조②의 규정에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+운영위원회	심의·의결함	ACTION	공공기관이 수행하는 기능의 적정성 점검 및 기관통폐합·기능 재조정 및 민영화 등에 관한 계획	제14조①		주무기관의 장과 협의 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	정함	LOGICAL	기관통폐합·기능 재조정 및 민영화 등에 관한 계획	제14조①		공공기관이 수행하는 기능의 적정성 점검 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	보고함	REPORT	국회 소관 상임위원회	제14조①		수립된 계획을	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	요구함	ACTION	기관의 성격 및 업무 특성	제14조②		제14조①에 따른 계획 수립 시|연구개발을 목적으로 하는 기관 등 제5조제5항에 따라 세분하여 지정된 기타공공기관	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+주무기관의 장	준수함	ACTION	제14조제1항에 따라 수립된 계획	제14조③		계획 집행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+주무기관의 장	제출함	ACTION	운영위원회	제14조③		실적에 관한 보고서 제출	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+운영위원회	점검함	ACTION	공공기관의 집행실태	제14조④		보고서의 내용을 분석한 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+운영위원회	심의·의결함	ACTION	원활한 계획집행을 위하여 필요한 조치	제14조④		필요한 때에는	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+운영위원회	요구함	ACTION	주무기관의 장	제14조④		필요한 때에는|심의·의결을 거쳐|원활한 계획집행을 위하여 필요한 조치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	공공기관에 대한 기능조정 등 제14조제1항, 제3항 및 제4항에 따른 계획의 수립 및 집행 등에 관한 사항	제14조⑤		계획의 수립 및 집행 등에 관한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+운영위원회	심의·의결함	ACTION	관련 지침의 제정 및 혁신수준의 진단 등 필요한 조치	제15조②		심의·의결을 거쳐|제1항의 경영혁신 지원을 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+운영위원회	준수함	ACTION	연구개발을 목적으로 하는 기관 등 제5조제5항에 따라 세분하여 지정된 기타공공기관의 성격 및 업무 특성 반영	제15조②		연구개발 목적 기관 등 제5조제5항에 따라 세분하여 지정된 기타공공기관에 대하여|기관의 성격 및 업무 특성을 반영하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공기업ㆍ준정부기관	준수함	ACTION	제16조①에 따른 정관의 기재사항	제16조①		정관에 기재하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	목적	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	명칭	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	주된 사무소가 있는 곳	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	자본금	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	주식 또는 출자증권	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	임원 및 직원에 관한 사항	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	주주총회나 출자자총회	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	이사회의 운영	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	사업범위 및 내용과 그 집행	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	회계	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	공고의 방법	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	사채의 발행	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	정관의 변경	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	구성함	LOGICAL	대통령령으로 정하는 사항	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제16조①의 정관의 기재사항	예외로함	LOGICAL	공기업ㆍ준정부기관의 형태와 특성 및 업무내용상 해당되지 아니하는 사항	제16조①		기재하지 아니할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공기업ㆍ준정부기관	구성함	LOGICAL	이사회	제17조①		심의·의결을 위하여 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	경영목표, 예산, 운영계획 및 중장기재무관리계획	제17조①		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	예비비의 사용과 예산의 이월	제17조①		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	결산	제17조①		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	기본재산의 취득과 처분	제17조①		제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	장기차입금의 차입 및 사채의 발행과 그 상환 계획	제17조①		제5호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	생산 제품과 서비스의 판매가격	제17조①		제6호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	잉여금의 처분	제17조①		제7호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	다른 기업체 등에 대한 출자ㆍ출연	제17조①		제8호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+채무보증	제외함	LOGICAL	다른 법률에 따라 보증업무를 수행하는 공기업ㆍ준정부기관의 사업 수행을 위한 채무보증	제17조①		제9호 단서|다른 법률에 따른 보증업무 수행 시 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	다른 기업체 등에 대한 채무보증	제17조①		제9호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	정관의 변경	제17조①		제10호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	내규의 제정과 변경	제17조①		제11호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	임원의 보수	제17조①		제12호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+공기업ㆍ준정부기관의 장	요구함	ACTION	이사회 심의·의결 대상 사항	제17조①		제13호|기관장이 필요하다고 인정하여 요청하는 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	심의·의결함	ACTION	그 밖에 이사회가 특히 필요하다고 인정하는 사항	제17조①		제14호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이사회	정함	LOGICAL	이사회 의결 정족수	제19조②		재적이사 과반수의 찬성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+기관장 또는 이사	제한함	ACTION	이사회 안건의 의결 참여	제19조③		이사회 안건과 특별한 이해관계가 있는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+의결에 참여하지 못하는 이사 등	제외함	LOGICAL	제19조②에 따른 재적이사 수	제19조③		의결에 참여하지 못하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+감사	허용함	ACTION	이사회	제19조④		출석하여 의견을 진술할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공공기관의 이사회	준용함	STRUCTURE	「상법」 제391조제2항	제19조⑤		통신수단에 의한 의결	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관의 이사회	준용함	STRUCTURE	「상법」 제391조의3제1항	제19조⑤		회의록 작성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공공기관의 이사회	준용함	STRUCTURE	「상법」 제391조의3제2항	제19조⑤		회의록 작성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업의 이사회	허용함	ACTION	이사회 내 위원회	제20조①		정관에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+위원회의 구성과 권한 등에 관한 사항	준용함	STRUCTURE	「상법」 제393조의2	제20조①		이사회내 위원회	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자산규모가 2조원 미만인 준시장형 공기업 및 준정부기관	허용함	ACTION	감사위원회	제20조③		자산규모 2조원 미만|다른 법률의 규정에 따라 설치 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+감사위원회의 구성 및 권한	준용함	STRUCTURE	「상법」 제542조의11 및 제542조의12제3항부터 제6항까지의 규정	제20조④		공공기관의 운영에 관한 법률에서 규정한 것을 제외하고 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+감사위원회	준수함	ACTION	제32조제5항	제20조⑤		제32조제5항의 규정에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+감사위원회	점검함	ACTION	업무와 회계	제20조⑤		감사를 실시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+감사위원회	보고함	REPORT	이사회	제20조⑤		감사 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업ㆍ준정부기관	구성함	LOGICAL	선임비상임이사	제21조①		선임비상임이사 1인	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	선임비상임이사의 자격과 직무수행 등에 관한 사항	제21조③		선임비상임이사의 자격 및 직무수행 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+비상임이사	요구함	ACTION	기관장	제22조③		업무 수행을 위해 필요한 자료	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+기관장	준수함	ACTION	비상임이사의 자료 요구	제22조③		특별한 사정이 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+기금관리형 준정부기관	설치함	ACTION	기금운용심의회	제23조①		이사회와 분리된 기구|「국가재정법」 제74조 제1항 단서에도 불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+기금운용심의회	정의함	LOGICAL	기금관리형 준정부기관의 이사회와 분리된 기금운용에 관한 심의기구	제23조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+다른 법령에서 기금관리형 준정부기관의 기금 중요정책 심의기구를 주무기관에 설치하도록 정한 경우	제외함	LOGICAL	기금관리형 준정부기관의 기금운용심의회 설치 의무	제23조①		단서 조항에 따른 설치 면제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제23조제1항 본문의 규정에 따른 기금운용심의회의 기능ㆍ구성 및 운영에 관한 사항	준용함	STRUCTURE	「국가재정법」	제23조②		개정 2020.6.9	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+기금관리형 준정부기관	준수함	ACTION	제23조제1항에 따른 기금운용심의회 설치	제23조③		제23조제1항 규정에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+다른 법령에서 제17조제1항 각 호의 사항 중 일부를 기금운용심의회의 심의·의결사항으로 정하는 경우	조건임	LOGICAL	제17조제1항의 규정에 따른 심의·의결사항	제23조③		조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제17조제1항의 규정에 따른 심의·의결사항	제외함	LOGICAL	다른 법령에서 정한 기금운용심의회의 심의·의결사항	제23조③		제외할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이사	구성함	LOGICAL	상임 및 비상임	제24조②		이사의 구분	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공기업ㆍ준정부기관	정함	LOGICAL	임원임명목표	제24조의2①		각 기관의 특성을 고려하여|양성평등 실현을 위한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기관장	요구함	ACTION	임원임명에 대한 연차별 목표	제24조의2②		제24조의2제1항의 목표에 따라|수립	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+기관장	준수함	ACTION	임원임명에 대한 연차별 목표의 이행	제24조의2②		이행을 위하여 노력	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+기관장	제출함	ACTION	운영위원회	제24조의2③		제2항에 따른 목표 수립 및 이행에 관한 연차별 보고서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	제24조의2제2항에 따른 연차별 목표의 수립·이행 및 제24조의2제3항에 따른 연차별 보고서의 작성 등에 필요한 사항	제24조의2④		연차별 목표의 수립·이행|연차별 보고서의 작성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+비상임이사의 추천 및 동의 절차와 그 밖에 필요한 사항	위임함	STRUCTURE	대통령령	제25조⑦		제3항제2호에 따른 비상임이사의 추천 및 동의 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+준정부기관장의 임기보장	준용함	STRUCTURE	공공기관의 운영에 관한 법률 제25조제6항	제26조⑥			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+공기업의 장	간주함	LOGICAL	준정부기관의 장	제26조⑥		준정부기관장의 임기보장 적용 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+사원총회가 있는 공기업ㆍ준정부기관	준수함	ACTION	다른 법령에 따른 사원총회의 의결	제27조		주주총회나 출자자총회 등 사원총회가 있는 경우|다른 법령에서 임원의 선임과 관련하여 사원총회의 의결을 거치도록 한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제25조 및 제26조의 규정에 따라 임명된 기관장	정함	LOGICAL	기관장의 임기 3년	제28조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제25조 및 제26조의 규정에 따라 임명된 이사	정함	LOGICAL	이사의 임기 2년	제28조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제25조 및 제26조의 규정에 따라 임명된 감사	정함	LOGICAL	감사의 임기 2년	제28조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제6조의 규정에 따라 공기업ㆍ준정부기관으로 지정될 당시 재직 중인 임원	간주함	LOGICAL	제25조 및 제26조의 규정에 따라 임명된 임원	제28조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제6조의 규정에 따라 공기업ㆍ준정부기관으로 지정될 당시 재직 중인 임원	정함	LOGICAL	임기 개시 당시 법령 등에 따른 임기	제28조①		임기 개시 당시 법령 등에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공기업ㆍ준정부기관의 임원	조건임	LOGICAL	1년을 단위로 연임	제28조②		1년을 단위로	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+임명권자	정함	LOGICAL	임원의 연임 여부	제28조②		임원의 연임 여부를 결정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+임명권자	준수함	ACTION	제48조의 규정에 따른 경영실적 평가 결과	제28조②		기관장의 연임 결정 시 고려사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+임명권자	준수함	ACTION	제31조제7항의 규정에 따라 체결된 성과계약 이행실적의 평가 결과와 그 밖의 직무수행실적	제28조②		상임이사의 연임 결정 시 고려사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+임명권자	준수함	ACTION	제36조의 규정에 따른 직무수행실적의 평가 결과와 그 밖의 직무수행실적	제28조②		비상임이사 및 감사의 연임 결정 시 고려사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+공기업ㆍ준정부기관의 임원	예외로함	LOGICAL	임원추천위원회의 추천	제28조③		제28조②의 규정에 따라|연임되는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기관장	절차를따름	ACTION	제31조제3항의 규정에 따른 계약 재체결	제28조④		제2항의 규정에 따라 연임되는 경우|계약을 다시 체결하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+제31조제2항의 규정에 따른 임원추천위원회의 협의	제외함	LOGICAL	제28조제4항에 따른 기관장의 계약 재체결 절차	제28조④		거치지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+공기업·준정부기관	설치함	ACTION	임원추천위원회	제29조①		제25조 및 제26조에 따라|임원 후보자 추천 수행|제31조제2항에 따른 기관장 후보자와의 계약안에 관한 사항의 협의 수행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+임원추천위원회	준수함	ACTION	제25조 및 제26조	제29조①		임원 후보자 추천	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+임원추천위원회	수행함	ACTION	제31조제2항에 따른 기관장 후보자와의 계약안에 관한 사항의 협의	제29조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+임원추천위원회	구성함	LOGICAL	비상임이사 및 이사회가 선임한 위원	제29조②		공기업ㆍ준정부기관의 비상임이사|이사회가 선임한 위원	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공기업ㆍ준정부기관의 임직원 및 공무원	금지함	ACTION	임원추천위원회 위원 자격	제29조③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+비상임이사, 「교육공무원법」에 따른 교원 및 준정부기관의 주무기관 소속 공무원	예외로함	LOGICAL	공기업ㆍ준정부기관의 임직원 및 공무원의 임원추천위원회 위원 자격 제한	제29조③		임원추천위원회 위원이 될 수 있다는 예외 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이사회	제한함	ACTION	임원추천위원회 위원 선임 정수	제29조④		임원추천위원회 위원 정수의 2분의 1 미만	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+임원추천위원회 구성 당시 비상임이사가 1명인 경우	조건임	LOGICAL	이사회 선임 위원 정수 완화	제29조④		이사회 선임 위원의 정수를 2분의 1로 할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+임원추천위원회	작성함	ACTION	임원추천위원회 회의록	제29조⑦		회의의 심의·의결 내용 기록	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+임원추천위원회	보존함	ACTION	임원추천위원회 회의록	제29조⑦			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+임원추천위원회	공시함	ACTION	임원추천위원회 회의록	제29조⑦			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+「공공기관의 정보공개에 관한 법률」 제9조제1항 각 호의 어느 하나에 해당하는 경우	예외로함	LOGICAL	임원추천위원회 회의록 공개 의무	제29조⑦		공개하지 아니할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	임원추천위원회의 구성, 운영 및 후보자 추천 기한 등에 관한 사항	제29조⑧		임원추천위원회의 구성|임원추천위원회의 운영|후보자 추천 기한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+임원추천위원회	추천함	ACTION	기관장 후보자	제30조①		기업 경영과 그 공기업ㆍ준정부기관의 업무에 관한 학식과 경험이 풍부할 것|최고경영자의 능력을 갖출 것	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+기관장 후보자	조건임	LOGICAL	기업 경영과 그 공기업ㆍ준정부기관의 업무에 관한 학식과 경험이 풍부하고 최고경영자의 능력을 갖춘 사람	제30조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+임원추천위원회	요구함	ACTION	공기업ㆍ준정부기관의 기관장이 아닌 이사나 감사 후보자	제30조②		학식과 경험이 풍부하고 능력을 갖춘 사람을 추천	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공기업ㆍ준정부기관의 기관장이 아닌 이사나 감사 후보자	조건임	LOGICAL	학식과 경험이 풍부하고 능력을 갖춘 사람	제30조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+감사(상임감사위원을 포함한다) 후보자	조건임	LOGICAL	다음 각 호 중 어느 하나의 자격을 갖춘 사람	제30조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+감사 후보자 자격 요건 1호	정의함	LOGICAL	공인회계사 또는 변호사의 자격과 관련 업무 3년 이상 종사 경력	제30조②제1호		공인회계사 또는 변호사 자격|관련 업무 3년 이상 경력	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+감사 후보자 자격 요건 2호	정의함	LOGICAL	「고등교육법」 제2조제1호~제5호 학교에서 감사 관련 업무 분야 조교수 이상 3년 이상 재직 경력	제30조②제2호		「고등교육법」 제2조제1호부터 제5호까지의 규정에 따른 학교|감사·수사·법무, 예산·회계, 조사·기획·평가 등 감사 관련 업무|조교수 이상으로 3년 이상 재직	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+감사 후보자 자격 요건 3호	정의함	LOGICAL	공공기관, 「자본시장과 금융투자업에 관한 법률」 제9조제15항제3호에 따른 주권상장법인 또는 연구기관에서 감사 관련 업무 3년 이상 담당 및 대통령령으로 정하는 경력	제30조②제3호		공공기관, 주권상장법인 또는 연구기관|감사 관련 업무 3년 이상 담당|대통령령으로 정하는 경력	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+감사 후보자 자격 요건 4호	정의함	LOGICAL	국가 또는 지방자치단체에서 감사 관련 업무 3년 이상 담당 및 대통령령으로 정하는 직급의 공무원 근무 경력	제30조②제4호		국가 또는 지방자치단체|감사 관련 업무 3년 이상 담당|대통령령으로 정하는 직급의 공무원	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+감사 후보자 자격 요건 5호	정의함	LOGICAL	해당 기관의 관장 사무에 따라 전문성을 갖춘 사람으로서 대통령령으로 정하는 자격	제30조②제5호		해당 기관의 관장 사무에 따른 전문성|대통령령으로 정하는 자격	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+임원추천위원회	정함	LOGICAL	임원의 자격요건	제30조③		해당 기관별 전문성ㆍ특수성 등을 고려함|제1항 및 제2항에 따라 임원후보자를 추천하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+임원추천위원회	추천함	ACTION	임원후보자	제30조③		제1항 및 제2항에 따라|정해진 임원의 자격요건에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+임원의 자격요건의 작성 등에 필요한 구체적인 사항	정함	LOGICAL	제50조에 따른 경영지침	제30조③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+임원추천위원회	허용함	ACTION	임원후보자 공개모집	제30조④		대통령령으로 정하는 바에 따라|임원후보자를 추천하고자 하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+임원후보자 공개모집	위임함	STRUCTURE	대통령령	제30조④		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+기관장	체결함	ACTION	상임이사의 성과계약	제31조⑦		상임감사위원은 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기관장	점검함	ACTION	상임이사의 성과계약 이행실적	제31조⑦		상임감사위원은 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+상임이사의 실적이 저조한 경우	조건임	LOGICAL	상임이사의 해임	제31조⑦		성과계약 이행실적 평가 결과 기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+상임감사위원	제외함	LOGICAL	상임이사의 성과계약 및 해임 대상	제31조⑦			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기관장	요구함	ACTION	공기업ㆍ준정부기관의 업무 총괄	제32조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+기관장	책임이있음	SANCTION	공기업ㆍ준정부기관의 경영성과	제32조①		임기 중	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+기관장	제한함	ACTION	공기업ㆍ준정부기관의 대표권	제32조②		공기업ㆍ준정부기관의 이익과 자신의 이익이 상반되는 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+감사 또는 감사위원회	권한을가짐	ACTION	공기업ㆍ준정부기관의 대표권	제32조②		기관장의 이익 상반 사항 발생 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+이사회	정함	LOGICAL	공기업ㆍ준정부기관의 임원의 보수기준	제33조①		운영위원회가 심의ㆍ의결을 거쳐 정하는 보수지침에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+공기업ㆍ준정부기관의 임원의 보수기준	조건임	LOGICAL	운영위원회가 심의ㆍ의결을 거쳐 정하는 보수지침	제33조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+기관장 보수기준	구성함	LOGICAL	공기업ㆍ준정부기관의 경영성과	제33조①제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+기관장 보수기준	구성함	LOGICAL	제31조제3항 및 제4항의 규정에 따른 계약의 내용과 이행 수준	제33조①제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+상임이사(상임감사위원 제외) 보수기준	구성함	LOGICAL	제31조제7항에 따른 성과계약 이행실적 평가 결과	제33조①제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+상임감사 및 상임감사위원 보수기준	구성함	LOGICAL	제36조에 따른 직무수행실적 평가 결과	제33조①제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+이해관계가 있는 임원	제한함	ACTION	제33조제1항에 따른 임원의 보수기준을 정하는 이사회	제33조제2항		이사회 참여 제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제33조제3항	우선함	LOGICAL	제33조제1항	제33조③		제1항에도 불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제33조제3항의 적용	제외함	LOGICAL	변경지정	제33조③		변경지정은 제외한다	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공기업·준정부기관	준수함	ACTION	지정 당시 법령 등	제33조③		제6조의 규정에 따라 지정된 해|임원의 보수	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제33조제3항	근거함	STRUCTURE	제6조	제33조③		공기업·준정부기관 지정의 근거	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+「국가공무원법」 제33조 각 호의 어느 하나에 해당하는 사람	제한함	ACTION	공기업ㆍ준정부기관의 임원	제34조①1호		임원이 될 수 없음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제22조제1항, 제31조제7항, 제35조제2항ㆍ제3항, 제36조제2항, 제48조제4항ㆍ제8항 및 제52조의3제3항에 따라 해임된 사람	제한함	ACTION	공기업ㆍ준정부기관의 임원	제34조①2호		해임된 날부터 3년이 지나지 아니한 사람|임원이 될 수 없음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+임원 결격사유	구성함	LOGICAL	제34조①	제34조①		「국가공무원법」 제33조 결격사유 해당자|특정 조항에 따른 해임 후 3년 미경과자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제34조제2항의 규정에 따라 퇴직한 임원	준수함	ACTION	퇴직 전 관여한 행위의 효력	제34조③		퇴직 전 관여한 행위의 효력 유지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제34조제2항의 규정	참조함	STRUCTURE	제34조제2항	제34조③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이사의 충실의무	근거함	STRUCTURE	「상법」 제382조의3	제35조①		이사의 충실의무에 관한 근거 규정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제382조의4	정함	LOGICAL	이사의 비밀유지의무	제382조의4			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+이사	준수함	ACTION	비밀유지의무	제382조의4		비밀유지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+제399조	정의함	LOGICAL	회사에 대한 책임	제399조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+운영위원회	점검함	ACTION	공기업ㆍ준정부기관의 비상임이사, 감사 또는 감사위원회 감사위원의 직무수행실적	제36조①		필요하다고 인정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제36조(비상임이사와 감사에 대한 직무수행실적 평가)	정의함	LOGICAL	비상임이사와 감사의 직무수행실적 평가	제36조③		조항 제목의 핵심 개념	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+운영위원회	심의·의결함	ACTION	비상임이사와 감사에 대한 직무수행실적의 평가 기준과 방법	제36조①		제36조①항의 규정에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+비상임이사와 감사에 대한 직무수행실적의 평가 기준과 방법	정함	LOGICAL	운영위원회의 심의·의결	제36조①		운영위원회의 심의·의결을 거쳐 정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공기업ㆍ준정부기관의 상임임원과 직원	금지함	ACTION	직무 외의 영리를 목적으로 하는 업무에 종사하는 행위	제37조①		직무 외의|영리 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	제37조제1항에 따른 영리를 목적으로 하는 업무의 범위	제37조제1항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공기업ㆍ준정부기관의 회계연도	준용함	STRUCTURE	정부의 회계연도	제38조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공기업ㆍ준정부기관	준수함	ACTION	발생 사실에 따른 회계 처리 원칙	제39조①		경영성과와 재산의 증감 및 변동 상태를 명백히 표시하기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+발생 사실에 따른 회계 처리 원칙	구성함	LOGICAL	공기업ㆍ준정부기관의 회계	제39조①		경영성과와 재산의 증감 및 변동 상태를 명백히 표시하기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중장기재무관리계획	구성함	LOGICAL	제46조에 따른 경영목표	제39조의2②1			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중장기재무관리계획	구성함	LOGICAL	사업계획 및 투자방향	제39조의2②2			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중장기재무관리계획	구성함	LOGICAL	재무 전망과 근거 및 관리계획	제39조의2②3			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중장기재무관리계획	구성함	LOGICAL	부채의 증감에 대한 전망과 근거 및 관리계획 등이 포함된 부채관리계획	제39조의2②4			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중장기재무관리계획	구성함	LOGICAL	전년도 중장기재무관리계획 대비 변동사항, 변동요인 및 관리계획 등에 대한 평가ㆍ분석	제39조의2②5			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중장기재무관리계획	구성함	LOGICAL	대통령령으로 정하는 사항	제39조의2②6			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+재정경제부장관	요구함	ACTION	공기업인 대상기관의 장	제39조의2③		중장기재무관리계획의 변경|경영환경ㆍ경제여건 및 국가정책방향 등을 고려하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+주무기관의 장	요구함	ACTION	준정부기관인 대상기관의 장	제39조의2③		중장기재무관리계획의 변경|경영환경ㆍ경제여건 및 국가정책방향 등을 고려하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+중장기재무관리계획의 변경	조건임	LOGICAL	경영환경ㆍ경제여건 및 국가정책방향 등	제39조의2③		고려사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대통령령	정함	LOGICAL	중장기재무관리계획의 구체적인 작성방법 등	제39조의2④		중장기재무관리계획의 구체적인 작성방법 등에 관한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공기업ㆍ준정부기관	구성함	LOGICAL	예산	제40조①		예산총칙|추정손익계산서|추정대차대조표|자금계획서|구분하여 편성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예산	구성함	LOGICAL	예산총칙	제40조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예산	구성함	LOGICAL	추정손익계산서	제40조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예산	구성함	LOGICAL	추정대차대조표	제40조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예산	구성함	LOGICAL	자금계획서	제40조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+기관장	준수함	ACTION	예비타당성조사 실시	제40조제3항		신규 투자사업 및 자본출자에 대한 예산 편성 시|대통령령으로 정하는 바에 따라|미리 실시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예비타당성조사	제외함	LOGICAL	제40조제3항 각 호의 사업	제40조제3항		다음 각 호의 어느 하나에 해당하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예비타당성조사	제외함	LOGICAL	「국가재정법」 제38조에 따라 예비타당성조사를 실시하는 정부예산 지원 사업	제40조제3항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예비타당성조사	제외함	LOGICAL	남북교류협력 관계 사업 또는 국가 간 협약·조약에 따라 추진하는 사업	제40조제3항제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예비타당성조사	제외함	LOGICAL	도로 유지보수, 노후 상수도 개량 등 기존 시설의 효용 증진을 위한 단순개량 및 유지보수 사업	제40조제3항제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예비타당성조사	제외함	LOGICAL	「재난 및 안전관리 기본법」 제3조제1호에 따른 재난복구 지원, 시설 안정성 확보, 보건·식품 안전 문제 등으로 시급한 추진이 필요한 사업	제40조제3항제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예비타당성조사	제외함	LOGICAL	재난예방을 위하여 시급한 추진이 필요한 사업으로서 국회 소관 상임위원회의 동의를 받은 사업	제40조제3항제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예비타당성조사	제외함	LOGICAL	법령에 따라 추진하여야 하는 사업	제40조제3항제6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예비타당성조사	제외함	LOGICAL	지역균형발전, 긴급한 경제적·사회적 상황 대응 등을 위하여 국가 정책적으로 추진이 필요한 사업(가목 및 나목 요건 충족 시)	제40조제3항제7호		가. 구체적인 사업계획 수립|나. 국무회의를 거쳐 확정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+기관장	보고함	REPORT	국회 소관 상임위원회	제40조제3항제7호		예비타당성조사 면제 사업의 내역 및 사유|지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제40조 제4항까지의 규정에 따라 편성된 예산	간주함	LOGICAL	예산의 확정	제40조④		제40조 제4항까지의 규정에 따라 편성됨	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+기관장	공시함	ACTION	타당성재조사 결과에 관한 자료	제40조의3②		「공공기관의 정보공개에 관한 법률」 제7조에 따라 공개	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+결산서등	근거함	STRUCTURE	공공기관의 운영에 관한 법률 제43조제3항	제43조③		결산서등의 제출 근거	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공기업ㆍ준정부기관으로 지정된 해에 실시하는 결산	예외로함	LOGICAL	공공기관의 운영에 관한 법률 제43조 제6항까지의 규정	제43조⑥		제6조의 규정에 따라 공기업ㆍ준정부기관으로 지정된 해에 실시하는 결산	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업ㆍ준정부기관으로 지정된 해에 실시하는 결산	준용함	STRUCTURE	지정 당시 법령	제43조⑥		제6조의 규정에 따라 공기업ㆍ준정부기관으로 지정된 해에 실시하는 결산	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제43조의3제1항에 따른 회계감사인선임위원회의 구성ㆍ운영에 관한 사항	제43조의3①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공공기관의 운영에 관한 법률 제43조의3제3항	준용함	STRUCTURE	「주식회사 등의 외부감사에 관한 법률」 제9조제3항부터 제6항까지, 제10조제5항 및 제21조제1항	제43조의3제3항		회계감사인의 결격사유·자격·선임·권한 등에 관하여 준용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공공기관의 운영에 관한 법률 제43조의3제3항	정함	LOGICAL	감사인 → 회계감사인	제43조의3제3항		용어 치환	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공공기관의 운영에 관한 법률 제43조의3제3항	정함	LOGICAL	회사 → 공기업·준정부기관	제43조의3제3항		용어 치환	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공공기관의 운영에 관한 법률 제43조의3제3항	정함	LOGICAL	감사인선임위원회 → 회계감사인선임위원회	제43조의3제3항		용어 치환	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+회계감사인과 그에 소속된 공인회계사ㆍ직원 등	금지함	ACTION	공기업ㆍ준정부기관의 회계감사와 관련하여 직무상 알게 된 비밀	제43조의3④		비밀누설 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+다른 법률 또는 제43조제5항에 따른 감사원규칙	예외로함	LOGICAL	회계감사인과 그에 소속된 공인회계사ㆍ직원 등의 비밀누설 금지 의무	제43조의3④		특별한 규정이 있는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제43조의4(손해배상책임)	준용함	STRUCTURE	「주식회사 등의 외부감사에 관한 법률」 제31조제1항부터 제5항까지 및 제7항	제43조의4		회계감사인, 이사, 감사 또는 감사위원회 위원 등의 공기업ㆍ준정부기관 또는 제3자에 대한 손해배상책임에 관하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+제43조의4(손해배상책임)	정함	LOGICAL	치환 규칙	제43조의4		감사인은 각각 회계감사인으로 봄|회사는 각각 공기업ㆍ준정부기관으로 봄|제10조는 각각 제43조로 봄	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+재정경제부장관	정함	LOGICAL	공기업ㆍ준정부기관의 자본금 출자 납입시기와 방법	제45조		정부가 공기업ㆍ준정부기관의 자본금을 출자하는 경우|납입시기와 방법을 정하여 시행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기관장	정함	LOGICAL	중장기 경영목표	제46조②		공기업·준정부기관으로 지정된 해|지정 후 3개월 이내|해당 연도를 포함한 3회계연도 이상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기관장	절차를따름	ACTION	이사회 의결	제46조②		중장기 경영목표 확정 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기관장	제출함	ACTION	주무기관의 장	제46조②		확정된 중장기 경영목표|지정 후 3개월 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	요구함	ACTION	공기업의 장	제46조④		경영환경·경제여건 및 국가정책방향 등을 고려하여|경영목표의 변경 요구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+주무기관의 장	요구함	ACTION	준정부기관의 장	제46조④		경영환경·경제여건 및 국가정책방향 등을 고려하여|경영목표의 변경 요구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+경영실적보고서	구성함	LOGICAL	제43조제1항에 따라 작성한 결산서	제47조③		결산서 첨부	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	요구함	ACTION	공기업ㆍ준정부기관	제48조③		제1항에 따른 경영실적의 평가를 위하여 필요한 경우|관련 자료의 제출 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	심의·의결함	ACTION	경영실적 평가 결과 및 성과급 수정	제48조④		공기업·준정부기관이 제24조의2제3항에 따른 연차별 보고서, 제31조제3항 및 제4항에 따른 계약의 이행에 관한 보고서, 경영실적보고서 및 그 첨부서류를 제출하지 아니하거나 거짓으로 작성·제출한 경우|불공정한 인사운영 등으로 윤리경영을 저해한 경우로서 대통령령으로 정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+운영위원회	요구함	ACTION	해당 기관에 대한 주의·경고 등의 조치	제48조④		심의·의결을 거쳐|공기업·준정부기관의 보고서 미제출, 허위 제출 또는 불공정한 인사운영 등 대통령령으로 정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+운영위원회	요구함	ACTION	주무기관의 장 또는 기관장에게 관련자에 대한 인사상 조치	제48조④		심의·의결을 거쳐|공기업·준정부기관의 보고서 미제출, 허위 제출 또는 불공정한 인사운영 등 대통령령으로 정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+재정경제부장관 또는 주무기관의 장	권한을가짐	ACTION	감사, 감사위원회 감사위원 또는 기관장의 해임	제48조④		운영위원회의 심의·의결을 거쳐|감사, 감사위원회 감사위원 또는 기관장이 관련 직무를 이행하지 아니하거나 게을리 하였다면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+재정경제부장관 또는 주무기관의 장	권한을가짐	ACTION	임명권자에게 감사, 감사위원회 감사위원 또는 기관장의 해임 건의	제48조④		운영위원회의 심의·의결을 거쳐|감사, 감사위원회 감사위원 또는 기관장이 관련 직무를 이행하지 아니하거나 게을리 하였다면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+운영위원회	심의·의결함	ACTION	공공기관의 운영에 관한 법률 제48조제1항에 따른 경영실적의 평가 기준과 방법	제48조⑤		제1항에 따른 경영실적 평가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	정함	LOGICAL	공기업·준정부기관에 대한 평가 반영 사항	제48조⑤		공기업·준정부기관 대상|평가에 반영될 수 있도록 정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업·준정부기관에 대한 평가 반영 사항	구성함	LOGICAL	경영목표의 합리성 및 달성 정도	제48조⑤		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업·준정부기관에 대한 평가 반영 사항	구성함	LOGICAL	주요사업의 공익성 및 효율성	제48조⑤		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업·준정부기관에 대한 평가 반영 사항	구성함	LOGICAL	직원의 고용 형태 등 조직·인력 운영의 적정성	제48조⑤		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업·준정부기관에 대한 평가 반영 사항	구성함	LOGICAL	제39조의2에 따른 중장기재무관리계획의 이행 등 재무운용의 건전성 및 예산 절감노력	제48조⑤		제4호|제39조의2 참조	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업·준정부기관에 대한 평가 반영 사항	구성함	LOGICAL	제13조제2항에 따른 고객만족도 조사 결과	제48조⑤		제5호|제13조제2항 참조	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업·준정부기관에 대한 평가 반영 사항	구성함	LOGICAL	합리적인 성과급 지급제도 운영	제48조⑤		제6호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업·준정부기관에 대한 평가 반영 사항	구성함	LOGICAL	그 밖에 공기업·준정부기관의 경영에 관련된 사항	제48조⑤		제7호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회	구성함	ACTION	공기업·준정부기관경영평가단	제48조⑥		경영실적 평가의 효율적인 수행|경영실적 평가에 관한 전문적·기술적인 연구 또는 자문|경영평가단	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+공기업·준정부기관경영평가단	정의함	LOGICAL	경영평가단	제48조⑥		경영실적 평가의 효율적인 수행|경영실적 평가에 관한 전문적·기술적인 연구 또는 자문	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+운영위원회	절차를따름	ACTION	심의·의결	제48조⑦			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+운영위원회	정함	LOGICAL	공기업·준정부기관의 경영실적 평가	제48조⑦		매년 6월 20일까지|경영실적 평가를 마치고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+운영위원회	보고함	REPORT	국회 및 대통령	제48조⑦		매년 6월 20일까지|공기업·준정부기관의 경영실적 평가 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	제48조제1항에 따른 경영실적 평가의 절차, 경영실적 평가 결과에 따른 조치 및 경영평가단의 구성ㆍ운영 등에 관한 사항	제48조⑩		경영실적 평가의 세부 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+운영위원회	작성함	ACTION	연차보고서	제49조		매년|공기업ㆍ준정부기관의 경영상황 등에 관한 내용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+연차보고서	조건임	LOGICAL	경영실적보고서	제49조		작성의 기초	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+연차보고서	조건임	LOGICAL	제48조에 따른 경영실적 평가 결과	제49조		작성의 기초	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+운영위원회	공시함	ACTION	연차보고서	제49조		매년|공표할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+운영위원회	정함	LOGICAL	경영지침	제50조①		심의·의결을 거쳐|공기업ㆍ준정부기관의 운영에 관한 일상적 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+경영지침	구성함	LOGICAL	조직 운영과 정원ㆍ인사 관리에 관한 사항	제50조①		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+경영지침	구성함	LOGICAL	예산과 자금 운영에 관한 사항	제50조①		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+경영지침	구성함	LOGICAL	공기업ㆍ준정부기관의 재무건전성 확보를 위하여 운영위원회가 필요하다고 인정하는 사항	제50조①		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+운영위원회	통보함	REPORT	공기업ㆍ준정부기관 및 주무기관의 장	제50조①		경영지침	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공기업·준정부기관의 자율적 운영	조건임	LOGICAL	운영위원회 및 주무기관의 장의 감독	제51조①		침해되지 아니하도록	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+운영위원회 및 주무기관의 장의 감독	조건임	LOGICAL	이 법이나 다른 법령의 구체적 명시	제51조①		내용과 범위를 구체적으로 명시한 경우에 한정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+운영위원회	점검함	ACTION	공기업의 경영지침 이행에 관한 사항	제51조②		공기업 경영지침 이행 감독	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회와 주무기관의 장	점검함	ACTION	제51조제2항 및 제51조제3항에 따른 감독의 적정성	제51조④		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회와 주무기관의 장	절차를따름	ACTION	운영위원회의 심의·의결	제51조④		개선에 필요한 조치를 취하기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+운영위원회와 주무기관의 장	요구함	ACTION	개선에 필요한 조치	제51조④		운영위원회의 심의·의결을 거쳐	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업·준정부기관	요구함	ACTION	주무기관의 장 및 운영위원회	제51조의2①		출연·출자기관 설립 시|다른 법인에 출연·출자 시|사전 협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+대통령령으로 정하는 경우	예외로함	LOGICAL	공기업·준정부기관의 사전협의 의무	제51조의2①		사전협의에 준하는 절차를 이미 수행한 경우|금융을 다루는 공공기관이 출자하는 경우로서 대통령령으로 구체적으로 정한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+대통령령	정함	LOGICAL	제51조의2제1항에 따른 사전협의 등에 관한 사항	제51조의2②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+감사원	권한을가짐	ACTION	공기업ㆍ준정부기관의 업무와 회계에 관한 감사	제52조①		「감사원법」에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+감사원	위탁함	ACTION	관계 행정기관의 장 등	제52조②		제52조①에 따른 감사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공기업ㆍ준정부기관	제출함	ACTION	국회 소관 상임위원회	제52조의2①		지체 없이|감사나 감사위원회가 실시한 감사결과를 종합한 감사보고서|제52조에 따라 감사원이 실시한 감사에서 지적된 사항과 처분요구사항 및 그에 대한 조치 계획	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+감사보고서 및 조치 계획	제출함	ACTION	국회 소관 상임위원회	제52조의2①		지체 없이|감사나 감사위원회가 실시한 감사결과를 종합한 감사보고서|제52조에 따라 감사원이 실시한 감사에서 지적된 사항과 처분요구사항 및 그에 대한 조치 계획	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공공기관	요구함	ACTION	윤리경영 강화	제52조의3①		투명하고 공정한 인사운영 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+재정경제부장관 또는 주무기관의 장	요구함	ACTION	공공기관 임원의 해임 또는 임명권자에 대한 해임 건의·요구	제52조의3③		제2항에 따른 수사기관등의 수사 또는 감사 결과에 따라 필요한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+운영위원회의 심의·의결을 거쳐 임명된 공공기관 임원	절차를따름	ACTION	운영위원회의 심의·의결	제52조의3③		해임하거나 그 임명권자에게 해임을 건의하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대통령령	정함	LOGICAL	제52조의4제1항에 따른 채용비위 행위자 명단 공개의 구체적인 내용 및 절차 등	제52조의4②		명단 공개의 구체적인 내용 및 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제52조의5제1항에 따른 합격취소등의 기준ㆍ내용 및 소명 절차 등에 필요한 사항	제52조의5②		제52조의5제1항 관련	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+운영위원회 또는 주무기관의 장	요구함	ACTION	공공기관의 인사운영의 적정성 감사	제52조의6①		채용비위의 근절 등을 위하여|대통령령으로 정하는 바에 따라|인사감사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+운영위원회 또는 주무기관의 장	요구함	ACTION	관계 서류	제52조의6①		필요한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공공기관의 장	준수함	ACTION	제52조의6②에 따른 요구사항	제52조의6③		정당한 사유가 없으면|즉시 이행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관의 장	통보함	REPORT	운영위원회 또는 주무기관의 장	제52조의6③		이행결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공공기관의 임직원, 운영위원회의 위원과 임원추천위원회의 위원 중 공무원이 아닌 사람	처벌대상임	SANCTION	「형법」 제129조(수뢰, 사전수뢰)의 규정	제53조		벌칙 적용 시 공무원으로 의제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공공기관 임원의 임명권자 또는 제청권자	제한함	ACTION	공공기관 임원의 의원면직	제53조의3 ①		다음 각 호의 어느 하나에 해당하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+공공기관 임원의 의원면직	조건임	LOGICAL	비위와 관련하여 형사사건으로 기소 중인 경우	제53조의3 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+공공기관 임원의 의원면직	조건임	LOGICAL	중대범죄수사청, 경찰 등 수사기관과 감사원 등 감사기관과 공소청에서 비위와 관련하여 수사 또는 감사 중인 경우	제53조의3 ① 2호		공소청의 경우 해당 사건이 송치된 후 공소제기 여부를 결정하기 전까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+공공기관 임원의 의원면직	조건임	LOGICAL	해당 기관의 징계위원회에 중징계의결이 요구 중인 경우	제53조의3 ① 3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+공공기관 임원의 의원면직	조건임	LOGICAL	해당 기관의 감사부서 등에서 비위와 관련하여 감사 또는 조사 중인 경우	제53조의3 ① 4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제53조의3 ① 1호, 2호 및 4호	조건임	LOGICAL	비위의 정도가 「국가공무원법」 제79조에 따른 파면ㆍ해임ㆍ강등ㆍ정직에 준하는 징계에 해당한다고 판단되는 경우	제53조의3 ① 단서		비위의 정도 제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제55조제1항에서 규정하는 금품이나 이익을 약속·제공 또는 제공의 의사를 표시한 자	처벌대상임	SANCTION	제55조제1항	제55조②		금품이나 이익을 약속함|금품이나 이익을 제공함|금품이나 이익 제공의 의사를 표시함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+상법 제635조제1항에 규정된 자 또는 공기업·준정부기관의 회계업무를 담당하는 자	위반함	SANCTION	제39조제1항에 따른 회계처리의 원칙	제56조①		거짓으로 재무제표를 작성·공시함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+상법 제635조제1항에 규정된 자 또는 공기업·준정부기관의 회계업무를 담당하는 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제56조①		제39조제1항에 따른 회계처리의 원칙을 위반하여 거짓으로 재무제표를 작성·공시한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2

@@ -1,0 +1,339 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+공익사업을 위한 토지 등의 취득 및 보상에 관한 법률	정함	LOGICAL	공익사업에 필요한 토지 등을 협의 또는 수용에 의하여 취득하거나 사용함에 따른 손실의 보상에 관한 사항	제1조		협의 또는 수용에 의한 취득 및 사용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공익사업을 위한 토지 등의 취득 및 보상에 관한 법률	구성함	LOGICAL	공익사업의 효율적인 수행을 통한 공공복리의 증진과 재산권의 적정한 보호	제1조		공익사업의 효율적 수행|공공복리 증진|재산권의 적정한 보호 도모	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공익사업	정의함	LOGICAL	제4조 각 호의 어느 하나에 해당하는 사업	제2조 제2호		용어의 정의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	정의함	LOGICAL	공익사업을 수행하는 자	제2조 제3호		공익사업의 정의(제2조 제2호)에 따른 사업 수행 주체	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+가격시점	정의함	LOGICAL	제67조제1항에 따른 보상액 산정의 기준이 되는 시점	제2조 제6호		보상액 산정의 기준 시점	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+사업인정	정의함	LOGICAL	공익사업을 토지등을 수용하거나 사용할 사업으로 결정하는 것	제2조 제7호		용어의 정의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공익사업을 토지등을 수용하거나 사용할 사업으로 결정하는 것	구성함	LOGICAL	사업인정	제2조 제7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공익사업을 위한 토지 등의 취득 및 보상에 관한 법률	적용대상임	SCOPE	사업시행자가 토지ㆍ물건 및 권리를 취득하거나 사용하는 경우	제3조		사업시행자|토지ㆍ물건 및 권리의 취득 또는 사용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+공익사업을 위한 토지 등의 취득 및 보상에 관한 법률	적용대상임	SCOPE	토지 및 이에 관한 소유권 외의 권리	제3조 제1호		사업시행자의 취득 또는 사용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+사업시행자가 다음 각 호에 해당하는 토지ㆍ물건 및 권리를 취득하거나 사용하는 경우	적용대상임	SCOPE	공익사업을 위한 토지 등의 취득 및 보상에 관한 법률	제3조		토지에 속한 흙ㆍ돌ㆍ모래 또는 자갈에 관한 권리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+토지에 속한 흙ㆍ돌ㆍ모래 또는 자갈에 관한 권리	구성함	LOGICAL	제3조 적용 대상인 토지ㆍ물건 및 권리	제3조		제3조 제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+공익사업	조건임	LOGICAL	제4조 각 호의 어느 하나에 해당하는 사업	제4조		토지등을 취득하거나 사용할 수 있는 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제4조 제1호	정의함	LOGICAL	국방ㆍ군사에 관한 사업	제4조		공익사업의 범위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공익사업	조건임	LOGICAL	제4조 제3호의 사업	제4조		토지등을 취득하거나 사용할 수 있는 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제4조 제3호의 사업	구성함	LOGICAL	국가나 지방자치단체가 설치하는 청사ㆍ공장ㆍ연구소ㆍ시험소ㆍ보건시설ㆍ문화시설ㆍ공원ㆍ수목원ㆍ광장ㆍ운동장ㆍ시장ㆍ묘지ㆍ화장장ㆍ도축장 또는 그 밖의 공공용 시설에 관한 사업	제4조		국가 또는 지방자치단체 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 청사	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 공장	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 연구소	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 시험소	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 보건시설	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 문화시설	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 공원	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 수목원	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 광장	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 운동장	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 시장	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 묘지	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 화장장	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 도축장	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국가나 지방자치단체가 설치하는 그 밖의 공공용 시설	구성함	LOGICAL	제4조 제3호의 사업	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+공익사업	조건임	LOGICAL	제4조 각 호의 어느 하나에 해당함	제4조		이 법에 따라 토지등을 취득하거나 사용할 수 있는 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+주택 건설 또는 택지 및 산업단지 조성에 관한 사업	구성함	LOGICAL	공익사업	제4조		임대나 양도의 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국가, 지방자치단체, 공공기관, 지방공기업 또는 국가나 지방자치단체가 지정한 자	요구함	ACTION	주택 건설 또는 택지 및 산업단지 조성에 관한 사업	제4조		임대나 양도의 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중앙토지수용위원회	요구함	ACTION	관계 중앙행정기관의 장	제4조의3①		사업의 신설, 변경 및 폐지, 그 밖에 필요한 사항에 대한 개선|제49조에 따른 심의를 거쳐	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중앙토지수용위원회	제출함	ACTION	관계 중앙행정기관의 장	제4조의3①		사업의 신설, 변경 및 폐지, 그 밖에 필요한 사항에 관한 의견|제49조에 따른 심의를 거쳐	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+관계 중앙행정기관의 장	준수함	ACTION	제4조의3제1항에 따른 개선요구나 의견제출	제4조의3제2항		정당한 사유가 없으면 반영하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제4조의3제2항	조건임	LOGICAL	정당한 사유가 없는 경우	제4조의3제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중앙토지수용위원회	요구함	ACTION	관계 기관 소속 직원 또는 관계 전문기관이나 전문가	제4조의3제3항		제1항에 따른 개선요구ㆍ의견제출을 위하여 필요한 경우|위원회에 출석하여 의견 진술|필요한 자료 제출	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관계 기관 소속 직원 또는 관계 전문기관이나 전문가	준수함	ACTION	중앙토지수용위원회의 의견 진술 및 자료 제출 요구	제4조의3제3항		위원회에 출석하여 의견 진술|필요한 자료 제출	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공익사업을 위한 토지 등의 취득 및 보상에 관한 법률에 따라 이행한 절차와 그 밖의 행위	적용대상임	SCOPE	사업시행자, 토지소유자 및 관계인의 승계인	제5조제2항		효력이 미침	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+공익사업을 위한 토지 등의 취득 및 보상에 관한 법률의 기간의 계산방법	준용함	STRUCTURE	「민법」	제6조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공익사업을 위한 토지 등의 취득 및 보상에 관한 법률의 통지 및 서류의 송달에 필요한 사항	위임함	STRUCTURE	대통령령	제6조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	허용함	ACTION	변호사나 그 밖의 자를 대리인으로 선임	제7조		사업인정의 신청|재결의 신청|의견서 제출 등의 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+토지소유자	허용함	ACTION	변호사나 그 밖의 자를 대리인으로 선임	제7조		사업인정의 신청|재결의 신청|의견서 제출 등의 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+관계인	허용함	ACTION	변호사나 그 밖의 자를 대리인으로 선임	제7조		사업인정의 신청|재결의 신청|의견서 제출 등의 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국가 또는 지방자치단체	제한함	ACTION	서류 발급 수수료	제8조 ②		제1항에 따라 발급하는 서류|수수료 부과 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	허용함	ACTION	타인이 점유하는 토지에 출입하여 측량하거나 조사하는 행위	제9조 ①		공익사업을 준비하기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자(특별자치도, 시ㆍ군 또는 자치구 제외)	요구함	ACTION	특별자치도지사, 시장ㆍ군수 또는 구청장	제9조②		측량이나 조사를 하려는 경우|사업의 종류를 정함|출입할 토지의 구역을 정함|출입 기간을 정함|허가를 받아야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+관계 중앙행정기관의 장	통보함	REPORT	특별자치도지사, 시장ㆍ군수 또는 구청장	제9조②		사업시행자가 국가인 경우|사업 시행을 통지함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+특별시ㆍ광역시 또는 도	통보함	REPORT	시장ㆍ군수 또는 구청장	제9조②		사업시행자가 특별시ㆍ광역시 또는 도인 경우|사업 시행을 통지함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+손실의 보상 청구권	제한함	ACTION	손실의 보상	제9조제5항		손실이 있음을 안 날부터 1년 경과|손실이 발생한 날부터 3년 경과|청구권 행사 제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+손실의 보상 청구권	조건임	LOGICAL	손실이 있음을 안 날부터 1년이 지남	제9조제5항		소멸시효의 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+손실의 보상 청구권	조건임	LOGICAL	손실이 발생한 날부터 3년이 지남	제9조제5항		소멸시효의 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+토지점유자	금지함	ACTION	사업시행자의 출입·측량 또는 조사	제11조		정당한 사유 없이|제10조에 따라 통지된 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+사업시행자	절차를따름	ACTION	제10조에 따른 통지	제11조		출입·측량 또는 조사를 위한 전제 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+특별자치도지사, 시장ㆍ군수 또는 구청장	요구함	ACTION	소유자 및 점유자의 의견	제12조제2항		제1항 단서에 따른 허가 시|장해물 제거등을 하기 전|미리 의견을 들어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+장해물 제거등을 하려는 자	통보함	REPORT	소유자 및 점유자	제12조제3항		장해물 제거등을 하려는 날의 3일 전까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제12조제4항에 따른 손실보상	준용함	STRUCTURE	제9조제5항부터 제7항까지의 규정	제12조제5항		장해물 제거등에 따른 손실보상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+특별자치도지사, 시장ㆍ군수 또는 구청장의 허가를 받고 타인이 점유하는 토지에 출입하려는 사람	준수함	ACTION	신분을 표시하는 증표와 특별자치도지사, 시장ㆍ군수 또는 구청장의 허가증	제13조 ①		증표 및 허가증 휴대 의무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제12조에 따라 장해물 제거등을 하려는 사람(특별자치도, 시ㆍ군 또는 구가 사업시행자인 경우는 제외)	준수함	ACTION	신분을 표시하는 증표와 특별자치도지사, 시장ㆍ군수 또는 구청장의 허가증	제13조 ①		증표 및 허가증 휴대 의무|특별자치도, 시ㆍ군 또는 구가 사업시행자인 경우 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제9조제2항 단서에 따라 특별자치도지사, 시장ㆍ군수 또는 구청장에게 통지하고 타인이 점유하는 토지에 출입하려는 사람	요구함	ACTION	신분을 표시하는 증표	제13조제2항		제9조제2항 단서에 따른 통지 완료|타인이 점유하는 토지에 출입	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+특별자치도, 시ㆍ군 또는 구인 사업시행자로서 제9조제3항제3호 또는 제12조제1항 단서에 따라 타인이 점유하는 토지에 출입하거나 장해물 제거등을 하려는 사람	요구함	ACTION	신분을 표시하는 증표	제13조제2항		제9조제3항제3호 또는 제12조제1항 단서에 따른 권한|타인이 점유하는 토지에 출입|장해물 제거등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+토지 또는 장해물의 소유자 및 점유자, 그 밖의 이해관계인	준수함	ACTION	제13조제1항 및 제2항에 따른 증표 및 허가증 제시 의무	제13조제3항		증표 및 허가증을 보여주어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제13조제1항 및 제2항에 따른 증표 및 허가증	조건임	LOGICAL	토지 또는 장해물의 소유자 및 점유자, 그 밖의 이해관계인에 대한 제시	제13조제3항		보여주어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부령	정함	LOGICAL	제13조제1항 및 제2항에 따른 증표 및 허가증의 서식에 관한 사항	제13조④			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	작성함	ACTION	토지조서와 물건조서	제14조 ①		제20조에 따른 사업인정 전|협의에 의한 토지등의 취득 또는 사용이 필요한 경우|서명 또는 날인	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+사업시행자	요구함	ACTION	토지소유자와 관계인의 서명 또는 날인	제14조 ①		제20조에 따른 사업인정 전|협의에 의한 토지등의 취득 또는 사용이 필요한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+토지소유자 및 관계인의 서명 또는 날인 거부	예외로함	LOGICAL	토지조서와 물건조서의 서명 또는 날인 의무	제14조 ①		정당한 사유 없이 거부하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+토지소유자 및 관계인을 알 수 없는 경우	예외로함	LOGICAL	토지조서와 물건조서의 서명 또는 날인 의무	제14조 ①		주소·거소를 알 수 없는 등의 사유로 서명 또는 날인을 받을 수 없는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+사업시행자	정함	LOGICAL	토지조서와 물건조서에 사유를 적어야 함	제14조 ①		서명 또는 날인을 받지 못하는 예외 사유 발생 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+사업시행자	준수함	ACTION	토지조서 및 물건조서에 제15조제3항에 따라 제기된 이의를 부기함	제15조④		제15조제3항에 따라 제기된 이의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+사업시행자	요구함	ACTION	이의에 대한 적절한 조치	제15조④		이의가 이유 있다고 인정할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+사업시행자	요구함	ACTION	토지소유자 및 관계인	제16조		토지등에 대한 보상에 관하여|성실하게 협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협의의 절차 및 방법 등 협의에 필요한 사항	위임함	STRUCTURE	대통령령	제16조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	체결함	ACTION	토지소유자 및 관계인과 계약	제17조		제16조에 따른 협의가 성립되었을 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	허용함	ACTION	토지등의 수용 또는 사용	제19조 ①		공익사업의 수행을 위하여 필요하면|공익사업을 위한 토지 등의 취득 및 보상에 관한 법률에서 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	권한을가짐	ACTION	토지등	제19조 ①		공익사업의 수행을 위하여 필요하면|수용 또는 사용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	요구함	ACTION	국토교통부장관의 사업인정	제20조 ①		제19조에 따라 토지등을 수용하거나 사용하려는 경우|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관	협조함	REPORT	관계 중앙행정기관의 장	제21조제1항		사업인정을 하려는 경우|협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부장관	협조함	REPORT	시ㆍ도지사	제21조제1항		사업인정을 하려는 경우|협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부장관	협조함	REPORT	중앙토지수용위원회	제21조제1항		사업인정을 하려는 경우|제49조에 따른 협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부장관	요구함	ACTION	사업인정에 이해관계가 있는 자	제21조제1항		대통령령으로 정하는 바에 따라|미리 의견을 들어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+중앙토지수용위원회	보고함	REPORT	의견	제21조⑤		제1항 또는 제2항에 따라 협의를 요청받은 날부터 30일 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+중앙토지수용위원회	권한을가짐	ACTION	의견 제시 기간 연장	제21조⑤		그 기간 내에 의견을 제시하기 어려운 경우|한 차례만|30일의 범위에서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+제49조에 따른 중앙토지수용위원회	요구함	ACTION	허가ㆍ인가ㆍ승인권자	제21조⑥		제3항의 사항을 검토한 결과 자료 등을 보완할 필요가 있는 경우|14일 이내의 기간을 정하여|보완 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+보완을 요청한 기간	제외함	LOGICAL	제21조⑤의 기간	제21조⑥		제5항의 기간에서 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제49조에 따른 중앙토지수용위원회	간주함	LOGICAL	협의 완료	제21조⑦		제5항에서 정한 기간 내|의견을 제시하지 아니하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부령	정함	LOGICAL	제21조 제1항 또는 제2항의 협의에 관하여 필요한 사항	제21조 제8항		그 밖에 협의에 관하여 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관	통보함	REPORT	사업시행자, 토지소유자 및 관계인, 관계 시ㆍ도지사	제22조 ①		지체 없이|사업인정의 뜻	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	공고함	ACTION	사업시행자의 성명이나 명칭, 사업의 종류, 사업지역 및 수용하거나 사용할 토지의 세목	제22조 ①		지체 없이|관보	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사	통보함	REPORT	관계 시장ㆍ군수 및 구청장	제22조 ②		제1항에 따른 사업인정의 사실|특별자치도지사 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	요구함	ACTION	토지소유자나 관계인이 입은 손실	제23조제2항		제23조제1항에 따른 사업인정의 실효로 인한 손실	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제23조제2항에 따른 손실보상	준용함	STRUCTURE	제9조제5항부터 제7항까지의 규정	제23조제3항		제23조제2항에 따른 손실보상에 관한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	보고함	REPORT	시ㆍ도지사	제24조제1항		사업인정고시 후 사업의 전부 또는 일부를 폐지하거나 변경함으로 인하여 토지등의 전부 또는 일부를 수용하거나 사용할 필요가 없게 된 경우|지체 없이|사업지역을 관할하는 시ㆍ도지사에게 신고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+사업시행자	통보함	REPORT	토지소유자 및 관계인	제24조제1항		사업인정고시 후 사업의 전부 또는 일부를 폐지하거나 변경함으로 인하여 토지등의 전부 또는 일부를 수용하거나 사용할 필요가 없게 된 경우|지체 없이|통지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시ㆍ도지사	공고함	ACTION	사업의 전부 또는 일부가 폐지되거나 변경된 내용	제24조제2항		제1항에 따른 신고를 받은 경우|관보	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ도지사	보고함	REPORT	국토교통부장관	제24조제4항		지체 없이|제24조제2항에 따른 고시 사실|제24조제3항에 따른 고시 사실	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	요구함	ACTION	토지소유자 또는 관계인이 입은 손실	제24조제7항		제24조제1항에 따른 사업의 전부 또는 일부의 폐지·변경으로 인한 손실	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제24조제7항에 따른 손실보상	준용함	STRUCTURE	제9조제5항부터 제7항까지의 규정	제24조제8항		손실보상 규정의 준용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도지사	공고함	ACTION	사업시행자의 성명이나 명칭, 사업의 종류, 사업지역 및 사업인정고시일	제24조의2제2항		제1항에 따른 신고를 받은 경우|관보	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ도지사	절차를따름	ACTION	사업시행자의 의견 청취	제24조의2 제3항		제1항에 따른 신고가 없는 경우|사업이 완료된 것을 알았을 때|고시 전 미리 수행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+시ㆍ도지사	공고함	ACTION	제24조의2 제2항에 따른 사업 완료 고시	제24조의2 제3항		제1항에 따른 신고가 없는 경우|사업이 완료된 것을 알았을 때|사업시행자의 의견을 들은 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+누구든지	금지함	ACTION	고시된 토지에 대하여 사업에 지장을 줄 우려가 있는 형질의 변경	제25조 ①		사업인정고시가 된 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+누구든지	금지함	ACTION	제3조제2호 또는 제4호에 규정된 물건의 손괴 또는 수거	제25조 ①		사업인정고시가 된 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+건축물의 건축ㆍ대수선, 공작물의 설치 또는 물건의 부가ㆍ증치를 하려는 자	요구함	ACTION	특별자치도지사, 시장ㆍ군수 또는 구청장	제25조제2항		사업인정고시가 된 후에 고시된 토지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특별자치도지사, 시장ㆍ군수 또는 구청장	절차를따름	ACTION	사업시행자	제25조제2항		미리 사업시행자의 의견을 들어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지소유자 또는 관계인	위반함	SANCTION	제25조제2항	제25조제3항		건축물의 건축|대수선|공작물의 설치|물건의 부가|물건의 증치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지소유자 또는 관계인	시정함	ACTION	해당 건축물·공작물 또는 물건	제25조제3항		원상으로 회복	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지소유자 또는 관계인	제한함	ACTION	손실의 보상 청구권	제25조제3항		제2항 위반 시 청구 불가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	절차를따름	ACTION	토지조서 및 물건조서의 작성, 보상계획의 공고·통지 및 열람, 보상액의 산정 및 토지소유자 및 관계인과의 협의 절차	제26조 ①		제20조에 따른 사업인정을 받은 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지조서 및 물건조서의 작성, 보상계획의 공고·통지 및 열람, 보상액의 산정 및 토지소유자 및 관계인과의 협의 절차	준용함	STRUCTURE	제14조부터 제16조까지 및 제68조	제26조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제27조제1항에 따른 출입ㆍ측량ㆍ조사	준용함	STRUCTURE	제10조제3항	제27조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제27조제1항에 따른 출입ㆍ측량ㆍ조사	준용함	STRUCTURE	제11조	제27조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제27조제1항에 따른 출입ㆍ측량ㆍ조사	준용함	STRUCTURE	제13조	제27조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지소유자 또는 관계인	제한함	ACTION	토지조서 및 물건조서의 내용에 대한 이의제기	제27조제3항		사업인정고시가 된 후|제26조제1항에서 준용되는 제15조제3항에 따른 이의제기 경우를 제외하고는	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+토지조서 및 물건조서의 내용이 진실과 다르다는 입증	예외로함	LOGICAL	토지소유자 또는 관계인의 토지조서 및 물건조서 내용에 대한 이의제기 제한	제27조제3항		내용이 진실과 다르다는 것을 입증할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+토지조서 및 물건조서의 내용에 대한 이의제기	조건임	LOGICAL	토지조서 및 물건조서의 내용에 대한 이의제기 제한	제27조제3항		제26조제1항에서 준용되는 제15조제3항에 따른 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제27조제4항에 따른 손실보상	준용함	STRUCTURE	제9조제5항부터 제7항까지의 규정	제27조제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제28조 제1항에 따라 재결을 신청하는 자	제출함	ACTION	수수료	제28조 ②		국토교통부령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제29조제1항에 따른 협의 성립의 확인	준용함	STRUCTURE	제28조제2항	제29조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제29조제1항에 따른 협의 성립의 확인	준용함	STRUCTURE	제31조	제29조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제29조제1항에 따른 협의 성립의 확인	준용함	STRUCTURE	제32조	제29조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제29조제1항에 따른 협의 성립의 확인	준용함	STRUCTURE	제34조	제29조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제29조제1항에 따른 협의 성립의 확인	준용함	STRUCTURE	제35조	제29조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제29조제1항에 따른 협의 성립의 확인	준용함	STRUCTURE	제52조제7항	제29조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제29조제1항에 따른 협의 성립의 확인	준용함	STRUCTURE	제53조제5항	제29조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제29조제1항에 따른 협의 성립의 확인	준용함	STRUCTURE	제57조	제29조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제29조제1항에 따른 협의 성립의 확인	준용함	STRUCTURE	제58조	제29조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제29조 제1항 및 제3항에 따른 협의 성립의 확인	간주함	LOGICAL	공익사업을 위한 토지 등의 취득 및 보상에 관한 법에 따른 재결	제29조 ④			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자, 토지소유자 및 관계인	금지함	ACTION	제29조 제1항 및 제3항에 따라 확인된 협의의 성립이나 내용	제29조 ④		다툴 수 없음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+중앙토지수용위원회 또는 지방토지수용위원회	공고함	ACTION	재결신청서	제31조 ①		제28조제1항에 따라 재결신청서를 접수하였을 때|대통령령으로 정하는 바에 따라|지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+중앙토지수용위원회 또는 지방토지수용위원회	공고함	ACTION	관계 서류의 사본	제31조 ①		제28조제1항에 따라 재결신청서를 접수하였을 때|대통령령으로 정하는 바에 따라|지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+관계 서류의 사본	허용함	ACTION	일반인	제31조 ①		공고한 날부터 14일 이상 열람 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+중앙토지수용위원회 또는 지방토지수용위원회	위임함	STRUCTURE	대통령령	제31조 ①		공고 방법 및 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+토지소유자 또는 관계인	요구함	ACTION	관계 서류의 열람 및 의견 제시	제31조②		토지수용위원회가 제1항에 따른 공고를 하였을 때|관계 서류의 열람기간 중	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+토지수용위원회	공고함	ACTION	제31조제1항에 따른 공고	제31조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+토지수용위원회	절차를따름	ACTION	제31조제1항에 따른 열람기간	제32조제1항		열람기간이 지났을 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+토지수용위원회	조사함	ACTION	해당 신청	제32조제1항		지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+토지수용위원회	심의·의결함	ACTION	해당 신청	제32조제1항		지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+토지수용위원회	허용함	ACTION	사업시행자, 토지소유자 및 관계인의 의견 진술	제32조②		심리 시|필요하다고 인정하는 경우|출석시켜 의견을 진술하게 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+토지수용위원회	권한을가짐	ACTION	사업시행자, 토지소유자 및 관계인에 대한 화해 권고	제33조 ①		재결 전|위원 3명으로 구성되는 소위원회 활용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+소위원회	요구함	ACTION	사업시행자, 토지소유자 및 관계인	제33조 ①		화해를 권고함|재결 전	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+소위원회	구성함	LOGICAL	위원 3명	제33조 ①		위원장이 지명하거나 위원회에서 선임한 위원으로 구성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+소위원회의 구성에 필요한 사항	위임함	STRUCTURE	대통령령	제33조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+토지수용위원회	요구함	ACTION	화해에 참여한 위원, 사업시행자, 토지소유자 및 관계인	제33조②		제1항에 따른 화해가 성립되었을 때|화해조서 작성|서명 또는 날인	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제33조①에 따른 화해	구성함	LOGICAL	화해조서	제33조②		화해가 성립되었을 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제33조제2항에 따른 화해조서의 서명 또는 날인	간주함	LOGICAL	당사자 간의 화해조서와 동일한 내용의 합의 성립	제33조제3항		제33조제2항에 따른 화해조서|서명 또는 날인	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+토지수용위원회	요구함	ACTION	재결	제34조 ①		서면으로 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+재결	정함	LOGICAL	서면	제34조 ①		재결의 방식	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+사업시행자	허용함	ACTION	타인의 토지	제38조 ①		천재지변이나 그 밖의 사변으로 인하여 공공의 안전을 유지하기 위한 공익사업을 긴급히 시행할 필요가 있을 때|대통령령으로 정하는 바에 따라|특별자치도지사, 시장ㆍ군수 또는 구청장의 허가를 받아|즉시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+특별자치도, 시ㆍ군 또는 구	제외함	LOGICAL	허가나 통지	제38조 ①		사업시행자가 특별자치도, 시ㆍ군 또는 구인 경우|천재지변이나 그 밖의 사변으로 인하여 공공의 안전을 유지하기 위한 공익사업을 긴급히 시행할 필요가 있을 때|허가나 통지 없이 타인의 토지를 즉시 사용할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+사업시행자	요구함	ACTION	타인의 토지 사용으로 발생하는 손실	제38조제4항		제38조제1항에 따른 타인의 토지 사용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제38조제4항에 따른 손실보상	준용함	STRUCTURE	제9조제5항부터 제7항까지의 규정	제38조제5항		천재지변 시의 토지 사용에 따른 손실보상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+제39조제1항에 따른 토지의 사용기간	제한함	ACTION	6개월	제39조제2항		6개월을 넘지 못함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+토지수용위원회	준용함	STRUCTURE	제38조제2항	제39조제3항		제39조제1항에 따른 허가를 하였을 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제40조①	예외로함	LOGICAL	제38조 또는 제39조에 따른 사용	제40조①		제40조①의 보상금 지급 의무에서 제외되는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+사업시행자	허용함	ACTION	공탁소	제40조②		보상금 공탁|수용 또는 사용의 개시일까지|토지등의 소재지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+보상금을 받을 자의 수령 거부 또는 수령 불능	조건임	LOGICAL	사업시행자의 보상금 공탁	제40조②제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자의 과실 없는 보상금을 받을 자를 알 수 없는 경우	조건임	LOGICAL	사업시행자의 보상금 공탁	제40조②제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관할 토지수용위원회의 재결한 보상금에 대한 사업시행자의 불복	조건임	LOGICAL	사업시행자의 보상금 공탁	제40조②제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+압류나 가압류에 의한 보상금 지급 금지	조건임	LOGICAL	사업시행자의 보상금 공탁	제40조②제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+권리를 승계한 자	요구함	ACTION	제40조제1항에 따른 보상금	제40조제3항		사업인정고시가 된 후 권리의 변동이 있을 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+권리를 승계한 자	요구함	ACTION	제40조제2항에 따른 공탁금	제40조제3항		사업인정고시가 된 후 권리의 변동이 있을 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제42조제2항에 따른 손실보상	준용함	STRUCTURE	제9조제5항부터 제7항까지의 규정	제42조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특별자치도지사, 시장ㆍ군수 또는 구청장	요구함	ACTION	토지나 물건의 인도 또는 이전	제44조제1항		사업시행자의 청구에 의하여|대행하여야 한다	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+사업시행자	요구함	ACTION	특별자치도지사, 시장ㆍ군수 또는 구청장	제44조제1항		토지나 물건의 인도 또는 이전을 대행하도록 청구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+토지나 물건의 인도 또는 이전 대행	조건임	LOGICAL	토지나 물건을 인도하거나 이전하여야 할 자가 고의나 과실 없이 그 의무를 이행할 수 없는 경우	제44조제1항제1호		고의나 과실 없이 의무 이행 불가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+토지나 물건의 인도 또는 이전 대행	조건임	LOGICAL	사업시행자가 과실 없이 토지나 물건을 인도하거나 이전하여야 할 의무가 있는 자를 알 수 없는 경우	제44조제1항제2호		사업시행자의 과실 없는 의무자 미상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부	구성함	LOGICAL	중앙토지수용위원회	제49조		토지등의 수용과 사용에 관한 재결을 하기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특별시ㆍ광역시ㆍ도ㆍ특별자치도	구성함	LOGICAL	지방토지수용위원회	제49조		토지등의 수용과 사용에 관한 재결을 하기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지수용위원회 재결사항	구성함	LOGICAL	수용하거나 사용할 토지의 구역 및 사용방법	제50조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지수용위원회 재결사항	구성함	LOGICAL	손실보상	제50조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지수용위원회 재결사항	구성함	LOGICAL	수용 또는 사용의 개시일과 기간	제50조 ① 3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지수용위원회 재결사항	구성함	LOGICAL	이 법 및 다른 법률에서 규정한 사항	제50조 ① 4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+중앙토지수용위원회	권한을가짐	ACTION	사업의 재결에 관한 사항	제51조 ①		제49조에 따른 중앙토지수용위원회	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중앙토지수용위원회	권한을가짐	ACTION	국가 또는 시ㆍ도가 사업시행자인 사업의 재결에 관한 사항	제51조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중앙토지수용위원회	권한을가짐	ACTION	수용하거나 사용할 토지가 둘 이상의 시ㆍ도에 걸쳐 있는 사업의 재결에 관한 사항	제51조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방토지수용위원회	권한을가짐	ACTION	제1항 각 호 외의 사업의 재결에 관한 사항	제51조②		제49조에 따른 지방토지수용위원회	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+중앙토지수용위원회 위원장	권한을가짐	ACTION	중앙토지수용위원회 회의	제52조⑥		소집	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+중앙토지수용위원회 회의	구성함	LOGICAL	중앙토지수용위원회 위원장, 상임위원 1명, 위원장이 회의마다 지정하는 위원 7명	제52조⑥			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+중앙토지수용위원회 위원장	허용함	ACTION	중앙토지수용위원회 회의를 위원장 및 상임위원을 포함하여 10명 이상 20명 이내로 구성	제52조⑥		위원장이 필요하다고 인정하는 경우|10명 이상 20명 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+중앙토지수용위원회 회의	조건임	LOGICAL	제6항에 따른 구성원 과반수의 출석	제52조 제7항		의결 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중앙토지수용위원회 회의	조건임	LOGICAL	출석위원 과반수의 찬성	제52조 제7항		의결 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중앙토지수용위원회	구성함	LOGICAL	사무기구	제52조제8항		중앙토지수용위원회의 사무 처리를 위함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	중앙토지수용위원회의 상임위원의 계급 등과 사무기구의 조직에 관한 사항	제52조 제9항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시·도지사	구성함	LOGICAL	지방토지수용위원회 위원장	제53조 ②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+위원장이 지명하는 위원	수행함	ACTION	지방토지수용위원회 위원장의 직무	제53조 ②		부득이한 사유로 위원장이 직무를 수행할 수 없을 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+위원장	요구함	ACTION	지방토지수용위원회 회의	제53조④		회의 소집	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방토지수용위원회 회의	구성함	LOGICAL	위원장 및 위원장이 회의마다 지정하는 위원 8명	제53조④		기본 구성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방토지수용위원회 회의	구성함	LOGICAL	위원장을 포함하여 10명 이상 20명 이내의 위원	제53조④		위원장이 필요하다고 인정하는 경우|예외적 구성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방토지수용위원회 회의	조건임	LOGICAL	제53조제4항에 따른 구성원 과반수의 출석	제53조제5항		의결 요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방토지수용위원회 회의	조건임	LOGICAL	출석위원 과반수의 찬성	제53조제5항		의결 요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방토지수용위원회	절차를따름	ACTION	제53조제5항의 의결 정족수	제53조제5항		구성원 과반수 출석|출석위원 과반수 찬성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방토지수용위원회	준용함	STRUCTURE	제52조제3항	제53조제6항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+피성년후견인, 피한정후견인 또는 파산선고를 받고 복권되지 아니한 사람	제외함	LOGICAL	토지수용위원회 위원	제54조제1항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금고 이상의 실형을 선고받고 그 집행이 끝나거나 집행이 면제된 날부터 2년이 지나지 아니한 사람	제외함	LOGICAL	토지수용위원회 위원	제54조제1항제2호		집행 종료 또는 면제된 날부터 2년 미경과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금고 이상의 형의 집행유예를 선고받고 그 유예기간 중에 있는 사람	제외함	LOGICAL	토지수용위원회 위원	제54조제1항제3호		집행유예 기간 중	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+벌금형을 선고받고 2년이 지나지 아니한 사람	제외함	LOGICAL	토지수용위원회 위원	제54조제1항제4호		벌금형 선고 후 2년 미경과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+토지수용위원회의 상임위원 및 위촉위원	정함	LOGICAL	임기	제55조		3년	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+토지수용위원회의 상임위원 및 위촉위원	허용함	ACTION	연임	제55조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+위촉위원	보장함	ACTION	위촉위원의 신분	제56조		재임 중 의사에 반하여 해임되지 아니함|토지수용위원회의 의결로 사유가 인정된 경우를 제외함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+토지수용위원회의 의결	조건임	LOGICAL	위촉위원의 해임	제56조		다음 각 호의 어느 하나에 해당하는 사유가 있다고 인정된 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+직무상의 의무를 위반하였을 때	예외로함	LOGICAL	위촉위원의 신분 보장	제56조		제2호 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+토지수용위원회 위원	제한함	ACTION	토지수용위원회 회의 참석	제57조 제1항		다음 각 호의 어느 하나에 해당하는 경우|1. 사업시행자, 토지소유자 또는 관계인|2. 사업시행자, 토지소유자 또는 관계인의 배우자·친족 또는 대리인|3. 사업시행자, 토지소유자 및 관계인이 법인인 경우 그 법인의 임원 또는 직무 수행자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자, 토지소유자 또는 관계인	조건임	LOGICAL	토지수용위원회 위원의 회의 참석 제한	제57조 제1항 제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자, 토지소유자 또는 관계인의 배우자·친족 또는 대리인	조건임	LOGICAL	토지수용위원회 위원의 회의 참석 제한	제57조 제1항 제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자, 토지소유자 및 관계인이 법인인 경우의 임원 또는 직무 수행자	조건임	LOGICAL	토지수용위원회 위원의 회의 참석 제한	제57조 제1항 제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사건의 심리·의결에 관한 사무에 관여하는 위원 아닌 직원	준용함	STRUCTURE	제57조제1항부터 제3항까지의 규정	제57조④		위원의 제척·기피·회피 규정 준용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지수용위원회의 위원 중 공무원이 아닌 사람	간주함	LOGICAL	공무원	제57조의2		「형법」이나 그 밖의 법률에 따른 벌칙을 적용할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+토지수용위원회	권한을가짐	ACTION	사업시행자, 토지소유자, 관계인 또는 참고인에 대한 진술 요구 및 자료 제출 요구	제58조 ① 1호		심리에 필요하다고 인정할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+토지수용위원회	권한을가짐	ACTION	감정평가법인등이나 그 밖의 감정인에 대한 감정평가 의뢰 및 진술 요구	제58조 ① 2호		심리에 필요하다고 인정할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+토지수용위원회의 위원 또는 제52조제8항에 따른 사무기구의 직원 또는 지방토지수용위원회의 업무를 담당하는 직원	수행함	ACTION	실지조사	제58조 ① 3호		심리에 필요하다고 인정할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+실지조사	준용함	STRUCTURE	제13조	제58조제2항		제58조제1항제3호에 따른 실지조사 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지수용위원회	허용함	ACTION	위원에 대한 수당과 여비 지급	제59조		국토교통부령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공무원인 위원	예외로함	LOGICAL	위원에 대한 수당과 여비 지급	제59조		그 직무와 직접 관련하여 출석한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령	정함	LOGICAL	토지수용위원회의 운영 등에 필요한 사항	제60조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+재결정보체계의 구축 및 운영에 필요한 사항	위임함	STRUCTURE	국토교통부령	제60조의2제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제38조에 따른 천재지변 시의 토지 사용	예외로함	LOGICAL	제62조의 사전보상 의무	제62조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제39조에 따른 시급한 토지 사용	예외로함	LOGICAL	제62조의 사전보상 의무	제62조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+토지소유자 및 관계인의 승낙	예외로함	LOGICAL	제62조의 사전보상 의무	제62조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+사업시행자	정함	LOGICAL	토지로 보상하는 면적	제63조 ②		제1항 단서에 따라|공익사업의 토지이용계획과 사업계획 등을 고려하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+토지로 보상하는 면적(주택용지)	제한함	ACTION	990제곱미터	제63조 ②		초과할 수 없음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+토지로 보상하는 면적(상업용지)	제한함	ACTION	1천100제곱미터	제63조 ②		초과할 수 없음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+토지로 보상받기로 결정된 권리	제한함	ACTION	전매	제63조제3항		보상계약의 체결일부터 소유권이전등기를 마칠 때까지|매매, 증여, 그 밖에 권리의 변동을 수반하는 모든 행위 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+상속	예외로함	LOGICAL	토지로 보상받기로 결정된 권리의 전매 제한	제63조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+「부동산투자회사법」에 따른 개발전문 부동산투자회사에 대한 현물출자	예외로함	LOGICAL	토지로 보상받기로 결정된 권리의 전매 제한	제63조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+사업시행자	요구함	ACTION	보상금의 현금보상	제63조제3항		전매 제한 위반 시|현금보상액 이자율은 제9항제1호가목에 따른 이자율의 2분의 1로 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전매 제한 위반	조건임	LOGICAL	사업시행자의 현금보상 의무	제63조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제93조, 제96조 및 제97조제2호의 위반행위	조건임	LOGICAL	사업시행자의 현금보상 의무	제63조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+「농지법」 제57조부터 제60조까지, 제60조의2 및 제61조의 위반행위	조건임	LOGICAL	사업시행자의 현금보상 의무	제63조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+「산지관리법」 제53조, 제54조제1호ㆍ제2호ㆍ제3호의2ㆍ제4호부터 제8호까지 및 제55조제1호ㆍ제2호ㆍ제4호부터 제10호까지의 위반행위	조건임	LOGICAL	사업시행자의 현금보상 의무	제63조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+「공공주택 특별법」 제57조제1항 및 제58조제1항제1호의 위반행위	조건임	LOGICAL	사업시행자의 현금보상 의무	제63조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+「한국토지주택공사법」 제28조의 위반행위	조건임	LOGICAL	사업시행자의 현금보상 의무	제63조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+사업시행자	허용함	ACTION	토지의 전부 또는 일부에 대한 현금보상	제63조제5항		사업계획의 변경 등 국토교통부령으로 정하는 사유로 토지로 보상할 수 없는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+현금보상액에 대한 이자율	정함	LOGICAL	제63조제9항제2호가목에 따른 이자율	제63조제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+손실보상	대상임	SCOPE	토지소유자 또는 관계인	제64조		개인별로 보상함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+개인별로 보상액을 산정할 수 없는 경우	예외로함	LOGICAL	손실보상의 개인별 보상 원칙	제64조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+사업시행자	금지함	ACTION	공익사업의 시행으로 인한 잔여지 가격 증가 또는 그 밖의 이익과 취득 또는 사용으로 인한 손실의 상계	제66조		동일한 소유자에게 속하는 일단의 토지의 일부를 취득하거나 사용하는 경우|잔여지의 가격 증가 또는 그 밖의 이익이 발생한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보상액 산정	제외함	LOGICAL	해당 공익사업으로 인한 토지등의 가격 변동	제67조제2항		보상액 산정 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부령	정함	LOGICAL	제68조제1항 및 제2항에 따른 평가 의뢰의 절차 및 방법, 보상액의 산정기준 등	제68조제3항		필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관계 중앙행정기관의 장	요구함	ACTION	기획예산처장관	제69조②		제69조제1항 각 호의 회계를 관리하는 자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보상채권	허용함	ACTION	양도	제69조제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+보상채권	허용함	ACTION	담보 제공	제69조제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	보상채권의 발행방법, 이자율의 결정방법, 상환방법, 그 밖에 보상채권 발행에 필요한 사항	제69조제6항		보상채권 발행에 관한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+보상채권의 발행	준용함	STRUCTURE	「국채법」	제69조제7항		이 법에 특별한 규정이 있는 경우를 제외함|제2절 손실보상의 종류와 기준 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+토지에 대한 보상액	조건임	LOGICAL	가격시점에서의 현실적인 이용상황	제70조제2항		일반적인 이용방법에 의한 객관적 상황 고려	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지에 대한 보상액	조건임	LOGICAL	일반적인 이용방법에 의한 객관적 상황	제70조제2항		가격시점에서의 현실적인 이용상황 고려	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+일시적인 이용상황	제외함	LOGICAL	토지에 대한 보상액	제70조제2항		산정 시 고려하지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지소유자나 관계인이 갖는 주관적 가치	제외함	LOGICAL	토지에 대한 보상액	제70조제2항		산정 시 고려하지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특별한 용도에 사용할 것을 전제로 한 경우	제외함	LOGICAL	토지에 대한 보상액	제70조제2항		산정 시 고려하지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업인정 전 협의에 의한 취득의 경우의 공시지가	정함	LOGICAL	가격시점 당시 공시된 공시지가 중 가격시점과 가장 가까운 시점에 공시된 공시지가	제70조제3항		사업인정 전 협의에 의한 취득|제1항에 따른 공시지가 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부령	정함	LOGICAL	취득하는 토지와 이에 관한 소유권 외의 권리에 대한 구체적인 보상액 산정 및 평가방법	제70조제6항		투자비용 고려|예상수익 고려|거래가격 고려	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부령	정함	LOGICAL	사용하는 토지와 그 지하 및 지상의 공간 사용에 대한 구체적인 보상액 산정 및 평가방법	제71조②		투자비용 고려|예상수익 고려|거래가격 고려	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제73조제1항에 따른 손실 또는 비용의 보상 및 토지의 취득	준용함	STRUCTURE	제9조제6항 및 제7항	제73조제4항		제73조제1항에 따른 손실 또는 비용의 보상|토지의 취득	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+제1항 단서에 따라 매수하는 잔여지 및 잔여지에 있는 물건에 대한 구체적인 보상액 산정 및 평가방법	준용함	STRUCTURE	제70조, 제75조, 제76조, 제77조, 제78조제4항, 제78조제6항 및 제78조제7항	제73조제5항		제1항 단서에 따라 매수하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+권리를 가진 자	요구함	ACTION	사업시행자	제74조②		제1항에 따른 매수 또는 수용의 청구가 있는 잔여지 및 잔여지에 있는 물건에 관한 권리|권리의 존속 청구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+권리를 가진 자	요구함	ACTION	관할 토지수용위원회	제74조②		제1항에 따른 매수 또는 수용의 청구가 있는 잔여지 및 잔여지에 있는 물건에 관한 권리|권리의 존속 청구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제74조제1항에 따른 토지의 취득	준용함	STRUCTURE	제73조제3항	제74조제3항		잔여지 등의 매수 및 수용 청구 맥락에서의 토지 취득	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+잔여지 및 잔여지에 있는 물건에 대한 구체적인 보상액 산정 및 평가방법	준용함	STRUCTURE	제70조, 제75조, 제76조, 제77조, 제78조제4항, 제78조제6항 및 제78조제7항	제74조제4항		보상액 산정 및 평가방법 준용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농작물에 대한 손실	조건임	LOGICAL	종류와 성장의 정도 등을 종합적으로 고려	제75조 ②		종합적 고려 기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농작물에 대한 손실	요구함	ACTION	보상	제75조 ②		종류와 성장의 정도 등을 종합적으로 고려하여 보상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국토교통부령	정함	LOGICAL	제75조제1항부터제4항까지의규정에따른물건및그밖의물건에대한보상액의구체적인산정및평가방법과보상기준	제75조제6항		보상액의 구체적인 산정 및 평가방법|보상기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제75조의2제1항에 따른 보상 및 잔여 건축물의 취득	준용함	STRUCTURE	제9조제6항 및 제7항	제75조의2제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제75조의2제1항 본문에 따른 보상	준용함	STRUCTURE	제73조제2항	제75조의2제4항		잔여 건축물의 손실에 대한 보상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제75조의2제1항 단서 및 제2항에 따른 잔여 건축물의 취득	준용함	STRUCTURE	제73조제3항	제75조의2제4항		잔여 건축물의 취득	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+잔여 건축물에 대한 구체적인 보상액 산정 및 평가방법	준용함	STRUCTURE	제70조, 제75조, 제76조, 제77조, 제78조제4항, 제78조제6항 및 제78조제7항	제75조의2제5항		제1항 단서 및 제2항에 따라 취득하는 잔여 건축물에 해당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+국토교통부령	정함	LOGICAL	제76조제1항에 따른 보상액의 구체적인 산정 및 평가방법	제76조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+휴직하거나 실직하는 근로자의 임금손실	조건임	LOGICAL	「근로기준법」에 따른 평균임금 등	제77조제3항		평균임금 등을 고려하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+휴직하거나 실직하는 근로자의 임금손실	요구함	ACTION	보상	제77조제3항		「근로기준법」에 따른 평균임금 등을 고려하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부령	정함	LOGICAL	제77조제4항에 따른 보상액의 구체적인 산정 및 평가 방법, 보상기준, 제2항에 따른 실제 경작자 인정기준	제77조제4항		제1항부터 제3항까지의 규정에 따른 보상액의 구체적인 산정 및 평가 방법|보상기준|제2항에 따른 실제 경작자 인정기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+사업시행자	요구함	ACTION	이주대책 수립ㆍ실시 또는 이주정착금 지급	제78조 ①		대통령령으로 정하는 바에 따라|이주대책대상자(공익사업의 시행으로 인하여 주거용 건축물을 제공함에 따라 생활의 근거를 상실하게 되는 자)를 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이주대책 수립ㆍ실시 또는 이주정착금 지급	조건임	LOGICAL	대통령령으로 정하는 바	제78조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이주대책 수립	조건임	LOGICAL	관할 지방자치단체의 장과 협의	제78조제2항		제1항에 따른 이주대책 수립 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제78조제1항에 따라 이주대책의 실시에 따른 주택지 또는 주택을 공급받기로 결정된 권리	제한함	ACTION	전매(매매, 증여, 그 밖에 권리의 변동을 수반하는 모든 행위)	제78조제5항		소유권이전등기를 마칠 때까지|상속은 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제78조제1항에 따른 권리의 전매 제한 위반	조건임	LOGICAL	이주정착금 지급	제78조제5항		이주대책의 실시가 아닌 이주정착금으로 지급	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제93조, 제96조 및 제97조제2호의 위반행위	조건임	LOGICAL	이주정착금 지급	제78조제5항		해당 공익사업과 관련하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+「공공주택 특별법」 제57조제1항 및 제58조제1항제1호의 위반행위	조건임	LOGICAL	이주정착금 지급	제78조제5항		해당 공익사업과 관련하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+「한국토지주택공사법」 제28조의 위반행위	조건임	LOGICAL	이주정착금 지급	제78조제5항		해당 공익사업과 관련하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+사업시행자	허용함	ACTION	수급권자 및 차상위계층의 공익사업 관련 업무 우선 고용	제78조제8항		해당 공익사업이 시행되는 지역에 거주하는 경우|「국민기초생활 보장법」 제2조제1호 및 제11호에 따른 수급권자 및 차상위계층|취업을 희망하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+사업시행자	요구함	ACTION	수급권자 및 차상위계층의 취업 알선	제78조제8항		해당 공익사업이 시행되는 지역에 거주하는 경우|「국민기초생활 보장법」 제2조제1호 및 제11호에 따른 수급권자 및 차상위계층|취업을 희망하는 경우|취업 알선을 위하여 노력하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	제78조제4항에 따른 생활기본시설에 필요한 비용의 기준	제78조제9항		제4항에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제78조제5항 및 제6항에 따른 보상	준수함	ACTION	국토교통부령으로 정하는 기준	제78조제10항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공익사업의 시행으로 인하여 발생하는 손실의 보상 등	조건임	LOGICAL	제79조제1항부터 제3항까지에서 규정한 사항 외의 사항	제79조④		제1항부터 제3항까지에서 규정한 사항 외의 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+공익사업의 시행으로 인하여 발생하는 손실의 보상 등	준수함	ACTION	국토교통부령으로 정하는 기준	제79조④		제1항부터 제3항까지에서 규정한 사항 외의 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제79조제1항 본문 및 제79조제2항에 따른 비용 또는 손실의 보상	준용함	STRUCTURE	제73조제2항	제79조제5항		비용 또는 손실의 보상에 관한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제79조제1항 단서에 따른 토지의 취득	준용함	STRUCTURE	제73조제3항	제79조제6항		토지의 취득에 관한 비용보상 준용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+제79조제1항 단서에 따라 취득하는 토지에 대한 구체적인 보상액 산정 및 평가 방법	준용함	STRUCTURE	제70조, 제75조, 제76조, 제77조, 제78조제4항, 제78조제6항 및 제78조제7항	제79조제7항		보상액 산정 및 평가 방법 준용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자 또는 손실을 입은 자	요구함	ACTION	관할 토지수용위원회	제80조제2항		제1항에 따른 협의가 성립되지 아니하였을 때|대통령령으로 정하는 바에 따라|재결 신청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+재결 신청	위임함	STRUCTURE	대통령령	제80조제2항		재결 신청의 구체적 방법 및 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제80조제1항에 따른 협의 불성립	조건임	LOGICAL	재결 신청	제80조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+사업시행자	위탁함	ACTION	지방자치단체	제81조제1항제1호		보상 또는 이주대책에 관한 업무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+사업시행자	위탁함	ACTION	「공공기관의 운영에 관한 법률」 제4조에 따른 공공기관	제81조제1항제2호		보상 또는 이주대책에 관한 업무|보상실적이 있거나 보상업무에 관한 전문성이 있는 경우|대통령령으로 정하는 기관	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+사업시행자	위탁함	ACTION	「지방공기업법」에 따른 지방공사	제81조제1항제2호		보상 또는 이주대책에 관한 업무|보상실적이 있거나 보상업무에 관한 전문성이 있는 경우|대통령령으로 정하는 기관	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대통령령	정함	LOGICAL	제81조제1항에 따른 위탁 시 업무범위, 수수료 등	제81조②		위탁 시 업무범위|수수료 등|필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+지방자치단체의 장	허용함	ACTION	보상협의회	제82조 ①		필요한 경우|보상액 평가를 위한 사전 의견수렴에 관한 사항 협의|잔여지의 범위 및 이주대책 수립에 관한 사항 협의|해당 사업지역 내 공공시설의 이전 등에 관한 사항 협의|토지소유자나 관계인 등이 요구하는 사항 중 지방자치단체의 장이 필요하다고 인정하는 사항 협의|그 밖에 지방자치단체의 장이 회의에 부치는 사항 협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방자치단체의 장	요구함	ACTION	보상협의회	제82조 ①		대통령령으로 정하는 규모 이상의 공익사업을 시행하는 경우|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+보상협의회	정의함	LOGICAL	보상액 평가를 위한 사전 의견수렴에 관한 사항	제82조 ①		협의 대상 제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+보상협의회	정의함	LOGICAL	잔여지의 범위 및 이주대책 수립에 관한 사항	제82조 ①		협의 대상 제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+보상협의회	정의함	LOGICAL	해당 사업지역 내 공공시설의 이전 등에 관한 사항	제82조 ①		협의 대상 제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+보상협의회	정의함	LOGICAL	토지소유자나 관계인 등이 요구하는 사항 중 지방자치단체의 장이 필요하다고 인정하는 사항	제82조 ①		협의 대상 제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+보상협의회	정의함	LOGICAL	그 밖에 지방자치단체의 장이 회의에 부치는 사항	제82조 ①		협의 대상 제5호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방자치단체의 장	위촉함	ACTION	보상협의회 위원	제82조제2항		다음 각 호의 사람 중에서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령으로 정하는 사람	위촉함	ACTION	보상협의회 위원	제82조제2항		제1항 각 호 외의 부분 단서에 따라 보상협의회를 설치하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보상협의회 위원	구성함	LOGICAL	토지소유자 및 관계인	제82조제2항		제1호 자격요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보상협의회 위원	구성함	LOGICAL	법관, 변호사, 공증인 또는 감정평가나 보상업무에 5년 이상 종사한 경험이 있는 사람	제82조제2항		제2호 자격요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보상협의회 위원	구성함	LOGICAL	해당 지방자치단체의 공무원	제82조제2항		제3호 자격요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보상협의회 위원	구성함	LOGICAL	사업시행자	제82조제2항		제4호 자격요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	보상협의회의 설치ㆍ구성 및 운영 등에 필요한 사항	제82조제3항		보상협의회의 설치ㆍ구성 및 운영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이의가 있는 자	요구함	ACTION	중앙토지수용위원회	제83조①		제34조에 따른 재결에 대한 이의신청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중앙토지수용위원회	구성함	LOGICAL	재결(제34조)	제83조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중앙토지수용위원회	권한을가짐	ACTION	제34조에 따른 재결의 전부 또는 일부 취소 및 보상액 변경	제84조①		제83조에 따른 이의신청을 받은 경우|제34조에 따른 재결이 위법하거나 부당하다고 인정할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보상금의 증감에 관한 행정소송을 제기하는 토지소유자 또는 관계인	요구함	ACTION	사업시행자	제85조②		제1항에 따라 제기하려는 행정소송이 보상금의 증감에 관한 소송인 경우|피고로 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+보상금의 증감에 관한 행정소송을 제기하는 사업시행자	요구함	ACTION	토지소유자 또는 관계인	제85조②		제1항에 따라 제기하려는 행정소송이 보상금의 증감에 관한 소송인 경우|피고로 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+사업시행자, 토지소유자 또는 관계인	요구함	ACTION	관할 토지수용위원회	제86조 제2항		이의신청에 대한 재결이 확정되었을 때|대통령령으로 정하는 바에 따라|재결확정증명서의 발급 청구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제83조에 따른 이의의 신청	제외함	LOGICAL	사업의 진행 및 토지의 수용 또는 사용의 정지	제88조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제85조에 따른 행정소송의 제기	제외함	LOGICAL	사업의 진행 및 토지의 수용 또는 사용의 정지	제88조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+사업시행자(국가 또는 지방자치단체)	허용함	ACTION	직접 대집행	제89조 ②		「행정대집행법」에서 정하는 바에 따름|제1항에도 불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가나 지방자치단체	요구함	ACTION	의무를 이행하여야 할 자를 보호하기 위한 노력	제89조 ③		사업시행자가 제1항에 따라 대집행을 신청하는 경우|사업시행자가 제2항에 따라 직접 대집행을 하려는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+환매권자	제한함	ACTION	제74조제1항에 따라 매수하거나 수용한 잔여지의 환매	제91조제3항		잔여지에 접한 일단의 토지가 필요 없게 된 경우에 한하여 환매 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제74조제1항에 따라 매수하거나 수용한 잔여지	조건임	LOGICAL	잔여지에 접한 일단의 토지가 필요 없게 된 경우	제91조제3항		해당 조건이 충족되지 않으면 환매할 수 없음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+공익사업의 변경	정함	LOGICAL	제91조제1항 및 제2항에 따른 환매권 행사기간의 기산점	제91조제6항		관보에 해당 공익사업의 변경을 고시한 날부터 기산	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국가, 지방자치단체 또는 대통령령으로 정하는 공공기관	통보함	REPORT	환매권자	제91조제6항		공익사업이 변경된 사실을 대통령령으로 정하는 바에 따라 통지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+거짓이나 그 밖의 부정한 방법으로 보상금을 받은 자	위반함	SANCTION	제93조제1항	제93조①		거짓이나 그 밖의 부정한 방법으로 보상금 수령	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+보상금을 지급한 자	위반함	SANCTION	제93조제1항	제93조①		부정한 보상금 지급 사실을 알면서 지급	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+거짓이나 그 밖의 부정한 방법으로 보상금을 받은 자	처벌대상임	SANCTION	5년 이하의 징역 또는 3천만원 이하의 벌금	제93조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+보상금을 지급한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 3천만원 이하의 벌금	제93조①		부정한 보상금 지급 사실을 알면서 지급	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국가	처벌대상임	SANCTION	제93조제1항에 규정된 죄의 미수범	제93조②		미수범 처벌	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제63조제3항을 위반하여 토지로 보상받기로 결정된 권리를 전매한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 1억원 이하의 벌금	제93조의2		토지로 보상받기로 결정된 권리|제63조제4항에 따라 현금으로 보상받을 권리 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제12조제1항을 위반하여 장해물 제거등을 한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제95조의2		제12조제1항 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제43조를 위반하여 토지 또는 물건을 인도하거나 이전하지 아니한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제95조의2 제2호		제43조 위반|토지 또는 물건의 인도 또는 이전 불이행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제25조제1항 또는 제2항 전단을 위반한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 500만원 이하의 벌금	제96조		제25조제1항 위반|제25조제2항 전단 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제97조 각 호의 어느 하나에 해당하는 자	처벌대상임	SANCTION	200만원 이하의 벌금	제97조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제58조제1항제1호에 규정된 자	과태료대상임	SANCTION	200만원 이하의 과태료	제99조제1항제1호		정당한 사유 없이 출석이나 진술을 하지 아니함|거짓으로 진술함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제58조제1항제1호에 따라 의견서 또는 자료 제출을 요구받은 자	과태료대상임	SANCTION	200만원 이하의 과태료	제99조제1항제2호		정당한 사유 없이 의견서 또는 자료를 제출하지 아니함|거짓 의견서 또는 자료를 제출함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제58조제1항제2호에 따라 감정평가를 의뢰받거나 출석 또는 진술을 요구받은 감정평가법인등 또는 그 밖의 감정인	과태료대상임	SANCTION	200만원 이하의 과태료	제99조제1항제3호		정당한 사유 없이 의뢰 또는 요구에 따르지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제58조제1항제3호에 따른 실지조사를 거부, 방해 또는 기피한 자	과태료대상임	SANCTION	200만원 이하의 과태료	제99조제1항제4호		실지조사 거부|실지조사 방해|실지조사 기피	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관	권한을가짐	ACTION	제99조제1항에 따른 과태료	제99조제2항		부과함|징수함|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+시ㆍ도지사	권한을가짐	ACTION	제99조제1항에 따른 과태료	제99조제2항		부과함|징수함|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0

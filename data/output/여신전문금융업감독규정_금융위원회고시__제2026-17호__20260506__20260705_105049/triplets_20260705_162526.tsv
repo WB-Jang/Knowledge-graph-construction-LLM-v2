@@ -1,0 +1,73 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+여신전문금융업감독규정	정함	LOGICAL	여신전문금융회사등의 업무운용 및 검사ㆍ감독에 관련되는 사항 중 금융위원회 소관사항의 시행에 필요한 사항	제1조	1.0	규정의 목적	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융업감독규정	근거함	STRUCTURE	「여신전문금융업법」 및 동법 시행령ㆍ시행규칙	제1조	0.95	법령의 근거	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융업감독규정	근거함	STRUCTURE	「금융위원회의 설치 등에 관한 법률」 및 동 법 시행령	제1조	0.95	법령의 근거	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융업감독규정	근거함	STRUCTURE	「금융산업의 구조개선에 관한 법률」 및 동 법 시행령	제1조	0.95	법령의 근거	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	채권	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+채권	구성함	LOGICAL	대출금	제2조①	1.0	이자수취 등을 목적으로 반환을 약정하고 자금을 대여하여 발생한 대출채권|대지급금 등의 구상채권	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+채권	구성함	LOGICAL	할인어음	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+채권	구성함	LOGICAL	할부금융	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+채권	구성함	LOGICAL	팩토링	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+채권	구성함	LOGICAL	지급보증대지급금	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+채권	구성함	LOGICAL	단기대여금	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	리스자산	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+리스자산	구성함	LOGICAL	운용리스자산	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+리스자산	구성함	LOGICAL	금융리스채권	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+리스자산	구성함	LOGICAL	선급리스자산	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+리스자산	구성함	LOGICAL	렌탈자산	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+리스자산	구성함	LOGICAL	관련 미수금	제2조①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	카드자산	제2조①	1.0	신용카드회원·직불카드회원 또는 선불카드 소지자가 이용함에 따라 발생하는 채권	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+카드자산	구성함	LOGICAL	신용판매자산	제2조①	1.0	물품 구입 또는 용역 제공으로 발생한 채권|일부결제금액이월약정자산 제외	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+카드자산	구성함	LOGICAL	카드대출자산	제2조①	1.0	단기카드대출(현금서비스)|장기카드대출(카드론)|일부결제금액이월약정자산 제외	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+카드자산	구성함	LOGICAL	일부결제금액이월약정자산(리볼빙자산)	제2조①	1.0	별도 약정에 따라 이용대금 일부 결제 및 잔여금액 이월	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	투자	제2조①	1.0	투자증권|자본시장과 금융투자업에 관한 법률 제4조의 증권|파생결합증권 및 증권예탁증권 제외	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	여신성가지급금	제2조①	1.0	채권, 리스자산, 카드자산, 투자와 관련하여 발생한 가지급금 중 거래처 부담 금액	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	채권등	제2조①	1.0	채권, 리스자산, 카드자산, 투자, 여신성가지급금	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	연체채권등	제2조①	1.0	약정기일에 상환되지 아니한 채권등|기한이익 상실사유 발생 채권등 포함|분할상환금 포함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	채권추심	제2조①	1.0	여신전문금융회사 등이 직접 또는 위탁하여 채권 회수	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	법인신용카드	제2조①	1.0	부가가치세법 등에 의한 사업자등록을 한 사업자에게 발급된 신용카드	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	신기술사업 투자조합 자금의 관리ㆍ운용	제2조①	1.0	신기술사업자에 대한 투자|기술관련 자산의 인수|자금의 관리·운용	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	채무보증	제2조①	1.0	타인의 채무이행을 직접 또는 간접으로 보장|보증·배서·담보제공·채무인수 등 포함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정 제2조제1항	정의함	LOGICAL	장기연체가능성	제2조①	1.0	차주 개인신용정보 조회일로부터 12개월 이내|3개월 이상 채무 연체 발생 확률|개인신용평가회사가 산정한 값	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+여신전문금융업감독규정에서 별도로 정하지 아니한 용어	준용함	STRUCTURE	「여신전문금융업법」, 동법 시행령, 동법 시행규칙, 「금융위원회의 설치 등에 관한 법률」 및 동법 시행령	제2조②	1.0	용어의 정의 기준	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위가 정하여 고시하는 기준을 충족하는 부동산	정의함	LOGICAL	시설대여업자가 중소기업에 업무용부동산으로 시설대여한 부동산	제2조의2①	1.0	시행령 제2조제1항제4호 관련	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+중소기업	준수함	ACTION	업무용부동산 면적 전체 사용	제2조의2①제1호	0.9	시설대여기간 중|단, 경영합리화 등 불가피한 사유 시 면적 전체의 50% 이상 사용	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+토지의 내용연수	준용함	STRUCTURE	토지상 건축물의 내용연수	제2조의2①제2호	1.0	중소기업이 토지를 건축물과 함께 사용하는 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+시설대여업자가 중소기업에 대한 시설대여 목적으로 취득한 부동산	제외함	LOGICAL	시설대여업자의 대주주 및 특수관계인	제2조의2①제3호	1.0	대주주 및 특수관계인으로부터 취득한 것이 아니어야 함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+시설대여업자	충족함	ACTION	시설대여 잔액이 총 자산의 100분의 30 이상일 것	제2조의2①제4호	1.0	부동산 취득 시점의 직전 회계연도말 기준|시행령 제2조제1항제1호 내지 제3호 기재 물건(차량 제외)	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+중소기업	제외함	LOGICAL	시설대여업자의 대주주 및 특수관계인	제2조의2①	1.0	본 항의 중소기업 정의에서 제외	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+시설대여기간 중 「중소기업기본법」 제2조에 따른 중소기업에 해당하지 않게 된 중소기업	제외함	LOGICAL	시행령 제2조제1항제4호에 따른 중소기업	제2조의2②	1.0	업무용부동산 시설대여기간 중|「중소기업기본법」 제2조에 따른 중소기업 지위 상실 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+제2조의2제3항	제외함	LOGICAL	중소기업의 업무용 부동산 시설대여기준	제2조의2제3항	1.0	2015. 5. 1. 삭제	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시설대여업ㆍ할부금융업 또는 신기술사업금융업을 영위하거나 영위하고자 하는 자	제출함	ACTION	금융감독원장	제3조①	1.0	등록신청서 제출|법 제3조제2항 규정에 의거|금융위에 등록하고자 하는 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드업을 영위하기 위하여 등록을 하고자 하는 자	제출함	ACTION	금융감독원장	제3조①	1.0	등록신청서 제출|법 제3조제1항단서 규정에 의거	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+등록신청서	구성함	LOGICAL	상호 및 주된 사무소의 소재지	제3조①	1.0	제1호	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+등록신청서	구성함	LOGICAL	자본금 및 출자자의 성명 또는 명칭과 그 지분율	제3조①	1.0	제2호|시행규칙 제2조의 소액출자자 제외	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+등록신청서	구성함	LOGICAL	임원의 성명	제3조①	1.0	제3호	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+등록신청서	구성함	LOGICAL	영위하고자 하는 여신전문금융업	제3조①	1.0	제4호	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+등록신청서	구성함	LOGICAL	여신전문금융회사가 되고자 하는 자의 취지	제3조①	1.0	제5호	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+등록신청서	구성함	LOGICAL	겸영여신업자가 되고자 하는 자의 영위하고 있는 사업의 내용	제3조①	1.0	제6호	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+감독원장	요구함	ACTION	서류의 보완	제4조②	1.0	제3조에 의하여 제출받은 서류에 흠결이 있는 경우|서류를 제출받은 날부터 10일 이내	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+등록의 말소를 신청하고자 하는 자	제출함	ACTION	감독원장	제5조①	1.0	등록말소신청서 제출|법 제10조의 규정에 의하여	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+등록말소신청서	구성함	LOGICAL	회사의 명칭	제5조①	1.0	기재사항	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+등록말소신청서	구성함	LOGICAL	등록을 말소하고자 하는 여신전문금융업의 내용	제5조①	1.0	기재사항	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+등록말소신청서	구성함	LOGICAL	등록을 말소하고자 하는 사유	제5조①	1.0	기재사항	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드등부가통신업의 시설ㆍ장비 및 기술능력에 관한 세부기준	근거함	STRUCTURE	여신전문금융업법 시행령 제9조의2제1항	제5조의2①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드등부가통신업의 시설ㆍ장비 및 기술능력에 관한 세부기준	정함	LOGICAL	별표 1의2	제5조의2①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+변경등록을 신청하려는 자	제출함	ACTION	감독원장	제5조의2④	1.0	별지 제2호의 변경등록신청서(첨부서류 포함)|여신전문금융업법 제27조의2제4항에 의거	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+감독원장	통보함	REPORT	신청인	제5조의2⑤	1.0	변경등록을 한 경우|변경등록 사실	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+변경등록신청서 제출	조건임	LOGICAL	감독원장의 변경등록 통보	제5조의2⑤	0.9	제4항의 규정에 의하여 변경등록신청서를 제출한 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신용카드등부가통신업 등록말소를 신청하려는 자	제출함	ACTION	감독원장	제5조의2⑥	1.0	별지 제3호에 의한 등록말소신청서|여신전문금융업법 제27조의2제5항에 의거	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+부가통신업자	보고함	REPORT	감독원장	제5조의2⑧	1.0	선임 또는 해임일부터 7일 이내|법 제27조의2제7항에 따른 임원 선임 또는 해임 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+부가통신업자	준수함	ACTION	임원 선임 시 보고 사항(자격요건, 임기, 담당 업무, 직위)	제5조의2⑧제1호	1.0	임원이 법에서 정한 자격요건에 적합하다는 사실|임원의 임기·담당하는 업무·직위에 대한 사항	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+부가통신업자	준수함	ACTION	임원 해임 시 보고 사항(해임 사유, 향후 선임 일정)	제5조의2⑧제2호	1.0	해임 사유|향후 임원 선임일정	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+감독원장	정함	LOGICAL	제5조의2제8항에 대한 세부적인 절차 및 방법	제5조의2⑨	1.0	신설 2021. 5. 12.	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드 단말기를 등록하려는 자	제출함	ACTION	여신전문금융업협회장	제5조의3	1.0	별지 제4호의 신용카드 단말기 등록신청서|여신전문금융업법 제27조의4제1항에 근거함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금산법 제24조제1항 및 제5항에 따른 의결권 있는 발행주식	제외함	LOGICAL	「상법」제344조의3제1항에 따른 의결권 없는 주식	제5조의4①	1.0	의결권 있는 발행주식의 정의	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금산법 제24조제1항 및 제5항에 따른 의결권 있는 발행주식	정의함	LOGICAL	「상법」제344조의3제1항의 규정에 의한 의결권 없는 주식을 제외한 발행주식	제5조의4①	1.0	의결권 있는 발행주식의 구성 요소	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+주식소유비율	근거함	STRUCTURE	금산법 제24조제1항 및 제5항	제5조의4②	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+주식소유비율	정의함	LOGICAL	동일계열 금융기관이 소유하게 되는 다른 회사의 의결권 있는 발행주식수 대비 당해 회사의 의결권 있는 발행주식 총수의 비율	제5조의4②	1.0	동일계열 금융기관이 소유하게 되는 시점	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+동일계열 금융기관이 제42조의 규정에 따라 자산운용을 위탁할 목적으로 취득한 투자신탁 또는 투자회사가 소유한 다른 회사 주식	조건임	LOGICAL	주식수 합산 대상	제5조의4③제1호	0.95	투자신탁 수익증권 또는 투자회사 주식 취득 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+신탁회사가 취득한 다른 회사 주식 또는 신탁회사에 위탁한 다른 회사 주식	조건임	LOGICAL	주식수 합산 대상	제5조의4③제2호	0.95	동일계열 금융기관이 신탁회사에 위탁한 특정금전신탁 자금으로 취득한 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+제5조의4제4항	근거함	STRUCTURE	금융산업의 구조개선에 관한 법률 시행령 제6조제3항제5호	제5조의4④	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제5조의4제4항	근거함	STRUCTURE	금융산업의 구조개선에 관한 법률 시행령	제5조의4④	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+다른 회사의 주식소유한도 초과승인	근거함	STRUCTURE	금융산업의 구조개선에 관한 법률 시행령 제6조제3항제5호	제5조의4④	0.9		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1

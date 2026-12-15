@@ -2,6 +2,11 @@ from datetime import datetime
 from typing import List, Optional
 from pydantic import BaseModel, Field
 from enum import Enum
+import os
+
+# false로 두면 LLM에게 트리플별 confidence(확신도)를 묻지 않는다(출력 토큰 절약).
+# 이때 confidence는 내부적으로 1.0으로 채워지고, 내보내는 파일에는 빈 값으로 남는다.
+EXTRACT_CONFIDENCE = os.getenv("EXTRACT_CONFIDENCE", "true").lower() == "true"
 
 # class LegalEntity(BaseModel):
 #     """법률 개체"""
@@ -60,6 +65,13 @@ class RelationType(str, Enum):
     GUARANTEES = "보장함"          # 독립성·지위·권한 보장
     INSPECTS = "점검함"            # 준수 여부 점검·감독
     CORRECTS = "시정함"            # 위반사항 시정·개선 요구
+    PERFORMS = "수행함"            # 직무·업무 수행 (unknown_relations 1위, 622회)
+    PROVIDES = "제공함"            # 정보·자료 제공 (123회)
+    USES = "이용함"                # 정보·자료 이용 (23회)
+    PREPARES = "작성함"            # 문서·서류 작성 (23회)
+    DELETES = "삭제함"             # 정보·기록 삭제 (30회)
+    EXPLAINS = "설명함"            # 설명의무 이행 — 금융소비자보호 핵심 개념 (33회)
+    ENTRUSTS_TO = "위탁함"         # 업무를 타 기관·법인에 위탁 (사인간 아웃소싱, DELEGATES_TO와 구분) (134회)
 
     # --- 보고 및 협력 관계 ---
     REPORTS_TO = "보고함"          # 결과·의견 등을 기관에 보고
@@ -76,6 +88,9 @@ class RelationType(str, Enum):
     PUNISHMENT_FOR = "처벌대상임"    # 형벌(징역, 벌금) 대상
     PENALTY_FOR = "과태료대상임"     # 행정질서벌(과태료) 대상
     RESPONSIBLE_FOR = "책임이있음"   # 손해배상 등 민사적 책임
+    IMPOSES = "부과함"             # 과태료·과징금 등 제재를 부과하는 행위 자체 (PENALTY_FOR의 능동형, 81회+)
+    IS_SUBJECT_TO = "대상임"       # 범용 "…의 대상이다" 관계 (과징금·검사·청문·보고·삭제·등록 등 다양한 "OO대상임" 표현 흡수, 140회+)
+    REVOKES = "취소함"             # 인가·등록·지정 등의 취소 (34회+, 9개 법령 — relation 정규화의 활용형 흡수 대상 1순위)
 
     # --- 주체 및 절차 관계 ---
     HAS_AUTHORITY = "권한을가짐"    # 행정 주체의 직무 범위
@@ -84,6 +99,18 @@ class RelationType(str, Enum):
     SATISFIES = "충족함"           # 요건 충족 또는 만족 (추가: 3회)
     IS_CONDITION_FOR = "조건임"     # 특정 행위의 조건 (추가: 3회)
     PRESCRIBES = "정함"            # 정함 또는 규정 (추가: 3회)
+    REVIEWS = "심사함"             # 신청·자격 등을 심사 (38회, 12개 법령)
+    DISPOSES = "처분함"            # 행정처분 (38회)
+    CONCLUDES = "체결함"           # 계약 체결 (35회)
+    RECOGNIZES = "인정함"          # 인정·승인 (35회)
+    DECIDES = "결정함"             # 결정 (33회)
+    RETAINS = "보존함"             # 기록·서류 보존·보관 의무 (보존함+보관함 합산 57회)
+    APPOINTS = "위촉함"            # 임원·위원 임명·위촉·선임 (위촉함+선임함+지명함 합산 61회)
+    ESTABLISHES = "설치함"         # 기구·조직 설치 (28회)
+    ISSUES = "발급함"              # 증명서·인허가증 발급 (28회)
+    ACCEPTS = "수리함"             # 신청·신고 수리 (23회)
+    COLLECTS = "징수함"            # 수수료·과태료 등 징수 (61회)
+    VERIFIES = "확인함"            # 확인·검증 (59회)
 
 
 # class GraphTriplet(BaseModel):
@@ -101,7 +128,7 @@ class GraphTriplet(BaseModel):
     relation_category: Optional[str]
     object: str
     article_number: Optional[str] = None
-    confidence: float
+    confidence: float = 1.0
     concepts: List[str]
     created_at: str = Field(default_factory=lambda: datetime.now().strftime("%Y-%m-%d"))
     # Pipeline metadata

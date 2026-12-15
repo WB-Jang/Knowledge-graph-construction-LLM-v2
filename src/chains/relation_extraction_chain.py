@@ -1,7 +1,7 @@
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import JsonOutputParser
 from typing import List
-from models.schemas import GraphTriplet, LegalEntity
+from models.schemas import GraphTriplet, LegalEntity, EXTRACT_CONFIDENCE
 from llm.llm_client import get_generator_llm
 
 
@@ -129,8 +129,7 @@ class RelationExtractionChain:
     "relation_category": "대분류",
     "object": "행위의 대상 또는 도착 개념 (수신처·제출처 포함)",
     "article_number": "조항 번호",
-    "confidence": 0.0~1.0 사이의 확신도,
-    "concepts": ["시간조건(예:지체없이,2개월이내)", "공시수단(예:인터넷홈페이지)", "기타 핵심 설명"]
+{confidence_line}    "concepts": ["시간조건(예:지체없이,2개월이내)", "공시수단(예:인터넷홈페이지)", "기타 핵심 설명"]
   }}
 ]
 빈 배열 []을 반환하지 마세요. 최소 1개 이상의 관계를 추출하세요."""),
@@ -161,6 +160,8 @@ class RelationExtractionChain:
 
 위 정보를 바탕으로 관계 트리플을 추출하세요. 설명 없이 JSON 배열만 반환하세요.""")
         ])
+        self.prompt = self.prompt.partial(
+            confidence_line='    "confidence": 0.0~1.0 사이의 확신도,\n' if EXTRACT_CONFIDENCE else "")
         self.chain = self.prompt | self.llm | self.parser
     
     # def extract(self, entity: LegalEntity, context: List[LegalEntity] = None) -> List[GraphTriplet]:

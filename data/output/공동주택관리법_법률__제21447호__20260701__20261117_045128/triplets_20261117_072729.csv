@@ -1,0 +1,589 @@
+﻿subject,relation,relation_category,object,article_number,confidence,concepts,created_at,pipeline_version,generator_model,evaluator_model,eval_score,retry_count
+공동주택관리법에서 따로 정하지 아니한 용어의 뜻,준용함,STRUCTURE,「주택법」,제2조②,,따로 정하지 아니한 용어의 뜻,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국가 및 지방자치단체,요구함,ACTION,공동주택의 관리에 관한 정책 수립 및 시행,제3조①,,쾌적하고 살기 좋은 주거생활 보장|투명하고 체계적이며 평온한 관리|안전사고 예방 및 재해·재난으로부터 입주자등 보호|공동주택 관리 관련 산업의 건전한 발전,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국가 및 지방자치단체,준수함,ACTION,입주자등의 쾌적하고 살기 좋은 주거생활 보장,제3조①,,제3조① 제1호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국가 및 지방자치단체,준수함,ACTION,공동주택의 투명하고 체계적이며 평온한 관리,제3조①,,제3조① 제2호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국가 및 지방자치단체,준수함,ACTION,안전사고 예방 및 재해·재난으로부터 입주자등 보호를 위한 안전하고 효율적인 관리,제3조①,,제3조① 제3호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국가 및 지방자치단체,준수함,ACTION,공동주택 관리 관련 산업의 건전한 발전,제3조①,,제3조① 제4호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+관리주체,준수함,ACTION,공동주택의 효율적이고 안전한 관리,제3조②,,효율적이고 안전하게 관리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자등,요구함,ACTION,이웃 배려,제3조③,,공동체 생활의 질서 유지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+입주자등,협조함,REPORT,관리주체의 업무,제3조③,,공동체 생활의 질서 유지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+입주자등,요구함,ACTION,의무관리대상 공동주택의 자치관리 또는 주택관리업자에 의한 위탁관리,제5조①,,제6조제1항에 따른 자치관리|제7조제1항에 따른 주택관리업자에게 위탁하여 관리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+입주자등,절차를따름,ACTION,대통령령으로 정하는 공동주택의 관리방법 결정 및 변경 절차,제5조②,,공동주택의 관리방법을 정하거나 변경하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자대표회의,구성함,ACTION,제6조제1항에 따른 자치관리기구,제6조②,,주택관리업자에게 위탁관리하다가 자치관리로 관리방법을 변경하는 경우|위탁관리의 종료일까지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+주택관리업자 선정,정의함,LOGICAL,전자입찰방식,제7조①제1호,,「전자문서 및 전자거래 기본법」 제2조제2호에 따른 정보처리시스템을 통하여 선정,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+전자입찰방식,예외로함,LOGICAL,주택관리업자 선정,제7조①제1호,,선정방법 등이 전자입찰방식을 적용하기 곤란한 경우|국토교통부장관이 정하여 고시하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+주택관리업자 선정,조건임,LOGICAL,전체 입주자등의 과반수 동의,제7조①제1호의2,,"경쟁입찰: 입찰의 종류 및 방법, 낙찰방법, 참가자격 제한 등 입찰과 관련한 중요사항|수의계약: 계약상대자 선정, 계약 조건 등 계약과 관련한 중요사항",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+주택관리업자 선정,준수함,ACTION,대통령령으로 정하는 방식,제7조①제2호,,입찰의 방법 등,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+입주자등,요구함,ACTION,입주자대표회의,제7조②,,기존 주택관리업자의 관리 서비스가 만족스럽지 못한 경우|새로운 주택관리업자 선정을 위한 입찰에서 기존 주택관리업자의 참가를 제한하도록,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+입주자대표회의,준수함,ACTION,입주자등의 입찰 참가 제한 요구,제7조②,,입주자등의 요구에 따라야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+입찰 참가 제한,조건임,LOGICAL,기존 주택관리업자의 관리 서비스가 만족스럽지 못한 경우,제7조②,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+공동관리,조건임,LOGICAL,입주자등의 과반수 서면동의,제8조②,,단지별|서면동의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동관리,조건임,LOGICAL,임대사업자와 임차인대표회의의 서면동의,제8조②,,임대주택단지의 경우|서면동의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동관리,조건임,LOGICAL,국토교통부령으로 정하는 기준,제8조②,,기준에 적합할 것,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+입주자대표회의 또는 관리주체,구성함,ACTION,공동주택관리기구,제9조①,,공동주택 공용부분의 유지·보수 및 관리 등을 위하여|제6조제1항에 따른 자치관리기구를 포함함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,공동주택관리기구의 구성·기능·운영 등에 필요한 사항,제9조②,,공동주택관리기구의 구성|공동주택관리기구의 기능|공동주택관리기구의 운영,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,"제10조제1항의 공동으로 결정할 관리에 관한 사항, 공동결정의 방법 및 절차 등에 필요한 사항",제10조②,,혼합주택단지 관리 사항의 결정,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입주자대표회의의 주택관리업자 선정,조건임,LOGICAL,입주자등의 공동주택 위탁관리 결정,제10조의2③,,의무관리대상 전환 공동주택,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+입주자대표회의의 주택관리업자 선정,준수함,ACTION,제7조제1항 각 호의 기준,제10조의2③,,입주자대표회의의 구성 신고가 수리된 날부터 6개월 이내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+시장ㆍ군수ㆍ구청장,통보함,REPORT,신고인,제10조의2⑥,,제5항에서 정한 기간 내|신고수리 여부 또는 민원 처리 관련 법령에 따른 처리기간의 연장,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+신고수리 간주,조건임,LOGICAL,시장ㆍ군수ㆍ구청장의 기간 내 통지 불이행,제10조의2⑥,,제5항에서 정한 기간 내 신고수리 여부 또는 처리기간 연장을 통지하지 아니한 경우|해당 기간(또는 연장·재연장된 처리기간)이 끝난 날의 다음 날,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+신고,간주함,LOGICAL,신고수리,제10조의2⑥,,시장ㆍ군수ㆍ구청장이 제5항에서 정한 기간 내에 신고수리 여부 또는 처리기간 연장을 통지하지 아니한 경우|해당 기간이 끝난 날의 다음 날,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+입주자등,요구함,ACTION,제11조제1항에 따른 요구,제11조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+입주자등,구성함,ACTION,입주자를 구성원으로 하는 입주자대표회의,제11조②,,요구를 받은 날부터 3개월 이내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+입주자대표회의 회장,통보함,REPORT,사업주체 또는 의무관리대상 전환 공동주택의 관리인,제11조③,,입주자등이 해당 공동주택의 관리방법을 결정한 경우|위탁관리하는 방법을 선택한 경우에는 그 주택관리업자의 선정을 포함함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+입주자대표회의 회장,제출함,ACTION,관할 시장ㆍ군수ㆍ구청장,제11조③,,입주자등이 해당 공동주택의 관리방법을 결정한 경우|위탁관리하는 방법을 선택한 경우에는 그 주택관리업자의 선정을 포함함|대통령령으로 정하는 바에 따라|신고한 사항이 변경되는 경우에도 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+신고수리 여부 또는 민원 처리 관련 법령에 따른 처리기간의 연장 통지 미이행,간주함,LOGICAL,신고 수리,제11조⑤,,제4항에서 정한 기간 내 통지하지 아니한 경우|해당 기간(민원 처리 관련 법령에 따라 처리기간이 연장 또는 재연장된 경우에는 해당 처리기간을 말한다)이 끝난 날의 다음 날,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+사업주체 또는 의무관리대상 전환 공동주택의 관리인,제출함,ACTION,해당 관리주체,제13조①,,공동주택의 관리업무 인계|대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+사업주체 또는 의무관리대상 전환 공동주택의 관리인,조건임,LOGICAL,입주자대표회의의 회장으로부터 제11조제3항에 따라 주택관리업자의 선정을 통지받은 경우,제13조①,,제13조제1항제1호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+사업주체 또는 의무관리대상 전환 공동주택의 관리인,조건임,LOGICAL,제6조제1항에 따라 자치관리기구가 구성된 경우,제13조①,,제13조제1항제2호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+사업주체 또는 의무관리대상 전환 공동주택의 관리인,조건임,LOGICAL,제12조에 따라 주택관리업자가 선정된 경우,제13조①,,제13조제1항제3호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+"미성년자, 피성년후견인 또는 피한정후견인",제외함,LOGICAL,동별 대표자 자격,제14조④,,서류 제출 마감일 기준,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+파산자로서 복권되지 아니한 사람,제외함,LOGICAL,동별 대표자 자격,제14조④,,서류 제출 마감일 기준,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"이 법 또는 「주택법」, 「민간임대주택에 관한 특별법」, 「공공주택 특별법」, 「건축법」, 「집합건물의 소유 및 관리에 관한 법률」을 위반한 범죄로 금고 이상의 실형 선고를 받고 그 집행이 끝나거나 집행이 면제된 날부터 2년이 지나지 아니한 사람",제외함,LOGICAL,동별 대표자 자격,제14조④,,서류 제출 마감일 기준|집행 종료 또는 면제된 날부터 2년 미경과,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금고 이상의 형의 집행유예선고를 받고 그 유예기간 중에 있는 사람,제외함,LOGICAL,동별 대표자 자격,제14조④,,서류 제출 마감일 기준|집행유예 기간 중,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 사람,제외함,LOGICAL,동별 대표자 자격,제14조④,,서류 제출 마감일 기준,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상기 결격사유에 해당하는 사람,위반함,SANCTION,동별 대표자 자격,제14조④,,서류 제출 마감일 기준|자격 상실,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+동별 대표자,위반함,SANCTION,제14조제3항에 따른 자격요건,제14조⑤,,임기 중|자격요건 미충족 시 당연 퇴임,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+동별 대표자,위반함,SANCTION,제14조제4항 각 호에 따른 결격사유,제14조⑤,,임기 중|결격사유 해당 시 당연 퇴임,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제14조제3항에 따른 자격요건 미충족 또는 제14조제4항 각 호의 결격사유 해당,조건임,LOGICAL,동별 대표자의 당연 퇴임,제14조⑤,,임기 중 발생 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+입주자대표회의,구성함,LOGICAL,"회장, 감사 및 이사",제14조⑥,,대통령령으로 정하는 바에 따라|임원으로 둠,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+입주자대표회의의 임원 구성,위임함,STRUCTURE,대통령령,제14조⑥,,"회장, 감사 및 이사의 구성 방식",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+사용자인 동별 대표자,제한함,ACTION,입주자대표회의 회장 선임,제14조⑦,,제6항에도 불구하고,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입주자인 동별 대표자 중에서 회장 후보자가 없는 경우로서 선출 전에 전체 입주자 과반수의 서면동의를 얻은 경우,예외로함,LOGICAL,사용자인 동별 대표자의 회장 선임 제한,제14조⑦,,전체 입주자 과반수의 서면동의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,동별 대표자의 임기나 그 제한에 관한 사항,제14조⑩,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,동별 대표자 또는 입주자대표회의 임원의 선출이나 해임 방법,제14조⑩,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,입주자대표회의의 구성 및 운영에 필요한 사항,제14조⑩,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,입주자대표회의의 의결 방법,제14조⑩,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입주자대표회의의 의결사항,구성함,LOGICAL,"관리규약, 관리비, 시설의 운영에 관한 사항 등",제14조제11항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자대표회의의 의결사항,위임함,STRUCTURE,대통령령,제14조제11항,,구체적인 내용은 대통령령으로 정함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자등,구성함,ACTION,선거관리위원회,제15조①,,동별 대표자 또는 입주자대표회의 임원의 선출 및 해임 목적,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+동별 대표자 또는 그 후보자,제한함,ACTION,선거관리위원회 위원,제15조②제1호,,선거관리위원회 위원 결격사유|위원 임용 제한|자격 상실,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+동별 대표자 또는 그 후보자의 배우자 또는 직계존비속,제한함,ACTION,선거관리위원회 위원,제15조②제2호,,선거관리위원회 위원 결격사유|위원 임용 제한|자격 상실,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 사람,제한함,ACTION,선거관리위원회 위원,제15조②제3호,,선거관리위원회 위원 결격사유|위원 임용 제한|자격 상실,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,선거관리위원회의 구성 및 운영에 필요한 사항,제15조③,,선거관리위원회의 구성원 수|위원장의 선출 방법|의결의 방법,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제15조(동별 대표자 등의 선거관리),위임함,STRUCTURE,대통령령,제15조③,,선거관리위원회의 구성 및 운영에 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+선거관리위원회 위원장,점검함,ACTION,동별 대표자 후보자의 제14조제3항에 따른 자격요건 충족 여부,제16조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+선거관리위원회 위원장,점검함,ACTION,동별 대표자 후보자의 제14조제4항 각 호에 따른 결격사유 해당 여부,제16조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+선거관리위원회 위원장,요구함,ACTION,관계 기관의 장,제16조①,,동별 대표자 후보자의 동의를 받아|범죄경력 확인,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+"선거관리위원회 위원장이 궐위된 경우(선거관리위원회가 구성되지 아니하였거나 위원장이 사퇴, 해임 등으로 궐위된 경우)",정함,LOGICAL,입주자대표회의 회장,제16조①,,선거관리위원회 위원장의 지위 대체,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+입주자대표회의 회장이 궐위된 경우,정함,LOGICAL,관리사무소장,제16조①,,입주자대표회의 회장의 지위 대체,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+대통령령,정함,LOGICAL,"제16조제1항 및 제2항에 따른 범죄경력 확인의 절차, 방법 등에 필요한 사항",제16조③,,범죄경력 확인의 절차|범죄경력 확인의 방법,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제17조제1항에 따른 교육,구성함,LOGICAL,공동주택의 관리에 관한 관계 법령 및 관리규약의 준칙에 관한 사항,제17조②,,교육 내용 포함 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제17조제1항에 따른 교육,구성함,LOGICAL,입주자대표회의의 구성원의 직무ㆍ소양 및 윤리에 관한 사항,제17조②,,교육 내용 포함 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제17조제1항에 따른 교육,구성함,LOGICAL,공동주택단지 공동체의 활성화에 관한 사항,제17조②,,교육 내용 포함 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제17조제1항에 따른 교육,구성함,LOGICAL,관리비ㆍ사용료 및 장기수선충당금에 관한 사항,제17조②,,교육 내용 포함 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제17조제1항에 따른 교육,구성함,LOGICAL,공동주택 회계처리에 관한 사항,제17조②,,교육 내용 포함 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제17조제1항에 따른 교육,구성함,LOGICAL,층간소음 예방 및 입주민 간 분쟁의 조정에 관한 사항,제17조②,,교육 내용 포함 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제17조제1항에 따른 교육,구성함,LOGICAL,하자 보수에 관한 사항,제17조②,,교육 내용 포함 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제17조제1항에 따른 교육,구성함,LOGICAL,그 밖에 입주자대표회의의 운영에 필요한 사항,제17조②,,교육 내용 포함 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+시장ㆍ군수ㆍ구청장,허용함,ACTION,관리주체ㆍ입주자등에 대한 제17조제1항의 교육 실시,제17조③,,관리주체ㆍ입주자등이 희망하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,"제17조제1항 및 제3항에 따른 교육의 시기ㆍ방법, 비용 부담 등에 필요한 사항",제17조④,,교육의 시기|교육의 방법|비용 부담,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+시ㆍ도지사,정함,LOGICAL,공동주택의 관리 또는 사용에 관하여 준거가 되는 관리규약의 준칙,제18조①,,대통령령으로 정하는 바에 따라|입주자등을 보호하고 주거생활의 질서를 유지하기 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,입주자등이 관리규약을 제정ㆍ개정하는 방법 등,제18조③,,관리규약 제정·개정 방법,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리규약,적용대상임,SCOPE,입주자등의 지위를 승계한 사람,제18조④,,효력이 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택의 입주자등(임대주택의 임차인 포함),준수함,ACTION,층간소음으로 인한 다른 입주자등에 대한 피해 방지 노력,제20조①,,뛰거나 걷는 동작에서 발생하는 소음|음향기기를 사용하는 등의 활동에서 발생하는 소음|벽간소음 등 인접한 세대 간의 소음 포함|대각선에 위치한 세대 간의 소음 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+층간소음,정의함,LOGICAL,공동주택에서 뛰거나 걷는 동작에서 발생하는 소음이나 음향기기를 사용하는 등의 활동에서 발생하는 소음 등,제20조①,,벽간소음 등 인접한 세대 간의 소음 포함|대각선에 위치한 세대 간의 소음 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제20조제1항에 따른 층간소음으로 피해를 입은 입주자등,요구함,ACTION,관리주체,제20조②,,층간소음 발생 사실을 알림|층간소음 발생 중단 또는 소음차단 조치 권고 요청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+관리주체,추천함,ACTION,층간소음 피해를 끼친 해당 입주자등,제20조②,,층간소음 발생 중단 권고|소음차단 조치 권고,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+관리주체,권한을가짐,ACTION,사실관계 확인을 위한 조사,제20조②,,세대 내 확인 등 필요한 조사|사실관계 확인 목적,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+층간소음 피해를 끼친 입주자등,준수함,ACTION,제20조제2항에 따른 관리주체의 조치 및 권고,제20조③,,협조 의무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부와 기후에너지환경부,정함,LOGICAL,공동주택 층간소음의 범위와 기준,제20조⑤,,공동부령으로 정함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리주체,허용함,ACTION,"입주자등 대상 층간소음의 예방, 분쟁의 조정 등을 위한 교육",제20조⑥,,필요한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입주자등,허용함,ACTION,층간소음관리위원회,제20조제7항,,층간소음에 따른 분쟁 예방 및 조정 목적|관리규약으로 정하는 바에 따라 구성·운영 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+의무관리대상 공동주택 중 대통령령으로 정하는 규모 이상인 경우,요구함,ACTION,층간소음관리위원회,제20조제7항,,제2조제1항제2호에 따른 의무관리대상 공동주택|대통령령으로 정하는 규모 이상인 경우 구성 의무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+층간소음관리위원회,구성함,LOGICAL,층간소음 민원의 청취 및 사실관계 확인,제20조제7항제1호,,관리규약으로 정하는 업무 수행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+층간소음관리위원회,구성함,LOGICAL,분쟁의 자율적인 중재 및 조정,제20조제7항제2호,,관리규약으로 정하는 업무 수행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+층간소음관리위원회,구성함,LOGICAL,층간소음 예방을 위한 홍보 및 교육,제20조제7항제3호,,관리규약으로 정하는 업무 수행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+층간소음관리위원회,구성함,LOGICAL,그 밖에 층간소음 분쟁 방지 및 예방을 위하여 관리규약으로 정하는 업무,제20조제7항제4호,,관리규약으로 정하는 업무 수행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+층간소음관리위원회,구성함,LOGICAL,입주자대표회의 또는 임차인대표회의의 구성원,제20조제8항제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+층간소음관리위원회,구성함,LOGICAL,선거관리위원회 위원,제20조제8항제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+층간소음관리위원회,구성함,LOGICAL,제21조에 따른 공동체 생활의 활성화를 위한 단체에서 추천하는 사람,제20조제8항제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+층간소음관리위원회,구성함,LOGICAL,제64조제1항에 따른 관리사무소장,제20조제8항제4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+층간소음관리위원회,구성함,LOGICAL,공동주택관리 분야에 관한 전문지식과 경험을 갖춘 사람으로서 관리규약으로 정하거나 지방자치단체의 장이 추천하는 사람,제20조제8항제5호,,공동주택관리 분야에 관한 전문지식과 경험을 갖춘 사람|관리규약으로 정함|지방자치단체의 장이 추천함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+층간소음관리위원회 구성원,준수함,ACTION,제9항에 따라 고시하는 기관 또는 단체에서 실시하는 교육,제20조⑩,,성실히 이수,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교육의 시기ㆍ방법 및 비용 부담 등에 관한 사항,위임함,STRUCTURE,대통령령,제20조⑩,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자등,요구함,ACTION,"발코니, 화장실 등 세대 내에서의 흡연으로 인한 다른 입주자등에 대한 피해 방지",제20조의2①,,"발코니, 화장실 등 세대 내에서의 흡연",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+간접흡연 피해를 끼친 입주자등,준수함,ACTION,제20조의2제2항에 따른 관리주체의 권고,제20조의2제3항,,협조하여야 한다,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리주체,허용함,ACTION,"입주자등을 대상으로 한 간접흡연의 예방, 분쟁의 조정 등을 위한 교육",제20조의2④,,필요한 경우|간접흡연 예방 교육|분쟁의 조정 교육,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입주자등,허용함,ACTION,자치적인 조직,제20조의2⑤,,간접흡연에 따른 분쟁의 예방|조정|교육 등|필요한 경우|자치적인 조직 구성 및 운영,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택의 입주자등,허용함,ACTION,입주자등의 소통 및 화합 증진 등을 위한 필요한 활동,제21조①,,자율적으로 실시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+공동주택의 입주자등,허용함,ACTION,입주자등의 소통 및 화합 증진 등을 위한 필요한 조직,제21조①,,구성하여 운영할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+입주자대표회의 또는 관리주체,허용함,ACTION,공동체 생활의 활성화에 필요한 경비 일부,제21조②,,재활용품의 매각 수입 등 공동주택을 관리하면서 부수적으로 발생하는 수입,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자등,허용함,ACTION,전자적 방법을 통한 의사결정,제22조①,,동별 대표자나 입주자대표회의의 임원 선출 등 공동주택의 관리와 관련한 의사 결정|서면동의에 의하여 의사를 결정하는 경우 포함|대통령령으로 정하는 바에 따름|「전자문서 및 전자거래 기본법」 제2조제2호에 따른 정보처리시스템 사용 또는 정보통신기술 이용 방법,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+"의무관리대상 공동주택의 입주자대표회의, 관리주체 및 선거관리위원회",준수함,ACTION,제22조제1항에 따른 공동주택의 관리와 관련한 의사결정 시 전자적 방법 우선 이용,제22조②,,입주자등의 참여 확대,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제22조제1항에 따른 공동주택의 관리와 관련한 의사결정,조건임,LOGICAL,전자적 방법을 우선적으로 이용하도록 노력함,제22조②,,입주자등의 참여 확대,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,제23조제1항에 따른 관리비의 내용 등,제23조②,,관리비의 내용 등에 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리인,공시함,ACTION,관리비 등의 내역,제23조⑤,,의무관리대상이 아닌 공동주택|대통령령으로 정하는 세대 수 이상인 공동주택|제23조④의 공개방법에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+관리인,허용함,ACTION,공동주택관리정보시스템 공개 생략,제23조⑤,,대통령령으로 정하는 세대 수 미만의 공동주택|공동주택관리정보시스템 공개 생략 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+대통령령,위임함,STRUCTURE,구체적인 공개 내역ㆍ기한 등,제23조⑤,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+지방자치단체의 장,권한을가짐,ACTION,대통령령으로 정하는 기관 또는 법인,제23조⑥,,필요한 경우|공동주택관리정보시스템에 공개된 관리비 등의 적정성 확인을 위하여|관리비 등의 내역에 대한 점검 수행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 기관 또는 법인,점검함,ACTION,관리비 등의 내역,제23조⑥,,지방자치단체의 장에 의해 수행|공동주택관리정보시스템에 공개된 관리비 등의 적정성 확인을 위하여|필요한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+국토교통부령,정함,LOGICAL,제23조제6항에 따른 점검의 내용·방법·절차 및 제23조제7항에 따른 개선 권고 등에 필요한 사항,제23조⑧,,점검의 내용·방법·절차|개선 권고 등에 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리비예치금,정의함,LOGICAL,해당 공동주택의 공용부분의 관리 및 운영 등에 필요한 경비,제24조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+관리주체,허용함,ACTION,공동주택의 소유자로부터 관리비예치금을 징수하는 행위,제24조①,,징수할 수 있다,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+관리주체,요구함,ACTION,공동주택의 소유자,제24조①,,관리비예치금 징수,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,관리비예치금의 징수ㆍ관리 및 운영 등에 필요한 사항,제24조③,,관리비예치금의 징수|관리비예치금의 관리|관리비예치금의 운영,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+의무관리대상 공동주택의 관리주체 또는 입주자대표회의,준수함,ACTION,제25조 각 호의 사업자 선정 기준,제25조,,"관리비등(제23조제4항제1호부터 제3호까지의 금전, 제38조제1항에 따른 하자보수보증금, 그 밖에 해당 공동주택단지에서 발생하는 모든 수입에 따른 금전) 집행 시",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제25조 제1호의 사업자 선정 기준,정함,LOGICAL,전자입찰방식,제25조,,원칙적 적용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관이 정하여 고시하는 경우,예외로함,LOGICAL,전자입찰방식,제25조,,선정방법 등이 전자입찰방식을 적용하기 곤란한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사업자 선정 방식,준용함,STRUCTURE,대통령령으로 정하는 입찰의 방법 등,제25조제2호,,제25조제2호에 따른 입찰의 방법 등,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제26조제2항,정의함,LOGICAL,삭제,제26조②,,2022.6.10 삭제,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리주체,금지함,ACTION,감사인의 자료열람ㆍ등사ㆍ제출 요구 또는 조사를 거부ㆍ방해ㆍ기피하는 행위,제26조⑤제1호,,정당한 사유 없이,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+관리주체,금지함,ACTION,감사인에게 거짓 자료를 제출하는 등 부정한 방법으로 회계감사를 방해하는 행위,제26조⑤제2호,,부정한 방법으로,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제26조①에 따른 회계감사,조건임,LOGICAL,관리주체의 회계감사 방해 금지 의무,제26조⑤,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+관리주체,보존함,ACTION,제26조제7항에 따른 동의서,제26조제8항,,관리규약으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,정함,LOGICAL,회계서류에 필요한 사항,제27조②,,고시할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+회계서류에 필요한 사항,근거함,STRUCTURE,제27조①제1호,제27조②,,제27조①제1호에 따른 회계서류,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자등,요구함,ACTION,관리주체,제27조③,,제1항에 따른 장부나 증빙서류|대통령령으로 정하는 정보|열람 요구,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+관리주체,준수함,ACTION,관리규약,제27조③,,열람 및 복사 요구에 응할 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+개인정보 보호법 제24조에 따른 고유식별정보 등 개인의 사생활의 비밀 또는 자유를 침해할 우려가 있는 정보,제외함,LOGICAL,제27조③에 따른 열람 및 복사 요구 대상,제27조③,,제1호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+의사결정과정 또는 내부검토과정에 있는 사항 등으로서 공개될 경우 업무의 공정한 수행에 현저한 지장을 초래할 우려가 있는 정보,제외함,LOGICAL,제27조③에 따른 열람 및 복사 요구 대상,제27조③,,제2호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+의무관리대상 공동주택의 관리주체 또는 입주자대표회의,공시함,ACTION,계약서,제28조,,계약 체결일부터 1개월 이내|해당 공동주택단지의 인터넷 홈페이지|동별 게시판,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+계약서,제외함,LOGICAL,제27조제3항제1호의 정보,제28조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+의무관리대상 공동주택의 관리주체 또는 입주자대표회의,준수함,ACTION,"제7조제1항 또는 제25조에 따라 선정한 주택관리업자 또는 공사, 용역 등을 수행하는 사업자와의 계약 체결 시 계약서 공개 의무",제28조,,계약 체결일부터 1개월 이내|인터넷 홈페이지 및 동별 게시판 공개,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리주체,허용함,ACTION,관리사무소장의 장기수선계획 교육 수강,제29조④,,장기수선계획을 검토하기 전|국토교통부령으로 정하는 바에 따라|시·도지사가 실시하는 교육|교육 내용: 장기수선계획의 비용산출 및 공사방법 등,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+시·도지사,정함,LOGICAL,장기수선계획의 비용산출 및 공사방법 등에 관한 교육,제29조④,,관리사무소장을 대상으로 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+장기수선충당금의 사용,절차를따름,ACTION,장기수선계획,제30조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+입주자 과반수의 서면동의,조건임,LOGICAL,장기수선충당금의 예외적 사용,제30조②,,서면동의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+장기수선충당금의 예외적 사용,허용함,ACTION,제45조에 따른 조정등의 비용,제30조②,,입주자 과반수의 서면동의가 있는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+장기수선충당금의 예외적 사용,허용함,ACTION,제48조에 따른 하자진단 및 감정에 드는 비용,제30조②,,입주자 과반수의 서면동의가 있는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+장기수선충당금의 예외적 사용,허용함,ACTION,제1호 또는 제2호의 비용을 청구하는 데 드는 비용,제30조②,,입주자 과반수의 서면동의가 있는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국토교통부령,정함,LOGICAL,"제30조제1항에 따른 주요 시설의 범위, 교체ㆍ보수의 시기 및 방법 등에 필요한 사항",제30조③,,제30조제1항에 따른,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,장기수선충당금의 요율ㆍ산정방법ㆍ적립방법 및 사용절차와 사후관리 등에 필요한 사항,제30조④,,장기수선충당금 세부 운영 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+의무관리대상 공동주택의 관리주체,요구함,ACTION,안전관리계획,제32조①,,시설물로 인한 안전사고 예방 목적|대통령령으로 정하는 바에 따라 수립,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+의무관리대상 공동주택의 관리주체,요구함,ACTION,안전관리자 및 안전관리책임자,제32조①,,시설물별로 지정,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+의무관리대상 공동주택의 관리주체,준수함,ACTION,안전관리계획,제32조①,,수립된 계획에 따라 시행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+경비업무에 종사하는 사람,준수함,ACTION,시장ㆍ군수ㆍ구청장이 실시하는 방범교육 및 안전교육,제32조②,,국토교통부령으로 정하는 바에 따라|공동주택단지의 각종 안전사고의 예방과 방범을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+시설물 안전관리자 및 안전관리책임자로 선정된 사람,준수함,ACTION,시장ㆍ군수ㆍ구청장이 실시하는 방범교육 및 안전교육,제32조②,,국토교통부령으로 정하는 바에 따라|공동주택단지의 각종 안전사고의 예방과 방범을 위하여|제32조①의 안전관리계획에 따라 선정된 사람,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+시장ㆍ군수ㆍ구청장,위임함,ACTION,관할 경찰서장,제32조제3항제1호,,방범교육|국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+시장ㆍ군수ㆍ구청장,위임함,ACTION,제89조제2항에 따라 인정받은 법인,제32조제3항제1호,,방범교육|국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+시장ㆍ군수ㆍ구청장,위임함,ACTION,관할 소방서장,제32조제3항제2호,,소방에 관한 안전교육|국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+관리주체,통보함,REPORT,입주자대표회의(임대주택은 임대사업자),제33조②,,안전점검 결과 건축물의 구조·설비의 안전도가 매우 낮아 재해 및 재난 등이 발생할 우려가 있는 경우|지체 없이,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+관리주체,보고함,REPORT,시장·군수·구청장,제33조②,,안전점검 결과 건축물의 구조·설비의 안전도가 매우 낮아 재해 및 재난 등이 발생할 우려가 있는 경우|지체 없이|대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+관리주체,시정함,ACTION,해당 건축물,제33조②,,안전점검 결과 건축물의 구조·설비의 안전도가 매우 낮아 재해 및 재난 등이 발생할 우려가 있는 경우|지체 없이|이용 제한 또는 보수 등 필요한 조치,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+의무관리대상 공동주택의 입주자대표회의 및 관리주체,요구함,ACTION,건축물의 안전점검과 재난예방에 필요한 예산,제33조③,,매년|건축물과 공중의 안전 확보를 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,"공동주택의 안전점검 방법, 안전점검의 실시 시기, 안전점검을 위한 보유 장비, 그 밖에 안전점검에 필요한 사항",제33조④,,안전점검 방법|안전점검 실시 시기|안전점검 보유 장비|안전점검에 필요한 기타 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지방자치단체의 장,권한을가짐,ACTION,소규모 공동주택의 관리 및 안전사고의 예방 등 업무,제34조,,의무관리대상 공동주택에 해당하지 아니하는 공동주택,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지방자치단체의 장,수행함,ACTION,제32조에 따른 시설물에 대한 안전관리계획의 수립 및 시행,제34조,,소규모 공동주택의 관리 및 안전사고의 예방 등 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+소규모 공동주택,정의함,LOGICAL,의무관리대상 공동주택에 해당하지 아니하는 공동주택,제34조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지방자치단체의 장,허용함,ACTION,소규모 공동주택 입주자등에 대한 층간소음 상담ㆍ진단 및 교육 등의 지원,제34조의2①,,소규모 공동주택 층간소음 분쟁의 예방 및 자율적인 조정 목적|조례로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지방자치단체의 장,요구함,ACTION,관계 중앙행정기관의 장 또는 지방자치단체의 장이 인정하는 기관 또는 단체,제34조의2②,,제1항에 따른 층간소음 상담·진단 및 교육 등의 지원을 위하여 필요한 경우|협조 요청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+시장ㆍ군수ㆍ구청장이 제35조제1항에 따른 행위에 관하여 관계 행정기관의 장과 협의하여 허가를 하거나 신고의 수리를 한 사항,준용함,STRUCTURE,「주택법」 제19조,제35조제3항,,관계 행정기관의 장과 협의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+시장ㆍ군수ㆍ구청장이 제35조제1항에 따른 행위에 관하여 관계 행정기관의 장과 협의하여 허가를 하거나 신고의 수리를 한 사항,간주함,LOGICAL,「건축법」 제19조에 따른 신고의 수리,제35조제3항,,관계 행정기관의 장과 협의|~한 것으로 본다,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택의 시공 또는 감리 업무를 수행하는 자,금지함,ACTION,입주자등 또는 관리주체의 허가 또는 신고 없는 행위에 대한 협조,제35조④,,제1항 각 호의 어느 하나에 해당하는 행위,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택의 시공 또는 감리 업무를 수행하는 자,점검함,ACTION,입주자등 또는 관리주체의 허가 또는 신고 여부,제35조④,,사전에 확인,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사업주체,구성함,LOGICAL,「주택법」 제2조제10호 각 목에 따른 자,제36조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+사업주체,구성함,LOGICAL,「건축법」 제11조에 따른 건축허가를 받아 분양을 목적으로 하는 공동주택을 건축한 건축주,제36조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+사업주체,구성함,LOGICAL,제35조제1항제2호에 따른 행위를 한 시공자,제36조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+사업주체,구성함,LOGICAL,「주택법」 제66조에 따른 리모델링을 수행한 시공자,제36조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+「주택법」 제2조제10호 각 목에 따른 자,책임이있음,SANCTION,공동주택의 하자에 대한 분양에 따른 담보책임,제36조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+「건축법」 제11조에 따른 건축허가를 받아 분양을 목적으로 하는 공동주택을 건축한 건축주,책임이있음,SANCTION,공동주택의 하자에 대한 분양에 따른 담보책임,제36조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제35조제1항제2호에 따른 행위를 한 시공자,책임이있음,SANCTION,공동주택의 하자에 대한 수급인의 담보책임,제36조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+「주택법」 제66조에 따른 리모델링을 수행한 시공자,책임이있음,SANCTION,공동주택의 하자에 대한 수급인의 담보책임,제36조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+공공임대주택을 공급한 사업주체,책임이있음,SANCTION,임차인,제36조②,,분양전환이 되기 전까지|하자보수에 대한 담보책임,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제37조제2항에 따른 손해배상책임,제외함,LOGICAL,공공임대주택을 공급한 사업주체의 하자보수에 대한 담보책임,제36조②,,제36조제2항의 담보책임 범위에서 제외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+공공임대주택,정의함,LOGICAL,「공공주택 특별법」 제2조제1호가목에 따라 임대한 후 분양전환을 할 목적으로 공급하는 공동주택,제36조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+하자,정의함,LOGICAL,공사상 잘못으로 인하여 균열ㆍ침하(沈下)ㆍ파손ㆍ들뜸ㆍ누수 등이 발생하여 건축물 또는 시설물의 안전상ㆍ기능상 또는 미관상의 지장을 초래할 정도의 결함,제36조④,,제36조①의 하자,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+하자,위임함,STRUCTURE,대통령령,제36조④,,구체적인 범위,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+사업주체,책임이있음,SANCTION,공동주택에 하자가 발생함으로 인한 손해,제37조②,,담보책임기간 내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+손해배상책임,준용함,STRUCTURE,「민법」 제667조,제37조②,,손해배상책임에 관하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+시장ㆍ군수ㆍ구청장,제출함,ACTION,국토교통부장관,제38조④,,제38조②에 따른 하자보수보증금 사용내역|제38조③에 따른 하자보수보증금 지급 내역|매년|국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+"하자보수보증금의 지급을 위한 하자의 조사방법 및 기준, 하자 보수비용의 산정방법",준용함,STRUCTURE,제39조제4항에 따라 정하는 하자판정에 관한 기준,제38조⑤,,준용할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,"하자보수보증금의 예치금액ㆍ증서의 보관, 청구요건, 지급시기ㆍ기준 및 반환 등에 필요한 사항",제38조⑥,,제38조제1항부터 제3항까지에서 규정한 사항 외의 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리주체,준수함,ACTION,하자보수청구 서류 등 대통령령으로 정하는 서류,제38조의2①,,하자보수 이력 확인 필요|담보책임기간 준수 여부 확인 필요|대통령령으로 정하는 바에 따라 보관,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+관리주체,보존함,ACTION,하자보수청구 서류 등 대통령령으로 정하는 서류,제38조의2①,,하자보수 이력 확인용|담보책임기간 준수 여부 확인용|대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+국토교통부,구성함,LOGICAL,하자심사·분쟁조정위원회,제39조①,,제36조부터 제38조까지에 따른 담보책임 및 하자보수 등과 관련한 제2항의 사무를 관장하기 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+하자분쟁조정위원회,구성함,LOGICAL,하자분쟁조정위원회의 사무,제39조②,,제1호: 하자 여부 판정|제2호: 사업주체등과 입주자대표회의등ㆍ임차인등 간의 분쟁의 조정 및 재정|제3호: 사업주체등ㆍ설계자ㆍ감리자 및 수급인ㆍ하수급인 간의 분쟁의 조정 및 재정|제4호: 다른 법령에서 규정한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+하자분쟁조정위원회의 사무,정함,LOGICAL,하자 여부 판정,제39조②,,제1호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+하자분쟁조정위원회의 사무,정함,LOGICAL,하자담보책임 및 하자보수 등에 대한 사업주체등과 입주자대표회의등ㆍ임차인등 간의 분쟁의 조정 및 재정,제39조②,,제2호|사업주체등: 사업주체 및 하자보수보증금의 보증서 발급기관,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+하자분쟁조정위원회의 사무,정함,LOGICAL,하자의 책임범위 등에 대하여 사업주체등ㆍ설계자ㆍ감리자 및 수급인ㆍ하수급인 간에 발생하는 분쟁의 조정 및 재정,제39조②,,제3호|수급인ㆍ하수급인: 「건설산업기본법」 제2조제13호 및 제14호에 따른 자,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+하자분쟁조정위원회의 사무,정함,LOGICAL,다른 법령에서 하자분쟁조정위원회의 사무로 규정된 사항,제39조②,,제4호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+하자심사ㆍ분쟁조정 또는 분쟁재정을 신청하려는 자,제출함,ACTION,하자분쟁조정위원회,제39조③,,국토교통부령으로 정하는 바에 따라|신청서 제출,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,하자판정에 관한 기준,제39조④,,하자의 조사방법 및 기준 포함|하자 보수비용의 산정방법 포함|제39조③에 따라 신청된 조정등을 위하여 필요한 기준,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+하자분쟁조정위원회,구성함,LOGICAL,분과위원회,제40조②,,하자 여부 판정 전문|분쟁조정 전문|분쟁재정 전문,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+하자분쟁조정위원회 위원장,위촉함,ACTION,분쟁재정을 다루는 분과위원회 위원 5명,제40조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+분쟁재정을 다루는 분과위원회,조건임,LOGICAL,제7항제3호에 해당하는 사람 1명 이상 포함,제40조④,,1명 이상 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+국토교통부장관,요구함,ACTION,하자분쟁조정위원회 위원장,제40조⑤,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부장관,요구함,ACTION,분과위원회 위원장,제40조⑤,,분과위원장,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+하자분쟁조정위원회 위원 중 공무원이 아닌 위원,제외함,LOGICAL,신체상 또는 정신상의 장애로 직무를 수행할 수 없는 경우,제40조제9항,,본인의 의사에 반하여 해촉되는 경우의 예외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+하자분쟁조정위원회 위원 중 공무원이 아닌 위원,제외함,LOGICAL,「국가공무원법」 제33조 각 호의 어느 하나에 해당하는 경우,제40조제9항,,본인의 의사에 반하여 해촉되는 경우의 예외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+하자분쟁조정위원회 위원 중 공무원이 아닌 위원,제외함,LOGICAL,직무상의 의무 위반 등 대통령령으로 정하는 해촉 사유,제40조제9항,,본인의 의사에 반하여 해촉되는 경우의 예외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+하자분쟁조정위원회 위원 중 공무원이 아닌 위원,보장함,ACTION,본인의 의사에 반한 해촉 금지,제40조제9항,,위 각 호의 사유에 해당하지 않는 한 해촉되지 아니함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+하자분쟁조정위원회 위원,제한함,ACTION,사건의 조정등,제41조①,,제척 사유 발생 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+위원 또는 그 배우자나 배우자였던 사람이 해당 사건의 당사자가 되거나 해당 사건에 관하여 공동의 권리자 또는 의무자의 관계에 있는 경우,조건임,LOGICAL,하자분쟁조정위원회 위원의 제척,제41조①1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+위원이 해당 사건의 당사자와 친족관계에 있거나 있었던 경우,조건임,LOGICAL,하자분쟁조정위원회 위원의 제척,제41조①2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+위원이 해당 사건에 관하여 증언이나 제48조에 따른 하자진단 또는 하자감정을 한 경우,조건임,LOGICAL,하자분쟁조정위원회 위원의 제척,제41조①3호,,제48조에 따른 하자진단 또는 하자감정,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+위원이 해당 사건에 관하여 당사자의 대리인으로서 관여하였거나 관여한 경우,조건임,LOGICAL,하자분쟁조정위원회 위원의 제척,제41조①4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+위원이 해당 사건의 원인이 된 처분 또는 부작위에 관여한 경우,조건임,LOGICAL,하자분쟁조정위원회 위원의 제척,제41조①5호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+위원이 최근 3년 이내에 해당 사건의 당사자인 법인 또는 단체의 임원 또는 직원으로 재직하거나 재직하였던 경우,조건임,LOGICAL,하자분쟁조정위원회 위원의 제척,제41조①6호,,최근 3년 이내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"위원이 속한 법인 또는 단체(최근 3년 이내에 속하였던 경우를 포함한다)가 해당 사건에 관하여 설계, 감리, 시공, 자문, 감정 또는 조사를 수행한 경우",조건임,LOGICAL,하자분쟁조정위원회 위원의 제척,제41조①7호,,최근 3년 이내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"위원이 최근 3년 이내에 해당 사건 당사자인 법인 또는 단체가 발주한 설계, 감리, 시공, 감정 또는 조사를 수행한 경우",조건임,LOGICAL,하자분쟁조정위원회 위원의 제척,제41조①8호,,최근 3년 이내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제49조제1항에 따른 하자분쟁조정위원회의 운영 및 사무처리를 위한 조직의 직원,준용함,STRUCTURE,제41조제1항부터 제5항까지의 규정,제41조⑥,,조정등의 절차에 관여하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전체위원회,심의·의결함,ACTION,하자분쟁조정위원회 의사에 관한 규칙의 제정ㆍ개정 및 폐지에 관한 사항,제42조②,,재적위원 과반수의 출석으로 개의|출석위원 과반수의 찬성으로 의결,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전체위원회,심의·의결함,ACTION,분과위원회에서 전체위원회의 심의ㆍ의결이 필요하다고 요구하는 사항,제42조②,,재적위원 과반수의 출석으로 개의|출석위원 과반수의 찬성으로 의결,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전체위원회,심의·의결함,ACTION,그 밖에 위원장이 필요하다고 인정하는 사항,제42조②,,재적위원 과반수의 출석으로 개의|출석위원 과반수의 찬성으로 의결,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+분과위원회,심의·의결함,ACTION,"하자 여부 판정, 분쟁조정 및 분쟁재정 사건",제42조③,,구성원 과반수 출석으로 개의|출석위원 과반수 찬성으로 의결|분쟁재정 분과위원회의 경우 구성원 전원 출석,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+분과위원회 회의,조건임,LOGICAL,구성원 과반수 출석,제42조③,,분쟁재정 분과위원회의 경우에는 구성원 전원 출석,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+분과위원회 회의,조건임,LOGICAL,출석위원 과반수 찬성,제42조③,,의결 요건,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+분과위원회에서 의결한 사항,간주함,LOGICAL,하자분쟁조정위원회에서 의결한 사항,제42조③,,의결 간주,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+소위원회,심의·의결함,ACTION,1천만원 미만의 소액 사건,제42조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소위원회,심의·의결함,ACTION,전문분야 등을 고려하여 분과위원회에서 소위원회가 의결하도록 결정한 사건,제42조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소위원회,심의·의결함,ACTION,제45조제2항 후단에 따른 조정등의 신청에 대한 각하,제42조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소위원회,심의·의결함,ACTION,당사자 쌍방이 소위원회의 조정안을 수락하기로 합의한 사건,제42조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소위원회,심의·의결함,ACTION,대통령령으로 정하는 단순한 사건,제42조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소위원회 회의,조건임,LOGICAL,구성원 과반수의 출석으로 개의,제42조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소위원회 회의,조건임,LOGICAL,출석위원 전원의 찬성으로 의결,제42조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소위원회에서 의결한 사항,간주함,LOGICAL,하자분쟁조정위원회에서 의결한 사항,제42조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+하자분쟁조정위원회,추천함,ACTION,당사자,제42조⑤,,조정절차 계속 중|하자보수 및 손해배상 등에 관한 합의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+하자분쟁조정위원회의 합의 권고,제외함,LOGICAL,조정절차의 진행,제42조⑤,,권고는 조정절차의 진행에 영향을 미치지 아니함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령,정함,LOGICAL,"하자분쟁조정위원회의 의사 및 운영, 조정등의 각하 등에 필요한 사항",제42조⑥,,하자분쟁조정위원회 운영 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"하자분쟁조정위원회의 의사 및 운영, 조정등의 각하 등에 필요한 사항",위임함,STRUCTURE,대통령령,제42조⑥,,하자분쟁조정위원회 운영 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+조정등을 신청하는 자와 그 상대방,허용함,ACTION,대리인,제42조의2①,,제39조제3항에 따른 조정등 신청 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대리인,구성함,LOGICAL,변호사,제42조의2①,,제42조의2① 제1호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대리인,구성함,LOGICAL,관리단의 관리인,제42조의2①,,제37조제1항제4호에 따른 관리인|제42조의2① 제2호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대리인,구성함,LOGICAL,관리사무소장,제42조의2①,,제64조제1항에 따른 관리사무소장|제42조의2① 제3호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대리인,구성함,LOGICAL,당사자의 배우자 또는 4촌 이내의 친족,제42조의2①,,제42조의2① 제4호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대리인,구성함,LOGICAL,주택(전유부분에 한정한다)의 사용자,제42조의2①,,제42조의2① 제5호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대리인,구성함,LOGICAL,국가 또는 지방자치단체의 소속 공무원,제42조의2①,,당사자가 국가 또는 지방자치단체인 경우|제42조의2① 제6호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대리인,구성함,LOGICAL,법인의 임원 또는 직원,제42조의2①,,당사자가 법인인 경우|제42조의2① 제7호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+위임자,준수함,ACTION,특별히 위임하는 것임을 명확히 표현할 의무,제42조의2②,,신청의 취하|조정안의 수락|복대리인의 선임,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신청의 취하,조건임,LOGICAL,위임자가 특별히 위임하는 것임을 명확히 표현함,제42조의2②,,대리권 행사의 요건,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+조정안(調停案)의 수락,조건임,LOGICAL,위임자가 특별히 위임하는 것임을 명확히 표현함,제42조의2②,,대리권 행사의 요건,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+복대리인(復代理人)의 선임,조건임,LOGICAL,위임자가 특별히 위임하는 것임을 명확히 표현함,제42조의2②,,대리권 행사의 요건,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+하자분쟁조정위원회,절차를따름,ACTION,제43조제4항에 따른 이의신청,제43조⑤,,이의신청이 있는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+하자분쟁조정위원회,심의·의결함,ACTION,해당 사건에 대한 재심의,제43조⑤,,제43조제2항의 하자 여부 판정을 의결한 분과위원회가 아닌 다른 분과위원회에서 수행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제43조제5항에 따른 재심의 처리기간,준용함,STRUCTURE,제45조제1항 및 제3항,제43조⑤,,처리기간,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+하자분쟁조정위원회,요구함,ACTION,당사자,제43조⑥,,이의신청 사건 심리를 위하여 필요한 경우|기일을 정하여|출석시켜 진술하게 함|입증자료 등을 제출하게 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+하자분쟁조정위원회,요구함,ACTION,안전진단기관 또는 관계 전문가,제43조⑥,,이의신청 사건 심리를 위하여 필요한 경우|제4항의 의견서를 작성한 경우|기일을 정하여|출석시켜 진술하게 함|입증자료 등을 제출하게 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+안전진단기관 또는 관계 전문가,준수함,ACTION,하자분쟁조정위원회의 출석 및 자료 제출 요구,제43조⑥,,제4항의 의견서를 작성한 경우|하자분쟁조정위원회의 요구에 따라야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+당사자,통보함,REPORT,하자분쟁조정위원회,제44조②,,제1항에 따른 조정안 수락 여부|제시를 받은 날부터 30일 이내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+조정안 수락 여부에 대한 답변 없음,간주함,LOGICAL,조정안을 수락한 것,제44조②,,당사자가 수락 여부를 통보하지 아니한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제44조 제3항에 따른 조정서의 내용,정의함,LOGICAL,재판상 화해와 동일한 효력,제44조④,,재판상 화해와 동일한 효력,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+당사자가 임의로 처분할 수 없는 사항으로서 대통령령으로 정하는 사항,예외로함,LOGICAL,제44조 제3항에 따른 조정서의 내용의 재판상 화해 효력,제44조④,,당사자가 임의로 처분할 수 없는 사항|대통령령으로 정하는 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+하자분쟁조정위원회,요구함,ACTION,"당사자, 참고인 또는 감정인의 출석 및 진술 또는 감정",제44조의2③,,기일을 정하여|대통령령으로 정하는 절차에 따라|재정 사건을 심리하기 위하여 필요한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+하자분쟁조정위원회,요구함,ACTION,당사자 또는 참고인의 사건 관련 문서 또는 물건,제44조의2③,,재정 사건을 심리하기 위하여 필요한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+분쟁조정에 회부된 사건,조건임,LOGICAL,재정절차 계속 진행,제44조의2⑤,,제4항에 따라 분쟁조정에 회부된 사건|당사자 간에 합의가 이루어지지 아니하였을 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+분쟁조정에 회부된 사건,간주함,LOGICAL,재정의 신청 철회,제44조의2⑤,,제4항에 따라 분쟁조정에 회부된 사건|당사자 간에 합의가 이루어졌을 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+당사자,제한함,ACTION,공동주택의 하자담보책임을 원인으로 하는 소송,제44조의2제7항,,제6항에 따른 재정문서 정본 송달일로부터 60일 이내|소송을 제기하지 아니하거나 취하함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+재정문서의 정본 송달 후 60일 이내에 소송을 제기하지 아니하거나 취하한 경우,간주함,LOGICAL,재판상 화해와 동일한 효력,제44조의2제7항,,제6항에 따른 재정문서 정본 송달일로부터 60일 이내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 사항으로서 당사자가 임의로 처분할 수 없는 사항,예외로함,LOGICAL,재판상 화해와 동일한 효력,제44조의2제7항,,당사자가 임의로 처분할 수 없는 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+하자분쟁조정위원회,요구함,ACTION,이해관계인 또는 제48조제1항에 따라 하자진단을 실시한 안전진단기관 등의 의견,제45조④,,제1항에 따른 조정등의 절차 개시에 앞서,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부령,정함,LOGICAL,"조정등의 진행과정에서 발생하는 조사ㆍ검사, 자료 분석 등의 별도 비용 부담의 주체 및 방법",제45조⑤,,조사ㆍ검사|자료 분석|별도의 비용 발생 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+하자분쟁조정위원회에 조정등을 신청하는 자,제출함,ACTION,수수료,제45조⑥,,국토교통부장관이 정하여 고시하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령,정함,LOGICAL,"하자분쟁조정위원회의 조정등의 기일의 통지, 기피신청 절차, 당사자ㆍ참고인ㆍ감정인 및 이해관계자의 출석, 선정대표자, 조정등의 이행결과 등록 등에 필요한 사항",제46조④,,조정등의 기일의 통지|기피신청 절차|당사자·참고인·감정인 및 이해관계자의 출석|선정대표자|조정등의 이행결과 등록,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택관리법 제46조④,위임함,STRUCTURE,대통령령,제46조④,,하자분쟁조정위원회 운영에 필요한 사항 위임,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+조정등에 따른 서류송달,준용함,STRUCTURE,「민사소송법」 제174조부터 제197조까지의 규정,제47조②,,서류송달 규정 준용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제48조제3항,근거함,STRUCTURE,국토교통부령,제48조제3항,,비용 부담의 세부 사항은 국토교통부령에 위임됨,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+국토교통부장관,위임함,STRUCTURE,국토안전관리원,제49조①,,하자분쟁조정위원회의 운영 및 사무처리 위탁|「국토안전관리원법」에 따른 국토안전관리원,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+하자분쟁조정위원회의 사무국 및 인력 등에 필요한 사항,정함,LOGICAL,대통령령,제49조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+하자분쟁조정위원회,금지함,ACTION,하자분쟁조정위원회가 수행하는 조정등의 절차 및 의사결정과정,제50조①,,비공개,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+분과위원회 및 소위원회,예외로함,LOGICAL,하자분쟁조정위원회가 수행하는 조정등의 절차 및 의사결정과정,제50조①,,공개할 것을 의결한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+하자분쟁조정위원회 위원 및 사무국 직원,금지함,ACTION,조정등의 절차에서 직무상 알게 된 비밀,제50조②,,직무상 알게 된 비밀 누설 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+하자분쟁조정위원회 위원장,요구함,ACTION,하자분쟁조정위원회 사무국 직원,제51조①,,조정등을 신청받은 때|조정등의 대상물 및 관련 자료의 조사·검사 및 열람|참고인의 진술 청취,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+하자분쟁조정위원회 사무국 직원,조사함,ACTION,조정등의 대상물 및 관련 자료,제51조①,,조정등을 신청받은 때|조사·검사 및 열람,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"사업주체등, 입주자대표회의등 및 임차인등",협조함,ACTION,하자분쟁조정위원회 사무국 직원의 조사·검사 및 진술 청취,제51조①,,조정등의 대상물 및 관련 자료의 조사·검사 및 열람|참고인의 진술 청취,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제51조제1항에 따라 조사ㆍ검사 등을 하는 사람,준수함,ACTION,증표를 지니고 관계인에게 내보여야 하는 의무,제51조②,,권한을 나타내는 증표|관계인에게 내보여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제51조제1항에 따라 조사ㆍ검사 등을 하는 사람,공시함,ACTION,권한을 나타내는 증표,제51조②,,관계인에게 내보여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,위임함,STRUCTURE,"주택관리업자의 등록의 절차, 영업의 종류, 공동주택의 관리방법 및 업무내용 등 필요한 사항",제52조④,,주택관리업자의 등록의 절차|영업의 종류|공동주택의 관리방법|업무내용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+주택관리업자가 아닌 자,금지함,ACTION,주택관리업 또는 이와 유사한 명칭,제52조⑤,,명칭 사용 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+주택관리업자의 지위,준용함,STRUCTURE,「민법」 중 위임에 관한 규정,제52조⑥,,이 법에 규정이 있는 것 외에는,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+시장ㆍ군수ㆍ구청장,징수함,ACTION,과징금,제53조③,,주택관리업자가 제53조②에 따른 과징금을 기한까지 내지 아니한 경우|「지방행정제재ㆍ부과금의 징수 등에 관한 법률」에 따름,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+과징금 징수,근거함,STRUCTURE,「지방행정제재ㆍ부과금의 징수 등에 관한 법률」,제53조③,,주택관리업자가 제53조②에 따른 과징금을 기한까지 내지 아니한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,제53조제1항에 따른 등록말소 및 영업정지처분에 관한 기준,제53조④,,필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령,정함,LOGICAL,제53조제2항에 따른 과징금을 부과하는 위반행위의 종류 및 위반 정도 등에 따른 과징금의 금액 등,제53조④,,필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+관리주체,수행함,ACTION,공동주택의 공용부분 유지ㆍ보수 및 안전관리,제63조①,,1. 공동주택의 공용부분의 유지ㆍ보수 및 안전관리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리주체,수행함,ACTION,공동주택단지 안의 경비ㆍ청소ㆍ소독 및 쓰레기 수거,제63조①,,2. 공동주택단지 안의 경비ㆍ청소ㆍ소독 및 쓰레기 수거,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리주체,수행함,ACTION,관리비 및 사용료의 징수와 공과금 등의 납부대행,제63조①,,3. 관리비 및 사용료의 징수와 공과금 등의 납부대행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리주체,수행함,ACTION,장기수선충당금의 징수ㆍ적립 및 관리,제63조①,,4. 장기수선충당금의 징수ㆍ적립 및 관리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리주체,수행함,ACTION,관리규약으로 정한 사항의 집행,제63조①,,5. 관리규약으로 정한 사항의 집행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리주체,수행함,ACTION,입주자대표회의에서 의결한 사항의 집행,제63조①,,6. 입주자대표회의에서 의결한 사항의 집행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리주체,수행함,ACTION,국토교통부령으로 정하는 사항,제63조①,,7. 그 밖에 국토교통부령으로 정하는 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리주체,권한을가짐,ACTION,공동주택의 공용부분 사용,제63조①,,필요한 범위에서,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관리주체,준수함,ACTION,공동주택관리법 및 이 법에 따른 명령,제63조②,,공동주택 관리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리사무소장,준수함,ACTION,공동주택의 운영ㆍ관리ㆍ유지ㆍ보수ㆍ교체ㆍ개량,제64조②1호가목,,입주자대표회의 의결 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리사무소장,준수함,ACTION,관리비ㆍ장기수선충당금이나 그 밖의 경비의 청구ㆍ수령ㆍ지출 및 그 금액을 관리하는 업무,제64조②1호나목,,입주자대표회의 의결 사항|가목의 업무를 집행하기 위한 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리사무소장,준수함,ACTION,하자의 발견 및 하자보수의 청구,제64조②2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리사무소장,준수함,ACTION,장기수선계획의 조정,제64조②2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리사무소장,준수함,ACTION,시설물 안전관리계획의 수립 및 건축물의 안전점검에 관한 업무,제64조②2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리사무소장,절차를따름,ACTION,비용지출을 수반하는 사항,제64조②2호 단서,,입주자대표회의의 의결을 거쳐야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리사무소장,준수함,ACTION,관리사무소 업무의 지휘ㆍ총괄,제64조②3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리사무소장,준수함,ACTION,국토교통부령으로 정하는 공동주택관리 업무,제64조②4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리사무소장,권한을가짐,ACTION,입주자대표회의를 대리하는 재판상 또는 재판 외의 행위,제64조①,,제2항제1호가목 및 나목과 관련하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+관리사무소장,준수함,ACTION,선량한 관리자의 주의의무,제64조②,,직무 수행 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+관리사무소장,절차를따름,ACTION,직무,제64조②,,선량한 관리자의 주의로,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+입주자대표회의 및 입주자등,금지함,ACTION,관리사무소장의 업무에 대한 부당한 간섭 및 방해 행위,제65조①,,"제64조제2항에 따른 관리사무소장의 업무|이 법 또는 관계 법령에 위반되는 지시 또는 명령을 통한 부당 간섭|폭행, 협박 등 위력을 사용한 정당한 업무 방해",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+이 법 또는 관계 법령에 위반되는 지시 및 명령,구성함,LOGICAL,관리사무소장의 업무에 대한 부당한 간섭 행위,제65조①,,제64조제2항에 따른 관리사무소장의 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+"폭행, 협박 등 위력을 사용한 행위",구성함,LOGICAL,관리사무소장의 정당한 업무 방해 행위,제65조①,,제64조제2항에 따른 관리사무소장의 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+관리사무소장,요구함,ACTION,입주자대표회의 또는 입주자등,제65조②,,제65조① 위반 시|위반사실 설명|해당 행위의 중단 요청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+관리사무소장,제한함,ACTION,부당한 지시 또는 명령,제65조②,,제65조① 위반 시|이행 거부 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+관리사무소장,보고함,REPORT,시장ㆍ군수ㆍ구청장,제65조②,,제65조① 위반 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+관리사무소장,요구함,ACTION,시장ㆍ군수ㆍ구청장,제65조②,,제65조① 위반 시|사실 조사 의뢰,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+시장ㆍ군수ㆍ구청장,보고함,REPORT,"입주자대표회의, 입주자등, 주택관리업자 및 관리사무소장",제65조④,,지체 없이|사실 조사 결과 또는 필요한 명령 등의 조치 결과,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+입주자대표회의,금지함,ACTION,관리사무소장 해임 또는 해임 요구,제65조⑤,,제65조제2항에 따른 보고를 이유로 함|제65조제2항에 따른 사실 조사 의뢰를 이유로 함|제65조제3항에 따른 명령 등을 이유로 함|주택관리업자에게 해임을 요구하는 행위 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리사무소장 해임 또는 해임 요구,조건임,LOGICAL,제65조제2항에 따른 보고나 사실 조사 의뢰 또는 제65조제3항에 따른 명령 등,제65조⑤,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제65조⑥,정의함,LOGICAL,삭제됨,제65조⑥,,삭제일자: 2020.10.20,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+"입주자등, 입주자대표회의 및 관리주체 등",요구함,ACTION,경비원 등 근로자에 대한 적정한 보수 지급,제65조의2②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"입주자등, 입주자대표회의 및 관리주체 등",요구함,ACTION,경비원 등 근로자의 처우개선 및 인권존중을 위한 노력,제65조의2②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"입주자등, 입주자대표회의 및 관리주체 등",금지함,ACTION,경비원 등 근로자에게 이 법 또는 관계 법령에 위반되는 지시를 하거나 명령을 하는 행위,제65조의2③1,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+"입주자등, 입주자대표회의 및 관리주체 등",금지함,ACTION,경비원 등 근로자에게 업무 이외에 부당한 지시를 하거나 명령을 하는 행위,제65조의2③2,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+경비원 등 근로자,요구함,ACTION,입주자등,제65조의2④,,수준 높은 근로 서비스 제공,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+입주자대표회의 및 입주자등,금지함,ACTION,"주택관리업자에게 관리사무소장 및 소속 근로자에 대한 해고, 징계 등 불이익 조치를 요구하는 행위",제65조의3,,제65조제1항의 행위를 할 목적으로|제65조의2제3항의 행위를 할 목적으로,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제65조제1항,참조함,STRUCTURE,제65조의3,제65조의3,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제65조의2제3항,참조함,STRUCTURE,제65조의3,제65조의3,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+주택관리사등,책임이있음,SANCTION,입주자등에 대한 재산상 손해배상,제66조①,,관리사무소장의 업무를 집행하면서|고의 또는 과실로|재산상의 손해를 입힌 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주택관리사,조건임,LOGICAL,주택관리사 자격증 발급,제67조②,,시ㆍ도지사로부터 발급,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+주택관리사,조건임,LOGICAL,주택관리사보 합격증서 발급,제67조②,,제67조①에 따른 합격증서 발급,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+주택관리사,조건임,LOGICAL,주택 관련 실무 경력,제67조②,,대통령령으로 정하는 실무 경력,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+대통령령,정함,LOGICAL,제67조제2항에 따른 주택관리사 자격증의 발급절차 등에 필요한 사항,제67조제3항,,제2항에 따른,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+피성년후견인 또는 피한정후견인,금지함,ACTION,주택관리사등의 자격,제67조④,,주택관리사등이 될 수 없음|자격 상실,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+파산선고를 받은 사람으로서 복권되지 아니한 사람,금지함,ACTION,주택관리사등의 자격,제67조④,,주택관리사등이 될 수 없음|자격 상실,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금고 이상의 실형을 선고받고 그 집행이 끝나거나 집행이 면제된 날부터 2년이 지나지 아니한 사람,금지함,ACTION,주택관리사등의 자격,제67조④,,주택관리사등이 될 수 없음|자격 상실|집행 종료 또는 면제일로부터 2년 미경과,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금고 이상의 형의 집행유예를 선고받고 그 유예기간 중에 있는 사람,금지함,ACTION,주택관리사등의 자격,제67조④,,주택관리사등이 될 수 없음|자격 상실|집행유예 기간 중,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+주택관리사등의 자격이 취소된 후 3년이 지나지 아니한 사람,금지함,ACTION,주택관리사등의 자격,제67조④,,주택관리사등이 될 수 없음|자격 상실|자격 취소 후 3년 미경과|제1호 및 제2호에 해당하여 자격이 취소된 경우는 제외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,"주택관리사보 자격시험의 응시자격, 시험과목, 시험의 일부 면제, 응시수수료, 그 밖에 시험에 필요한 사항",제67조⑥,,제67조제1항에 따른 주택관리사보 자격시험,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자격시험의 시행기관,권한을가짐,ACTION,주택관리사보 시험위원회,제68조①,,제67조제1항에 따른 주택관리사보 자격시험 관련,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+주택관리사보 시험위원회,심의·의결함,ACTION,주택관리사보 자격시험 과목의 조정 등 시험에 관한 사항,제68조①,,제1호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+주택관리사보 시험위원회,심의·의결함,ACTION,시험 선발인원 및 합격기준의 결정에 관한 사항,제68조①,,제2호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+주택관리사보 시험위원회,심의·의결함,ACTION,그 밖에 주택관리사보 자격시험과 관련한 중요 사항,제68조①,,제3호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+주택관리사보 시험위원회,근거함,STRUCTURE,제89조제2항제6호,제68조①,,자격시험의 시행기관 설치 근거,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,"주택관리사보 시험위원회의 구성 및 운영, 위원의 선임 등에 필요한 사항",제68조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+시ㆍ도지사,제한함,ACTION,주택관리사등의 자격,제69조①,,자격취소 또는 1년 이내의 기간을 정하여 자격정지 가능|다음 각 호의 어느 하나에 해당하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+거짓이나 그 밖의 부정한 방법으로 자격을 취득한 경우,조건임,LOGICAL,시ㆍ도지사의 자격취소 또는 자격정지,제69조①,,자격취소 의무 대상(제1호),2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+공동주택의 관리업무와 관련하여 금고 이상의 형을 선고받은 경우,조건임,LOGICAL,시ㆍ도지사의 자격취소 또는 자격정지,제69조①,,자격취소 의무 대상(제2호),2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+의무관리대상 공동주택에 취업한 주택관리사등이 다른 공동주택 및 상가ㆍ오피스텔 등 주택 외의 시설에 취업한 경우,조건임,LOGICAL,시ㆍ도지사의 자격취소 또는 자격정지,제69조①,,자격취소 의무 대상(제3호),2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+주택관리사등이 자격정지기간에 공동주택관리업무를 수행한 경우,조건임,LOGICAL,시ㆍ도지사의 자격취소 또는 자격정지,제69조①,,자격취소 의무 대상(제4호),2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+고의 또는 중대한 과실로 공동주택을 잘못 관리하여 소유자 및 사용자에게 재산상의 손해를 입힌 경우,조건임,LOGICAL,시ㆍ도지사의 자격취소 또는 자격정지,제69조①,,제5호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+주택관리사등이 업무와 관련하여 금품수수 등 부당이득을 취한 경우,조건임,LOGICAL,시ㆍ도지사의 자격취소 또는 자격정지,제69조①,,제6호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제90조제4항을 위반하여 다른 사람에게 자기의 명의를 사용하여 공동주택관리법에서 정한 업무를 수행하게 하거나 자격증을 대여한 경우,조건임,LOGICAL,시ㆍ도지사의 자격취소 또는 자격정지,제69조①,,자격취소 의무 대상(제7호),2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+"제93조제1항에 따른 보고, 자료의 제출, 조사 또는 검사를 거부ㆍ방해 또는 기피하거나 거짓으로 보고를 한 경우",조건임,LOGICAL,시ㆍ도지사의 자격취소 또는 자격정지,제69조①,,제8호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제93조제3항ㆍ제4항에 따른 감사를 거부ㆍ방해 또는 기피한 경우,조건임,LOGICAL,시ㆍ도지사의 자격취소 또는 자격정지,제69조①,,제9호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령,정함,LOGICAL,제69조제1항에 따른 주택관리사등의 자격의 취소 및 정지처분에 관한 기준,제69조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주택관리업자(법인인 경우에는 그 대표자를 포함한다),준수함,ACTION,시ㆍ도지사가 실시하는 공동주택관리에 관한 교육 및 윤리교육,제70조①,,국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+관리사무소장으로 배치받은 주택관리사등,준수함,ACTION,시ㆍ도지사가 실시하는 공동주택관리에 관한 교육 및 윤리교육,제70조①,,국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+관리사무소장으로 배치받으려는 주택관리사등,허용함,ACTION,공동주택관리에 관한 교육 및 윤리교육,제70조①,,국토교통부령으로 정하는 바에 따라|임의적 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+관리사무소장으로 배치받으려는 주택관리사등이 받은 교육,간주함,LOGICAL,관리사무소장의 교육 의무 이행,제70조①,,배치 전 교육 이수 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+주택관리사등,준수함,ACTION,공동주택관리에 관한 교육 및 윤리교육,제70조③,,공동주택의 관리사무소장으로 배치받아 근무 중인 경우|3년마다|국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+주택관리사등,절차를따름,ACTION,제70조① 또는 제70조②에 따른 교육,제70조③,,제1항 또는 제2항에 따른 교육을 받은 후,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+국토교통부장관,정함,LOGICAL,교육수준 및 교육방법 등에 관한 지침,제70조④,,제1항부터 제3항까지에 따라 시ㆍ도지사가 실시하는 교육의 전국적 균형 유지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부,설치함,ACTION,중앙 공동주택관리 분쟁조정위원회,제71조①,,공동주택관리 분쟁을 조정하기 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+시ㆍ군ㆍ구,설치함,ACTION,지방 공동주택관리 분쟁조정위원회,제71조①,,공동주택관리 분쟁을 조정하기 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제36조 및 제37조에 따른 공동주택의 하자담보책임 및 하자보수 등과 관련한 분쟁,제외함,LOGICAL,공동주택관리 분쟁조정위원회의 조정 대상,제71조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+지방 공동주택관리 분쟁조정위원회,예외로함,LOGICAL,공동주택 비율이 낮은 시ㆍ군ㆍ구로서 국토교통부장관이 인정하는 시ㆍ군ㆍ구,제71조①,,국토교통부장관이 인정하는 경우 지방분쟁조정위원회를 두지 아니할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+공동주택관리 분쟁조정위원회,심의·의결함,ACTION,입주자대표회의의 구성ㆍ운영 및 동별 대표자의 자격ㆍ선임ㆍ해임ㆍ임기에 관한 사항,제71조②제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택관리 분쟁조정위원회,심의·의결함,ACTION,공동주택관리기구의 구성ㆍ운영 등에 관한 사항,제71조②제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택관리 분쟁조정위원회,심의·의결함,ACTION,관리비ㆍ사용료 및 장기수선충당금 등의 징수ㆍ사용 등에 관한 사항,제71조②제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택관리 분쟁조정위원회,심의·의결함,ACTION,공동주택(공용부분만 해당한다)의 유지ㆍ보수ㆍ개량 등에 관한 사항,제71조②제4호,,공용부분만 해당,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택관리 분쟁조정위원회,심의·의결함,ACTION,공동주택의 리모델링에 관한 사항,제71조②제5호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택관리 분쟁조정위원회,심의·의결함,ACTION,공동주택의 층간소음에 관한 사항,제71조②제6호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택관리 분쟁조정위원회,심의·의결함,ACTION,혼합주택단지에서의 분쟁에 관한 사항,제71조②제7호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택관리 분쟁조정위원회,심의·의결함,ACTION,다른 법령에서 공동주택관리 분쟁조정위원회가 분쟁을 심의ㆍ조정할 수 있도록 한 사항,제71조②제8호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택관리 분쟁조정위원회,심의·의결함,ACTION,공동주택의 관리와 관련하여 분쟁의 심의ㆍ조정이 필요하다고 대통령령 또는 시ㆍ군ㆍ구의 조례(지방분쟁조정위원회에 한정한다)로 정하는 사항,제71조②제9호,,대통령령 또는 시ㆍ군ㆍ구의 조례(지방분쟁조정위원회에 한정)로 정하는 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지방분쟁조정위원회,심의·의결함,ACTION,해당 시ㆍ군ㆍ구의 관할 구역에서 발생한 분쟁,제72조②,,해당 시ㆍ군ㆍ구의 관할 구역 내 발생,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+지방분쟁조정위원회,제외함,LOGICAL,제72조①에 따른 중앙분쟁조정위원회의 심의ㆍ조정 대상인 분쟁,제72조②,,중앙분쟁조정위원회 심의·조정 대상 제외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+"중앙분쟁조정위원회의 위원장의 임명, 공무원이 아닌 위원의 임기 및 연임, 보궐위원의 임기, 공무원이 아닌 위원이 본인의 의사에 반하여 해촉되지 아니할 권리",준용함,STRUCTURE,"공동주택관리법 제40조제5항, 제8항, 제9항",제73조③,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중앙분쟁조정위원회 위원의 제척ㆍ기피ㆍ회피,준용함,STRUCTURE,제41조,제73조⑤,,제41조의 규정 적용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중앙분쟁조정위원회 회의,조건임,LOGICAL,재적위원 과반수 출석,제73조⑥,,개회조건|재적위원 과반수 출석,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+중앙분쟁조정위원회 회의,조건임,LOGICAL,출석위원 과반수 찬성,제73조⑥,,의결조건|출석위원 과반수 찬성,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+중앙분쟁조정위원회,정함,LOGICAL,중앙분쟁조정위원회 소관 사무 처리절차 및 운영에 관한 규칙,제73조⑦,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙분쟁조정위원회,권한을가짐,ACTION,중앙분쟁조정위원회 소관 사무 처리절차 및 운영에 관한 규칙 제정,제73조⑦,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,중앙분쟁조정위원회의 구성 및 운영 등에 필요한 사항,제73조⑧,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+분쟁 당사자,요구함,ACTION,중앙분쟁조정위원회,제74조①,,제71조제2항 각 호의 사항에 관한 분쟁 발생 시|조정 신청 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제74조①,조건임,LOGICAL,제71조제2항 각 호의 사항에 관한 분쟁 발생,제74조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+중앙분쟁조정위원회,절차를따름,ACTION,제74조제1항에 따른 조정의 절차,제74조②,,지체 없이|조정의 신청을 받은 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+중앙분쟁조정위원회,권한을가짐,ACTION,당사자나 이해관계인의 출석 및 의견 청취,제74조②,,필요하다고 인정하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+당사자,통보함,REPORT,중앙분쟁조정위원회,제74조④,,조정안 수락 여부|제시를 받은 날부터 30일 이내|서면,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+조정안 수락 여부 의사표시 부재,간주함,LOGICAL,조정안 수락,제74조④,,30일 이내에 의사표시가 없는 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+당사자가 조정안을 수락하거나 수락한 것으로 보는 때,구성함,LOGICAL,조정서의 재판상 화해와 동일한 효력,제74조⑥,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+당사자가 임의로 처분할 수 없는 사항에 관한 조정서,제외함,LOGICAL,재판상 화해와 동일한 효력,제74조⑥,,임의로 처분할 수 없는 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+국토교통부령,정함,LOGICAL,"공동주택관리법 제74조 제7항에 따른 조정의 신청절차 및 방법, 비용의 부담 등에 필요한 사항",제74조⑦,,조정의 신청절차 및 방법|비용의 부담,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙분쟁조정위원회에 조정을 신청하는 자,제출함,ACTION,수수료,제74조⑧,,국토교통부장관이 정하여 고시하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+국토교통부장관,정함,LOGICAL,수수료,제74조⑧,,고시하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+중앙분쟁조정위원회의 분쟁조정 신청에 대한 상대방 통지 의무,준용함,STRUCTURE,제46조제1항,제75조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+통지를 받은 상대방의 답변서 제출 의무,준용함,STRUCTURE,제46조제2항,제75조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자대표회의,준수함,ACTION,분쟁조정,제75조②,,중앙분쟁조정위원회로부터 분쟁조정 신청에 관한 통지를 받은 경우|분쟁조정에 응하여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+관리주체,준수함,ACTION,분쟁조정,제75조②,,중앙분쟁조정위원회로부터 분쟁조정 신청에 관한 통지를 받은 경우|분쟁조정에 응하여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+중앙분쟁조정위원회,권한을가짐,ACTION,중앙분쟁조정위원회 위원 또는 중앙분쟁조정위원회 사무국 직원,제76조①,,해당 공동주택 등에 출입하여 조사ㆍ검사 및 열람|참고인의 진술 청취,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+중앙분쟁조정위원회 위원 또는 중앙분쟁조정위원회 사무국 직원,조사함,ACTION,해당 공동주택 등,제76조①,,출입하여 조사ㆍ검사 및 열람,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+당사자와 이해관계인,준수함,ACTION,중앙분쟁조정위원회의 조사ㆍ검사 및 진술 청취,제76조①,,협조 의무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제76조제1항에 따라 조사ㆍ검사 등을 하는 사람,준수함,ACTION,증표를 지니고 관계인에게 내보여야 하는 의무,제76조②,,권한을 나타내는 증표|관계인에게 내보여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제76조제1항에 따라 조사ㆍ검사 등을 하는 사람,공시함,ACTION,권한을 나타내는 증표,제76조②,,관계인에게 내보여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중앙분쟁조정위원회,제한함,ACTION,신청된 사건의 조정 처리,제77조②,,한쪽 당사자가 소를 제기한 경우|조정의 처리 절차가 진행되는 도중,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중앙분쟁조정위원회,통보함,REPORT,당사자,제77조②,,조정의 처리를 중지한 사실,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중앙분쟁조정위원회의 분쟁의 당사자에 대한 조정의 절차 중 합의 권고,준용함,STRUCTURE,제42조제5항,제77조제3항,,합의 권고 절차,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부장관,위임함,STRUCTURE,고시로 정하는 기관 또는 단체,제79조①,,중앙분쟁조정위원회의 운영 및 사무처리 위탁,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,제79조제1항에 따른 중앙분쟁조정위원회의 운영 및 사무처리를 위한 조직 및 인력 등에 필요한 사항,제79조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,허용함,ACTION,제79조제1항에 따른 수탁 기관 또는 단체,제79조③,,중앙분쟁조정위원회의 운영 및 사무처리에 필요한 경비|예산의 범위에서|출연 또는 보조,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+지방분쟁조정위원회,준용함,STRUCTURE,중앙분쟁조정위원회에 관한 규정,제80조①,,지방분쟁조정위원회 위원 중 공무원이 아닌 위원의 본인의 의사에 반하여 해촉되지 아니할 권리|위원의 제척·기피·회피,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+분쟁당사자,간주함,LOGICAL,당사자 간의 조정조서와 같은 내용의 합의 성립,제80조②,,지방분쟁조정위원회의 조정결과를 수락한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지방분쟁조정위원회의 구성에 필요한 사항,위임함,STRUCTURE,대통령령,제80조③,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지방분쟁조정위원회의 회의ㆍ운영 등에 필요한 사항,위임함,STRUCTURE,해당 시ㆍ군ㆍ구의 조례,제80조③,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주택관리사등,허용함,ACTION,주택관리사단체 설립,제81조①,,공동주택관리에 관한 기술ㆍ행정 및 법률 문제에 관한 연구와 그 업무를 효율적으로 수행하기 위한 목적,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제81조제2항,제외함,LOGICAL,협회의 설립 등,제81조②,,삭제,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제81조제1항의 단체,정의함,LOGICAL,협회,제81조③,,"이하 ""협회""라 한다",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+협회,구성함,LOGICAL,법인,제81조③,,법인으로 한다,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+협회,절차를따름,ACTION,설립등기,제81조④,,주된 사무소의 소재지에서|설립등기를 함으로써 성립,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,공고함,ACTION,제81조제6항에 따른 협회 인가 사항,제81조제7항,,지체 없이,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제82조제2항의 공제규정,구성함,LOGICAL,"공제사업의 범위, 공제계약의 내용, 공제금, 공제료, 회계기준 및 책임준비금의 적립 비율 등 공제사업의 운용에 필요한 사항",제82조③,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,시정함,ACTION,주택관리사단체,제82조⑥,,주택관리사단체가 공동주택관리법 및 공제규정을 위반한 경우|공제사업의 건전성을 해칠 우려가 있다고 인정되는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+공동주택관리법,준용함,STRUCTURE,「민법」 중 사단법인에 관한 규정,제84조,,협회에 관하여 이 법에서 규정한 것 외의 사항에 적용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국토교통부장관 또는 지방자치단체의 장,요구함,ACTION,관계 기관의 장 또는 관련 단체의 장,제85조의2②,,제85조의2제1항에 따른 층간소음 실태조사와 관련하여|필요한 자료의 제출 요청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+관계 기관의 장 또는 관련 단체의 장,준수함,ACTION,국토교통부장관 또는 지방자치단체의 장의 자료 제출 요청,제85조의2②,,정당한 사유가 없으면|자료 제출 요청에 따라야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국토교통부장관 또는 지방자치단체의 장,허용함,ACTION,대통령령으로 정하는 기관 또는 단체,제85조의2③,,제85조의2제1항에 따른 층간소음에 관한 실태조사 업무 위탁,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 기관 또는 단체,절차를따름,ACTION,국토교통부장관 또는 지방자치단체의 장,제85조의2③,,제85조의2제1항에 따른 층간소음에 관한 실태조사 업무 위탁 수행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+국토교통부장관,권한을가짐,ACTION,공동주택관리 지원기구,제86조①,,지정하여 고시할 수 있음|다음 각 호의 업무를 수행할 기관 또는 단체,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동주택관리 지원기구,구성함,LOGICAL,공동주택관리와 관련한 민원 상담 및 교육,제86조①,,제1호 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동주택관리 지원기구,구성함,LOGICAL,관리규약 제정ㆍ개정의 지원,제86조①,,제2호 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동주택관리 지원기구,구성함,LOGICAL,입주자대표회의 구성 및 운영과 관련한 지원,제86조①,,제3호 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동주택관리 지원기구,구성함,LOGICAL,장기수선계획의 수립ㆍ조정 지원 또는 공사ㆍ용역의 타당성 자문 등 기술지원,제86조①,,제4호 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동주택관리 지원기구,구성함,LOGICAL,공동주택 관리상태 진단 및 지원,제86조①,,제5호 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동주택관리 지원기구,구성함,LOGICAL,공동주택 입주자등의 공동체 활성화 지원,제86조①,,제6호 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동주택관리 지원기구,구성함,LOGICAL,공동주택의 조사ㆍ검사 및 분쟁조정의 지원,제86조①,,제7호 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동주택관리 지원기구,구성함,LOGICAL,공동주택 관리실태 조사ㆍ연구,제86조①,,제8호 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동주택관리 지원기구,구성함,LOGICAL,국토교통부장관 또는 지방자치단체의 장이 의뢰하거나 위탁하는 업무,제86조①,,제9호 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+공동주택관리 지원기구,구성함,LOGICAL,공동주택 입주자등의 권익보호와 공동주택관리의 투명화 및 효율화를 위하여 대통령령으로 정하는 업무,제86조①,,제10호 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+국토교통부장관,허용함,ACTION,공동주택관리 지원기구의 운영 및 사무처리에 필요한 경비,제86조②,,예산의 범위에서|출연 또는 보조할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지역공동주택관리지원센터,수행함,ACTION,제86조제1항 각 호에 따른 업무,제86조의2②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지역공동주택관리지원센터,수행함,ACTION,소규모 공동주택에 대한 관리 지원,제86조의2②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지역공동주택관리지원센터,수행함,ACTION,지방자치단체의 조례로 정하는 업무,제86조의2②,,지역 내 공동주택의 효율적인 관리를 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지방자치단체,허용함,ACTION,지역공동주택관리지원센터의 운영 및 사무처리에 필요한 비용,제86조의2③,,예산의 범위에서|출연 또는 보조할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+지역센터의 지정 및 운영 등에 필요한 사항,정함,LOGICAL,지방자치단체의 조례,제86조의2④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+시ㆍ도지사,권한을가짐,ACTION,공동주택 모범관리단지,제87조①,,매년|공동주택단지를 모범적으로 관리하도록 장려하기 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+시ㆍ도지사,권한을가짐,ACTION,층간소음 예방 및 분쟁 조정 활동을 모범적으로 수행한 단지,제87조②,,제87조제1항에 따라 모범관리단지를 선정하는 경우|별도로 선정할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제87조제1항,참조함,STRUCTURE,제87조(공동주택 우수관리단지 선정),제87조②,,모범관리단지 선정 시 근거,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,권한을가짐,ACTION,공동주택 우수관리단지에 대한 표창 또는 상금 지급,제87조③,,선정하여 표창하거나 상금을 지급할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,허용함,ACTION,공동주택 우수관리단지에 대한 지원,제87조③,,그 밖에 필요한 지원을 할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택 우수관리단지,참조함,STRUCTURE,제87조제1항 및 제2항,제87조③,,시ㆍ도지사가 선정한 공동주택 모범관리단지 기반,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,정함,LOGICAL,"공동주택 모범관리단지와 공동주택 우수관리단지의 선정, 표창 및 상금 지급 등에 필요한 사항",제87조④,,고시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국토교통부장관,공고함,ACTION,"공동주택 모범관리단지와 공동주택 우수관리단지의 선정, 표창 및 상금 지급 등에 필요한 사항",제87조④,,고시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국토교통부장관,권한을가짐,ACTION,공동주택관리정보시스템,제88조①,,공동주택관리의 투명성과 효율성 제고|공동주택관리에 관한 정보를 종합적으로 관리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부장관,제공함,ACTION,관련 기관ㆍ단체 등,제88조①,,공동주택관리정보시스템에 관한 정보,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+시ㆍ도지사,제공함,ACTION,관련 기관ㆍ단체 등,제88조제3항,,공동주택관리에 관한 정보 제공,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+시ㆍ도지사,요구함,ACTION,관련 기관ㆍ단체 등,제88조제3항,,공동주택관리에 관한 정보 요청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+관련 기관ㆍ단체 등,준수함,ACTION,시ㆍ도지사의 정보 요청,제88조제3항,,특별한 사유가 없으면 요청에 따라야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국토교통부장관 또는 지방자치단체의 장,위임함,STRUCTURE,법인 중 국토교통부장관 또는 지방자치단체의 장이 인정하는 자,제89조②,,"대통령령으로 정하는 바에 따라|공동주택관리의 전문화, 시설물의 안전관리 및 자격검정 등을 목적으로 설립된 법인",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관 또는 지방자치단체의 장,위임함,STRUCTURE,제17조에 따른 입주자대표회의의 구성원 등 교육 권한,제89조②,,"대통령령으로 정하는 바에 따라|공동주택관리의 전문화, 시설물의 안전관리 및 자격검정 등을 목적으로 설립된 법인 중 국토교통부장관 또는 지방자치단체의 장이 인정하는 자",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관 또는 지방자치단체의 장,위임함,STRUCTURE,제29조에 따른 장기수선계획의 조정교육 권한,제89조②,,"대통령령으로 정하는 바에 따라|공동주택관리의 전문화, 시설물의 안전관리 및 자격검정 등을 목적으로 설립된 법인 중 국토교통부장관 또는 지방자치단체의 장이 인정하는 자",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관 또는 지방자치단체의 장,위임함,STRUCTURE,"제32조에 따른 방범교육, 소방에 관한 안전교육, 시설물에 관한 안전교육 권한",제89조②,,"대통령령으로 정하는 바에 따라|공동주택관리의 전문화, 시설물의 안전관리 및 자격검정 등을 목적으로 설립된 법인 중 국토교통부장관 또는 지방자치단체의 장이 인정하는 자",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관 또는 지방자치단체의 장,위임함,STRUCTURE,제34조에 따른 소규모 공동주택의 안전관리 권한,제89조②,,"대통령령으로 정하는 바에 따라|공동주택관리의 전문화, 시설물의 안전관리 및 자격검정 등을 목적으로 설립된 법인 중 국토교통부장관 또는 지방자치단체의 장이 인정하는 자",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관 또는 지방자치단체의 장,위임함,STRUCTURE,제64조제5항에 따른 관리사무소장의 배치 내용 및 직인 신고의 접수 권한,제89조②,,"대통령령으로 정하는 바에 따라|공동주택관리의 전문화, 시설물의 안전관리 및 자격검정 등을 목적으로 설립된 법인 중 국토교통부장관 또는 지방자치단체의 장이 인정하는 자",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관 또는 지방자치단체의 장,위임함,STRUCTURE,제67조제1항에 따른 주택관리사보 자격시험의 시행 권한,제89조②,,"대통령령으로 정하는 바에 따라|공동주택관리의 전문화, 시설물의 안전관리 및 자격검정 등을 목적으로 설립된 법인 중 국토교통부장관 또는 지방자치단체의 장이 인정하는 자",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관 또는 지방자치단체의 장,위임함,STRUCTURE,제70조에 따른 주택관리업자 및 관리사무소장에 대한 교육 권한,제89조②,,"대통령령으로 정하는 바에 따라|공동주택관리의 전문화, 시설물의 안전관리 및 자격검정 등을 목적으로 설립된 법인 중 국토교통부장관 또는 지방자치단체의 장이 인정하는 자",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관 또는 지방자치단체의 장,위임함,STRUCTURE,제88조제1항에 따른 공동주택관리정보시스템의 구축ㆍ운영 권한,제89조②,,"대통령령으로 정하는 바에 따라|공동주택관리의 전문화, 시설물의 안전관리 및 자격검정 등을 목적으로 설립된 법인 중 국토교통부장관 또는 지방자치단체의 장이 인정하는 자",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자대표회의,금지함,ACTION,공동주택의 관리와 관련하여 부정하게 재물 또는 재산상의 이익을 취득하거나 제공하는 행위,제90조①,,관리사무소장과 공모하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리사무소장,금지함,ACTION,공동주택의 관리와 관련하여 부정하게 재물 또는 재산상의 이익을 취득하거나 제공하는 행위,제90조①,,입주자대표회의와 공모하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자등,금지함,ACTION,공동주택의 관리와 관련한 부정하게 재물 또는 재산상의 이익을 취득하거나 제공하는 행위,제90조②,,관리사무소장 등 근로자의 채용 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리주체,금지함,ACTION,공동주택의 관리와 관련한 부정하게 재물 또는 재산상의 이익을 취득하거나 제공하는 행위,제90조②,,관리사무소장 등 근로자의 채용 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자대표회의,금지함,ACTION,공동주택의 관리와 관련한 부정하게 재물 또는 재산상의 이익을 취득하거나 제공하는 행위,제90조②,,관리사무소장 등 근로자의 채용 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+선거관리위원회,금지함,ACTION,공동주택의 관리와 관련한 부정하게 재물 또는 재산상의 이익을 취득하거나 제공하는 행위,제90조②,,위원을 포함함|관리사무소장 등 근로자의 채용 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+입주자대표회의 및 관리주체,금지함,ACTION,관리비ㆍ사용료와 장기수선충당금의 용도 외 사용,제90조③,,공동주택관리법에 따른 용도 외 목적 사용 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+주택관리업자 및 주택관리사등,금지함,ACTION,다른 자가 자기의 성명 또는 상호를 사용하여 공동주택관리법에서 정한 사업이나 업무를 수행하게 하는 행위,제90조④,,성명 또는 상호 사용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+주택관리업자 및 주택관리사등,금지함,ACTION,다른 자에게 등록증 또는 자격증을 빌려 주는 행위,제90조④,,등록증 또는 자격증 대여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+누구든지,금지함,ACTION,다른 자의 성명 또는 상호를 사용하여 주택관리업 또는 주택관리사등의 업무를 수행하는 행위,제90조⑤,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+누구든지,금지함,ACTION,다른 자의 등록증 또는 자격증을 빌리는 행위,제90조⑤,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+누구든지,금지함,ACTION,제90조제4항 또는 제90조제5항에서 금지된 행위의 알선,제90조⑥,,알선 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국토교통부장관 또는 지방자치단체의 장,요구함,ACTION,공동주택관리법에 따라 허가를 받거나 신고·등록 등을 한 자,제92조①,,필요하다고 인정할 때|필요한 보고,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+국토교통부장관 또는 지방자치단체의 장,권한을가짐,ACTION,관계 공무원의 사업장 출입 및 검사 실시,제92조①,,필요하다고 인정할 때|관계 공무원을 통한 사업장 출입 및 검사,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제92조제1항에 따라 검사를 하는 공무원,준수함,ACTION,증표를 지니고 관계인에게 내보여야 하는 의무,제92조③,,권한을 나타내는 증표|관계인에게 내보여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제92조제1항에 따라 검사를 하는 공무원,절차를따름,ACTION,제92조제1항,제92조③,,검사 수행 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지방자치단체의 장,조건임,LOGICAL,제93조제2항에 따른 감사 요청이 이유가 있다고 인정하는 경우,제93조③,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+지방자치단체의 장,통보함,REPORT,입주자등,제93조③,,감사 결과|감사를 요청한 입주자등에게 통보,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+지방자치단체의 장,권한을가짐,ACTION,공동주택관리의 효율화와 입주자등의 보호를 위한 감사,제93조④,,제2항에 따른 감사 요청이 없더라도|필요하다고 인정하는 경우|제2항의 감사 대상이 되는 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지방자치단체의 장,요구함,ACTION,변호사ㆍ공인회계사 등의 전문가,제93조⑤,,제3항 또는 제4항에 따른 감사 실시 시|자문,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+지방자치단체의 장,조사함,ACTION,영업소ㆍ관리사무소 등,제93조⑤,,제3항 또는 제4항에 따른 감사 실시 시|해당 전문가와 함께 조사,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+감사 요청 및 감사 실시에 필요한 사항,정함,LOGICAL,지방자치단체의 조례,제93조⑥,,제93조제2항부터 제5항까지의 감사 요청 및 감사 실시 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지방자치단체의 장,통보함,REPORT,해당 공동주택의 입주자대표회의 및 관리주체,제93조⑦,,"제93조제1항부터 제4항까지의 규정에 따른 명령, 조사, 검사, 감사 결과 내용",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+관리주체,공시함,ACTION,제93조제7항에 따라 통보받은 내용,제93조⑧,,대통령령으로 정하는 바에 따라|해당 공동주택단지의 인터넷 홈페이지|동별 게시판,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리주체,요구함,ACTION,입주자등의 열람 및 복사 요구,제93조⑧,,열람 요구에 따라야 함|복사 요구에 따라야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,권한을가짐,ACTION,공동주택 관리비리 신고센터,제93조의2①,,공동주택 관리비리와 관련된 불법행위 신고의 접수ㆍ처리 등에 관한 업무를 효율적으로 수행하기 위함|설치ㆍ운영할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+공동주택 관리비리 신고센터,수행함,ACTION,공동주택관리의 불법행위와 관련된 신고의 상담 및 접수,제93조의2②,,공동주택관리의 불법행위 관련,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+공동주택 관리비리 신고센터,요구함,ACTION,해당 지방자치단체의 장,제93조의2②,,해당 신고사항에 대한 조사 및 조치 요구,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+공동주택 관리비리 신고센터,통보함,REPORT,신고인,제93조의2②,,조사 및 조치 결과의 요지 등,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+지방자치단체의 장,통보함,REPORT,국토교통부장관,제93조의2④,,제2항제2호에 따른 요구를 받은 경우|신속하게 해당 요구에 따른 조사 및 조치를 완료한 후|완료한 날부터 10일 이내|조사 및 조치 결과,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,통보함,REPORT,신고자,제93조의2④,,지방자치단체의 장으로부터 통보를 받은 경우|즉시|결과의 요지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,공동주택 관리비리 신고센터의 설치ㆍ운영ㆍ업무ㆍ신고 및 처리 등에 필요한 사항,제93조의2⑤,,제93조의2제1항부터 제4항까지에서 규정한 사항 외의 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+공동주택 관리비리 신고센터의 설치ㆍ운영ㆍ업무ㆍ신고 및 처리 등에 필요한 사항,근거함,STRUCTURE,제93조의2제1항부터 제4항까지,제93조의2⑤,,제1항부터 제4항까지에서 규정한 사항 외의 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부장관 또는 지방자치단체의 장,요구함,ACTION,"공사의 중지, 원상복구, 하자보수 이행 또는 그 밖에 필요한 조치",제94조①,,"사업주체등, 입주자등, 관리주체, 입주자대표회의나 그 구성원이 공동주택관리법 또는 공동주택관리법에 따른 명령이나 처분을 위반한 경우",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부장관 또는 지방자치단체의 장,통보함,REPORT,입주자대표회의 및 관리주체,제94조②,,제94조①에 따른 공사의 중지 등 필요한 조치를 명하는 경우|공사의 중지 등 조치 내용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관리주체,공시함,ACTION,제94조제2항에 따라 통보받은 내용,제94조제3항,,대통령령으로 정하는 바에 따라|인터넷 홈페이지|동별 게시판,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+관리주체,준수함,ACTION,입주자등의 열람·복사 요구,제94조제3항,,열람·복사 요구에 따라야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부장관 또는 지방자치단체의 장,절차를따름,ACTION,청문,제95조,,처분을 하려는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제35조제6항에 따른 행위허가의 취소,조건임,LOGICAL,청문,제95조,,청문을 하여야 하는 처분의 유형,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주택관리업의 등록말소,조건임,LOGICAL,청문,제95조,,제53조제1항에 따른 처분,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+주택관리사등의 자격취소,조건임,LOGICAL,청문,제95조,,제69조제1항에 따른 처분,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+하자분쟁조정위원회의 위원 또는 하자분쟁조정위원회의 사무국 직원으로서 공무원이 아닌 자,간주함,LOGICAL,공무원,제96조,,「형법」 제129조부터 제132조까지의 규정을 적용할 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+공무원,준용함,STRUCTURE,「형법」 제129조부터 제132조까지의 규정,제96조,,하자분쟁조정위원회의 위원 또는 사무국 직원이 공무원으로 의제되는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+제71조제1항에 따른 공동주택관리 분쟁조정위원회의 위원 또는 중앙분쟁조정위원회의 사무국 직원으로서 공무원이 아닌 자,간주함,LOGICAL,공무원,제96조제3호,,형법 제129조부터 제132조까지의 규정을 적용할 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공무원,적용대상임,SCOPE,형법 제129조부터 제132조까지의 규정,제96조제3호,,벌칙 적용 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제90조제1항을 위반하여 공모하여 부정하게 재물 또는 재산상의 이익을 취득하거나 제공한 자,위반함,SANCTION,제90조제1항,제97조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제90조제1항을 위반하여 공모하여 부정하게 재물 또는 재산상의 이익을 취득하거나 제공한 자,처벌대상임,SANCTION,3년 이하의 징역 또는 3천만원 이하의 벌금,제97조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위반행위로 얻은 이익의 100분의 50에 해당하는 금액이 3천만원을 초과하는 자,처벌대상임,SANCTION,3년 이하의 징역 또는 그 이익의 2배에 해당하는 금액 이하의 벌금,제97조,,위반행위로 얻은 이익의 100분의 50에 해당하는 금액이 3천만원을 초과하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제52조제1항에 따른 등록을 하지 아니하고 주택관리업을 운영한 자 또는 거짓이나 그 밖의 부정한 방법으로 등록한 자,처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제98조,,제52조제1항에 따른 등록 미이행|거짓이나 부정한 방법으로 등록,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제52조제1항에 따른 등록을 하지 아니하고 주택관리업을 운영한 자 또는 거짓이나 그 밖의 부정한 방법으로 등록한 자 중 위반행위로 얻은 이익의 100분의 50에 해당하는 금액이 2천만원을 초과하는 자,처벌대상임,SANCTION,2년 이하의 징역 또는 그 이익의 2배에 해당하는 금액 이하의 벌금,제98조,,위반행위로 얻은 이익의 50%가 2천만원을 초과하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제98조 각 호의 어느 하나에 해당하는 자,처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제98조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제98조 제3호에 해당하는 자로서 그 위반행위로 얻은 이익의 100분의 50에 해당하는 금액이 2천만원을 초과하는 자,처벌대상임,SANCTION,2년 이하의 징역 또는 그 이익의 2배에 해당하는 금액 이하의 벌금,제98조,,위반행위로 얻은 이익의 50%가 2천만원을 초과하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제90조제2항을 위반하여 부정하게 재물 또는 재산상의 이익을 취득하거나 제공한 자,처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제98조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제90조제2항을 위반하여 부정하게 재물 또는 재산상의 이익을 취득하거나 제공한 자 중 위반행위로 얻은 이익의 100분의 50에 해당하는 금액이 2천만원을 초과하는 자,처벌대상임,SANCTION,2년 이하의 징역 또는 그 이익의 2배에 해당하는 금액 이하의 벌금,제98조,,위반행위로 얻은 이익의 100분의 50에 해당하는 금액이 2천만원을 초과하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제26조제1항을 위반하여 회계감사를 받지 아니하거나 부정한 방법으로 받은 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제26조제5항을 위반하여 회계감사를 방해하는 등 같은 항 각 호의 어느 하나에 해당하는 행위를 한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제27조제1항을 위반하여 장부 및 증빙서류를 작성 또는 보관하지 아니하거나 거짓으로 작성한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제35조제1항 및 제4항을 위반한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조,,제35조제1항 각 호의 행위 중 신고대상 행위를 신고하지 아니하고 행한 자는 제외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제50조제2항 및 제78조를 위반하여 직무상 알게 된 비밀을 누설한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조제2호,,비밀누설죄,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제53조에 따른 영업정지기간에 영업을 한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+주택관리업의 등록이 말소된 후 영업을 한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공동주택관리법 제99조 각 호의 어느 하나에 해당하는 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조,,각 호의 어느 하나에 해당하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+주택관리사등의 자격을 취득하지 아니하고 관리사무소장의 업무를 수행한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조제5호,,제67조에 따른 자격 미취득|관리사무소장의 업무 수행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+해당 자격이 없는 자에게 관리사무소장의 업무를 수행하게 한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조제5호,,자격 없는 자에게 업무 수행하게 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자기의 성명 또는 상호를 사용하여 이 법에서 정한 사업이나 업무를 수행하게 하거나 자기의 등록증 또는 자격증을 빌려준 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조제6호가목,,제90조제4항부터 제6항까지 위반,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+다른 자의 성명 또는 상호를 사용하여 주택관리업 또는 주택관리사등의 업무를 수행하거나 다른 자의 등록증 또는 자격증을 빌린 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조제6호나목,,제90조제4항부터 제6항까지 위반,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+가목 또는 나목의 행위를 알선한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조제6호다목,,제90조제4항부터 제6항까지 위반,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제92조제1항 또는 제93조제1항ㆍ제3항ㆍ제4항에 따른 조사 또는 검사나 감사를 거부ㆍ방해 또는 기피한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조,,조사 또는 검사나 감사를 거부·방해 또는 기피,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제94조에 따른 공사 중지 등의 명령을 위반한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제99조,,공사 중지 등의 명령 위반,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제64조제1항을 위반하여 주택관리사등을 배치하지 아니한 자,처벌대상임,SANCTION,1천만원 이하의 벌금,제100조,,제64조제1항 위반|주택관리사등 미배치,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"법인의 대표자, 대리인, 사용인, 종업원",위반함,SANCTION,제97조부터 제99조까지의 위반행위,제101조,,법인 또는 개인의 업무에 관하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+법인 또는 개인,처벌대상임,SANCTION,제97조부터 제99조까지의 위반행위에 따른 벌금형,제101조,,행위자를 벌하는 외에 병과,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+상당한 주의와 감독을 게을리하지 아니한 경우,예외로함,LOGICAL,법인 또는 개인에 대한 벌금형 부과,제101조,,위반행위를 방지하기 위하여 해당 업무에 관하여 상당한 주의와 감독을 다한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제38조제2항을 위반하여 하자보수보증금을 공동주택관리법에 따른 용도 외의 목적으로 사용한 자,위반함,SANCTION,제38조제2항,제102조①,,하자보수보증금의 용도 외 사용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제38조제2항을 위반하여 하자보수보증금을 공동주택관리법에 따른 용도 외의 목적으로 사용한 자,과태료대상임,SANCTION,2천만원 이하의 과태료,제102조①,,2천만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제13조를 위반하여 공동주택의 관리업무를 인계하지 아니한 자,과태료대상임,SANCTION,1천만원 이하의 과태료,제102조②1호,,제13조 위반|공동주택 관리업무 미인계,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제29조제2항을 위반하여 수립되거나 조정된 장기수선계획에 따라 주요시설을 교체하거나 보수하지 아니한 자,과태료대상임,SANCTION,1천만원 이하의 과태료,제102조②4호,,제29조제2항 위반|장기수선계획에 따른 주요시설 교체 또는 보수 미이행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제43조제3항에 따라 판정받은 하자를 보수하지 아니한 자,과태료대상임,SANCTION,1천만원 이하의 과태료,제102조②5호,,제43조제3항에 따른 하자 판정|하자 보수 미이행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제52조제5항을 위반하여 유사명칭을 사용한 자,과태료대상임,SANCTION,1천만원 이하의 과태료,제102조②6호,,제52조제5항 위반|유사명칭 사용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제93조제1항에 따른 보고 또는 자료 제출 등의 명령을 위반한 자,과태료대상임,SANCTION,1천만원 이하의 과태료,제102조②7호,,제93조제1항 위반|보고 또는 자료 제출 명령 위반,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제65조제5항을 위반하여 관리사무소장을 해임하거나 해임하도록 주택관리업자에게 요구한 자,과태료대상임,SANCTION,1천만원 이하의 과태료,제102조②8호,,제65조제5항 위반|관리사무소장 해임 또는 해임 요구,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제90조제3항을 위반하여 관리비ㆍ사용료와 장기수선충당금을 공동주택관리법에 따른 용도 외의 목적으로 사용한 자,과태료대상임,SANCTION,1천만원 이하의 과태료,제102조②9호,,제90조제3항 위반|관리비·사용료·장기수선충당금의 용도 외 사용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제7조제1항 또는 제25조를 위반하여 주택관리업자 또는 사업자를 선정한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제2호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제14조제8항을 위반하여 회의록을 작성하여 보관하게 하지 아니한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제4호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제14조제9항 후단을 위반하여 회의록의 열람 청구 또는 복사 요구에 응하지 아니한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제4의2호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제26조제3항을 위반하여 회계감사의 결과를 보고 또는 공개하지 아니하거나 거짓으로 보고 또는 공개한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제6호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제26조제6항을 위반하여 회계감사 결과를 제출 또는 공개하지 아니하거나 거짓으로 제출 또는 공개한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제6의2호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"제27조제3항을 위반하여 장부나 증빙서류 등의 정보에 대한 열람, 복사의 요구에 응하지 아니하거나 거짓으로 응한 자",과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제8호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제28조를 위반하여 계약서를 공개하지 아니하거나 거짓으로 공개한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제9호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제29조를 위반하여 장기수선계획을 수립하지 아니하거나 검토하지 아니한 자 또는 장기수선계획에 대한 검토사항을 기록하고 보관하지 아니한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제10호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제31조에 따라 설계도서 등을 보관하지 아니하거나 시설의 교체 및 보수 등의 내용을 기록ㆍ보관ㆍ유지하지 아니한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제12호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제33조제1항에 따라 안전점검을 실시하지 아니하거나 제33조제2항에 따라 입주자대표회의 또는 시장ㆍ군수ㆍ구청장에게 통보 또는 보고하지 아니하거나 필요한 조치를 하지 아니한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제14호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제35조제1항 각 호의 행위를 신고하지 아니하고 행한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제15호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제37조제5항에 따른 하자보수에 대한 시정명령을 이행하지 아니한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제15의2호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제38조제2항에 따른 신고를 하지 아니하거나 거짓으로 신고한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제16호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제38조의2제1항을 위반하여 하자보수청구 서류 등을 보관하지 아니한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제16의2호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제38조의2제2항을 위반하여 하자보수청구 서류 등을 제공하지 아니한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제16의3호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제38조의2제3항을 위반하여 공동주택의 하자보수청구 서류 등을 인계하지 아니한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제16의4호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제43조제6항을 위반하여 하자분쟁조정위원회의 출석요구를 따르지 아니한 안전진단기관 또는 관계 전문가,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제16의5호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제44조의2제3항에 따라 하자분쟁조정위원회로부터 계속하여 2회의 출석 요구를 받고 정당한 사유 없이 출석하지 아니한 자 또는 출석하여 거짓으로 진술하거나 감정한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제16의6호,,500만원 이하|2회의 출석 요구,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제44조의2제3항에 따라 제출을 요구받은 문서 또는 물건을 제출하지 아니하거나 거짓으로 제출한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제16의7호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제46조제2항에 따른 조정등에 대한 답변서를 하자분쟁조정위원회에 제출하지 아니한 자 또는 제75조제1항에 따른 분쟁조정 신청에 대한 답변서를 중앙분쟁조정위원회에 제출하지 아니한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제17호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제46조제3항에 따른 조정등에 응하지 아니한 자(입주자 및 임차인은 제외한다) 또는 제75조제2항에 따른 분쟁조정에 응하지 아니한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제18호,,500만원 이하|입주자 및 임차인 제외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제51조제1항에 따른 조사ㆍ검사 및 열람을 거부하거나 방해한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제18의2호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제63조제2항을 위반하여 공동주택을 관리한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제22호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제92조제1항에 따른 보고 또는 검사의 명령을 위반한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제26호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"제93조제8항 또는 제94조제3항을 위반하여 국토교통부장관 또는 지방자치단체의 장으로부터 통보받은 명령, 조사 또는 검사, 감사 결과 등의 내용을 공개하지 아니하거나 거짓으로 공개한 자 또는 열람, 복사 요구에 따르지 아니하거나 거짓으로 따른 자",과태료대상임,SANCTION,500만원 이하의 과태료,제102조제3항제27호,,500만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제6조제1항에 따른 자치관리기구를 구성하지 아니한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제102조④1호,,300만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"제10조의2제1항 본문 및 같은 조 제4항에 따른 의무관리대상 공동주택의 전환 및 제외, 제11조제3항에 따른 관리방법의 결정 및 변경, 제19조제1항에 따른 관리규약의 제정ㆍ개정, 입주자대표회의의 구성ㆍ변경 등의 신고를 하지 아니한 자",과태료대상임,SANCTION,300만원 이하의 과태료,제102조④2호,,300만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제23조제4항 또는 제5항을 위반하여 관리비 등의 내역을 공개하지 아니하거나 거짓으로 공개한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제102조④3호,,300만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제30조에 따른 장기수선충당금을 적립하지 아니한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제102조④4호,,300만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제32조에 따른 안전관리계획을 수립 또는 시행하지 아니하거나 교육을 받지 아니한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제102조④5호,,300만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제52조제1항에 따른 주택관리업의 등록 사항 변경신고를 하지 아니하거나 거짓으로 신고한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제102조④6호,,300만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제64조제5항에 따른 배치 내용 및 직인의 신고 또는 변경신고를 하지 아니한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제102조④7호,,300만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제66조제3항에 따른 보증보험 등에 가입한 사실을 입증하는 서류를 제출하지 아니한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제102조④8호,,300만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제70조에 따른 교육을 받지 아니한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제102조④9호,,300만원 이하,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부장관 또는 지방자치단체의 장,부과함,ACTION,과태료,제102조⑤,,제1항부터 제4항까지에 따른 과태료|대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0

@@ -1,0 +1,278 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+특정금융거래정보의 보고 및 이용 등에 관한 법률	정함	LOGICAL	특정금융거래 정보의 보고 및 이용 등에 관한 사항	제1조	1.0	자금세탁행위 규제|공중협박자금조달행위 규제	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률	구성함	LOGICAL	범죄행위 예방 및 건전하고 투명한 금융거래 질서 확립	제1조	0.9	법의 목적	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률	정의함	LOGICAL	금융회사등	제2조 제1호	1.0	용어의 정의	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	한국산업은행	제2조 제1호 가목	1.0	「한국산업은행법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	한국수출입은행	제2조 제1호 나목	1.0	「한국수출입은행법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	중소기업은행	제2조 제1호 다목	1.0	「중소기업은행법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	은행	제2조 제1호 라목	1.0	「은행법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	투자매매업자, 투자중개업자, 집합투자업자, 신탁업자, 증권금융회사, 종합금융회사 및 명의개서대행회사	제2조 제1호 마목	1.0	「자본시장과 금융투자업에 관한 법률」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	상호저축은행과 상호저축은행중앙회	제2조 제1호 바목	1.0	「상호저축은행법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	조합과 농협은행	제2조 제1호 사목	1.0	「농업협동조합법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	조합과 수협은행	제2조 제1호 아목	1.0	「수산업협동조합법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	신용협동조합과 신용협동조합중앙회	제2조 제1호 자목	1.0	「신용협동조합법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	금고와 중앙회	제2조 제1호 차목	1.0	「새마을금고법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	보험회사	제2조 제1호 카목	1.0	「보험업법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	체신관서	제2조 제1호 타목	1.0	「우체국예금ㆍ보험에 관한 법률」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	카지노사업자	제2조 제1호 파목	1.0	「관광진흥법」에 따라 허가를 받아 카지노업을 하는 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	가상자산사업자	제2조 제1호 하목	1.0	「가상자산 이용자 보호 등에 관한 법률」 제2조제2호에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	구성함	LOGICAL	금융거래등을 하는 자로서 대통령령으로 정하는 자	제2조 제1호 거목	1.0	제2조 제2호에 따른 금융거래등을 하는 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률	정의함	LOGICAL	금융거래등	제2조 제2호	1.0	가. 금융회사등이 금융자산을 대상으로 하는 거래로서 총리령으로 정하는 것|나. 「자본시장과 금융투자업에 관한 법률」에 따른 파생상품시장에서의 거래 등|다. 카지노사업자의 영업장에서 현금 또는 수표를 대신하여 쓰이는 것과 교환하는 거래|라. 가상자산사업자가 「가상자산 이용자 보호 등에 관한 법률」에 따라 수행하는 업무(가상자산거래)	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+금융거래등	구성함	LOGICAL	금융회사등의 금융자산 대상 거래	제2조 제2호 가목	0.9	수입ㆍ매매ㆍ환매ㆍ중개ㆍ할인ㆍ발행ㆍ상환ㆍ환급ㆍ수탁ㆍ등록ㆍ교환|이자ㆍ할인액 또는 배당 지급|총리령으로 정하는 것	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+금융거래등	구성함	LOGICAL	파생상품시장에서의 거래	제2조 제2호 나목	0.9	「자본시장과 금융투자업에 관한 법률」에 따른 파생상품시장|대통령령으로 정하는 것	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+금융거래등	구성함	LOGICAL	카지노 관련 거래	제2조 제2호 다목	0.9	카지노사업자의 영업장에서 현금 또는 수표를 대신하여 쓰이는 것|현금 또는 수표를 교환하는 거래|대통령령으로 정하는 것	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+금융거래등	구성함	LOGICAL	가상자산거래	제2조 제2호 라목	1.0	가상자산사업자가 「가상자산 이용자 보호 등에 관한 법률」에 따라 수행하는 업무	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+가상자산	정의함	LOGICAL	「가상자산 이용자 보호 등에 관한 법률」 제2조제1호에 따른 가상자산	제2조제3호	1.0	특정 금융거래정보의 보고 및 이용 등에 관한 법률상 정의	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률	정의함	LOGICAL	불법재산	제2조 제4호	1.0	불법재산의 정의	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+불법재산	구성함	LOGICAL	범죄수익등	제2조 제4호 가목	1.0	「범죄수익은닉의 규제 및 처벌 등에 관한 법률」 제2조제4호에 따른 범죄수익등	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+불법재산	구성함	LOGICAL	불법수익등	제2조 제4호 나목	1.0	「마약류 불법거래 방지에 관한 특례법」 제2조제5항에 따른 불법수익등	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+불법재산	구성함	LOGICAL	공중 협박자금	제2조 제4호 다목	1.0	「공중 등 협박목적 및 대량살상무기확산을 위한 자금조달행위의 금지에 관한 법률」 제2조제1호에 따른 공중 협박자금	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+특정금융거래정보의 보고 및 이용 등에 관한 법률	정의함	LOGICAL	자금세탁행위	제2조 제5호	1.0	용어의 정의	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+자금세탁행위	구성함	LOGICAL	「범죄수익은닉의 규제 및 처벌 등에 관한 법률」 제3조에 따른 범죄행위	제2조 제5호 가목	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+자금세탁행위	구성함	LOGICAL	「마약류 불법거래 방지에 관한 특례법」 제7조에 따른 범죄행위	제2조 제5호 나목	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+자금세탁행위	구성함	LOGICAL	「조세범 처벌법」 제3조, 「관세법」 제270조, 「지방세기본법」 제102조 또는 「특정범죄 가중처벌 등에 관한 법률」 제8조의 죄를 범할 목적 또는 세법에 따른 조세 탈루 목적의 재산 사실 가장 또는 은닉 행위	제2조 제5호 다목	1.0	재산의 취득·처분 또는 발생 원인에 관한 사실을 가장하거나 그 재산을 은닉하는 행위|조세(지방세 포함) 탈루 목적	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공중협박자금조달행위	정의함	LOGICAL	「공중 등 협박목적 및 대량살상무기확산을 위한 자금조달행위의 금지에 관한 법률」 제6조제1항의 죄에 해당하는 행위	제2조제6호	1.0	특정금융거래정보의 보고 및 이용 등에 관한 법률상 정의	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사등	구성함	LOGICAL	상호저축은행 및 상호저축은행중앙회	제2조 제1호 바목	1.0	「상호저축은행법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	구성함	LOGICAL	농협 조합 및 농협은행	제2조 제1호 사목	1.0	「농업협동조합법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	구성함	LOGICAL	수협 조합 및 수협은행	제2조 제1호 아목	1.0	「수산업협동조합법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	구성함	LOGICAL	신용협동조합 및 신용협동조합중앙회	제2조 제1호 자목	1.0	「신용협동조합법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	구성함	LOGICAL	새마을금고 금고 및 중앙회	제2조 제1호 차목	1.0	「새마을금고법」에 따른 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융거래등	구성함	LOGICAL	금융회사등이 금융자산을 수입ㆍ매매ㆍ환매ㆍ중개ㆍ할인ㆍ발행ㆍ상환ㆍ환급ㆍ수탁ㆍ등록ㆍ교환하거나 그 이자ㆍ할인액 또는 배당을 지급하는 것과 이를 대행하는 것, 그 밖에 금융자산을 대상으로 하는 거래로서 총리령으로 정하는 것	제2조 제2호 가목	1.0	금융자산은 「금융실명거래 및 비밀보장에 관한 법률」 제2조제2호에 따름	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융거래등	구성함	LOGICAL	「자본시장과 금융투자업에 관한 법률」에 따른 파생상품시장에서의 거래, 그 밖에 대통령령으로 정하는 것	제2조 제2호 나목	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융거래등	구성함	LOGICAL	카지노사업자의 영업장에서 현금 또는 수표를 대신하여 쓰이는 것으로서 대통령령으로 정하는 것과 현금 또는 수표를 교환하는 거래	제2조 제2호 다목	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융거래등	구성함	LOGICAL	가상자산사업자가 「가상자산 이용자 보호 등에 관한 법률」에 따라 수행하는 업무(가상자산거래)	제2조 제2호 라목	1.0	가상자산거래로 정의함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제2조	정의함	LOGICAL	불법재산	제2조	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+자금세탁행위	구성함	LOGICAL	범죄수익은닉의 규제 및 처벌 등에 관한 법률 제3조에 따른 범죄행위	제2조 제5호 가목	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+자금세탁행위	구성함	LOGICAL	마약류 불법거래 방지에 관한 특례법 제7조에 따른 범죄행위	제2조 제5호 나목	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+자금세탁행위	구성함	LOGICAL	조세범 처벌법 제3조, 관세법 제270조, 지방세기본법 제102조 또는 특정범죄 가중처벌 등에 관한 법률 제8조의 죄를 범할 목적 또는 조세 탈루 목적의 재산 사실 가장 및 은닉 행위	제2조 제5호 다목	1.0	재산의 취득·처분 또는 발생 원인에 관한 사실을 가장하거나 그 재산을 은닉하는 행위	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융정보분석원	준수함	ACTION	금융정보분석원 사무의 독립성	제3조②	1.0	권한에 속하는 사무를 독립적으로 수행	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융정보분석원 소속 공무원	금지함	ACTION	특정 금융거래정보의 보고 및 이용 등에 관한 법률 및 공중 등 협박목적 및 대량살상무기확산을 위한 자금조달행위의 금지에 관한 법률에 따른 업무 외의 다른 업무	제3조②	1.0	다른 업무에 종사 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	금융정보분석원의 정원, 조직 및 운영 등에 필요한 사항	제3조 ③	1.0	금융정보분석원의 정원(다른 기관 소속 공무원의 정원을 포함한다)|업무의 독립성 고려|정치적 중립성 고려	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	보고함	REPORT	금융정보분석원장	제4조제1항	1.0	지체 없이|대통령령으로 정하는 바에 따라|불법재산 등으로 의심되는 거래 사실	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등의 보고 의무	조건임	LOGICAL	금융거래등과 관련하여 수수(授受)한 재산이 불법재산이라고 의심되는 합당한 근거가 있는 경우	제4조제1항제1호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등의 보고 의무	조건임	LOGICAL	금융거래등의 상대방이 「금융실명거래 및 비밀보장에 관한 법률」 제3조제3항을 위반하여 불법적인 금융거래등을 하는 등 자금세탁행위나 공중협박자금조달행위를 하고 있다고 의심되는 합당한 근거가 있는 경우	제4조제1항제2호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등의 보고 의무	조건임	LOGICAL	「범죄수익은닉의 규제 및 처벌 등에 관한 법률」 제5조제1항 및 「공중 등 협박목적 및 대량살상무기확산을 위한 자금조달행위의 금지에 관한 법률」 제5조제2항에 따라 금융회사등의 종사자가 관할 수사기관에 신고한 경우	제4조제1항제3호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+특정 금융거래정보의 보고 및 이용 등에 관한 법률 제4조 제2항	정함	LOGICAL	삭제됨	제4조②	1.0	2013. 8. 13. 삭제	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+금융회사등	제출함	ACTION	의심되는 합당한 근거	제4조제3항	1.0	제1항에 따라 보고를 할 때|분명하게 밝힘	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+특정 금융거래정보의 보고 및 이용 등에 관한 법률 제4조 제4항	제외함	LOGICAL	불법재산 등으로 의심되는 거래의 보고 등	제4조④	1.0	2019. 1. 15. 삭제	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사등에 종사하는 자	금지함	ACTION	제4조제1항에 따른 보고 사실	제4조⑥	1.0	보고를 하려고 하거나 보고를 하였을 때|금융거래등의 상대방을 포함하여 다른 사람에게 누설 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자금세탁행위와 공중협박자금조달행위 방지 목적의 내부 제공	예외로함	LOGICAL	금융회사등에 종사하는 자의 보고 사실 누설 금지	제4조⑥제1호	1.0	같은 금융회사등의 내부에서 보고 사실을 제공하는 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+외국금융정보분석기구에 대한 보고	예외로함	LOGICAL	금융회사등에 종사하는 자의 보고 사실 누설 금지	제4조⑥제2호	1.0	제3조제1항 각 호의 업무에 상당하는 업무를 수행하는 기관|해당 외국의 법령에 따라 제4조제1항에 따른 보고에 상당하는 보고를 하는 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융정보분석원장	권한을가짐	ACTION	중계기관	제4조의2제3항	1.0	고액 현금거래 보고에 관한 자료를 중계하는 기관으로 지정 및 운영할 수 있음	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+중계기관	정의함	LOGICAL	고액 현금거래 보고 중계기관	제4조의2제3항	1.0	고액 현금거래 보고에 관한 자료를 중계하는 기관	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+중계기관	구성함	LOGICAL	전국은행연합회	제4조의2제3항제1호	1.0	민법 제32조에 따라 금융위원회의 허가를 받아 설립된 사단법인	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+중계기관	구성함	LOGICAL	한국금융투자협회	제4조의2제3항제2호	1.0	자본시장과 금융투자업에 관한 법률 제283조에 따라 설립된 기관	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+중계기관	구성함	LOGICAL	상호저축은행중앙회	제4조의2제3항제3호	1.0	상호저축은행법 제25조에 따라 설립된 기관	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제4조의2 제1항 및 제2항에 따른 고액 현금거래 보고의 방법	제4조의2④	1.0	제4조의2 제1항 및 제2항 참조	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	제4조의2 제3항에 따른 중계기관의 지정ㆍ운영	제4조의2④	1.0	제4조의2 제3항 참조	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	고액 현금거래 보고와 관련하여 필요한 사항	제4조의2④	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	요구함	ACTION	제4조제1항 및 제4조의2에 따른 보고의 원활화	제5조①	1.0	보고를 원활하게 하기 위한 조치	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	요구함	ACTION	자금세탁행위 및 공중협박자금조달행위의 효율적 방지	제5조①	1.0	효율적으로 방지하기 위한 조치	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	요구함	ACTION	제4조제1항 및 제4조의2에 따른 보고 업무를 담당할 자의 임명 및 내부 보고 체제의 수립	제5조①제1호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	요구함	ACTION	자금세탁행위와 공중협박자금조달행위 방지를 위한 임직원의 직무 수행 절차 및 업무지침의 작성ㆍ운용	제5조①제2호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	요구함	ACTION	자금세탁행위와 공중협박자금조달행위 방지를 위한 임직원의 교육 및 연수	제5조①제3호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제5조제1항제2호에 따른 절차 및 업무지침	구성함	LOGICAL	금융거래등에 내재된 자금세탁행위와 공중협박자금조달행위의 위험을 식별, 분석, 평가하여 위험도에 따라 관리 수준을 차등화하는 업무체계의 구축 및 운영에 관한 사항	제5조제3항제1호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제5조제1항제2호에 따른 절차 및 업무지침	구성함	LOGICAL	자금세탁행위와 공중협박자금조달행위의 방지 업무를 수행하는 부서로부터 독립된 부서나 기관에서 그 업무수행의 적절성, 효과성을 검토ㆍ평가하고 이에 따른 문제점을 개선하기 위한 업무체계의 마련 및 운영에 관한 사항	제5조제3항제2호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제5조제1항제2호에 따른 절차 및 업무지침	구성함	LOGICAL	자금세탁행위와 공중협박자금조달행위를 효율적으로 방지하기 위하여 대통령령으로 정하는 사항	제5조제3항제3호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	점검함	ACTION	임직원의 제1항제2호에 따른 절차 및 업무지침 준수 여부	제5조④	1.0	임직원이 직무를 수행할 때|제1항제2호에 따른 절차 및 업무지침 준수 여부 감독	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	요구함	ACTION	자금세탁행위 및 공중협박자금조달행위 방지 조치	제5조의2①	1.0	합당한 주의|금융거래등을 이용한 자금세탁행위 및 공중협박자금조달행위 방지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	요구함	ACTION	고객의 신원 및 실제 소유자 사항 확인	제5조의2①제1호	1.0	계좌 신규 개설 시|대통령령으로 정하는 금액 이상의 일회성 금융거래등 시|가. 대통령령으로 정하는 고객의 신원에 관한 사항|나. 실제 소유자(고객을 최종적으로 지배하거나 통제하는 자연인)에 관한 사항	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	요구함	ACTION	의심되는 고객에 대한 추가 사항 확인	제5조의2①제2호	1.0	고객이 실제 소유자인지 여부가 의심되는 등 자금세탁행위나 공중협박자금조달행위를 할 우려가 있는 경우|제1호 각 목의 사항|금융거래등의 목적과 거래자금의 원천 등 금융정보분석원장이 정하여 고시하는 사항|자금세탁행위나 공중협박자금조달행위의 위험성에 비례하여 합리적으로 가능하다고 판단하는 범위에 한정	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	요구함	ACTION	가상자산사업자 고객에 대한 확인 사항	제5조의2①제3호	1.0	고객이 가상자산사업자인 경우|가. 제1호 또는 제2호 각 목의 사항|나. 제7조제1항 및 제2항에 따른 신고 및 변경신고 의무의 이행에 관한 사항|다. 제7조제3항에 따른 신고의 수리에 관한 사항|라. 제7조제4항에 따른 신고 또는 변경신고의 직권 말소에 관한 사항|마. 예치금을 고유재산과 구분하여 관리하는 사항|마. 정보보호 관리체계 인증의 획득 사항	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+가상자산사업자	준수함	ACTION	정보보호 관리체계 인증	제5조의2①제3호마목2)	0.9	「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제47조 또는 「개인정보 보호법」 제32조의2에 따른 인증	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제5조의2 제1항의 업무 지침	구성함	LOGICAL	고객 및 금융거래등의 유형별로 자금세탁행위 또는 공중협박자금조달행위의 방지와 관련된 적절한 조치의 내용ㆍ절차ㆍ방법	제5조의2②	1.0	고객 및 금융거래등의 유형별|자금세탁행위 방지 관련|공중협박자금조달행위 방지 관련	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	제5조의2제1항 각 호에 따른 확인 조치 등의 대상ㆍ기준ㆍ절차ㆍ방법 및 그 밖에 필요한 사항	제5조의2제3항	1.0	확인 조치 등의 대상|확인 조치 등의 기준|확인 조치 등의 절차|확인 조치 등의 방법|그 밖에 필요한 사항	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	준수함	ACTION	제4조, 제4조의2, 제5조의2 및 제5조의3에 따른 의무이행	제5조의4①	1.0	의무이행	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	요구함	ACTION	제4조 및 제4조의2에 따른 보고와 관련된 자료(금융거래등 상대방의 실지명의 확인 자료, 보고 대상 금융거래등 자료, 의심되는 합당한 근거 기록 자료)	제5조의4①	0.95	금융거래등의 관계가 종료한 때부터 5년간 보존	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	요구함	ACTION	제5조의2제1항 각 호에 따른 고객확인자료	제5조의4①	0.95	금융거래등의 관계가 종료한 때부터 5년간 보존	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	요구함	ACTION	제5조의3제1항 각 호에 따른 송금인 및 수취인에 관한 정보	제5조의4①	0.95	금융거래등의 관계가 종료한 때부터 5년간 보존	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사등	요구함	ACTION	금융정보분석원장이 정하여 고시하는 의무이행 관련 자료	제5조의4①	0.9	금융거래등의 관계가 종료한 때부터 5년간 보존	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융거래등의 관계가 종료한 때의 기준	정함	LOGICAL	제5조의4제2항 각 호의 날	제5조의4제2항	1.0	금융거래등의 관계가 종료한 때	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제2조제2호가목의 금융거래등	정함	LOGICAL	금융회사등과 고객 사이에 모든 채권채무관계가 종료한 날	제5조의4제2항제1호	1.0	채권채무관계 종료일	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제2조제2호나목의 파생상품시장에서의 거래	정함	LOGICAL	거래종료사유 발생으로 거래종료일이 도래한 날	제5조의4제2항제2호	1.0	단, 고객의 계좌가 개설되어 있는 경우에는 그 계좌가 폐쇄된 날로 봄	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제2조제2호다목의 금융거래등	정함	LOGICAL	카지노사업자와 고객 사이에 카지노거래로 인한 채권채무관계를 정산한 날	제5조의4제2항제3호	1.0	카지노거래 채권채무관계 정산일	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제2조제2호라목의 금융거래등	정함	LOGICAL	가상자산사업자와 고객 사이에 가상자산거래로 인한 채권채무관계를 정산한 날	제5조의4제2항제4호	1.0	가상자산거래 채권채무관계 정산일	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+그 밖의 금융거래등	정함	LOGICAL	대통령령으로 정하는 날	제5조의4제2항제5호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제5조의4제1항에 따른 보존의 방법, 장소 등 그 밖에 필요한 사항	제5조의4제3항	1.0	보존의 방법|보존의 장소|그 밖에 필요한 사항	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제4장	적용대상임	SCOPE	가상자산사업자	제6조 ①	1.0	적용범위	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	가상자산사업자에 대한 제5조의3 적용 시 정보제공의 대상ㆍ기준ㆍ절차ㆍ방법 및 그 밖에 필요한 사항	제6조③	1.0	가상자산사업자에 대하여 제5조의3을 적용하는 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융정보분석원장	제한함	ACTION	가상자산사업자의 신고	제7조제3항	1.0	대통령령으로 정하는 바에 따라|제1항에도 불구하고	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정보보호 관리체계 인증을 획득하지 못한 자	제외함	LOGICAL	가상자산사업자의 신고 수리	제7조제3항제1호	1.0	신고 수리 거부 사유	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+실명확인이 가능한 입출금 계정을 통하여 금융거래등을 하지 아니하는 자	제외함	LOGICAL	가상자산사업자의 신고 수리	제7조제3항제2호	1.0	실명확인 계정 미이행|금융정보분석원장이 정하는 예외 존재	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융관련 법률 위반자	제외함	LOGICAL	가상자산사업자의 신고 수리	제7조제3항제3호	1.0	벌금 이상의 형을 선고받고 집행 종료 또는 면제된 날부터 5년이 지나지 아니한 자|법인인 경우 대표자와 임원 포함|대상 법률: 특정금융거래정보의 보고 및 이용 등에 관한 법률, 범죄수익은닉의 규제 및 처벌 등에 관한 법률, 공중 등 협박목적 및 대량살상무기확산을 위한 자금조달행위의 금지에 관한 법률, 외국환거래법, 자본시장과 금융투자업에 관한 법률 등	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신고 또는 변경신고가 말소된 자	제외함	LOGICAL	가상자산사업자의 신고 수리	제7조제3항제4호	1.0	말소 후 5년이 지나지 아니한 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융정보분석원장	권한을가짐	ACTION	제7조제1항 또는 제7조제2항에 따른 신고 또는 변경신고	제7조④	1.0	직권으로 말소할 수 있음|대통령령으로 정하는 바에 따라	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제7조제4항에 따른 신고 또는 변경신고의 직권 말소	조건임	LOGICAL	제7조제3항 각 호의 어느 하나에 해당하는 경우	제7조④	1.0	제1호 사유|단, 제7조제3항제1호에 해당하는 경우로서 대통령령으로 정하는 경우는 제외	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제7조제4항에 따른 신고 또는 변경신고의 직권 말소	조건임	LOGICAL	「부가가치세법」 제8조에 따른 폐업신고 또는 사업자등록 말소	제7조④	1.0	제2호 사유|관할 세무서장에게 폐업신고를 하거나 관할 세무서장이 사업자등록을 말소한 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제7조제4항에 따른 신고 또는 변경신고의 직권 말소	조건임	LOGICAL	제7조제5항에 따른 영업의 전부 또는 일부의 정지 명령 미이행	제7조④	1.0	제3호 사유	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제7조제4항에 따른 신고 또는 변경신고의 직권 말소	조건임	LOGICAL	거짓이나 그 밖의 부정한 방법으로 신고 또는 변경신고를 하는 경우	제7조④	1.0	제4호 사유|대통령령으로 정하는 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융정보분석원장	제한함	ACTION	가상자산사업자	제7조⑤	1.0	영업의 전부 또는 일부의 정지|6개월의 범위|대통령령으로 정하는 바에 따라	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+가상자산사업자	위반함	SANCTION	제15조제2항제1호에 따른 시정명령	제7조⑤1호	1.0	시정명령을 이행하지 아니한 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+가상자산사업자	위반함	SANCTION	제15조제2항제2호에 따른 기관경고	제7조⑤2호	1.0	기관경고를 3회 이상 받은 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+가상자산사업자	위반함	SANCTION	자금세탁행위와 공중협박자금조달행위 방지 조치	제7조⑤3호	1.0	고의 또는 중대한 과실|필요한 조치를 하지 아니한 경우|대통령령으로 정하는 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융정보분석원장	공시함	ACTION	가상자산사업자의 신고에 관한 정보 및 금융정보분석원장의 조치	제7조 제7항	1.0	대통령령으로 정하는 바에 따라	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+실명확인이 가능한 입출금 계정 개시 기준, 조건 및 절차	정함	LOGICAL	대통령령	제7조 제9항	1.0	금융회사등이 제3항제2호에 따른 실명확인이 가능한 입출금 계정을 개시하는 기준, 조건 및 절차에 관한 사항	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+가상자산사업자	제출함	ACTION	금융정보분석원장	제7조①	1.0	대통령령으로 정하는 바에 따라|신고 사항: 상호 및 대표자의 성명, 대주주 관련 사항, 사업장의 소재지 및 연락처 등	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+가상자산사업자의 신고 사항	구성함	LOGICAL	상호 및 대표자의 성명	제7조①제1호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+가상자산사업자의 신고 사항	구성함	LOGICAL	대주주와 관련하여 대통령령으로 정하는 사항	제7조①제1의2호	1.0	대주주에는 최대주주의 특수관계인인 주주 및 법인의 주요 경영사항에 대하여 사실상의 영향력을 행사하고 있는 자가 포함됨	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+가상자산사업자의 신고 사항	구성함	LOGICAL	사업장의 소재지, 연락처 등 대통령령으로 정하는 사항	제7조①제2호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신고한 자	조건임	LOGICAL	신고한 사항의 변경	제7조②	1.0	신고한 사항이 변경된 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신고한 자	제출함	ACTION	금융정보분석원장	제7조②	1.0	변경사항에 대한 변경신고|대통령령으로 정하는 바에 따라	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+변경신고	절차를따름	ACTION	대통령령	제7조②	0.9	대통령령으로 정하는 바에 따라	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+정보보호 관리체계 인증 미획득자	조건임	LOGICAL	가상자산사업자의 신고 수리 거부	제7조제3항제1호	0.95	정보보호 관리체계 인증을 획득하지 못한 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+실명확인 계정 미사용자	조건임	LOGICAL	가상자산사업자의 신고 수리 거부	제7조제3항제2호	0.95	실명확인이 가능한 입출금 계정을 통하여 금융거래등을 하지 아니하는 자|금융정보분석원장이 정하는 자는 예외로 함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관련 법률 위반 전력자	조건임	LOGICAL	가상자산사업자의 신고 수리 거부	제7조제3항제3호	0.95	벌금 이상의 형 또는 금고 이상의 실형 선고 후 집행 종료/면제된 날부터 5년이 지나지 아니한 자|법인의 경우 대표자, 임원, 대주주 포함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신고 말소 이력자	조건임	LOGICAL	가상자산사업자의 신고 수리 거부	제7조제3항제4호	0.95	제7조제4항에 따라 신고 또는 변경신고가 말소되고 5년이 지나지 아니한 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+재무 및 신용 미달자	조건임	LOGICAL	가상자산사업자의 신고 수리 거부	제7조제3항제5호	0.95	대통령령으로 정하는 건전한 재무상태 또는 사회적 신용을 갖추지 아니한 자|법인의 경우 대표자, 임원, 대주주 포함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+준비 미비자	조건임	LOGICAL	가상자산사업자의 신고 수리 거부	제7조제3항제6호	0.95	특정금융거래정보의 보고 및 이용 등에 관한 법률 및 가상자산 이용자 보호 등에 관한 법률 등 관련 법령 준수를 위한 조직, 인력, 전산설비, 내부통제체계를 갖추지 아니한 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+허위 신고자	조건임	LOGICAL	가상자산사업자의 신고 수리 거부	제7조제3항제7호	0.95	신청서나 그 밖의 첨부서류에 거짓이 있거나 신고에 필요한 내용을 적지 아니한 자	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융정보분석원장	허용함	ACTION	제1항 또는 제2항에 따른 신고 또는 변경신고	제7조④	1.0	직권으로 말소 가능|대통령령으로 정하는 바에 따라	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제7조④에 따른 신고 또는 변경신고의 직권 말소	조건임	LOGICAL	제7조③ 각 호의 어느 하나에 해당하는 경우	제7조④	0.95	단, 제3항제1호에 해당하는 경우로서 대통령령으로 정하는 경우에는 제외	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제7조④에 따른 신고 또는 변경신고의 직권 말소	조건임	LOGICAL	「부가가치세법」 제8조에 따른 폐업신고 또는 사업자등록 말소	제7조④	0.95	관할 세무서장에게 폐업신고를 하거나 관할 세무서장이 사업자등록을 말소한 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제7조④에 따른 신고 또는 변경신고의 직권 말소	조건임	LOGICAL	제7조⑤에 따른 영업의 전부 또는 일부의 정지 명령 미이행	제7조④	0.95	영업의 전부 또는 일부의 정지 명령을 이행하지 아니한 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제7조④에 따른 신고 또는 변경신고의 직권 말소	조건임	LOGICAL	거짓이나 그 밖의 부정한 방법으로 신고 또는 변경신고를 하는 등 대통령령으로 정하는 경우	제7조④	0.95		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+가상자산사업자	위반함	SANCTION	자금세탁행위 및 공중협박자금조달행위 방지 조치	제7조⑤제3호	0.9	고의 또는 중대한 과실|대통령령으로 정하는 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대통령령	정함	LOGICAL	금융회사등이 제7조제3항제2호에 따른 실명확인이 가능한 입출금 계정을 개시하는 기준, 조건 및 절차에 관한 사항	제7조제9항	1.0	실명확인이 가능한 입출금 계정 개시 기준|조건 및 절차	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융정보분석원장	허용함	ACTION	신고 또는 변경신고의 수리 시 조건 부과	제7조⑩	1.0	제1항에 따른 신고 또는 제2항에 따른 변경신고를 수리하는 경우|자금세탁행위와 공중협박자금조달행위의 방지|금융거래 질서 확립|가상자산 이용자 보호 등	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+가상자산사업자	준수함	ACTION	고객별 거래내역 분리 관리 등 대통령령으로 정하는 조치	제8조	1.0	제4조제1항 및 제4조의2에 따른 보고의무 이행을 위하여|고객별 거래내역을 분리하여 관리하는 등	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+가상자산사업자의 조치	근거함	STRUCTURE	제4조제1항 및 제4조의2에 따른 보고의무	제8조	0.9	보고의무 이행을 위하여	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+한국은행 총재	통보함	REPORT	금융정보분석원장	제9조 ①	1.0	「외국환거래법」 제17조에 따른 신고에 관련된 자료|「외국환거래법」 제21조에 따른 통보에 관련된 자료	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+세관의 장	통보함	REPORT	금융정보분석원장	제9조 ①	1.0	「외국환거래법」 제17조에 따른 신고에 관련된 자료|「외국환거래법」 제21조에 따른 통보에 관련된 자료	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령으로 정하는 자	통보함	REPORT	금융정보분석원장	제9조 ①	1.0	「외국환거래법」 제17조에 따른 신고에 관련된 자료|「외국환거래법」 제21조에 따른 통보에 관련된 자료	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	제9조 제1항에 따른 통보 대상 자료의 범위 및 통보 절차 등	제9조 ②	1.0	통보 대상 자료의 범위|통보 절차	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제9조 제1항에 따른 통보 대상 자료의 범위 및 통보 절차 등	참조함	STRUCTURE	제9조 ①	제9조 ②	0.95	제1항에 따른	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+특정금융거래정보	구성함	LOGICAL	금융회사등이 보고한 정보 중 대통령령으로 정하는 정보	제10조 ① 제1호	0.9	제4조제1항 또는 제4조의2에 따른 보고 정보|특정형사사건의 수사등과의 관련성 고려	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+특정금융거래정보	구성함	LOGICAL	외국금융정보분석기구로부터 제공받은 정보 중 대통령령으로 정하는 정보	제10조 ① 제2호	0.9	제11조제1항에 따른 정보|특정형사사건의 수사등과의 관련성 고려	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+특정금융거래정보	구성함	LOGICAL	제1호 및 제2호의 정보 또는 제4조의2 및 제9조에 따라 보고ㆍ통보받은 정보를 정리하거나 분석한 정보	제10조 ① 제3호	0.9		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제10조 제3항	제외함	LOGICAL	수사기관 등에 대한 정보 제공	제10조③	1.0	삭제됨|2005. 1. 17. 삭제	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+검찰총장등	요구함	ACTION	특정금융거래정보	제10조⑤	1.0	제4항에 따라|문서로 하여야 한다	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+검찰총장등	구성함	LOGICAL	특정금융거래정보 제공 요구 문서	제10조⑤	1.0	문서로 하여야 한다	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+특정금융거래정보 제공 요구 문서	구성함	LOGICAL	대상자의 인적사항	제10조⑤	1.0	제1호	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+특정금융거래정보 제공 요구 문서	구성함	LOGICAL	사용 목적	제10조⑤	1.0	제2호	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+특정금융거래정보 제공 요구 문서	구성함	LOGICAL	요구하는 정보의 내용	제10조⑤	1.0	제3호	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+특정금융거래정보 제공 요구 문서	구성함	LOGICAL	범죄혐의와 조세탈루혐의 등 정보의 필요성과 사용 목적과의 관련성	제10조⑤	1.0	제4호	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융정보분석원 소속 공무원	금지함	ACTION	제10조제5항을 위반한 특정금융거래정보의 제공 요구	제10조⑥	1.0	제5항 위반 시|거부 의무	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+특정금융거래정보 제공 기록·보존 사항	구성함	LOGICAL	심사분석 및 제공과정에 참여한 금융정보분석원 직원의 직위 및 성명	제10조⑦제1호	1.0	담당자 및 책임자 포함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+특정금융거래정보 제공 기록·보존 사항	구성함	LOGICAL	특정금융거래정보를 제공받은 기관의 명칭 및 제공일자	제10조⑦제2호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+특정금융거래정보 제공 기록·보존 사항	구성함	LOGICAL	특정금융거래정보를 수령한 공무원의 소속 기관, 직위 및 성명	제10조⑦제3호	1.0	담당자 및 책임자 포함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+특정금융거래정보 제공 기록·보존 사항	구성함	LOGICAL	요구한 특정금융거래정보의 내용 및 사용목적	제10조⑦제4호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+특정금융거래정보 제공 기록·보존 사항	구성함	LOGICAL	제공된 특정금융거래정보의 내용 및 제공사유	제10조⑦제5호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+특정금융거래정보 제공 기록·보존 사항	구성함	LOGICAL	명의인에게 통보한 날	제10조⑦제6호	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+특정금융거래정보 제공 기록·보존 사항	구성함	LOGICAL	통보유예를 한 날, 사유, 기간 및 횟수	제10조⑦제7호	1.0	통보를 유예한 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융정보분석원장	구성함	LOGICAL	정보분석심의회	제10조⑧	1.0	금융정보분석원장 소속으로 설치	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융정보분석원장	제출함	ACTION	검찰총장등	제10조⑧	1.0	특정금융거래정보 제공|정보분석심의회의 심의를 거쳐 제공	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+정보분석심의회	심의·의결함	ACTION	특정금융거래정보	제10조⑧	1.0	금융정보분석원장이 정보를 제공하기 위한 사전 절차	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+정보분석심의회	구성함	LOGICAL	금융정보분석원 소속 공무원 3명(금융정보분석원장, 심사분석 총괄책임자 포함)	제10조제9항	1.0	제8항에 따른 정보분석심의회	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융정보분석원 소속 공무원 1명(금융정보분석원장 및 심사분석 총괄책임자 제외)	충족함	ACTION	대통령령으로 정하는 자격	제10조제9항	1.0	금융정보분석원장과 심사분석 총괄책임자를 제외한 1명	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	정보분석심의회의 심의절차 및 운영	제10조⑩	1.0	금융정보분석원 업무의 독립성과 중립성을 고려하여	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+행정안전부장관, 국세청장 및 관세청장	요구함	ACTION	금융회사등	제10조제11항	1.0	1년 이내|해당 거래정보 등의 제공 요구|조건: 제4항에 따라 금융정보분석원장으로부터 특정금융거래정보를 제공받아 조세·관세 탈루사건 조사 및 조세·관세 체납자에 대한 징수업무에 활용한 경우|법적 근거: 「금융실명거래 및 비밀보장에 관한 법률」 제4조제1항	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+행정안전부장관, 국세청장 및 관세청장	절차를따름	ACTION	「금융실명거래 및 비밀보장에 관한 법률」 제4조제1항	제10조제11항	0.9	금융회사등에 대한 거래정보 제공 요구 시 준수해야 할 법적 근거	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+행정안전부장관, 국세청장 및 관세청장	조건임	LOGICAL	제4항에 따른 특정금융거래정보 제공 및 조세·관세 탈루사건 조사/체납자 징수업무 활용	제10조제11항	0.95	금융정보분석원장으로부터 특정금융거래정보를 제공받은 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+검찰총장등	정함	LOGICAL	특정금융거래정보의 보존ㆍ관리에 관한 기준	제10조 제12항	1.0	제1항, 제2항 및 제4항에 따라 제공받은 특정금융거래정보	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+검찰총장등	통보함	REPORT	금융정보분석원장	제10조 제12항	1.0	특정금융거래정보의 보존ㆍ관리에 관한 기준	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융정보분석원장	요구함	ACTION	관계 행정기관 등의 장	제10조의2④	1.0	필요한 경우|이용 목적을 분명하게 밝힌 문서로|자료 제공 요청 가능	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융정보분석원장	요구함	ACTION	주민등록전산정보자료	제10조의2④	0.95	필요한 경우|이용 목적을 분명하게 밝힌 문서로|관계 행정기관 등의 장에게 요청	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융정보분석원장	요구함	ACTION	사업자에 관한 기본사항	제10조의2④	0.95	필요한 경우|이용 목적을 분명하게 밝힌 문서로|관계 행정기관 등의 장에게 요청|사업장 소재지 등 포함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융정보분석원장	충족함	ACTION	외국금융정보분석기구에 특정금융거래정보를 제공하기 위한 요건	제11조②	1.0	제1항에 따른 정보 제공 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+외국금융정보분석기구에 제공된 특정금융거래정보	정함	LOGICAL	제공된 목적 외의 다른 용도로 사용되지 아니할 것	제11조②제1호	1.0	목적 외 사용 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+특정금융거래정보 제공 사실	정함	LOGICAL	비밀이 유지될 것	제11조②제2호	1.0	비밀 유지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+외국금융정보분석기구에 제공된 특정금융거래정보	제한함	ACTION	외국의 형사사건의 수사나 재판	제11조②제3호	1.0	금융정보분석원장의 사전 동의 없이 사용 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융정보분석원장	허용함	ACTION	특정금융거래정보의 형사사건 수사나 재판 사용	제11조③	1.0	외국으로부터 요청을 받은 경우|법무부장관의 동의를 받아	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융정보분석원장	절차를따름	ACTION	법무부장관의 동의	제11조③	0.9	외국으로부터 요청을 받은 경우|특정금융거래정보의 형사사건 수사나 재판 사용을 위해	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융정보분석원 소속 공무원	금지함	ACTION	특정금융거래정보, 제5조의3에 따라 제공받은 정보, 제13조에 따라 제공받은 정보 또는 자료, 제15조제7항에 따라 제공받은 정보 및 제10조제8항의 정보분석심의회에서 알게 된 사항	제12조①	1.0	다른 사람에게 제공 또는 누설 금지|목적 외 용도로 사용 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융정보분석원의 전산시스템 관리자 및 해당 전산시스템 관련 용역 수행자	금지함	ACTION	특정금융거래정보, 제5조의3에 따라 제공받은 정보, 제13조에 따라 제공받은 정보 또는 자료, 제15조제7항에 따라 제공받은 정보 및 제10조제8항의 정보분석심의회에서 알게 된 사항	제12조①	1.0	다른 사람에게 제공 또는 누설 금지|목적 외 용도로 사용 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+중계기관에 종사하는 사람	금지함	ACTION	특정금융거래정보, 제5조의3에 따라 제공받은 정보, 제13조에 따라 제공받은 정보 또는 자료, 제15조제7항에 따라 제공받은 정보 및 제10조제8항의 정보분석심의회에서 알게 된 사항	제12조①	1.0	다른 사람에게 제공 또는 누설 금지|목적 외 용도로 사용 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+수취 금융회사에 종사하는 사람	금지함	ACTION	특정금융거래정보, 제5조의3에 따라 제공받은 정보, 제13조에 따라 제공받은 정보 또는 자료, 제15조제7항에 따라 제공받은 정보 및 제10조제8항의 정보분석심의회에서 알게 된 사항	제12조①	1.0	다른 사람에게 제공 또는 누설 금지|목적 외 용도로 사용 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특정형사사건의 수사등에 종사하는 사람	금지함	ACTION	특정금융거래정보, 제5조의3에 따라 제공받은 정보, 제13조에 따라 제공받은 정보 또는 자료, 제15조제7항에 따라 제공받은 정보 및 제10조제8항의 정보분석심의회에서 알게 된 사항	제12조①	1.0	제10조에 따라 제공된 특정금융거래정보와 관련된 사항|다른 사람에게 제공 또는 누설 금지|목적 외 용도로 사용 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제15조제1항 및 제6항에 따른 감독 및 검사를 한 자	금지함	ACTION	특정금융거래정보, 제5조의3에 따라 제공받은 정보, 제13조에 따라 제공받은 정보 또는 자료, 제15조제7항에 따라 제공받은 정보 및 제10조제8항의 정보분석심의회에서 알게 된 사항	제12조①	1.0	다른 사람에게 제공 또는 누설 금지|목적 외 용도로 사용 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정보분석심의회에 참여하거나 정보분석심의회의 업무에 종사하게 된 사람	금지함	ACTION	특정금융거래정보, 제5조의3에 따라 제공받은 정보, 제13조에 따라 제공받은 정보 또는 자료, 제15조제7항에 따라 제공받은 정보 및 제10조제8항의 정보분석심의회에서 알게 된 사항	제12조①	1.0	제10조제9항에 따라 참여한 경우|다른 사람에게 제공 또는 누설 금지|목적 외 용도로 사용 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+누구든지	금지함	ACTION	특정금융거래정보, 제5조의3에 따라 제공받은 정보, 제13조에 따라 제공받은 정보 또는 자료 및 제15조제7항에 따라 제공받은 정보의 제공 요구	제12조②	1.0	제1항 각 호의 어느 하나에 해당하는 자를 대상으로 함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+누구든지	금지함	ACTION	특정금융거래정보, 제5조의3에 따라 제공받은 정보, 제13조에 따라 제공받은 정보 또는 자료 및 제15조제7항에 따라 제공받은 정보의 목적 외 용도 사용 요구	제12조②	1.0	제1항 각 호의 어느 하나에 해당하는 자를 대상으로 함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특정금융거래정보의 제공 및 목적 외 사용 요구 금지	구성함	LOGICAL	제12조②	제12조②	0.9	제1항 각 호의 어느 하나에 해당하는 자에 대한 요구 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특정금융거래정보	제외함	LOGICAL	재판에서의 증거능력	제12조제3항	1.0	제10조에 따라 제공된 특정금융거래정보|재판에서 증거로 사용 불가	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제12조제3항	근거함	STRUCTURE	제10조	제12조제3항	0.9	제10조에 따라 제공된 정보의 증거능력 제한	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제4조제1항에 따른 보고에 관여한 금융회사등의 종사자	허용함	ACTION	보고와 관련된 사항에 관한 증언 거부	제12조④	1.0	제16조 및 제17조와 관련된 재판 제외|중대한 공익상의 필요가 있는 경우 제외	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제16조 및 제17조와 관련된 재판	제외함	LOGICAL	제4조제1항에 따른 보고에 관여한 금융회사등의 종사자의 증언 거부권	제12조④	0.95		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+중대한 공익상의 필요	제외함	LOGICAL	제4조제1항에 따른 보고에 관여한 금융회사등의 종사자의 증언 거부권	제12조④	0.95		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융정보분석원장	요구함	ACTION	특정금융거래정보 등의 폐기	제12조의2③	1.0	복구 또는 재생되지 아니하도록 조치|제2항에 따라	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+특정금융거래정보 등의 폐기	조건임	LOGICAL	복구 또는 재생되지 아니하도록 조치	제12조의2③	0.95	정보등을 폐기하는 때	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대통령령	정함	LOGICAL	특정금융거래정보 등의 폐기 방법 및 절차	제12조의2④	1.0	정보등의 폐기 방법 및 절차 등에 필요한 사항	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융정보분석원장	요구함	ACTION	신용정보집중기관의 장	제13조②	1.0	특정금융거래정보의 분석을 위하여 필요한 경우|대통령령으로 정하는 바에 따라|이용 목적을 분명하게 밝힌 문서로|신용정보 제공 요구	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융정보분석원장	요구함	ACTION	신용정보	제13조②	1.0	특정금융거래정보의 분석을 위하여 필요한 경우|대통령령으로 정하는 바에 따라|이용 목적을 분명하게 밝힌 문서로|금융거래정보는 제외함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+신용정보	제외함	LOGICAL	금융거래정보	제13조②	1.0	금융정보분석원장의 신용정보 제공 요구 대상에서 제외	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융정보분석원장의 신용정보 제공 요구	절차를따름	ACTION	대통령령	제13조②	0.9	대통령령으로 정하는 바에 따라	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제13조제1항부터 제3항까지의 규정에 따른 정보 또는 자료 제공의 요청이나 요구	조건임	LOGICAL	필요한 최소한	제13조④	1.0	최소성 원칙	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제4조	우선함	LOGICAL	「금융실명거래 및 비밀보장에 관한 법률」 제4조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제4조의2	우선함	LOGICAL	「금융실명거래 및 비밀보장에 관한 법률」 제4조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제5조의3	우선함	LOGICAL	「금융실명거래 및 비밀보장에 관한 법률」 제4조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제9조	우선함	LOGICAL	「금융실명거래 및 비밀보장에 관한 법률」 제4조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제10조	우선함	LOGICAL	「금융실명거래 및 비밀보장에 관한 법률」 제4조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제10조의2	우선함	LOGICAL	「금융실명거래 및 비밀보장에 관한 법률」 제4조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제11조	우선함	LOGICAL	「금융실명거래 및 비밀보장에 관한 법률」 제4조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제13조	우선함	LOGICAL	「금융실명거래 및 비밀보장에 관한 법률」 제4조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제15조제7항	우선함	LOGICAL	「금융실명거래 및 비밀보장에 관한 법률」 제4조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제4조	우선함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」 제32조ㆍ제42조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제4조의2	우선함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」 제32조ㆍ제42조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제5조의3	우선함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」 제32조ㆍ제42조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제9조	우선함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」 제32조ㆍ제42조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제10조	우선함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」 제32조ㆍ제42조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제10조의2	우선함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」 제32조ㆍ제42조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제11조	우선함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」 제32조ㆍ제42조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제13조	우선함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」 제32조ㆍ제42조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제15조제7항	우선함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」 제32조ㆍ제42조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제4조	우선함	LOGICAL	「외국환거래법」 제22조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제4조의2	우선함	LOGICAL	「외국환거래법」 제22조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제5조의3	우선함	LOGICAL	「외국환거래법」 제22조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제9조	우선함	LOGICAL	「외국환거래법」 제22조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제10조	우선함	LOGICAL	「외국환거래법」 제22조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제10조의2	우선함	LOGICAL	「외국환거래법」 제22조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제11조	우선함	LOGICAL	「외국환거래법」 제22조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제13조	우선함	LOGICAL	「외국환거래법」 제22조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보의 보고 및 이용 등에 관한 법률 제15조제7항	우선함	LOGICAL	「외국환거래법」 제22조	제14조 ①	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+「신용정보의 이용 및 보호에 관한 법률」 제35조	제외함	LOGICAL	금융회사등과 중계기관이 특정금융거래정보의 보고 및 이용 등에 관한 법률에 따라 제공한 정보	제14조 ②	1.0	타 법률 적용의 배제	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융정보분석원장	요구함	ACTION	해당 금융회사등의 장	제15조③	1.0	제1항에 따른 검사 결과|이 법 또는 이 법에 따른 명령 또는 지시를 위반한 사실을 발견하였을 때	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융정보분석원장	요구함	ACTION	임원에 대한 해임권고	제15조③제1호가	1.0	위반 행위에 관련된 임직원에 대하여|위반 사실 발견 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융정보분석원장	요구함	ACTION	임원에 대한 6개월 이내의 직무정지	제15조③제1호나	1.0	위반 행위에 관련된 임직원에 대하여|위반 사실 발견 시|6개월 이내	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융정보분석원장	요구함	ACTION	임원에 대한 문책경고	제15조③제1호다	1.0	위반 행위에 관련된 임직원에 대하여|위반 사실 발견 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융정보분석원장	요구함	ACTION	임원에 대한 주의적 경고	제15조③제1호라	1.0	위반 행위에 관련된 임직원에 대하여|위반 사실 발견 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융정보분석원장	요구함	ACTION	임원에 대한 주의	제15조③제1호마	1.0	위반 행위에 관련된 임직원에 대하여|위반 사실 발견 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융정보분석원장	요구함	ACTION	직원에 대한 면직	제15조③제2호가	1.0	위반 행위에 관련된 임직원에 대하여|위반 사실 발견 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융정보분석원장	요구함	ACTION	직원에 대한 6개월 이내의 정직	제15조③제2호나	1.0	위반 행위에 관련된 임직원에 대하여|위반 사실 발견 시|6개월 이내	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융정보분석원장	요구함	ACTION	직원에 대한 감봉	제15조③제2호다	1.0	위반 행위에 관련된 임직원에 대하여|위반 사실 발견 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융정보분석원장	요구함	ACTION	직원에 대한 견책	제15조③제2호라	1.0	위반 행위에 관련된 임직원에 대하여|위반 사실 발견 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융정보분석원장	요구함	ACTION	직원에 대한 주의	제15조③제2호마	1.0	위반 행위에 관련된 임직원에 대하여|위반 사실 발견 시	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+관계 행정기관의 장	준수함	ACTION	제15조제4항에 따른 요구	제15조⑤	1.0	정당한 사유가 없으면	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+검사를 하는 자	준수함	ACTION	검사 증표 제시 의무	제15조⑧	1.0	권한을 표시하는 증표를 지님|관계인에게 증표를 보여줌	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+검사를 하는 자	요구함	ACTION	관계인	제15조⑧	0.9	권한을 표시하는 증표를 보여줌	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제15조⑧	참조함	STRUCTURE	제15조①	제15조⑧	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제15조⑧	참조함	STRUCTURE	제15조⑥	제15조⑧	1.0		2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융거래등 정보 요구	준용함	STRUCTURE	「금융실명거래 및 비밀보장에 관한 법률」 제4조제6항 및 제4조의3제3항	제15조제9항	1.0	제7항에 따라|금융회사등의 장에게 금융거래등 정보를 요구하는 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융정보분석원장	협조함	ACTION	외국 금융감독·검사기관	제15조의2 ①	1.0	외국 금융감독·검사기관이 외국법령을 위반한 행위에 대하여 목적·범위 등을 밝혀 이 법에서 정하는 방법에 따른 감독·검사를 요청하는 경우	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+금융정보분석원장	제출함	ACTION	외국 금융감독·검사기관	제15조의2 ①	1.0	상호주의 원칙에 따라|감독·검사자료를 제공	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+금융정보분석원장이 외국 금융감독ㆍ검사기관에 제공하는 감독ㆍ검사자료	조건임	LOGICAL	외국 금융감독ㆍ검사기관에 제공된 감독ㆍ검사자료가 제공된 목적 외의 다른 용도로 사용되지 아니할 것	제15조의2②제1호	1.0	목적 외 사용 금지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융정보분석원장이 외국 금융감독ㆍ검사기관에 제공하는 감독ㆍ검사자료	조건임	LOGICAL	감독ㆍ검사자료 및 그 제공사실의 비밀이 유지될 것	제15조의2②제2호	1.0	비밀 유지	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+감독ㆍ검사자료 및 그 제공사실의 비밀 유지 의무	예외로함	LOGICAL	감독ㆍ검사자료가 제공된 목적 범위에서 외국법령에 따른 처분 또는 그에 상응하는 절차에 사용되는 경우	제15조의2②제2호 단서	1.0	외국법령에 따른 처분 또는 상응하는 절차 사용 시 비밀유지 예외	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제15조의2제1항에 따른 감독ㆍ검사	준용함	STRUCTURE	제15조제7항	제15조의2제3항	1.0	개정 2020. 3. 24.|본조신설 2019. 1. 15.|제11조의2에서 이동 <2020. 3. 24.>	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융정보분석원장	통보함	REPORT	해당 금융회사등의 장	제15조의3①	1.0	퇴임한 임원 또는 퇴직한 직원이 재임/재직 중이었더라면 제15조제3항에 해당하는 조치를 받았을 것으로 인정되는 경우|조치의 내용	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등의 장	통보함	REPORT	퇴임ㆍ퇴직한 해당 임직원	제15조의3②	1.0	제1항에 따른 조치 내용	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등의 장	준수함	ACTION	퇴임ㆍ퇴직한 해당 임직원에 대한 조치 내용의 기록ㆍ유지	제15조의3②	1.0	기록 및 유지 의무	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융정보분석원장	위임함	STRUCTURE	한국은행총재, 금융감독원장 또는 대통령령으로 정하는 자	제15조의3 제3항	1.0	대통령령으로 정하는 바에 따라|제15조의3 제1항에 따른 통보 업무 위탁	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+한국은행총재, 금융감독원장 또는 대통령령으로 정하는 자	요구함	ACTION	제15조의3 제1항에 따른 통보	제15조의3 제3항	0.9	금융정보분석원장으로부터 위탁받아 수행	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제4조제5항 또는 제13조제3항의 요건에 해당하지 아니함에도 불구하고 직권을 남용하여 금융회사등이 보존하는 관련 자료를 열람ㆍ복사하거나 금융회사등의 장에게 금융거래등 관련 정보 또는 자료의 제공을 요구한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제16조제1호	1.0	직권남용|요건 미충족|금융회사등이 보존하는 관련 자료 열람·복사|금융회사등의 장에게 금융거래등 관련 정보 또는 자료의 제공 요구	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제4조제5항 또는 제13조제3항의 요건에 해당하지 아니함에도 불구하고 직권을 남용하여 금융회사등이 보존하는 관련 자료를 열람ㆍ복사하거나 금융회사등의 장에게 금융거래등 관련 정보 또는 자료의 제공을 요구한 자	위반함	SANCTION	제4조제5항 또는 제13조제3항	제16조제1호	0.9	요건 미충족 상태에서의 직권남용	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제12조제1항을 위반하여 직무와 관련하여 알게 된 특정금융거래정보, 제5조의3에 따라 제공받은 정보, 제13조에 따라 제공받은 정보 또는 자료 및 제15조제7항에 따라 제공받은 정보를 다른 사람에게 제공 또는 누설하거나 그 목적 외의 용도로 사용한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제16조	1.0	제12조제1항 위반|직무 관련 정보의 제공 또는 누설|정보의 목적 외 용도 사용	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특정금융거래정보, 제5조의3에 따라 제공받은 정보, 제13조에 따라 제공받은 정보 또는 자료 및 제15조제7항에 따라 제공받은 정보를 제공할 것을 요구하거나 목적 외의 용도로 사용할 것을 요구한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제16조	1.0	정보 제공 요구|목적 외 용도 사용 요구	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제12조제1항을 위반하여 제10조제8항의 정보분석심의회에서 알게 된 사항을 다른 사람에게 제공 또는 누설하거나 그 목적 외의 용도로 사용한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제16조	1.0	제12조제1항 위반|제10조제8항 정보분석심의회 정보|제공 또는 누설|목적 외 용도 사용	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제12조제1항을 위반하여 제10조제8항의 정보분석심의회에서 알게 된 사항을 다른 사람에게 제공 또는 누설하거나 그 목적 외의 용도로 사용할 것을 요구한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제16조	1.0	제12조제1항 위반|제10조제8항 정보분석심의회 정보|제공 요구|목적 외 용도 사용 요구	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제7조제1항을 위반하여 신고를 하지 아니하고 가상자산거래를 영업으로 한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제17조 ①	1.0	거짓이나 그 밖의 부정한 방법으로 신고를 하고 가상자산거래를 영업으로 한 자 포함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제7조제2항을 위반하여 변경신고를 하지 아니한 자(거짓이나 그 밖의 부정한 방법으로 변경신고를 한 자를 포함한다)	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제17조제2항	1.0	제7조제2항 위반|변경신고 미이행|부정한 방법으로 변경신고	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제4조제1항 및 제4조의2제1항ㆍ제2항에 따른 보고를 거짓으로 한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제17조제3항제1호	1.0	보고를 거짓으로 함	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제4조제6항을 위반한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제17조제3항제2호	1.0	제4조제6항 위반	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제16조 및 제17조에 규정된 죄를 범한 자	처벌대상임	SANCTION	징역과 벌금의 병과	제18조	1.0	징역과 벌금 병과 가능	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제5조제1항을 위반하여 같은 항 각 호에 따른 조치를 하지 아니한 자	과태료대상임	SANCTION	1억원 이하의 과태료	제20조 ① 1	1.0	제5조제1항 위반|조치 미이행	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제5조의2제1항제2호를 위반하여 확인 조치를 하지 아니한 자	과태료대상임	SANCTION	1억원 이하의 과태료	제20조 ① 2	1.0	제5조의2제1항제2호 위반|확인 조치 미이행	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제8조를 위반하여 조치를 하지 아니한 자	과태료대상임	SANCTION	1억원 이하의 과태료	제20조 ① 3	1.0	제8조 위반|조치 미이행	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제15조제1항부터 제3항까지 또는 제6항에 따른 명령ㆍ지시ㆍ검사에 따르지 아니하거나 이를 거부ㆍ방해 또는 기피한 자	과태료대상임	SANCTION	1억원 이하의 과태료	제20조 ① 4	1.0	제15조제1항부터 제3항까지 또는 제6항 위반|명령·지시·검사 불이행|거부·방해·기피	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제4조제1항제1호ㆍ제2호 또는 제4조의2제1항ㆍ제2항을 위반하여 보고를 하지 아니한 자	과태료대상임	SANCTION	3천만원 이하의 과태료	제20조②제1호	1.0	보고 미이행	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제5조의2제1항제1호를 위반하여 확인 조치를 하지 아니한 자	과태료대상임	SANCTION	3천만원 이하의 과태료	제20조②제2호	1.0	확인 조치 미이행	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제5조의4제1항을 위반하여 자료 및 정보를 보존하지 아니한 자	과태료대상임	SANCTION	3천만원 이하의 과태료	제20조②제3호	1.0	자료 및 정보 보존 미이행	2026-07-05	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0

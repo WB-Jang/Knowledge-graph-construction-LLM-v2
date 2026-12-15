@@ -1,0 +1,569 @@
+﻿subject,relation,relation_category,object,article_number,confidence,concepts,created_at,pipeline_version,generator_model,evaluator_model,eval_score,retry_count
+도로법,정함,LOGICAL,"도로망의 계획수립, 도로 노선의 지정, 도로공사의 시행, 도로의 시설 기준, 도로의 관리ㆍ보전 및 비용 부담 등에 관한 사항",제1조,,국민이 안전하고 편리하게 이용할 수 있는 도로의 건설|공공복리의 향상에 이바지함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로,정의함,LOGICAL,"차도, 보도, 자전거도로, 측도, 터널, 교량, 육교 등 대통령령으로 정하는 시설",제2조 제1호,,대통령령으로 정하는 시설로 구성됨,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로,구성함,LOGICAL,제10조에 열거된 시설,제2조 제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로,구성함,LOGICAL,도로의 부속물,제2조 제1호,,도로의 부속물을 포함함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로의 부속물,정의함,LOGICAL,"도로관리청이 도로의 편리한 이용과 안전 및 원활한 도로교통의 확보, 그 밖에 도로의 관리를 위하여 설치하는 시설 또는 공작물",제2조 제2호,,도로관리청이 설치함|도로의 편리한 이용과 안전 및 원활한 도로교통의 확보 및 도로의 관리를 목적함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+도로관리청,설치함,ACTION,도로의 부속물(시설 또는 공작물),제2조 제2호,,"도로의 편리한 이용과 안전 및 원활한 도로교통의 확보, 그 밖에 도로의 관리를 위하여",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+도로의 부속물,구성함,LOGICAL,"도로이용 지원시설(주차장, 버스정류시설, 휴게시설 등)",제2조 제2호 가목,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+도로의 부속물,구성함,LOGICAL,"도로안전시설(시선유도표지, 중앙분리대, 과속방지시설, 방호울타리 등)",제2조 제2호 나목,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+도로의 부속물,구성함,LOGICAL,"도로관리시설(통행료 징수시설, 도로관제시설, 도로관리사업소 등)",제2조 제2호 다목,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+도로의 부속물,구성함,LOGICAL,교통관리시설(도로표지 및 교통량 측정시설 등),제2조 제2호 라목,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+도로의 부속물,구성함,LOGICAL,"도로부대시설(낙석방지시설, 제설시설, 식수대 등)",제2조 제2호 마목,,도로에서의 재해 예방 및 구조 활동|도로환경의 개선·유지 등을 위한 시설,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+도로의 부속물,구성함,LOGICAL,대통령령으로 정하는 시설,제2조 제2호 바목,,도로의 기능 유지 등을 위한 시설,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+국가도로망,정의함,LOGICAL,"제10조 각 호에 따른 고속국도와 일반국도, 지방도 등이 상호 유기적인 기능을 발휘할 수 있도록 체계적으로 구성한 도로망",제2조 제3호,,도로법 용어 정의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국가간선도로망,정의함,LOGICAL,전국적인 도로망의 근간이 되는 노선으로서 제10조제1호에 따른 고속국도와 제10조제2호에 따른 일반국도,제2조 제4호,,전국적인 도로망의 근간,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제2조 제6호,정의함,LOGICAL,도로구역,제2조 제6호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로구역,구성함,LOGICAL,도로를 구성하는 일단의 토지,제2조 제6호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로구역,조건임,LOGICAL,제25조에 따라 결정된 구역,제2조 제6호,,제25조에 따라 결정됨,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로공사,정의함,LOGICAL,"도로의 신설, 확장, 개량 및 보수 등을 하는 공사",제2조 제7호,,도로의 신설|도로의 확장|도로의 개량|도로의 보수 등,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+도로의 유지ㆍ관리,정의함,LOGICAL,도로의 기능을 유지하기 위하여 필요한 일반적인 도로관리(경미한 도로의 보수 공사 등을 포함한다) 활동,제2조제8호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국가,요구함,ACTION,"도로망의 건설, 관리 및 안전 등에 대한 종합적인 계획 수립 및 시책 마련·추진",제3조제1항,,도로망의 건설|도로망의 관리|도로망의 안전,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리청,요구함,ACTION,도로에 관한 계획 수립 및 도로 건설·관리 시 고려사항,제3조②,,도로에 관한 계획을 수립하거나 도로를 건설 또는 관리할 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로관리청,요구함,ACTION,"사회적 갈등 예방을 위한 주민, 관계 전문가, 이해관계인 등의 의견 반영",제3조②제1호,,"도로에 관한 계획을 수립하거나 도로를 건설 또는 관리할 때|사회적 갈등을 예방하기 위하여|주민, 관계 전문가, 이해관계인 등의 의견을 충분히 반영",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로관리청,요구함,ACTION,환경에 미치는 영향 최소화,제3조②제2호,,도로에 관한 계획을 수립하거나 도로를 건설 또는 관리할 때|환경에 미치는 영향을 최소화,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로관리청,요구함,ACTION,도로의 상태의 적정 유지,제3조②제3호,,도로에 관한 계획을 수립하거나 도로를 건설 또는 관리할 때|도로의 상태가 적정하게 유지되도록 할 것,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로관리청,요구함,ACTION,도로 기능과 주변지역 토지 이용의 조화 및 도로의 지속가능성 확보,제3조②제4호,,도로에 관한 계획을 수립하거나 도로를 건설 또는 관리할 때|도로 기능과 주변지역의 토지 이용이 조화를 이루도록 함|도로의 지속가능성을 확보,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로관리청,요구함,ACTION,지역공동체의 최대한 보전,제3조②제5호,,도로에 관한 계획을 수립하거나 도로를 건설 또는 관리할 때|지역공동체를 최대한 보전,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로관리청,요구함,ACTION,안전하고 편리한 도로 이용을 위한 도로교통정보체계 구축,제3조②제6호,,도로에 관한 계획을 수립하거나 도로를 건설 또는 관리할 때|안전하고 편리한 도로 이용을 위한 도로교통정보체계를 구축,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+"도로를 구성하는 부지, 옹벽, 그 밖의 시설물",제한함,ACTION,사권,제4조,,사권의 행사 제한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+소유권의 이전 또는 저당권의 설정,예외로함,LOGICAL,사권의 행사 제한,제4조,,사권을 행사할 수 있는 예외 사유,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,준수함,ACTION,국토종합계획,제5조제2항제1호,,조화를 이루도록 수립,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국가도로망종합계획,준수함,ACTION,국가기간교통망계획,제5조제2항제2호,,조화를 이루도록 수립,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국가도로망종합계획,준수함,ACTION,지방시대 종합계획,제5조제2항제3호,,조화를 이루도록 수립,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국가도로망종합계획,구성함,LOGICAL,도로의 현황 및 도로교통 여건 변화 전망에 관한 사항,제5조제3항제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,구성함,LOGICAL,도로 정책의 기본 목표 및 추진 방향,제5조제3항제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,구성함,LOGICAL,도로의 환경친화적 건설 및 지속가능성 확보에 관한 사항,제5조제3항제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,구성함,LOGICAL,도로시설의 안전 확보에 관한 사항,제5조제3항제3의2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,구성함,LOGICAL,사회적 갈등의 발생을 예방하기 위한 주민 참여에 관한 사항,제5조제3항제4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,구성함,LOGICAL,"도로 자산의 효율적 활용을 통한 도로의 가치 제고, 이용편의 증진에 관한 사항",제5조제3항제5호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,구성함,LOGICAL,첨단기술을 적용한 도로 구축 등 도로 관련 연구 및 기술개발에 관한 사항,제5조제3항제6호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,구성함,LOGICAL,국가간선도로망의 구성 및 건설에 관한 사항,제5조제3항제7호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,구성함,LOGICAL,국가간선도로망의 건설 및 관리에 필요한 재원 확보의 기본방향과 투자의 개략적인 우선순위에 관한 사항,제5조제3항제8호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,구성함,LOGICAL,국가간선도로망의 국제적 연계에 관한 사항,제5조제3항제9호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,구성함,LOGICAL,지역균형 발전을 위한 도로망 구축에 관한 사항,제5조제3항제9의2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국가도로망종합계획,구성함,LOGICAL,그 밖에 국가간선도로망의 건설ㆍ관리ㆍ이용에 관한 사항으로서 대통령령으로 정하는 사항,제5조제3항제10호,,대통령령으로 정하는 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국토교통부장관,공시함,ACTION,국가도로망종합계획의 주요 내용,제5조⑤,,지체 없이|관보,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부장관,통보함,REPORT,"관계 중앙행정기관의 장, 시ㆍ도지사, 시장ㆍ군수ㆍ구청장",제5조⑤,,지체 없이|국가도로망종합계획,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부장관,점검함,ACTION,국가도로망종합계획,제5조⑥,,5년마다|타당성 검토,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+국토교통부장관,시정함,ACTION,국가도로망종합계획,제5조⑥,,필요하면|변경,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+국가도로망종합계획의 변경,준용함,STRUCTURE,제5조제4항 및 제5항의 규정,제5조제7항,,이미 수립된 종합계획을 변경하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 경미한 사항의 변경,제외함,LOGICAL,제5조제4항 및 제5항의 규정,제5조제7항,,경미한 사항을 변경하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+건설ㆍ관리계획,준수함,ACTION,종합계획,제6조②,,부합성,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로건설·관리계획,구성함,LOGICAL,도로 건설·관리의 목표 및 방향,제6조제3항제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로건설·관리계획,구성함,LOGICAL,"개별 도로 건설사업의 개요, 사업기간 및 우선 순위",제6조제3항제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로건설·관리계획,구성함,LOGICAL,"도로의 관리, 도로 및 도로 자산의 활용·운용에 관한 사항",제6조제3항제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로건설·관리계획,구성함,LOGICAL,도로의 건설·관리 등에 필요한 비용과 그 재원의 확보에 관한 사항,제6조제3항제4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로건설·관리계획,구성함,LOGICAL,도로 주변 환경의 보전·관리에 관한 사항 및 지역공동체 보전에 관한 사항,제6조제3항제5호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로건설·관리계획,구성함,LOGICAL,도로의 경관(景觀) 제고에 관한 사항,제6조제3항제6호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로건설·관리계획,구성함,LOGICAL,도로교통정보체계의 구축·운영에 관한 사항,제6조제3항제7호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로건설·관리계획,구성함,LOGICAL,도로관리청이 도로의 체계적인 건설·관리를 위하여 필요하다고 인정하는 사항,제6조제3항제8호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,절차를따름,ACTION,도로정책심의위원회,제6조⑤,,도로건설ㆍ관리계획 수립 시|제9조에 따른 도로정책심의위원회의 심의를 거침,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+시ㆍ도지사,협조함,REPORT,국토교통부장관,제6조⑤,,도로건설ㆍ관리계획 수립 시|국토교통부장관과 협의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+시장ㆍ군수ㆍ구청장,협조함,REPORT,특별시장ㆍ광역시장 또는 도지사,제6조⑤,,도로건설ㆍ관리계획 수립 시|특별시장ㆍ광역시장 또는 도지사와 협의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,요구함,ACTION,도로의 재산적 가치 조사ㆍ평가,제6조⑥,,국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리청,요구함,ACTION,도로의 재산적 가치 조사ㆍ평가 결과의 건설ㆍ관리계획 반영,제6조⑥,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리청,요구함,ACTION,관련 자료의 체계적 관리,제6조⑥,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로의 재산적 가치에 대한 조사ㆍ평가,조건임,LOGICAL,국가회계기준,제6조⑥,,「국가회계법」 제11조에 따른 국가회계기준에 적합하여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리청,공시함,ACTION,건설ㆍ관리계획,제6조⑦,,국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+건설ㆍ관리계획의 변경,준용함,STRUCTURE,제6조제5항 및 제6조제7항,제6조제8항,,이미 수립된 계획의 변경 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+대통령령으로 정하는 경미한 사항의 변경,제외함,LOGICAL,제6조제5항 및 제6조제7항,제6조제8항,,경미한 사항의 변경인 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+국토교통부장관,요구함,ACTION,건설ㆍ관리계획의 조정,제7조①,,행정청 간에 다른 의견이 있을 경우|관련 행정청의 신청을 받거나|직권으로|시도ㆍ군도 및 구도에 대한 건설ㆍ관리계획은 제외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+건설ㆍ관리계획의 조정,조건임,LOGICAL,행정청 간에 다른 의견이 있을 경우,제7조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+건설ㆍ관리계획의 조정,제외함,LOGICAL,시도ㆍ군도 및 구도에 대한 건설ㆍ관리계획,제7조①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+건설ㆍ관리계획의 조정,근거함,STRUCTURE,제6조,제7조①,,행정청이 수립한 건설ㆍ관리계획에 대하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국토교통부장관,통보함,REPORT,해당 행정청,제7조제3항,,미리|제1항에 따라 직권으로 건설ㆍ관리계획을 조정하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+행정청,공시함,ACTION,건설ㆍ관리계획의 변경 내용 등,제7조④,,제7조제1항에 따른 조정을 거쳐 건설ㆍ관리계획이 변경된 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+건설ㆍ관리계획의 조정에 필요한 사항,정함,LOGICAL,대통령령,제7조⑤,,제1항부터 제4항까지에서 규정한 사항 외의 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,요구함,ACTION,대도시권 교통혼잡도로 개선사업계획,제8조제1항,,"5년마다|권역별로|대도시권의 주요 간선도로로서 교통 혼잡의 해소, 물류의 원활한 흐름을 위하여 개선사업의 시행이 필요한 구간의 도로(대도시권 교통혼잡도로)",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대도시권 교통혼잡도로,정의함,LOGICAL,"시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장이 도로관리청인 도로 중 대도시권의 주요 간선도로로서 교통 혼잡의 해소, 물류의 원활한 흐름을 위하여 개선사업의 시행이 필요한 구간의 도로",제8조제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대도시권 교통혼잡도로 개선사업계획,구성함,LOGICAL,대도시권 교통혼잡도로 개선사업의 목표,제8조②제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대도시권 교통혼잡도로 개선사업계획,구성함,LOGICAL,개선사업 대상 도로,제8조②제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대도시권 교통혼잡도로 개선사업계획,구성함,LOGICAL,연차별 개선사업 계획,제8조②제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대도시권 교통혼잡도로 개선사업계획,구성함,LOGICAL,개선사업의 시행을 위한 총투자 규모,제8조②제4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대도시권 교통혼잡도로 개선사업계획,구성함,LOGICAL,개선사업의 시행에 필요한 재원의 조달방안,제8조②제5호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대도시권 교통혼잡도로 개선사업계획,구성함,LOGICAL,대통령령으로 정하는 사항,제8조②제6호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,대도시권 교통혼잡도로의 선정 기준 및 관리 방법 등에 관한 필요한 사항,제8조 제5항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+이미 수립된 사업계획의 변경,준용함,STRUCTURE,제8조제3항,제8조⑥,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제8조제3항,제외함,LOGICAL,대통령령으로 정하는 경미한 사항의 변경,제8조⑥,,대통령령으로 정하는 경미한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+국토교통부장관,구성함,LOGICAL,도로정책심의위원회,제9조①,,도로정책에 관한 사항 심의를 위한 설치,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로정책심의위원회,정의함,LOGICAL,종합계획의 수립 및 변경에 관한 사항,제9조①,,제1호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로정책심의위원회,정의함,LOGICAL,건설ㆍ관리계획의 수립 및 변경에 관한 사항,제9조①,,제2호|국토교통부장관이 수립하는 계획,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로정책심의위원회,정의함,LOGICAL,건설ㆍ관리계획의 조정에 관한 사항,제9조①,,제3호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로정책심의위원회,정의함,LOGICAL,대도시권 교통혼잡도로 개선사업계획의 수립 및 변경에 관한 사항,제9조①,,제4호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로정책심의위원회,정의함,LOGICAL,도로의 노선 지정에 관한 사항,제9조①,,제5호|국토교통부장관이 지정ㆍ고시하는 도로,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로정책심의위원회,정의함,LOGICAL,유료도로의 통행료 조정에 관한 사항,제9조①,,제6호|국가가 관리하는 유료도로,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로정책심의위원회,정의함,LOGICAL,장기 지연 도로 관련 사업의 재평가에 관한 사항,제9조①,,제7호|대통령령으로 정하는 요건에 해당하는 도로 관련 사업,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로정책심의위원회,정의함,LOGICAL,중요한 도로정책 사항,제9조①,,제8호|국토교통부장관이 심의를 요청하는 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+국토교통부장관,요구함,ACTION,도로정책심의위원회 위원장 및 부위원장,제9조제3항,,지명,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,도로정책심의위원회의 구성·운영 및 그 밖에 필요한 사항,제9조⑥,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로의 종류와 등급,구성함,LOGICAL,도로의 종류,제10조,,다음 각 호와 같음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+도로의 종류와 등급,구성함,LOGICAL,도로의 등급,제10조,,다음 각 호에 열거한 순서와 같음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+도로의 종류,정함,LOGICAL,시도,제10조,,제5호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+도로의 종류,정의함,LOGICAL,군도,제10조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,고속국도 또는 일반국도의 지선의 지정 기준에 관한 사항,제13조제2항,,제13조제1항에서 정한 것 외의 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지선,구성함,LOGICAL,고속국도 또는 일반국도,제13조제3항,,연결되는 주된 도로의 종류에 따라 결정,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부장관,정함,LOGICAL,주된 도로의 범위,제13조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도지사 또는 특별자치도지사,공고함,ACTION,지방도,제15조 ①,,도(道) 또는 특별자치도의 관할구역 내 도로 노선 대상|해당 지역의 간선도로망을 이루는 도로,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+지방도,구성함,LOGICAL,도청 소재지에서 시청 또는 군청 소재지에 이르는 도로,제15조 ① 1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+지방도,구성함,LOGICAL,시청 또는 군청 소재지를 연결하는 도로,제15조 ① 2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+지방도,구성함,LOGICAL,도 또는 특별자치도에 있거나 해당 도 또는 특별자치도와 밀접한 관계에 있는 공항ㆍ항만ㆍ역을 연결하는 도로,제15조 ① 3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+지방도,구성함,LOGICAL,도 또는 특별자치도에 있는 공항ㆍ항만 또는 역에서 해당 도 또는 특별자치도와 밀접한 관계가 있는 고속국도ㆍ일반국도 또는 지방도를 연결하는 도로,제15조 ① 4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+지방도,구성함,LOGICAL,도 또는 특별자치도의 개발을 위하여 특히 중요한 도로,제15조 ① 5호,,제1호부터 제4호까지의 규정에 따른 도로 외의 도로,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+"고속국도, 일반국도, 지선 및 국가지원지방도의 노선 지정ㆍ고시",공고함,ACTION,관보,제19조 ①,,제11조부터 제13조까지 및 제15조제2항에 따른 노선,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"특별시도ㆍ광역시도, 지방도, 시도, 군도 및 구도의 노선 지정ㆍ고시",공고함,ACTION,해당 지방자치단체의 공보,제19조 ①,,"제14조, 제15조제1항 및 제16조부터 제18조까지의 규정에 따른 노선",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제1항에 따른 도로 노선의 지정·고시,구성함,LOGICAL,노선번호,제19조 제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제1항에 따른 도로 노선의 지정·고시,구성함,LOGICAL,노선명,제19조 제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제1항에 따른 도로 노선의 지정·고시,구성함,LOGICAL,"기점, 종점",제19조 제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제1항에 따른 도로 노선의 지정·고시,구성함,LOGICAL,주요 통과지,제19조 제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제1항에 따른 도로 노선의 지정·고시,구성함,LOGICAL,그 밖에 필요한 사항,제19조 제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국토교통부장관,협조함,REPORT,관계 중앙행정기관의 장,제19조제3항,,도로 노선의 지정ㆍ고시를 하는 경우|협의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,절차를따름,ACTION,위원회,제19조제3항,,도로 노선의 지정ㆍ고시를 하는 경우|위원회의 심의를 거침,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+시ㆍ도지사,제출함,ACTION,국토교통부장관,제20조②,,제1항에 따른 협의가 성립되지 아니한 경우|재정 신청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+시장ㆍ군수 또는 구청장,제출함,ACTION,특별시장ㆍ광역시장 또는 도지사,제20조②,,제1항에 따른 협의가 성립되지 아니한 경우|재정 신청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+도로 노선을 지정한 행정청,공고함,ACTION,도로 노선 지정 사실,제20조④,,해당 지방자치단체의 공보,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+도로 노선 지정 사실의 고시,조건임,LOGICAL,제1항에 따른 협의 또는 제2항에 따른 재정,제20조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국토교통부장관 또는 행정청,공시함,ACTION,도로 노선의 변경 또는 폐지 사실,제21조제3항,,국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부령,정함,LOGICAL,제21조의2제1항 및 제2항에 따른 도로 노선 지정등의 기준 및 절차,제21조의2제5항,,그 밖에 필요한 사항 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+서로 다른 종류의 도로 노선이 중복되는 도로의 구간,준용함,STRUCTURE,상급도로에 관한 규정,제22조제1항,,도로 노선 중복 구간,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상급도로,정의함,LOGICAL,제10조 각 호에 따른 도로의 순위를 기준으로 해당 도로보다 높은 순위의 도로,제22조제1항,,도로의 순위 기준,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제24조 제2항에 따른 재정,간주함,LOGICAL,제24조 제1항에 따른 협의,제24조 ③,,재정이 있으면 협의가 있는 것으로 봄,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+관계 행정청,공고함,ACTION,제24조제1항에 따른 협의 내용 및 제24조제2항에 따른 재정 내용,제24조제4항,,협의 또는 재정 내용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상급도로관리청,권한을가짐,ACTION,하급도로의 접속구간 또는 연결구간의 도로구역의 결정ㆍ변경 또는 폐지,제25조②,,제10조 각 호에 따른 도로의 순위를 기준으로 해당 도로보다 낮은 순위의 도로,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+상급도로관리청,요구함,ACTION,하급도로관리청,제25조②,,미리 하급도로의 도로관리청의 동의를 받아야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로관리청,공시함,ACTION,"도로구역 결정·변경 또는 폐지 사항(사유, 위치, 면적 등)",제25조 ③,,제1항 또는 제2항에 따라 도로구역을 결정·변경 또는 폐지한 경우|대통령령으로 정하는 사항을 구체적으로 밝힘|국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+도로관리청,허용함,ACTION,도로구역 결정 도면,제25조 ③,,일반인이 열람할 수 있도록 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+도로관리청,공고함,ACTION,"도로구역의 결정·변경 또는 폐지 관련 사항(주소, 도면, 면적 등)",제26조①,,제25조에 따른 도로구역 결정·변경 또는 폐지 시|미리|대통령령으로 정하는 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,요구함,ACTION,주민 및 관계 전문가 등의 의견,제26조①,,제25조에 따른 도로구역 결정·변경 또는 폐지 시|미리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 경미한 사항의 변경,예외로함,LOGICAL,도로관리청의 주민 및 관계 전문가 등의 의견청취 의무,제26조①,,도로구역의 결정·변경 또는 폐지 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,"제26조제1항에 따른 공고, 주민 및 관계 전문가 등의 의견청취에 필요한 사항",제26조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+재해 복구 또는 재난 수습에 필요한 응급조치를 위하여 하는 행위,예외로함,LOGICAL,제27조제1항에 따른 도로구역 및 도로구역 예정지에서의 행위 허가,제27조②,,허가를 받지 아니하고 할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 행위,예외로함,LOGICAL,제27조제1항에 따른 도로구역 및 도로구역 예정지에서의 행위 허가,제27조②,,허가를 받지 아니하고 할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+허가권자,요구함,ACTION,제1항에 따른 허가를 받지 아니하고 행위를 한 자,제27조⑥,,원상회복 명령,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+허가권자,권한을가짐,ACTION,원상회복 명령을 받은 자 중 원상회복을 이행하지 아니하는 자,제27조⑥,,「행정대집행법」에 따른 대집행 권한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제27조제1항에 따른 허가,간주함,LOGICAL,「국토의 계획 및 이용에 관한 법률」 제56조에 따른 허가,제27조제7항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+제27조제1항에 따른 허가,준용함,STRUCTURE,「국토의 계획 및 이용에 관한 법률」 제57조부터 제60조까지 및 제62조,제27조제7항,,도로법에서 규정한 것을 제외함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+도로관리청,요구함,ACTION,토지ㆍ건물 또는 토지에 정착한 물건의 소유권이나 그 밖의 권리를 가진 자 및 구분지상권의 설정이나 이전을 위한 협의,제28조②,,제1항에 따른 도로구역(입체적 도로구역) 지정 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+입체적 도로구역 지정,조건임,LOGICAL,지상의 공간에 대한 협의,제28조②,,협의가 이루어지지 아니하면 지정할 수 없음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+협의의 내용에 포함되어야 할 사항,정함,LOGICAL,대통령령,제28조②,,소유권이나 그 밖의 권리|구분지상권의 범위 등,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대법원,정함,LOGICAL,토지의 사용에 관한 구분지상권의 등기절차,제28조⑤,,대법원규칙으로 정함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,준수함,ACTION,제25조에 따른 도로구역의 결정 또는 변경,제29조제1항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+관계 행정기관의 장과 협의한 사항,간주함,LOGICAL,각 호의 인·허가등,제29조제1항,,도로관리청이 제25조에 따라 도로구역을 결정하거나 변경한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로구역의 결정·변경 고시,공고함,ACTION,각 호의 인·허가등,제29조제1항,,해당 인·허가등을 고시하거나 공고한 것으로 봄,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제29조제1항 각 호의 인·허가등,구성함,LOGICAL,의제되는 인·허가등 목록,제29조제1항,,"1. 공유수면 관리 및 매립에 관한 법률 제8조, 제17조, 제28조 관련 사항|2. 광업법 제24조, 제34조 관련 사항|3. 군사기지 및 군사시설 보호법 제13조 관련 사항|4. 국토의 계획 및 이용에 관한 법률 제30조, 제56조, 제81조제2항, 제88조 관련 사항|5. 농어촌도로 정비법 제5조 관련 사항|6. 농지법 제34조 관련 사항|7. 도시공원 및 녹지 등에 관한 법률 제24조제1항, 제27조제1항 관련 사항|8. 매장유산 보호 및 조사에 관한 법률 제8조 관련 사항|9. 사방사업법 제14조, 제20조 관련 사항|10. 산림자원의 조성 및 관리에 관한 법률 제36조제1항·제5항, 산림보호법 제9조제1항·제2항제1호·제2호, 제11조제1항제1호 관련 사항|11. 산업입지 및 개발에 관한 법률 제12조 관련 사항|12. 산지관리법 제8조, 제14조, 제15조, 제15조의2, 제25조 관련 사항|13. 소하천정비법 제10조, 제14조 관련 사항|14. 자연공원법 제23조 관련 사항|15. 장사 등에 관한 법률 제27조제1항 관련 사항|16. 제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 제355조제3항 관련 사항|17. 초지법 제23조 관련 사항|18. 하천법 제30조, 제33조 관련 사항",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+관계 행정기관의 장,협조함,REPORT,도로관리청,제29조 제3항,,제2항에 따라 협의를 요청받은 경우|제1항 각 호의 법률에 규정된 인ㆍ허가등의 기준에 따름|의견 제출 및 협의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제29조제1항부터 제3항까지에서 규정한 사항 외의 인ㆍ허가등 의제의 기준ㆍ효과 및 처리기준의 통합 고시,준용함,STRUCTURE,「행정기본법」 제24조부터 제26조까지,제29조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제29조제1항부터 제3항까지에서 규정한 사항 외의 인ㆍ허가등 의제의 기준ㆍ효과 및 처리기준의 통합 고시,준용함,STRUCTURE,「행정절차법」 제20조제2항,제29조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+"「행정절차법」 제20조제2항 중 ""처분기준""",간주함,LOGICAL,"""처리기준""",제29조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+"「행정절차법」 제20조제2항 중 ""공표""",간주함,LOGICAL,"""고시""",제29조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+도로관리청,허용함,ACTION,도로의 부속물,제30조 ①,,도로의 효용을 훼손하지 않는 범위|도로 이용자의 편의 증진을 위해|도로구역 내 설치 및 운영 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,허용함,ACTION,공원시설,제30조 ①,,도로의 효용을 훼손하지 않는 범위|도로 이용자의 편의 증진을 위해|도로구역 내 설치 및 운영 가능|「도시공원 및 녹지 등에 관한 법률」 제2조제4호에 따른 시설,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,허용함,ACTION,재활용시설,제30조 ①,,도로의 효용을 훼손하지 않는 범위|도로 이용자의 편의 증진을 위해|도로구역 내 설치 및 운영 가능|「자원의 절약과 재활용촉진에 관한 법률」 제2조제10호에 따른 시설,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,허용함,ACTION,생활체육시설,제30조 ①,,도로의 효용을 훼손하지 않는 범위|도로 이용자의 편의 증진을 위해|도로구역 내 설치 및 운영 가능|「체육시설의 설치ㆍ이용에 관한 법률」 제6조에 따른 시설,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,허용함,ACTION,대통령령으로 정하는 기타 시설,제30조 ①,,도로의 효용을 훼손하지 않는 범위|도로 이용자의 편의 증진을 위해|도로구역 내 설치 및 운영 가능|도로의 효용 증진과 공공목적을 위하여 필요한 시설,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,요구함,ACTION,교통안전시설을 설치ㆍ관리하는 자,제30조제2항,,대통령령으로 정하는 도로의 부속물을 설치ㆍ운영하려는 경우|사전 협의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,수행함,ACTION,도로공사 및 도로의 유지ㆍ관리,제31조 ①,,이 법이나 다른 법률에 특별한 규정이 있는 경우를 제외하고,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+이 법이나 다른 법률의 특별한 규정,예외로함,LOGICAL,도로관리청의 도로공사 및 도로의 유지ㆍ관리 수행,제31조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,요구함,ACTION,국가지원지방도에 대한 도로공사에 필요한 조사ㆍ설계,제31조제3항,,국가지원지방도 대상,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+특별시 또는 광역시장,요구함,ACTION,특별시 또는 광역시 안의 국가지원지방도 구간에 대한 조사ㆍ설계,제31조제3항,,특별시 또는 광역시 안의 국가지원지방도 구간 대상,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+특별시 또는 광역시장의 국가지원지방도 설계,절차를따름,ACTION,국토교통부장관의 승인,제31조제3항,,국가지원지방도의 설계에 관한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국가지원지방도 도로관리청,준수함,ACTION,국토교통부장관이 수립한 건설ㆍ관리계획,제31조④,,제6조제1항 단서에 따른 계획,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+국가지원지방도 도로관리청,준수함,ACTION,제31조제3항에 따른 조사ㆍ설계,제31조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+국가지원지방도 도로관리청,요구함,ACTION,국가지원지방도의 도로공사,제31조④,,제6조제1항 단서에 따른 건설ㆍ관리계획 및 제3항에 따른 조사ㆍ설계에 따라 시행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+국토교통부장관,권한을가짐,ACTION,관계 행정청이 하여야 하는 도로공사,제32조 ①,,필요하다고 인정하면|대통령령으로 정하는 바에 따라|스스로 시행할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제32조 ①에 따른 국토교통부장관의 도로공사 시행 권한,제외함,LOGICAL,시도ㆍ군도 및 구도에 대한 도로공사,제32조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청의 타공작물 공사시행 또는 관리,간주함,LOGICAL,도로공사 또는 도로의 유지ㆍ관리,제33조②,,제1항에 따른 타공작물 공사시행|타공작물에 대한 관리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+타공작물의 관리자,절차를따름,ACTION,도로관리청의 준공검사,제33조제3항,,도로공사를 마친 후|대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,준용함,STRUCTURE,도로법 제33조제4항,제34조제2항,,부대공사를 시행하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+도로법 제34조제2항의 적용 시 타공작물에 관한 공사,간주함,LOGICAL,부대공사,제34조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+도로법 제34조제2항의 적용 시 타공작물,간주함,LOGICAL,관련 시설,제34조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+도로관리청,요구함,ACTION,타공사의 시행자 또는 타행위를 한 자,제35조 ①,,타공사 또는 타행위로 인하여 도로공사가 필요하게 된 경우|해당 타공사의 시행자나 타행위를 한 자에게 도로공사를 시행하게 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,권한을가짐,ACTION,도로공사 직접 시행,제35조 ①,,타공사 또는 타행위로 인하여 도로공사가 필요하게 된 경우|타공사의 시행자나 타행위를 한 자의 부담으로 직접 도로공사를 시행할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제35조제2항,준용함,STRUCTURE,제33조제3항,제35조제2항,,도로관리청이 타공사의 시행자나 타행위를 한 자에게 도로공사를 시행하게 한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+타공작물의 관리자,간주함,LOGICAL,타공사의 시행자나 타행위를 한 자,제35조제2항,,제35조제2항 적용 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청의 허가를 받은 자,보고함,REPORT,도로관리청,제36조제2항,,공사착수 사실 신고|대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청의 허가를 받은 자,절차를따름,ACTION,도로관리청의 준공검사,제36조제2항,,공사를 준공하였을 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,허용함,ACTION,공공단체 또는 사인,제37조,,도로에 관하여 직접적인 이해관계가 있는 경우|대통령령으로 정하는 경미한 도로공사|도로의 유지ㆍ관리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,준수함,ACTION,제38조 제2항에 따른 관리청의 의견 청취,제38조 ③,,제2항에 따른 관리청의 의견 청취 후 도로공사 시행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+도로공사에 포함된 공공시설의 점용 및 사용,간주함,LOGICAL,관계 법률에 따른 승인ㆍ허가,제38조 ③,,도로관리청이 제2항에 따라 관리청의 의견을 듣고 도로공사를 한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+공공시설의 점용 또는 사용에 따른 점용료 또는 사용료,예외로함,LOGICAL,점용료 또는 사용료 부과,제38조 ③,,면제된 것으로 봄,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+도로관리청,통보함,REPORT,해당 시설의 관리청,제38조④,,도로공사가 끝나 제39조제1항에 따라 사용을 개시한 때|공공시설의 종류와 토지의 세목,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+공공시설,간주함,LOGICAL,해당 시설을 관리할 관리청 및 도로관리청,제38조④,,통지한 날에 각각 귀속됨,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+도로관리청,공고함,ACTION,도로 구간의 전부 또는 일부의 사용 개시 또는 폐지,제39조①,,국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+도로관리청,공시함,ACTION,도로 구간의 사용 개시 또는 폐지 도면,제39조①,,일반인이 열람할 수 있게 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+도로 구간의 사용 개시 또는 폐지,예외로함,LOGICAL,기존 도로와 중복하여 노선을 지정하였거나 변경한 중복 구간의 도로,제39조①,,공고 및 도면 열람 의무 제외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제2항에 따라 폐지되는 일반국도 구간의 도로관리청,통보함,REPORT,관할 도지사 또는 특별자치도지사,제39조제3항,,일반국도의 사용 폐지사실,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+관할 도지사 또는 특별자치도지사,절차를따름,ACTION,폐지되는 일반국도 구간에 대한 지방도로의 새로운 노선 지정 및 관리,제39조제3항,,지체 없이|지방도로 새로운 노선 지정|도로관리청으로서 관리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+도지사 또는 특별도지사,준용함,STRUCTURE,제39조제2항 및 제39조제3항,제39조제5항,,새로 건설된 지방도의 사용을 개시하면서 기존 지방도 구간에 대하여 지방도의 사용을 폐지하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제39조제5항의 적용 시 일반국도,간주함,LOGICAL,지방도,제39조제5항,,이 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제39조제5항의 적용 시 도지사,간주함,LOGICAL,시장 또는 군수,제39조제5항,,이 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제39조제5항의 적용 시 지방도,간주함,LOGICAL,시도 또는 군도,제39조제5항,,이 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,공고함,ACTION,접도구역,제40조제2항,,지체 없이|제1항에 따라 지정된 접도구역,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+도로관리청,준수함,ACTION,국토교통부령으로 정하는 접도구역 관리 방식,제40조제2항,,국토교통부령에 따름,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+누구든지,금지함,ACTION,접도구역 내 토지의 형질을 변경하는 행위,제40조제3항제1호,,접도구역 내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+누구든지,금지함,ACTION,"접도구역 내 건축물, 그 밖의 공작물을 신축ㆍ개축 또는 증축하는 행위",제40조제3항제2호,,접도구역 내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 행위,예외로함,LOGICAL,접도구역 내 금지행위,제40조제3항,,도로 구조의 파손을 가져오지 아니하는 범위|미관의 훼손을 가져오지 아니하는 범위|교통에 대한 위험을 가져오지 아니하는 범위,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,요구함,ACTION,시설등의 소유자나 점유자,제40조④,,"도로 구조나 교통안전에 대한 위험 예방을 위하여 필요할 때|상당한 기간을 정하여|시설등의 장애물 제거, 위해 방지시설 설치, 토사 제거, 배수 장애 제거 또는 방지시설 설치 조치",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+도로관리청,권한을가짐,ACTION,시설등의 소유자나 점유자에 대한 조치 명령,제40조④,,"도로 구조나 교통안전에 대한 위험 예방을 위하여 필요할 때|상당한 기간을 정하여|시설등(토지, 나무, 시설, 건축물, 그 밖의 공작물)에 대한 조치",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+시설등의 장애물 제거,조건임,LOGICAL,시설등이 시야에 장애를 주는 경우,제40조④제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+위해 제거 또는 위해 방지시설 설치,조건임,LOGICAL,시설등이 붕괴하여 도로에 위해를 끼치거나 끼칠 우려가 있는 경우,제40조④제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+토사 제거 또는 토사 쌓임 방지시설 설치,조건임,LOGICAL,도로에 토사 등이 쌓이거나 쌓일 우려가 있는 경우,제40조④제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+배수 장애 제거 또는 장애 방지시설 설치,조건임,LOGICAL,시설등으로 인하여 도로의 배수시설에 장애가 발생하거나 발생할 우려가 있는 경우,제40조④제4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+매수대상토지의 소유자,조건임,LOGICAL,접도구역이 지정될 당시부터 해당 토지를 계속 소유한 자,제41조제2항제1호,,제1항 각 호의 어느 하나에 해당하는 토지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+매수대상토지의 소유자,조건임,LOGICAL,토지의 사용ㆍ수익이 불가능하게 되기 전에 해당 토지를 취득하여 계속 소유한 자,제41조제2항제2호,,제1항 각 호의 어느 하나에 해당하는 토지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+매수대상토지의 소유자,조건임,LOGICAL,제1호 또는 제2호에 해당하는 자로부터 해당 토지를 상속받아 계속 소유한 자,제41조제2항제3호,,제1항 각 호의 어느 하나에 해당하는 토지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+매수대상토지의 소유자,요구함,ACTION,매수대상토지,제41조제2항,,매수청구 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+매수대상토지의 소유자,제출함,ACTION,상급도로관리청,제41조제3항,,상급도로의 접도구역과 하급도로의 접도구역이 중첩된 경우|제1항에 따른 매수청구,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+매수가격,구성함,LOGICAL,공시지가,제42조제3항,,매수청구 당시의 「부동산 가격공시에 관한 법률」에 따른 공시지가 기준,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+매수가격,조건임,LOGICAL,지가변동률,제42조제3항,,공시기준일부터 매수청구인에게 대금을 지급하려는 날까지의 기간 동안 대통령령으로 정하는 지가변동률 고려,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+매수가격,조건임,LOGICAL,생산자물가상승률,제42조제3항,,공시기준일부터 매수청구인에게 대금을 지급하려는 날까지의 기간 동안 대통령령으로 정하는 생산자물가상승률 고려,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+매수가격,조건임,LOGICAL,토지의 위치ㆍ형상ㆍ환경 및 이용 상황,제42조제3항,,공시기준일부터 매수청구인에게 대금을 지급하려는 날까지의 기간 동안 해당 토지의 위치ㆍ형상ㆍ환경 및 이용 상황 고려,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+매수가격,정함,LOGICAL,평가한 금액,제42조제3항,,"공시기준일부터 매수청구인에게 대금을 지급하려는 날까지의 기간 동안 지가변동률, 생산자물가상승률, 토지의 위치·형상·환경 및 이용 상황 등을 고려하여 평가",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+대통령령,정함,LOGICAL,"매수가격의 산정 방법, 매수 절차, 그 밖에 필요한 사항",제42조제5항,,제42조제1항부터 제3항까지의 규정에 따라 매수대상토지를 매수하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국가 또는 지방자치단체,요구함,ACTION,매수청구인,제43조 제3항,,제2항 본문에 따라 부담하여야 하는 감정평가 비용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+국가 또는 지방자치단체,징수함,ACTION,매수청구인이 내지 아니한 감정평가 비용,제43조 제3항,,국세 또는 지방세 체납처분의 예에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로관리청,통보함,REPORT,매수청구인,제43조④,,제2항에 따라 감정평가 절차를 진행할 경우|감정평가가 시작됨을|사전에,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,허용함,ACTION,접도구역에 있는 토지 및 그 정착물의 매수,제44조①,,접도구역을 지정한 목적을 달성하기 위하여 필요 시|소유자와 협의하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+매수한 토지 및 그 정착물의 귀속,준용함,STRUCTURE,제42조제4항,제44조①,,이 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+매수가격의 산정 시기ㆍ방법 및 기준,준용함,STRUCTURE,"「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제67조제1항, 제70조, 제71조, 제74조, 제75조, 제75조의2, 제76조, 제77조 및 제78조제5항부터 제9항까지의 규정",제44조제2항,,접도구역의 토지 및 그 정착물을 협의 매수하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+도로관리청,공고함,ACTION,도로보전입체구역 지정 사실,제45조제3항,,미리|국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로관리청,공시함,ACTION,도로보전입체구역 지정 도면,제45조제3항,,일반인이 열람할 수 있도록,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로관리청,공고함,ACTION,도로보전입체구역 변경 사실,제45조제3항,,미리|국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로관리청,공시함,ACTION,도로보전입체구역 변경 도면,제45조제3항,,일반인이 열람할 수 있도록,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로관리청,공고함,ACTION,도로보전입체구역 해제 사실,제45조제3항,,미리|국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로관리청,공시함,ACTION,도로보전입체구역 해제 도면,제45조제3항,,일반인이 열람할 수 있도록,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로보전입체구역에 있는 시설등의 소유자나 점유자,요구함,ACTION,도로구조나 교통안전에 대한 위험 방지를 위한 필요한 조치,제46조 ①,,도로구조나 교통안전에 대한 위험 방지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로보전입체구역에 있는 시설등의 소유자나 점유자에 대한 조치,준용함,STRUCTURE,도로법 제40조제4항,제46조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자동차,준수함,ACTION,고속국도 통행 방법,제47조 ①,,고속국도에서는 자동차만을 사용해서 통행하거나 출입하여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+고속국도 통행 방법,조건임,LOGICAL,자동차,제47조 ①,,자동차만을 사용해서 통행하거나 출입할 것,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+국토교통부령,정함,LOGICAL,제47조의2제1항에 따른 도로안전시설의 설치 및 관리 사항,제47조의2제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,준수함,ACTION,자동차전용도로 지정 시 일반 교통용의 다른 도로 확보 요건,제48조 ②,,제1항에 따른 자동차전용도로 지정 시|해당 구간을 연결하는 일반 교통용의 다른 도로가 있어야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+자동차전용도로 지정,조건임,LOGICAL,일반 교통용의 다른 도로,제48조 ②,,해당 구간을 연결하는 도로가 존재해야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,요구함,ACTION,경찰청장,제48조제3항제1호,,자동차전용도로 지정 시|의견 청취,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,요구함,ACTION,관할 시ㆍ도경찰청장,제48조제3항제2호,,도로관리청이 특별시장ㆍ광역시장ㆍ도지사 또는 특별자치도지사인 경우|자동차전용도로 지정 시|의견 청취,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,요구함,ACTION,관할 경찰서장,제48조제3항제3호,,"도로관리청이 특별자치시장, 시장ㆍ군수 또는 구청장인 경우|자동차전용도로 지정 시|의견 청취",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,공고함,ACTION,자동차전용도로의 지정,제48조④,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,공고함,ACTION,자동차전용도로의 변경,제48조④,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,공고함,ACTION,자동차전용도로의 해제,제48조④,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부령,정함,LOGICAL,자동차전용도로의 구조 및 시설기준 등 자동차전용도로의 지정에 필요한 사항,제48조제5항,,자동차전용도로의 지정에 필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리청,제출함,ACTION,관광도로관리계획,제48조의2②,,"제1항에 따른 관광도로의 지정 요청 시|지정 필요성, 기점, 종점 등 대통령령으로 정하는 사항 포함",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관광도로관리계획,구성함,LOGICAL,"지정 필요성, 기점, 종점 등 대통령령으로 정하는 사항",제48조의2②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,협조함,REPORT,소관 도로관리청,제48조의2제4항,,관광도로의 변경 또는 전부 또는 일부의 폐지 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+국토교통부장관,공시함,ACTION,관광도로의 변경 또는 전부 또는 일부의 폐지 내용,제48조의2제4항,,소관 도로관리청과 협의 후|위원회의 심의를 거친 후|고시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+국토교통부장관,통보함,REPORT,소관 도로관리청,제48조의2제4항,,관광도로의 변경 또는 전부 또는 일부의 폐지 시|소관 도로관리청과 협의 및 위원회 심의를 거친 후,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+국토교통부장관,공고함,ACTION,관광도로의 변경 또는 전부 또는 일부의 폐지,제48조의2제6항,,위원회의 심의를 거쳐|제5항에 따라 지정한 관광도로 대상,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+국토교통부장관,절차를따름,ACTION,위원회의 심의,제48조의2제6항,,관광도로의 변경 또는 전부 또는 일부의 폐지 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+국토교통부장관,요구함,ACTION,"중앙행정기관, 지방자치단체 및 관계 기관ㆍ법인ㆍ단체의 장",제48조의2제8항,,제7항에 따른 관광도로정보체계의 구축 및 운영에 필요한 정보 요청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+중앙행정기관의 장 등,준수함,ACTION,국토교통부장관의 정보 요청,제48조의2제8항,,정당한 사유가 없으면 이에 따라야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+중앙행정기관의 장 등,예외로함,LOGICAL,국토교통부장관의 정보 요청에 따른 의무,제48조의2제8항,,정당한 사유가 있는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+차량 이용자,준수함,ACTION,자동차전용도로 통행 방법,제49조 ①,,차량만을 사용하여 통행하거나 출입,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,허용함,ACTION,배수성ㆍ저소음포장 우선 적용,제50조의2 ①,,사고 예방과 소음 저감을 위하여|우선 적용하는 것을 고려할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+배수성ㆍ저소음포장 우선 적용,조건임,LOGICAL,도로 표면의 물고임 또는 결빙 등으로 인한 미끄럼 사고가 빈번하게 발생하거나 발생할 우려가 있는 구간,제50조의2 ① 1호,,미끄럼 사고 우려 구간,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+배수성ㆍ저소음포장 우선 적용,조건임,LOGICAL,도로에서 발생하는 소음이 국토교통부령으로 정하는 기준을 초과하는 구간,제50조의2 ① 2호,,소음 기준 초과 구간,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+국토교통부장관,요구함,ACTION,배수성ㆍ저소음포장 활성화,제50조의2제2항,,배수성ㆍ저소음포장 활성화 노력,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부령,정함,LOGICAL,"배수성ㆍ저소음포장의 설치 기준, 구조 등",제50조의2 제3항,,사고 예방과 소음 저감을 위한 배수성ㆍ저소음포장,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"도로에 다른 도로, 통로나 그 밖의 시설을 연결시키려는 자",충족함,ACTION,해당 시설을 사용할 수 있는 권원,제52조 제2항,,소유하거나 임대하는 등의 방법으로 권원 확보,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부령,정함,LOGICAL,고속국도 및 일반국도(제23조제2항에 따라 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장이 도로관리청이 되는 일반국도는 제외한다)의 연결허가 기준ㆍ절차 등 필요한 사항,제52조제3항,,제23조제2항에 따라 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장이 도로관리청이 되는 일반국도는 제외,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+해당 도로관리청이 속해 있는 지방자치단체의 조례,정함,LOGICAL,그 밖의 도로의 연결허가 기준ㆍ절차 등 필요한 사항,제52조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+도로관리청,요구함,ACTION,연결허가를 받는 자,제52조 ④,,대량의 교통수요가 발생할 우려가 있는 경우|교통체계상 다른 시설의 설치가 필요하다고 인정하는 경우|원활한 교통 소통을 위한 시설의 설치·관리 등 필요한 조치,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+도로관리청,권한을가짐,ACTION,연결허가를 받는 자에 대한 시설 설치·관리 등 조치 요구,제52조 ④,,연결허가를 할 때|대량의 교통수요 발생 우려 또는 교통체계상 필요 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+연결허가를 받아 도로에 연결하는 시설,간주함,LOGICAL,제61조에 따른 도로점용허가,제52조 제5항,,도로 연결 시설의 도로점용허가 의제,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+연결허가를 받은 자,금지함,ACTION,일반인의 통행,제53조 ①,,진출입로(도로와 연결되는 시설 중 다른 도로나 통로 등 일반인의 통행에 이용하는 시설)의 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+연결허가를 받지 아니한 자,허용함,ACTION,진출입로의 공동사용,제53조②,,새로운 연결허가를 받기 위하여 필요한 경우|다른 자가 먼저 연결허가를 받은 진출입로,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+먼저 연결허가를 받은 자,협조함,REPORT,새로운 연결허가를 받으려는 자,제53조②,,진출입로의 공동사용 동의 등 새로운 연결허가를 받는데 필요한 협력,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+먼저 연결허가를 받은 자,요구함,ACTION,진출입로를 공동 사용하려는 자,제53조제3항,,새로운 연결허가를 받기 위하여|공동사용 부분에 대한 비용의 분담 요구,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+진출입로의 비용 분담 금액,조건임,LOGICAL,진출입로의 사용면적,제53조④,,사용면적을 기준으로 결정,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부령,정함,LOGICAL,구체적인 분담 금액의 결정 방법,제53조④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+다른 법령,우선함,LOGICAL,제53조④에 따른 공동사용 부분에 대한 비용의 분담,제53조④,,다른 법령에서 달리 정하고 있는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,허용함,ACTION,보도,제54조①,,보행자의 안전과 차량의 원활한 통행을 위하여|필요하다고 인정되면|설치 및 관리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+국토교통부령,정함,LOGICAL,"보도의 설치 기준, 구조 및 보행자 안전시설의 설치 기준, 종류",제54조제3항,,제54조제1항에 따른 보도의 설치 기준 및 구조|제54조제2항에 따른 보행자 안전시설의 설치 기준 및 종류,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부령,위임함,STRUCTURE,"제54조제1항에 따른 보도의 설치 기준, 구조 및 제54조제2항에 따른 보행자 안전시설의 설치 기준, 종류",제54조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리청,권한을가짐,ACTION,마을주민보호구간 지정,제54조의2①,,고속국도 제외|소관 도로 대상|도로 인근 마을주민의 안전을 위하여 필요한 경우|해당 도로의 일정 구간,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+마을주민보호구간,정함,LOGICAL,도로의 일정 구간,제54조의2①,,지정대상,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+마을주민보호구간 지정,조건임,LOGICAL,고속국도 제외,제54조의2①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+마을주민보호구간 지정,조건임,LOGICAL,도로 인근 마을주민의 안전을 위하여 필요한 경우,제54조의2①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+도로관리청,요구함,ACTION,마을주민보호구간 내 도로의 부속물 설치 등 마을주민 보호를 위한 조치,제54조의2②,,제1항에 따라 마을주민보호구간을 지정하는 경우|국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,요구함,ACTION,시ㆍ도경찰청장 또는 경찰서장,제54조의2제3항,,마을주민보호구간 지정 시|사전에|의견 청취,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부령,정함,LOGICAL,"마을주민보호구간의 지정 기준, 절차ㆍ방법, 지정 해제, 마을주민 보호조치 및 의견청취 등에 관한 사항",제54조의2제4항,,제1항부터 제3항까지에 따른 마을주민보호구간 관련 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부령,정함,LOGICAL,도로표지의 종류ㆍ서식 및 그 밖에 도로표지에 필요한 사항,제55조제2항,,제55조제1항에 따른 도로표지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리청,요구함,ACTION,도로대장,제56조 ①,,소관 도로에 대한 작성 및 보관 의무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+도로대장,조건임,LOGICAL,전자적 처리가 가능한 방법,제56조 ①,,전자적 처리가 불가능한 특별한 사유가 없는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+도로관리청,준수함,ACTION,전자적 처리가 가능한 방법,제56조 ①,,"전자적 처리가 불가능한 특별한 사유가 없으면|작성, 보관 및 관리 방법",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+국토교통부령,정함,LOGICAL,"도로대장의 작성, 기재사항, 보관, 관리, 그 밖에 필요한 사항",제56조제5항,,제1항부터 제4항까지에 따른 도로대장 관련 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부장관,요구함,ACTION,"도로관리청등(도로관리청, 관계 행정기관 및 「공공기관의 운영에 관한 법률」 제4조에 따른 공공기관)",제56조의2 제2항,,도로대장 통합관리체계를 효율적으로 관리하기 위하여|필요한 자료를 요청할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+"도로관리청등(도로관리청, 관계 행정기관 및 「공공기관의 운영에 관한 법률」 제4조에 따른 공공기관)",준수함,ACTION,국토교통부장관의 자료 요청,제56조의2 제2항,,특별한 사유가 없으면,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로관리청,허용함,ACTION,도로대장 통합관리체계 활용 업무,제56조의2제3항,,제1항에 따른 도로대장 통합관리체계 활용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,허용함,ACTION,제56조에 따른 도로대장의 작성ㆍ보관ㆍ관리 및 제출,제56조의2제3항제1호,,도로대장 통합관리체계 활용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,허용함,ACTION,제2항에 따른 자료의 제출,제56조의2제3항제2호,,도로대장 통합관리체계 활용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,허용함,ACTION,국토교통부장관이 도로대장의 효율적인 활용 및 관리를 위하여 필요하다고 인정하는 업무,제56조의2제3항제3호,,도로대장 통합관리체계 활용|국토교통부장관이 필요하다고 인정하는 업무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로대장 통합관리체계의 구축ㆍ운영ㆍ관리ㆍ활용 및 그 밖에 필요한 사항,정함,LOGICAL,대통령령,제56조의2④,,제1항부터 제3항까지에 따른 도로대장 통합관리체계 관련 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관 및 시ㆍ도지사,허용함,ACTION,도로대장의 활용 촉진을 위한 필요한 지원,제56조의3,,도로대장의 활용을 촉진하기 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리원,준수함,ACTION,증표를 지니고 관계인에게 보여 줄 의무,제57조제3항,,제2항에 따라 공사를 중지하도록 명하거나 도로의 안전 등을 위한 조치를 하려는 경우|권한을 표시하는 증표,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리원,공시함,ACTION,증표,제57조제3항,,관계인에게 보여 주어야 함|권한을 표시하는 증표를 지님,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부령,정함,LOGICAL,제57조제4항에 따른 도로관리원 증표,제57조제4항,,제3항에 따른 증표,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+한국도로공사,권한을가짐,ACTION,고속국도 안전순찰원,제57조의2①,,대상: 소속 직원 또는 해당 업무를 위탁한 업체의 직원|목적: 고속국도에서의 원활한 도로관리와 안전확보|근거: 제112조에 따른 도로관리청의 업무 대행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+민자도로 관리자,권한을가짐,ACTION,고속국도 안전순찰원,제57조의2①,,정의: 「사회기반시설에 대한 민간투자법」 제2조제8호에 따른 사업시행자로서 「유료도로법」 제14조에 따라 도로의 관리·운영 업무를 대행하는 자|대상: 소속 직원 또는 해당 업무를 위탁한 업체의 직원|목적: 고속국도에서의 원활한 도로관리와 안전확보|한정조건: 「사회기반시설에 대한 민간투자법」 제2조제6호에 따른 민간투자사업으로 건설된 도로의 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+안전순찰원,준수함,ACTION,도로 및 도로의 부속물에 대한 순회 점검 업무,제57조의2제2항제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+안전순찰원,준수함,ACTION,도로안전 저해요소 확인 및 교통안전확보를 위한 초동조치,제57조의2제2항제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+안전순찰원,준수함,ACTION,다른 법령에서 안전순찰원의 업무로 규정한 사항,제57조의2제2항제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+안전순찰원,준수함,ACTION,증표 휴대 및 제시 의무,제57조의2제3항,,제2항에 따른 업무 수행 시|권한을 표시하는 증표를 지님|관계인에게 증표를 보여줌,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+안전순찰원의 자격 및 증표 등 필요한 사항,정함,LOGICAL,국토교통부령,제57조의2④,,제1항에 따른 안전순찰원의 자격|제3항에 따른 증표,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부장관,허용함,ACTION,"도로의 체계적인 계획, 건설, 보수, 유지ㆍ관리 등에 관한 연구ㆍ개발 사업",제58조 ①,,연구ㆍ개발 사업 추진,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부장관,허용함,ACTION,시범사업,제58조②,,제1항에 따른 연구ㆍ개발 성과의 이용 및 보급을 위하여|대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+국토교통부장관,허용함,ACTION,정보시스템,제59조 ①,,"정보시스템 개발|기존 정보시스템 지정 및 일반 보급|도로의 계획, 건설, 보수, 유지ㆍ관리 등과 관련된 업무",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+정보시스템,구성함,LOGICAL,도로의 계획ㆍ건설에 관한 업무,제59조 ① 1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+정보시스템,구성함,LOGICAL,"도로포장, 도로 비탈면, 교량 및 터널 등 도로시설물의 보수, 유지ㆍ관리에 관한 업무",제59조 ① 2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+정보시스템,구성함,LOGICAL,"그 밖에 도로의 계획, 건설, 보수, 유지ㆍ관리에 대한 사항으로서 국토교통부장관이 필요하다고 인정하는 업무",제59조 ① 3호,,국토교통부장관이 필요하다고 인정하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부장관,요구함,ACTION,관련 행정청의 의견,제59조제2항,,정보시스템을 개발하는 경우|기존의 정보시스템을 지정하는 경우|의견을 들어야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,허용함,ACTION,도로교통정보체계,제60조 ①,,도로의 이용 및 관리 업무를 효율적으로 추진하기 위하여|구축 및 운영,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리청,허용함,ACTION,도로의 소통 정보,제60조제2항제1호,,도로교통정보체계를 통하여|수집ㆍ가공하여 제공할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,허용함,ACTION,도로에서의 사고 정보,제60조제2항제2호,,도로교통정보체계를 통하여|수집ㆍ가공하여 제공할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,허용함,ACTION,대통령령으로 정하는 사항,제60조제2항제3호,,도로교통정보체계를 통하여|수집ㆍ가공하여 제공할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,제공함,ACTION,일반 국민,제60조제2항,,"도로교통정보체계를 통하여|도로의 소통 정보, 사고 정보, 대통령령 사항을 수집ㆍ가공하여 제공할 수 있음",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,"도로교통정보체계를 통하여 관리되는 정보의 내용, 도로교통정보체계의 구축ㆍ운영 또는 이를 활용한 정보의 제공 및 그 업무 처리에 필요한 사항",제60조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,"제61조제1항에 따라 허가를 받아 도로를 점용할 수 있는 공작물ㆍ물건, 그 밖의 시설의 종류와 허가의 기준 등",제61조제3항,,도로 점용 허가 기준,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,제4항에 따라 일반경쟁에 부치는 방식으로 도로점용허가를 받을 자를 선정할 수 있는 경우의 기준,제61조제5항,,제4항에 따른 일반경쟁 방식,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,도로의 점용 허가를 받을 자의 선정 절차,제61조제5항,,필요한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로점용허가를 받은 자,요구함,ACTION,보행자 안전사고 방지 대책,제62조제1항,,"대통령령으로 정하는 공작물이나 물건, 그 밖의 시설(차량의 진출입로 포함)의 신설·개축·변경 또는 제거|그 밖의 목적으로 도로를 점용하기 위하여 제61조제1항에 따른 허가를 받은 경우|대통령령으로 정하는 바에 따라",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로점용허가를 받은 자,요구함,ACTION,안전요원 배치,제62조제1항,,"대통령령으로 정하는 공작물이나 물건, 그 밖의 시설(차량의 진출입로 포함)의 신설·개축·변경 또는 제거|그 밖의 목적으로 도로를 점용하기 위하여 제61조제1항에 따른 허가를 받은 경우|대통령령으로 정하는 바에 따라|보행자 안전사고 방지 대책의 일환",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로점용허가를 받은 자,요구함,ACTION,안전시설 또는 안전표지 설치,제62조제1항,,"대통령령으로 정하는 공작물이나 물건, 그 밖의 시설(차량의 진출입로 포함)의 신설·개축·변경 또는 제거|그 밖의 목적으로 도로를 점용하기 위하여 제61조제1항에 따른 허가를 받은 경우|대통령령으로 정하는 바에 따라|보행자 안전사고 방지 대책의 일환",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로관리청,통보함,REPORT,주요지하매설물의 관리자,제62조④,,주요지하매설물이 설치된 도로에 대하여|굴착공사가 따르는 도로점용허가를 하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로점용허가를 받은 자,요구함,ACTION,주요지하매설물의 관리자,제62조 제5항,,주요지하매설물이 있는 도로에서 굴착공사를 하는 경우|주요지하매설물 관리자의 참여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,요구함,ACTION,도로점용허가를 받은 자 또는 도로공사의 준공확인을 받은 자,제62조⑥,,도로점용에 따른 안전관리 실태 조사 목적|주요지하매설물의 현황 조사 목적|도로점용허가(다른 법률에 따라 도로점용허가를 받은 것으로 보는 경우 포함)를 받은 자 대상|주요지하매설물의 현황 조사를 위한 경우에 한정하여 도로공사의 준공확인을 받은 자 대상|국토교통부령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로점용허가를 받은 자 또는 도로공사의 준공확인을 받은 자,제출함,ACTION,도로관리청,제62조⑥,,도로관리청의 자료 제출 요구에 따른 자료|정당한 사유가 없으면 제출 의무 발생,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+정당한 사유,예외로함,LOGICAL,자료 제출 의무,제62조⑥,,자료 제출 요구를 받은 자가 따르지 않을 수 있는 사유,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로관리청,제한함,ACTION,도로점용허가,제63조①,,도로점용허가 목적과 다른 목적으로 도로를 점용한 경우|도로점용허가를 받은 날부터 1년 이내에 해당 도로점용허가의 목적이 된 공사에 착수하지 아니한 경우|제62조제1항에 따른 안전사고 방지대책을 이행하지 아니한 경우|제66조에 따른 점용료를 납부하지 아니하는 경우|도로점용허가 받은 자가 스스로 취소를 신청하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+도로점용허가 목적과 다른 목적으로 도로를 점용한 경우,조건임,LOGICAL,도로점용허가의 취소,제63조①1,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+도로점용허가를 받은 날부터 1년 이내에 해당 도로점용허가의 목적이 된 공사에 착수하지 아니한 경우,조건임,LOGICAL,도로점용허가의 취소,제63조①2,,1년 이내 공사 미착수,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+정당한 사유가 있는 경우,허용함,ACTION,공사의 착수기간 연장,제63조①2,,1년의 범위 내,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제62조제1항에 따른 안전사고 방지대책을 이행하지 아니한 경우,조건임,LOGICAL,도로점용허가의 취소,제63조①2의2,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제66조에 따른 점용료를 납부하지 아니하는 경우,조건임,LOGICAL,도로점용허가의 취소,제63조①3,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+도로점용허가를 받은 자,요구함,ACTION,도로점용허가의 취소,제63조①4,,스스로 취소를 신청하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국토교통부령,정함,LOGICAL,도로점용허가의 취소 절차 및 방법,제63조②,,제63조제1항에 따른 도로점용허가의 취소,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+교통량이 현저히 증가하는 경우,예외로함,LOGICAL,도로관리청의 도로점용허가 거부 제한,제64조,,제1호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+도로관리청,금지함,ACTION,공익사업을 위한 도로점용허가 거부,제64조,,다른 법률의 규정에 따라 토지를 수용하거나 사용할 수 있는 공익사업,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+정당한 사유가 있는 경우,예외로함,LOGICAL,도로관리청의 공익사업을 위한 도로점용허가 거부 금지,제64조,,제64조 제3호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+도로관리청,허용함,ACTION,도로점용허가의 목적이 된 공사,제65조 ①,,도로구조의 보전을 위하여 필요하다고 인정하는 경우|공사를 대행할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로점용허가의 목적이 된 공사,간주함,LOGICAL,도로공사,제65조 ①,,도로관리청이 대행하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,통보함,REPORT,도로점용허가를 받은 자,제65조제2항,,해당 공사의 내용과 시기|미리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,권한을가짐,ACTION,도로점용료 징수,제66조 ①,,도로점용허가를 받아 도로를 점용하는 자로부터 징수,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,대상임,ACTION,도로점용허가를 받아 도로를 점용하는 자,제66조 ①,,점용료 징수 대상,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,허용함,ACTION,등기정보자료 및 전자정보처리 시스템,제66조제3항,,제66조제1항에 따른 점용료 징수를 위하여 필요한 경우|「부동산등기법」 제109조의2제1항에 따른 등기정보자료|「건축법」 제32조에 따른 전자정보처리 시스템,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,"납부대행기관의 지정, 지정취소, 운영 및 납부대행수수료 등에 관한 사항",제67조제3항,,도로법 점용료 납부대행기관 운영 및 수수료 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리청,허용함,ACTION,점용료 감면,제68조,,대통령령으로 정하는 바에 따라|도로점용허가의 목적이 다음 각 호의 어느 하나에 해당하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+점용료 감면,조건임,LOGICAL,「재난 및 안전관리 기본법」 제3조제1호에 따른 재난 또는 그 밖의 특별한 사정으로 본래의 도로 점용 목적을 달성할 수 없는 경우,제68조,,제68조 제2호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+점용료 감면,조건임,LOGICAL,국민경제에 중대한 영향을 미치는 공익사업으로서 대통령령으로 정하는 사업,제68조,,제3호에 해당하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+점용료 감면,조건임,LOGICAL,「주택법」 제2조제1호에 따른 주택에 출입하기 위하여 통행로로 사용하는 경우,제68조,,제68조 제4호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+점용료 감면,조건임,LOGICAL,「주택법」 제2조제4호에 따른 준주택(주거의 형태에 한정한다)에 출입하기 위하여 통행로로 사용하는 경우,제68조,,제68조 제4의2호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+점용료 감면,조건임,LOGICAL,도로점용허가의 목적이 소상공인의 영업소에 출입하기 위하여 통행로로 사용하는 경우,제68조,,「소상공인기본법」 제2조에 따른 소상공인,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+점용료 감면,조건임,LOGICAL,통행자 안전과 가로환경 개선 등을 위하여 지상에 설치된 시설물을 지하로 이동 설치하는 경우,제68조,,제6호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+점용료 감면,조건임,LOGICAL,「장애인ㆍ노인ㆍ임산부 등의 편의증진 보장에 관한 법률」 제8조제1항에 따른 편의시설 중 출입구에 이르는 접근로 또는 출입구와의 높이 차이를 제거하는 시설을 설치하는 경우,제68조,,제7호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+점용료 감면,조건임,LOGICAL,「영유아보육법」 제2조제3호에 따른 어린이집 또는 「유아교육법」 제2조제2호에 따른 유치원에 출입하기 위하여 통행로로 사용하는 경우,제68조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,허용함,ACTION,가산금 징수,제69조 제2항,,제1항에 따라|점용료의 납부가 연체되는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+도로관리청,심의·의결함,ACTION,제71조제1항에 따른 이의신청의 적부,제71조제2항,,이의신청이 있는 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+도로관리청,통보함,REPORT,이의신청 결과(이의신청인),제71조제2항,,이의신청을 받은 날부터 21일 이내|서면으로 통보,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+도로관리청,권한을가짐,ACTION,이의신청 결과 통보 기간 연장,제71조제2항,,부득이한 사유로 21일 이내에 통보할 수 없는 경우|만료일 다음 날부터 기산하여 21일의 범위에서 한 차례 연장 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+도로관리청,통보함,REPORT,연장 사유(이의신청인),제71조제2항,,기간 연장 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제71조 제1항부터 제3항까지에서 규정한 사항 외의 이의신청에 관한 사항,준용함,STRUCTURE,「행정기본법」 제36조,제71조 ④,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+도로점용허가를 받아 도로를 점용한 자,준수함,ACTION,도로 원상회복 의무,제73조①,,도로점용허가 기간이 끝난 경우|제63조에 따라 도로점용허가가 취소된 경우|제96조에 따라 도로점용허가가 취소된 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로점용허가를 받아 도로를 점용한 자,요구함,ACTION,도로,제73조①,,도로점용허가 기간이 끝난 경우|제63조에 따라 도로점용허가가 취소된 경우|제96조에 따라 도로점용허가가 취소된 경우|원상회복하여야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로 원상회복 의무,예외로함,LOGICAL,원상회복할 수 없거나 원상회복하는 것이 부적당한 경우,제73조①,,원상회복 불가능|원상회복 부적당,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로의 원상회복,준용함,STRUCTURE,제62조제2항,제73조제3항,,제1항 및 제2항에 따른 도로의 원상회복에 관한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+원상회복을 하여야 하는 자,간주함,LOGICAL,도로점용허가를 받은 자,제73조제3항,,제62조제2항 준용 시의 주체 간주 규정,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,권한을가짐,ACTION,도로에 있는 적치물 등의 제거 및 필요한 조치,제74조 ①,,「행정대집행법」 제3조제1항 및 제2항에 따른 절차를 거치지 아니함|「행정대집행법」 제3조제1항 및 제2항에 따른 절차를 따르면 목적 달성이 곤란한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로관리청의 적치물 제거 및 조치 권한,조건임,LOGICAL,"반복적, 상습적으로 도로점용허가를 받지 아니하고 도로를 점용하는 경우",제74조 ① 제1호,,반복적·상습적 무허가 점용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로관리청의 적치물 제거 및 조치 권한,조건임,LOGICAL,도로의 통행 및 안전을 확보하기 위하여 신속하게 필요한 조치를 실시할 필요가 있는 경우,제74조 ① 제2호,,도로 통행 및 안전을 위한 긴급 조치 필요,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제74조제1항에 따른 적치물 등의 제거 및 그 밖에 필요한 조치,제한함,ACTION,도로관리를 위하여 필요한 최소한도,제74조②,,도로관리를 위하여 필요한 최소한도에 그쳐야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,제74조제1항 및 제74조제2항에 따라 제거된 적치물 등의 보관 및 처리 등에 필요한 사항,제74조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,반환되지 아니한 적치물 등의 귀속 등에 필요한 사항,제74조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+누구든지,금지함,ACTION,도로를 파손하는 행위,제75조,,정당한 사유 없이,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+누구든지,금지함,ACTION,"도로에 토석, 입목·죽(竹) 등 장애물을 쌓아놓는 행위",제75조,,정당한 사유 없이,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+누구든지,금지함,ACTION,도로의 구조나 교통에 지장을 주는 행위,제75조,,정당한 사유 없이|도로에 대하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+"도로관리청, 한국도로공사 또는 민자도로 관리자",공시함,ACTION,"통행금지 또는 제한의 대상, 구간, 기간 및 이유",제76조②,,표지를 적당한 곳에 설치|대통령령으로 정하는 바에 따라 미리 공고,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"도로관리청, 한국도로공사 또는 민자도로 관리자",요구함,ACTION,제76조제1항에 따른 도로의 통행 금지 또는 제한,제76조②,,"통행금지 또는 제한의 대상, 구간, 기간 및 이유를 구체적으로 밝힌 표지 설치",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+재해 발생 등이 급박하여 미리 통행의 금지 또는 제한을 공고할 시간적 여유가 없는 경우,예외로함,LOGICAL,미리 공고하여야 하는 의무,제76조②,,미리 공고하지 아니할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"도로관리청, 한국도로공사 또는 민자도로 관리자의 소속 공무원 또는 직원",준수함,ACTION,신분을 표시하는 증표 제시 의무,제76조 제3항,,제1항에 따라 도로의 통행을 금지하거나 제한하는 경우|신분을 표시하는 증표를 지니고 관계인에게 보여줌,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"도로관리청, 한국도로공사 또는 민자도로 관리자의 소속 공무원 또는 직원",공시함,ACTION,신분을 표시하는 증표,제76조 제3항,,제1항에 따라 도로의 통행을 금지하거나 제한하는 경우|관계인에게 보여줌,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"도로관리청, 한국도로공사 또는 민자도로 관리자",통보함,REPORT,관할 경찰관서의 장,제76조④,,지체 없이|제1항에 따른 도로의 통행 금지 또는 제한 사실,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"도로관리청, 한국도로공사 또는 민자도로 관리자",요구함,ACTION,관할 경찰관서의 장,제76조④,,지체 없이|도로 통행 금지 또는 제한에 따른 협조 요청,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+관할 경찰관서의 장,준수함,ACTION,"도로관리청, 한국도로공사 또는 민자도로 관리자의 협조 요청",제76조④,,특별한 사유가 없으면,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"도로관리청, 한국도로공사 또는 민자도로 관리자",허용함,ACTION,차량의 도로 진입 또는 도로에 진행 중인 차량의 통행을 일시적으로 금지 또는 제한,제76조⑥,,긴급 통행제한|천재지변이나 이에 준하는 재해 발생 등이 급박함|미리 통행의 금지 또는 제한을 공고할 시간적 여유가 없음|도로의 구조를 보전하고 도로 운행의 위험을 방지하기 위하여 특히 차량의 도로 진입 또는 진행을 금지 또는 제한할 필요가 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+긴급 통행제한,구성함,LOGICAL,차량의 도로 진입 또는 도로에 진행 중인 차량의 통행을 일시적으로 금지 또는 제한,제76조⑥,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+긴급 통행제한,조건임,LOGICAL,"천재지변이나 이에 준하는 재해 발생 등이 급박하고, 미리 통행의 금지 또는 제한을 공고할 시간적 여유가 없을 것",제76조⑥,,제1호 요건,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+긴급 통행제한,조건임,LOGICAL,도로의 구조를 보전하고 도로 운행의 위험을 방지하기 위하여 특히 차량의 도로 진입 또는 진행을 금지 또는 제한할 필요가 있을 것,제76조⑥,,제2호 요건,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+긴급 통행제한,준용함,STRUCTURE,제76조 제3항부터 제5항까지의 규정,제76조 제7항,,긴급 통행제한 시 적용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령,정함,LOGICAL,긴급 통행제한의 구체적 기준 및 절차,제76조제8항,,긴급 통행제한의 구체적 기준 및 절차 등에 관한 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리청,제한함,ACTION,도로에서의 차량 운행,제77조 ①,,도로 구조 보전|차량 운행으로 인한 위험 방지|대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+차량의 구조나 적재화물의 특수성으로 인하여 도로관리청의 허가를 받아 운행하는 차량,예외로함,LOGICAL,도로관리청의 차량 운행 제한,제77조 ①,,도로관리청의 허가 필요,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+차량 임대차계약의 임차인,준용함,STRUCTURE,「건설산업기본법」에 따른 건설공사에 사용되는 차량의 수급인ㆍ하수급인 또는 시공 참여자,제77조②,,건설공사에 사용되는 차량의 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+차량 임대차계약의 임차인으로서 차량의 화물적재를 사실상 관리하는 자,준수함,ACTION,제77조제1항에 따른 운행제한,제77조②,,임차한 화물적재 차량이 운행제한을 위반하여 운행되지 아니하도록 관리,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+"화주, 화물자동차 운송사업자, 화물자동차 운송주선업자 등 차량의 운행에 대하여 지시ㆍ명령을 하거나 감독 등의 권한을 갖는 자",금지함,ACTION,제77조제1항에 따른 차량의 운행 제한을 위반하여 차량을 운행하도록 지시ㆍ요구하는 행위,제77조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"화주, 화물자동차 운송사업자, 화물자동차 운송주선업자 등 차량의 운행에 대하여 지시ㆍ명령을 하거나 감독 등의 권한을 갖는 자",금지함,ACTION,적재된 화물의 중량을 사실과 다르게 고지하는 행위,제77조제3항,,차량의 운전자에게 고지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부장관,허용함,ACTION,차량운행허가시스템,제77조⑥,,제77조제1항 및 제5항에 따른 차량의 운행제한 및 운행허가를 신속하고 효율적으로 하기 위함|구축 및 운영,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제77조제1항에 따른 차량의 운행제한,준용함,STRUCTURE,제76조제2항 본문,제77조제7항,,차량의 운행제한에 관한 규정 준용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국토교통부령,정함,LOGICAL,운행제한단속원의 자격 및 직무범위 등 필요한 사항,제77조제8항,,운행제한단속원의 자격|운행제한단속원의 직무범위,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+차량의 운전자,금지함,ACTION,차량의 장치를 조작하는 등 대통령령으로 정하는 방법으로 차량의 적재량 측정을 방해하는 행위,제78조 ①,,차량의 장치 조작|대통령령으로 정하는 방법,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로를 운행하는 화물자동차,절차를따름,ACTION,적재량 측정장비가 설치된 차로나 장소,제78조제3항,,적재량 측정을 위하여,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령,정함,LOGICAL,"적재량 측정을 위한 화물자동차의 규모, 고속국도의 진출입로 등 대상 도로와 그 밖의 측정 방법 및 절차 등에 필요한 사항",제78조제3항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,권한을가짐,ACTION,차량의 운전자,제80조,,제77조에 따른 운행제한을 위반하였을 경우|적재물의 분리 운송,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+차량의 운전자,준수함,ACTION,도로관리청의 차량의 회차 등 명령,제80조,,정당한 사유가 없으면,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+도로관리청의 차량의 회차 등 명령,구성함,LOGICAL,적재물의 분리 운송,제80조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+도로관리청 또는 도로관리청으로부터 명령이나 위임을 받은 자,허용함,ACTION,타인의 토지,제81조 ①,,도로공사 목적|도로에 대한 조사ㆍ측량 목적|도로의 유지ㆍ관리 목적|토지 출입,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+도로관리청 또는 도로관리청으로부터 명령이나 위임을 받은 자,허용함,ACTION,입목ㆍ죽이나 그 밖의 장애물,제81조 ①,,특히 필요한 경우|변경 또는 제거,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+타인의 토지에 출입하려는 자,통보함,REPORT,토지의 소유자 및 점유자,제81조 제2항,,출입하려는 날의 3일 전까지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+타인의 토지를 일시 사용하거나 장애물을 변경ㆍ제거하려는 자,통보함,REPORT,토지의 소유자 및 점유자,제81조 제2항,,토지를 사용하려는 날 또는 장애물을 변경ㆍ제거하려는 날의 3일 전까지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+타인의 토지를 일시 사용하거나 장애물을 변경ㆍ제거하려는 자,요구함,ACTION,토지의 소유자 및 점유자,제81조 제2항,,의견을 들어야 함|토지를 사용하려는 날 또는 장애물을 변경ㆍ제거하려는 날의 3일 전까지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+소유자와 점유자의 주소 또는 거소가 불분명하여 토지 출입 또는 장애물의 변경ㆍ제거 사실을 알릴 수 없는 경우 또는 그 밖에 부득이한 사유,예외로함,LOGICAL,타인의 토지에 출입하려는 자의 통보 및 의견 청취 의무,제81조 제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+토지 점유자의 승낙 없는 야간 토지 출입,금지함,ACTION,해당 토지(주거나 경계표·담 등으로 둘러싸인 토지),제81조제3항,,해가 뜨기 전|해가 진 뒤,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+토지의 소유자 및 점유자,금지함,ACTION,제81조제1항에 따른 토지의 출입 및 사용 행위,제81조④,,정당한 사유 없이|방해 또는 거부 금지,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+타인의 토지에 출입하려는 자,준수함,ACTION,신분을 표시하는 증표를 지니고 관계인에게 보여줄 의무,제81조⑤,,제1항에 따라 타인의 토지에 출입하는 경우|신분을 표시하는 증표 지참|관계인에게 증표를 보여줌,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부령,정함,LOGICAL,제81조제5항에 따른 증표에 관한 필요한 사항,제81조제6항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로관리청,권한을가짐,ACTION,토지ㆍ건축물 또는 그 토지에 정착된 물건의 소유권,제82조 ①,,도로공사의 시행을 위하여 필요하면|도로구역에 있는,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+도로관리청,권한을가짐,ACTION,토지ㆍ건축물 또는 물건에 관한 소유권 외의 권리,제82조 ①,,도로공사의 시행을 위하여 필요하면|도로구역에 있는,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+도로법 제82조제1항에 따른 수용 또는 사용,준용함,STRUCTURE,「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」,제82조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제25조에 따른 도로구역의 결정 또는 변경,간주함,LOGICAL,「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제20조제1항에 따른 사업인정,제82조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로구역의 결정 고시 또는 변경 고시,간주함,LOGICAL,「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제22조에 따른 사업인정고시,제82조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,권한을가짐,ACTION,도로공사의 시행기간 내 재결 신청,제82조제2항,,「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제23조제1항 및 제28조제1항에도 불구하고 적용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령,정함,LOGICAL,도로에 관한 비용과 도로에서 생기는 수익의 범위,제84조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+관계 지방자치단체,정함,LOGICAL,도로 비용의 부담 금액과 분담 방법,제85조②,,제20조에 따라 노선이 지정된 도로|행정구역의 경계에 있는 도로|협의하여|정할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제85조제2항에 따른 비용의 부담에 관한 협의 불성립,준용함,STRUCTURE,제24조제2항 및 제3항,제85조제3항,,비용의 부담에 관한 협의가 성립하지 아니할 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+국가지원지방도 및 대도시권 교통혼잡도로의 도로관리청,요구함,ACTION,예산,제86조제3항,,사업이 원활하게 추진될 수 있도록,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제86조제3항의 도로관리청,참조함,STRUCTURE,제86조제2항,제86조제3항,,제2항에 따라 건설되는 국가지원지방도와 대도시권 교통혼잡도,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,허용함,ACTION,제110조제3항에 따라 업무를 위탁받은 도로 관련 기관 또는 단체의 업무 수행 비용,제86조제5항,,보조 등 재정적 지원 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+부대공사가 타공사 또는 타행위로 인하여 필요하게 된 경우의 비용,준용함,STRUCTURE,도로법 제91조제1항 및 제2항,제90조제3항,,부대공사가 타공사 또는 타행위로 인하여 필요하게 된 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+비용의 징수 등에 필요한 사항,정함,LOGICAL,국토교통부령,제91조제2항,,제91조제1항에 따른 비용의 징수,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+비용의 징수 등에 필요한 사항,정함,LOGICAL,도로관리청이 속한 지방자치단체의 조례,제91조제2항,,제91조제1항에 따른 비용의 징수,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+도로공사 및 도로의 유지ㆍ관리 비용,조건임,LOGICAL,공공단체 또는 사인의 부담,제91조제3항,,제37조에 따른 도로공사 시|도로의 유지ㆍ관리 시,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국가,허용함,ACTION,제1항에 따른 도로공사 또는 도로의 유지ㆍ관리에 필요한 비용 중 일반국도에 관한 비용의 일부,제92조②,,일반국도에 관한 비용의 일부 보조 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지방자치단체,허용함,ACTION,그 밖의 도로에 관한 도로공사 또는 도로의 유지ㆍ관리에 필요한 비용의 일부,제92조②,,그 밖의 도로에 관한 비용의 일부 보조 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+이 법의 특별한 규정,예외로함,LOGICAL,의무를 지는 자의 비용 부담,제93조,,의무이행에 필요한 비용 부담의 예외 상황,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"제94조에 따른 비용의 징수, 과오납된 비용의 반환 및 이의신청",준용함,STRUCTURE,도로법 제69조부터 제71조까지의 규정,제94조,,제89조부터 제93조까지의 규정에 따라 국가 또는 지방자치단체가 아닌 자가 부담하는 비용에 적용,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+"도로법 제69조부터 제71조까지의 규정 중 ""점용료""",정의함,LOGICAL,비용을 부담하여야 할 자가 부담하는 비용,제94조,,제94조 적용 시 해석 기준,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로관리청,권한을가짐,ACTION,"허가나 승인의 취소, 그 효력의 정지, 조건의 변경, 공사의 중지, 공작물의 개축, 물건의 이전, 통행의 금지ㆍ제한 등 필요한 처분 또는 조치",제96조,,법령 위반자에 대한 처분 권한,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,요구함,ACTION,"제36조, 제40조제3항, 제46조, 제47조, 제49조, 제51조, 제52조, 제61조, 제73조, 제75조, 제76조, 제77조, 제106조제2항 또는 제107조를 위반한 자",제96조,,위반자에 대한 조치 명령,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+"제36조, 제40조제3항, 제46조, 제47조, 제49조, 제51조, 제52조, 제61조, 제73조, 제75조, 제76조, 제77조, 제106조제2항 또는 제107조를 위반한 자",위반함,SANCTION,도로법,제96조,,처분 및 조치 명령의 대상,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,권한을가짐,ACTION,"허가나 승인의 취소, 그 효력의 정지, 조건의 변경, 공사의 중지, 공작물의 개축, 물건의 이전, 통행의 금지ㆍ제한 등 필요한 처분",제96조,,재량적 권한(할 수 있다),2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,요구함,ACTION,조치 명령,제96조,,재량적 권한(할 수 있다),2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,요구함,ACTION,거짓이나 그 밖의 부정한 방법으로 제36조ㆍ제52조ㆍ제61조ㆍ제77조 또는 제107조에 따른 허가나 승인을 받은 자,제96조,,거짓이나 그 밖의 부정한 방법|재량적 권한(할 수 있다),2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청의 처분으로 생긴 손실의 보상,준용함,STRUCTURE,제99조,제97조 제2항,,제1항에 따른 도로관리청의 처분으로 생긴 손실,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+국토교통부장관,권한을가짐,ACTION,도로관리청,제98조 ①,,"일반국도, 특별시도·광역시도, 지방도 및 시도(특별자치시장이 도로관리청이 되는 시도로 한정)에 관한 처분의 취소, 변경, 공사의 중지 또는 필요한 조치 명령",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+특별시장·광역시장 또는 도지사,권한을가짐,ACTION,도로관리청,제98조 ①,,"시도(특별자치시장이 도로관리청이 되는 시도는 제외)·군도 또는 구도에 관한 처분의 취소, 변경, 공사의 중지 또는 필요한 조치 명령",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청의 처분 또는 공사의 법령 위반,조건임,LOGICAL,국토교통부장관 또는 특별시장·광역시장 또는 도지사의 명령권,제98조 ① 1호,,도로관리청이 한 처분이나 공사가 도로 관련 법령을 위반한 경우|도로관리청이 한 처분이나 공사가 국토교통부장관 또는 특별시장·광역시장 또는 도지사의 처분을 위반한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로의 구조 보전 또는 교통 위험 방지의 필요성,조건임,LOGICAL,국토교통부장관 또는 특별시장·광역시장 또는 도지사의 명령권,제98조 ① 2호,,도로의 구조를 보전하거나 교통의 위험을 방지하기 위하여 특히 필요하다고 인정되는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+공익사업 등 공공의 이익이 될 사업의 필요성,조건임,LOGICAL,국토교통부장관 또는 특별시장·광역시장 또는 도지사의 명령권,제98조 ① 3호,,「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제4조에 따른 공익사업 등 공공의 이익이 될 사업을 위하여 특히 필요하다고 인정되는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국토교통부장관 또는 행정청,요구함,ACTION,손실을 입은 자,제99조②,,제1항에 따른 손실의 보상에 관한 협의,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공용부담으로 인한 손실보상,준용함,STRUCTURE,「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」,제99조④,,제1항부터 제3항까지의 규정에서 정한 것 외의 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제100조제2항에 따른 이행강제금 부과 문서,구성함,LOGICAL,"이행강제금의 금액, 부과 사유, 납부기한, 수납기관 및 불복 방법",제100조제3항,,문서 기재 사항,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+이행강제금의 납부 방법,준용함,STRUCTURE,제67조,제100조 제6항,,이 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+도로점용허가를 받은 자,간주함,LOGICAL,이행강제금을 납부하여야 하는 자,제100조 제6항,,이 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+점용료,간주함,LOGICAL,이행강제금,제100조 제6항,,이 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+대통령령,정함,LOGICAL,제100조제1항에 따른 이행강제금의 부과기준 및 그 밖에 필요한 사항,제100조제8항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로관리청,절차를따름,ACTION,청문,제101조,,처분을 하려는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+청문,조건임,LOGICAL,제36조에 따른 공사시행 허가에 대한 제96조 또는 제97조에 따른 취소,제101조 제1호,,도로관리청이 아닌 자에게 한 공사시행 허가에 대한 취소,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+제36조에 따른 공사시행 허가에 대한 제96조 또는 제97조에 따른 취소,대상임,LOGICAL,청문,제101조 제1호,,처분의 대상,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+도로관리청,요구함,ACTION,도로점용허가의 취소(제63조제1항제4호 제외),제101조,,제63조제1항제4호를 제외한 도로점용허가의 취소 처분 시 청문 실시 의무,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,조사함,ACTION,도로에 관한 사항,제102조,,도로와 관련된 계획의 효율적인 수립을 위하여|도로의 보수를 위하여|도로의 유지ㆍ관리를 위하여|구간별 교통량|도로의 구조,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제36조에 따른 도로공사의 허가를 신청하는 자,요구함,ACTION,수수료,제103조 ① 1호,,국토교통부령 또는 해당 행정청이 속해 있는 지방자치단체의 조례로 정함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"제61조에 따른 도로점용허가의 신청, 도로점용허가의 기간 연장 허가 또는 변경 허가를 신청하는 자",요구함,ACTION,수수료,제103조 ① 2호,,국토교통부령 또는 해당 행정청이 속해 있는 지방자치단체의 조례로 정함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제77조제1항 단서에 따라 도로 운행의 허가를 신청하는 자,요구함,ACTION,수수료,제103조 ① 3호,,국토교통부령 또는 해당 행정청이 속해 있는 지방자치단체의 조례로 정함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관의 업무를 위탁받은 기관 또는 단체,정함,LOGICAL,위탁받은 업무에 대한 수수료의 기준,제103조제3항,,제1항에도 불구하고|제110조제3항에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국토교통부장관,요구함,ACTION,"도로의 건설, 보수, 유지ㆍ관리에 관한 국제적 동향 파악",제104조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국토교통부장관,요구함,ACTION,도로 분야 국제협력 촉진을 위한 필요한 시책 마련 및 추진,제104조 ①,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국토교통부장관,허용함,ACTION,제104조제1항에 따른 국제협력을 위한 사업,제104조제2항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국토교통부장관,허용함,ACTION,도로 분야 국제협력을 위한 조사ㆍ연구,제104조제2항제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국토교통부장관,허용함,ACTION,도로 분야 인력ㆍ정보의 국제교류,제104조제2항제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국토교통부장관,허용함,ACTION,도로 분야 국제 규제ㆍ기준에 관한 정보의 수집ㆍ분석ㆍ보급,제104조제2항제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국토교통부장관,허용함,ACTION,아시안 하이웨이 등 국제도로망에 관한 조사,제104조제2항제4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+국토교통부장관,허용함,ACTION,그 밖에 국토교통부장관이 도로 분야 국제협력을 촉진하기 위하여 필요하다고 인정하는 사업,제104조제2항제5호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로와 관련된 사업을 경영하는 자 또는 이와 관련된 업무에 종사하는 자,허용함,ACTION,도로협회,제105조 ①,,제4항 각 호의 사업을 추진하기 위하여|설립할 수 있음,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로협회,구성함,LOGICAL,법인,제105조 ②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+협회,수행함,ACTION,도로 분야 기술의 개발ㆍ보급을 촉진하기 위한 조사ㆍ연구,제105조제4항제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+협회,수행함,ACTION,도로에 관한 인식 및 전문성 향상을 위한 홍보ㆍ교육,제105조제4항제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+협회,수행함,ACTION,도로에 관한 국내외 기술동향 조사,제105조제4항제3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+협회,수행함,ACTION,도로에 관한 연구ㆍ개발 및 사업관리,제105조제4항제4호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+협회,수행함,ACTION,국제 도로 관련 단체와의 협력,제105조제4항제5호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국가 또는 지방자치단체,위임함,STRUCTURE,제1호부터 제5호까지의 사업과 관련하여 대통령령으로 정하는 사업,제105조제4항제6호,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+협회,수행함,ACTION,그 밖에 정관으로 정하는 사업,제105조제4항제7호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령,정함,LOGICAL,도로협회 정관의 기재사항 및 협회의 감독에 필요한 사항,제105조 제6항,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+도로협회,준용함,STRUCTURE,「민법」 중 사단법인에 관한 규정,제105조 제7항,,도로법에 규정된 사항을 제외함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제10조 각 호에 열거된 도로 외에 도시ㆍ군계획시설사업으로 설치된 도로 등 대통령령으로 정하는 도로,준용함,STRUCTURE,도로법 제2조제2호,제108조,,도로의 부속물,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제10조 각 호에 열거된 도로 외에 도시ㆍ군계획시설사업으로 설치된 도로 등 대통령령으로 정하는 도로,준용함,STRUCTURE,도로법 제2조제9호,제108조,,타공작물,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제10조 각 호에 열거된 도로 외에 도시ㆍ군계획시설사업으로 설치된 도로 등 대통령령으로 정하는 도로,준용함,STRUCTURE,도로법 제4조,제108조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제10조 각 호에 열거된 도로 외에 도시ㆍ군계획시설사업으로 설치된 도로 등 대통령령으로 정하는 도로,준용함,STRUCTURE,도로법 제31조제1항,제108조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제10조 각 호에 열거된 도로 외에 도시ㆍ군계획시설사업으로 설치된 도로 등 대통령령으로 정하는 도로,준용함,STRUCTURE,도로법 제32조부터 제37조까지,제108조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제10조 각 호에 열거된 도로 외에 도시ㆍ군계획시설사업으로 설치된 도로 등 대통령령으로 정하는 도로,준용함,STRUCTURE,도로법 제54조,제108조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제10조 각 호에 열거된 도로 외에 도시ㆍ군계획시설사업으로 설치된 도로 등 대통령령으로 정하는 도로,준용함,STRUCTURE,도로법 제55조,제108조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제10조 각 호에 열거된 도로 외에 도시ㆍ군계획시설사업으로 설치된 도로 등 대통령령으로 정하는 도로,준용함,STRUCTURE,도로법 제56조의2제3항,제108조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제10조 각 호에 열거된 도로 외에 도시ㆍ군계획시설사업으로 설치된 도로 등 대통령령으로 정하는 도로,준용함,STRUCTURE,도로법 제61조부터 제66조까지,제108조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로법 제70조,준용함,STRUCTURE,도로법 제72조,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제73조,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제75조부터 제77조까지의 규정,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제81조,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제83조부터 제85조까지의 규정,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제89조,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제90조부터 제93조까지의 규정,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제95조부터 제99조까지의 규정,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제101조부터 제103조까지의 규정,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제106조,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제107조,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제111조,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제113조제1항제2호,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제114조부터 제116조까지의 규정,제70조,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제72조제4항,제70조,,제72조제4항에 따라 준용되는 경우 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+도로법 제70조,준용함,STRUCTURE,도로법 제94조,제70조,,제94조에 따라 준용되는 경우 포함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+특별시장·광역시장·도지사·특별자치도지사 또는 국토교통부 소속기관의 장,허용함,ACTION,위임받은 권한의 일부,제110조 제2항,,제1항에 따라 국토교통부장관으로부터 위임받은 권한|재위임 가능,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+특별시장·광역시장·도지사·특별자치도지사가 시장·군수·구청장에게 재위임하는 경우,조건임,LOGICAL,국토교통부장관의 승인,제110조 제2항,,국토교통부장관의 승인을 받아야 함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+국토교통부장관,요구함,ACTION,권한을 위임 또는 재위임 받거나 업무를 위탁받은 자,제110조④,,권한 또는 업무 수행의 적절성 여부 확인 목적|국토교통부령으로 정하는 바에 따라|자료 요구,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+국토교통부장관,점검함,ACTION,권한을 위임 또는 재위임 받거나 업무를 위탁받은 자,제110조④,,권한 또는 업무 수행의 적절성 여부 확인 목적|국토교통부령으로 정하는 바에 따라|현장조사,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+국토교통부장관,시정함,ACTION,권한을 위임 또는 재위임 받거나 업무를 위탁받은 자,제110조④,,권한 또는 업무 수행의 적절성 여부 확인 목적|국토교통부령으로 정하는 바에 따라|시정명령 등 필요한 조치,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+권한을 위임 또는 재위임 받거나 업무를 위탁받은 자,준수함,ACTION,"국토교통부장관의 자료 요구, 현장조사 또는 시정명령 등 필요한 조치",제110조④,,특별한 사유가 없으면,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+국토교통부장관,허용함,ACTION,업무대행수수료,제112조제3항,,제1항에 따라 한국도로공사로 하여금 업무를 대행하게 하는 경우|대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+고속국도를 파손하여 교통을 방해하거나 교통에 위험을 발생하게 한 자,처벌대상임,SANCTION,10년 이하의 징역 또는 1억원 이하의 벌금,제113조①제1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+고속국도가 아닌 도로를 파손하여 교통을 방해하거나 교통에 위험을 발생하게 한 자,처벌대상임,SANCTION,10년 이하의 징역 또는 1억원 이하의 벌금,제113조①제2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제113조제2항,제외함,LOGICAL,도로법 벌칙 규정,제113조②,,삭제됨|2017.1.17 삭제,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제113조 제3항의 죄를 범하여 사람을 상해에 이르게 한 자,처벌대상임,SANCTION,무기 또는 3년 이상의 징역,제113조 ④,,상해,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제113조 제3항의 죄를 범하여 사람을 사망에 이르게 한 자,처벌대상임,SANCTION,무기 또는 5년 이상의 징역,제113조 ④,,사망,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+과실로 제113조제1항제1호의 죄를 범한 자,처벌대상임,SANCTION,1천만원 이하의 벌금,제113조제5항,,과실,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+고속국도의 관리에 종사하는 자,처벌대상임,SANCTION,3년 이하의 징역 또는 3천만원 이하의 벌금,제113조제5항,,과실로 제113조제1항제1호의 죄를 범한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+업무상 과실,조건임,LOGICAL,제113조제1항제1호의 죄,제113조⑥,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중과실,조건임,LOGICAL,제113조제1항제1호의 죄,제113조⑥,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+업무상 과실 또는 중과실로 제113조제1항제1호의 죄를 범한 자,처벌대상임,SANCTION,3년 이하의 징역 또는 3천만원 이하의 벌금,제113조⑥,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제27조제1항에 따른 허가 또는 변경허가를 받지 아니하고 같은 항에 규정된 행위를 한 자,처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제114조제1호,,무허가 행위,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제36조제1항을 위반하여 허가 없이 도로공사를 시행한 자,처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제114조,,제36조제1항 위반|허가 없이 도로공사 시행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제40조제3항을 위반하여 접도구역에서 토지의 형질을 변경하는 등의 행위를 한 자,처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제114조,,제40조제3항 위반|접도구역 내 토지의 형질 변경 행위,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제46조제3항을 위반하여 도로보전입체구역에서 토석을 채취하는 등의 행위를 한 자,처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제114조 제4호,,도로보전입체구역 내 토석 채취 행위 위반,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+"제52조제1항에 따른 허가 또는 변경허가 없이 도로에 다른 도로ㆍ통로, 그 밖의 시설을 연결한 자",처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제114조제5호,,"허가 또는 변경허가 없이 도로에 다른 도로ㆍ통로, 그 밖의 시설을 연결한 행위",2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제61조제1항을 위반하여 도로점용허가 없이 도로를 점용한 자,처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제114조제6호,,도로점용허가 없이 도로를 점용함,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+물건 등을 도로에 일시 적치한 자,제외함,LOGICAL,제61조제1항을 위반하여 도로점용허가 없이 도로를 점용한 자에 대한 벌칙,제114조제6호,,물건 등을 도로에 일시 적치한 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제75조를 위반한 자,처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제114조,,제75조 위반,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"제80조에 따른 도로관리청의 회차, 분리 운송, 운행중지의 명령에 따르지 아니한 자",처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제114조,,도로관리청의 회차 명령 불이행|도로관리청의 분리 운송 명령 불이행|도로관리청의 운행중지 명령 불이행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제83조제1항에 따른 도로관리청의 처분에 항거하거나 방해한 자,처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제114조,,정당한 사유 없이|제83조제1항에 따른 도로관리청의 처분,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+정당한 사유 없이 도로의 부속물을 이전하거나 파손한 자,처벌대상임,SANCTION,2년 이하의 징역 또는 2천만원 이하의 벌금,제114조 제10호,,정당한 사유 없이|도로의 부속물 이전|도로의 부속물 파손,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제47조제1항을 위반하여 자동차를 사용하지 아니하고 고속국도를 통행하거나 출입한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제115조,,자동차를 사용하지 아니하고 고속국도 통행 또는 출입,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제49조제1항을 위반하여 차량을 사용하지 아니하고 자동차전용도로를 통행하거나 출입한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제115조,,제49조제1항 위반|차량을 사용하지 아니하고 자동차전용도로 통행 또는 출입,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+정당한 사유 없이 제78조제2항에 따른 도로관리청의 적재량 재측정 요구에 따르지 아니한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제115조,,정당한 사유 없이|도로관리청의 적재량 재측정 요구 불이행,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제81조에 따른 도로관리청의 처분 또는 행위를 정당한 사유 없이 항거하거나 방해한 자,처벌대상임,SANCTION,1년 이하의 징역 또는 1천만원 이하의 벌금,제115조 제7호,,정당한 사유 없이|항거|방해,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제77조제1항에 따른 운행 제한을 위반한 차량의 운전자,과태료대상임,SANCTION,500만원 이하의 과태료,제117조 ① 1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+임차한 화물적재 차량이 제77조제1항에 따른 운행 제한을 위반하여 운행하는 경우의 관리 소홀자,과태료대상임,SANCTION,500만원 이하의 과태료,제117조 ① 2호,,제77조제2항에 따른 관리를 하지 아니한 자,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제77조제3항을 위반하여 차량의 운전자에게 제77조제1항에 따른 운행 제한 위반 운행을 지시·요구하거나 적재된 화물의 중량을 사실과 다르게 고지한 자,과태료대상임,SANCTION,500만원 이하의 과태료,제117조 ① 3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제56조제3항을 위반하여 도로대장을 제출하지 아니하거나 거짓으로 제출한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제117조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제61조제1항에 따른 도로점용허가 면적을 초과하여 점용한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제117조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제61조제1항에 따른 도로점용허가를 받지 아니하고 물건 등을 도로에 일시 적치한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제117조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제62조제1항을 위반하여 안전사고 방지대책을 마련하지 아니한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제117조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제62조제2항 후단에 따른 준공도면을 제출하지 아니하거나 실제와 다른 도면을 제출한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제117조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제62조제5항에 따른 주요지하매설물 관리자의 참여 없이 굴착공사를 시행한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제117조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제76조제6항에 따른 긴급 통행제한을 위반한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제117조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제96조나 제97조에 따른 도로관리청의 명령을 위반한 자,과태료대상임,SANCTION,300만원 이하의 과태료,제117조②,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제61조제1항에 따른 도로점용허가 면적을 초과하여 점용한 자,정함,LOGICAL,도로관리청이 속하는 지방자치단체의 조례,제117조②,,제2호에 해당|대통령령으로 정하는 기준에 따름,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제61조제1항에 따른 도로점용허가를 받지 아니하고 물건 등을 도로에 일시 적치한 자,정함,LOGICAL,도로관리청이 속하는 지방자치단체의 조례,제117조②,,제3호에 해당|대통령령으로 정하는 기준에 따름,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+행정청,부과함,SANCTION,50만원 이하의 과태료,제117조 ③,,제62조제2항 전단에 따른 준공확인을 받지 아니한 자|제73조제3항에 따른 도로의 원상회복에 따른 준공검사를 받지 아니한 자|제106조제2항에 따른 신고를 하지 아니한 자,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제62조제2항 전단에 따른 준공확인을 받지 아니한 자,과태료대상임,SANCTION,50만원 이하의 과태료,제117조 ③ 1호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제73조제3항에 따른 도로의 원상회복에 따른 준공검사를 받지 아니한 자,과태료대상임,SANCTION,50만원 이하의 과태료,제117조 ③ 2호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제106조제2항에 따른 신고를 하지 아니한 자,과태료대상임,SANCTION,50만원 이하의 과태료,제117조 ③ 3호,,,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+도로관리청,부과함,ACTION,제117조제1항부터 제3항까지의 규정에 따른 과태료,제117조④,,대통령령으로 정하는 바에 따라|이 법에서 규정한 사항 외에,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+도로관리청,징수함,ACTION,제117조제1항부터 제3항까지의 규정에 따른 과태료,제117조④,,대통령령으로 정하는 바에 따라|이 법에서 규정한 사항 외에,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제117조제1항부터 제3항까지의 규정에 따른 과태료,절차를따름,ACTION,대통령령,제117조④,,대통령령으로 정하는 바에 따라,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제117조제1항제1호,제외함,LOGICAL,제77조제1항을 위반한 차량의 운전자,제117조⑤,,제117조제5항 각 호의 어느 하나에 해당하는 경우,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+차량의 운전자가 차량의 임대차 계약의 임차인이 제77조제2항을 위반한 사실을 신고하여 제1항제2호에 따라 차량의 임차인에게 과태료를 부과하는 경우,조건임,LOGICAL,제117조제1항제1호의 적용 제외,제117조⑤,,제117조제5항제1호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+"차량의 운전자가 화주, 화물자동차 운송사업자, 화물자동차 운송주선사업자 등의 지시ㆍ요구 또는 사실과 다른 적재화물 중량의 고지에 따라 제77조제1항을 위반한 사실을 신고하여 제1항제3호에 따라 화주, 화물자동차 운송사업자, 화물자동차 운송주선사업자 등에게 과태료를 부과하는 경우",조건임,LOGICAL,제117조제1항제1호의 적용 제외,제117조⑤,,제117조제5항제2호,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제32조제3항에 따라 도로관리청의 권한을 대행하는 자,간주함,LOGICAL,도로관리청,제118조,,이 장의 규정을 적용할 때,2026-11-17,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0

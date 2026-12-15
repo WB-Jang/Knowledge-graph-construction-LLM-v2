@@ -1,0 +1,356 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+광역도시계획	정의함	LOGICAL	제10조에 따라 지정된 광역계획권의 장기발전방향을 제시하는 계획	제2조 제1호		광역계획권|장기발전방향	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+도시ㆍ군계획	정의함	LOGICAL	특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군(광역시의 관할 구역에 있는 군은 제외한다)의 관할 구역에 대하여 수립하는 공간구조와 발전방향에 대한 계획	제2조 제2호		국토의 계획 및 이용에 관한 법률	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군계획	구성함	LOGICAL	도시ㆍ군기본계획	제2조 제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군계획	구성함	LOGICAL	도시ㆍ군관리계획	제2조 제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+국토의 계획 및 이용에 관한 법률	정의함	LOGICAL	도시ㆍ군관리계획	제2조 제4호		특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 개발ㆍ정비 및 보전을 위하여 수립하는 계획	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획	구성함	LOGICAL	용도지역ㆍ용도지구의 지정 또는 변경에 관한 계획	제2조 제4호 가목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획	구성함	LOGICAL	개발제한구역, 도시자연공원구역, 시가화조정구역, 수산자원보호구역의 지정 또는 변경에 관한 계획	제2조 제4호 나목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획	구성함	LOGICAL	기반시설의 설치ㆍ정비 또는 개량에 관한 계획	제2조 제4호 다목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획	구성함	LOGICAL	도시개발사업이나 정비사업에 관한 계획	제2조 제4호 라목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획	구성함	LOGICAL	지구단위계획구역의 지정 또는 변경에 관한 계획과 지구단위계획	제2조 제4호 마목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획	구성함	LOGICAL	도시혁신구역의 지정 또는 변경에 관한 계획과 도시혁신계획	제2조 제4호 사목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획	구성함	LOGICAL	복합용도구역의 지정 또는 변경에 관한 계획과 복합용도계획	제2조 제4호 아목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획	구성함	LOGICAL	도시ㆍ군계획시설입체복합구역의 지정 또는 변경에 관한 계획	제2조 제4호 자목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토의 계획 및 이용에 관한 법률	정의함	LOGICAL	기반시설	제2조 제6호		대통령령으로 정하는 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기반시설	구성함	LOGICAL	교통시설	제2조 제6호 가목		도로|철도|항만|공항|주차장 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기반시설	구성함	LOGICAL	공간시설	제2조 제6호 나목		광장|공원|녹지 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기반시설	구성함	LOGICAL	유통·공급시설	제2조 제6호 다목		유통업무설비|수도·전기·가스공급설비|방송·통신시설|공동구 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기반시설	구성함	LOGICAL	공공·문화체육시설	제2조 제6호 라목		학교|공공청사|문화시설|공공필요성이 인정되는 체육시설 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기반시설	구성함	LOGICAL	방재시설	제2조 제6호 마목		하천|유수지|방화설비 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기반시설	구성함	LOGICAL	보건위생시설	제2조 제6호 바목		장사시설 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기반시설	구성함	LOGICAL	환경기초시설	제2조 제6호 사목		하수도|폐기물처리 및 재활용시설|빗물저장 및 이용시설 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군계획시설	정의함	LOGICAL	기반시설 중 도시ㆍ군관리계획으로 결정된 시설	제2조 제7호		도시ㆍ군관리계획으로 결정된 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토의 계획 및 이용에 관한 법률	정의함	LOGICAL	도시ㆍ군계획시설사업	제2조 제10호		도시ㆍ군계획시설을 설치ㆍ정비 또는 개량하는 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국토의 계획 및 이용에 관한 법률	정의함	LOGICAL	도시ㆍ군계획사업	제2조 제11호		도시ㆍ군관리계획을 시행하기 위한 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군계획사업	구성함	LOGICAL	도시ㆍ군계획시설사업	제2조 제11호 가목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군계획사업	구성함	LOGICAL	도시개발사업	제2조 제11호 나목		「도시개발법」에 따른 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군계획사업	구성함	LOGICAL	정비사업	제2조 제11호 다목		「도시 및 주거환경정비법」에 따른 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군계획사업시행자	수행함	ACTION	도시ㆍ군계획사업	제2조 제12호		이 법 또는 다른 법률에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토의 계획 및 이용에 관한 법률	정의함	LOGICAL	공공시설	제2조 제13호		도로|공원|철도|수도|그 밖에 대통령령으로 정하는 공공용 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공공시설	구성함	LOGICAL	도로, 공원, 철도, 수도 및 대통령령으로 정하는 공공용 시설	제2조 제13호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공공시설의 범위	위임함	STRUCTURE	대통령령	제2조 제13호		그 밖에 대통령령으로 정하는 공공용 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+용도지역	정의함	LOGICAL	토지의 이용 및 건축물의 용도, 건폐율, 용적률, 높이 등을 제한함으로써 토지를 경제적ㆍ효율적으로 이용하고 공공복리의 증진을 도모하기 위하여 서로 중복되지 아니하게 도시ㆍ군관리계획으로 결정하는 지역	제2조 제15호		토지의 이용 및 건축물의 용도 제한|건폐율 및 용적률 제한|높이 제한|경제적ㆍ효율적 이용|공공복리 증진 도모|중복되지 아니함|도시ㆍ군관리계획으로 결정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+용도지역	참조함	STRUCTURE	「건축법」 제55조	제2조 제15호		건폐율의 정의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+용도지역	참조함	STRUCTURE	「건축법」 제56조	제2조 제15호		용적률의 정의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+개발밀도관리구역	정의함	LOGICAL	개발로 인하여 기반시설이 부족할 것으로 예상되나 기반시설을 설치하기 곤란한 지역을 대상으로 건폐율이나 용적률을 강화하여 적용하기 위하여 제66조에 따라 지정하는 구역	제2조 제18호		기반시설 부족 예상|기반시설 설치 곤란|건폐율 또는 용적률 강화 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+개발밀도관리구역	근거함	STRUCTURE	제66조	제2조 제18호		지정 근거	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+국토의 계획 및 이용에 관한 법률	정의함	LOGICAL	기반시설부담구역이란 개발밀도관리구역 외의 지역으로서 개발로 인하여 도로, 공원, 녹지 등 대통령령으로 정하는 기반시설의 설치가 필요한 지역을 대상으로 기반시설을 설치하거나 그에 필요한 용지를 확보하게 하기 위하여 제67조에 따라 지정ㆍ고시하는 구역을 말한다.	제2조 제19호		개발밀도관리구역 외의 지역|기반시설 설치 또는 용지 확보 목적|제67조에 따라 지정 및 고시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+기반시설설치비용	정의함	LOGICAL	단독주택 및 숙박시설 등 대통령령으로 정하는 시설의 신·증축 행위로 인하여 유발되는 기반시설을 설치하거나 그에 필요한 용지를 확보하기 위하여 제69조에 따라 부과·징수하는 금액	제2조 제20호		대상 시설: 단독주택 및 숙박시설 등 대통령령으로 정하는 시설|유발 행위: 신·증축 행위|목적: 기반시설 설치 또는 용지 확보|부과 근거: 제69조	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+기반시설설치비용	근거함	STRUCTURE	제69조	제2조 제20호		부과 및 징수의 근거	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	허용함	ACTION	도시의 지속가능성 및 생활인프라 수준 평가	제3조의2 제1항		도시의 지속가능하고 균형 있는 발전과 주민의 편리하고 쾌적한 삶을 위하여|생활인프라(교육시설, 문화ㆍ체육시설, 교통시설 등의 시설로서 국토교통부장관이 정하는 것)	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제3조의2제1항에 따른 평가를 위한 절차 및 기준 등	제3조의2제2항		필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국가와 지방자치단체	준수함	ACTION	제3조의2 제1항에 따른 평가 결과	제3조의2 제3항		도시ㆍ군계획의 수립 및 집행에 반영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가와 지방자치단체	요구함	ACTION	도시ㆍ군계획의 수립 및 집행	제3조의2 제3항		제3조의2 제1항에 따른 평가 결과를 반영하여 수행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+광역도시계획	준수함	ACTION	국가계획	제4조②		국가계획에 부합되어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+도시ㆍ군계획	준수함	ACTION	국가계획	제4조②		국가계획에 부합되어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국가계획	우선함	LOGICAL	광역도시계획 또는 도시ㆍ군계획	제4조②		광역도시계획 또는 도시ㆍ군계획의 내용이 국가계획의 내용과 다를 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+중앙행정기관의 장	협조함	REPORT	지방자치단체의 장	제4조②		국가계획을 수립하려는 경우|미리|지방자치단체의 장의 의견을 듣고 충분히 협의하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+도시ㆍ군기본계획	준수함	ACTION	광역도시계획	제4조제3항		광역도시계획이 수립되어 있는 지역에 한함|부합되어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+광역도시계획	우선함	LOGICAL	도시ㆍ군기본계획	제4조제3항		도시ㆍ군기본계획의 내용이 광역도시계획의 내용과 다를 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군계획	정함	LOGICAL	군계획	제5조②		행정구역의 명칭이 군인 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	정함	LOGICAL	군기본계획	제5조②		행정구역의 명칭이 군인 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군관리계획	정함	LOGICAL	군관리계획	제5조②		행정구역의 명칭이 군인 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군계획시설	정함	LOGICAL	군계획시설	제5조②		행정구역의 명칭이 군인 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군계획시설사업	정함	LOGICAL	군계획시설사업	제5조②		행정구역의 명칭이 군인 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군계획사업	정함	LOGICAL	군계획사업	제5조②		행정구역의 명칭이 군인 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군계획상임기획단	정함	LOGICAL	군계획상임기획단	제5조②		행정구역의 명칭이 군인 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+농림지역	구성함	LOGICAL	용도지역	제6조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+농림지역	제외함	LOGICAL	도시지역	제6조		도시지역에 속하지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+농림지역	조건임	LOGICAL	농업진흥지역 또는 보전산지	제6조		「농지법」에 따른 농업진흥지역|「산지관리법」에 따른 보전산지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+농림지역	정함	LOGICAL	농림업 진흥 및 산림 보전	제6조		농림업을 진흥시키고 산림을 보전하기 위하여 필요한 지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+국가 또는 지방자치단체	요구함	ACTION	제6조에 따라 정하여진 용도지역에 관한 개발ㆍ정비 및 보전에 필요한 조치	제7조		용도지역의 효율적인 이용 및 관리를 위하여|제6조에 따라 정하여진 용도지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+도시지역	요구함	ACTION	체계적이고 효율적으로 개발ㆍ정비ㆍ보전될 수 있도록 하는 계획의 수립 및 시행	제7조 제1호		이 법 또는 관계 법률에서 정하는 바에 따라|미리 계획을 수립하고 그 계획을 시행하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국가 또는 지방자치단체	요구함	ACTION	용도지역에 관한 개발ㆍ정비 및 보전에 필요한 조치	제7조		제6조에 따라 정하여진 용도지역의 효율적인 이용 및 관리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국가 또는 지방자치단체	요구함	ACTION	관리지역에 대한 보전조치	제7조 제2호		이 법 또는 관계 법률에서 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국가 또는 지방자치단체	요구함	ACTION	개발이 필요한 지역에 대한 계획적인 이용과 개발	제7조 제2호		관리지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국가 또는 지방자치단체	요구함	ACTION	용도지역의 개발ㆍ정비 및 보전에 필요한 조치	제7조		제6조에 따라 정하여진 용도지역의 효율적인 이용 및 관리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가 또는 지방자치단체	요구함	ACTION	농림업의 진흥과 산림의 보전ㆍ육성에 필요한 조사와 대책	제7조		농림지역|이 법 또는 관계 법률에서 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+중앙행정기관의 장 또는 지방자치단체의 장	준수함	ACTION	구역등의 지정목적	제8조 제1항		다른 법률에 따라 지역ㆍ지구ㆍ구역 또는 구획 등을 지정할 때|국토의 계획 및 이용에 관한 법률에 따른 용도지역ㆍ용도지구 및 용도구역의 지정목적에 부합할 것	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+구역등의 지정목적	조건임	LOGICAL	국토의 계획 및 이용에 관한 법률에 따른 용도지역ㆍ용도지구 및 용도구역의 지정목적	제8조 제1항		부합되어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제8조제4항	예외로함	LOGICAL	제8조제2항	제8조④		협의 및 승인 절차의 예외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제8조제4항	예외로함	LOGICAL	제8조제3항	제8조④		협의 및 승인 절차의 예외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부장관 또는 시ㆍ도지사	제외함	LOGICAL	제8조제2항 및 제3항에 따른 협의 및 승인	제8조④		구역등의 지정 또는 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+도시ㆍ군기본계획에 반영된 구역등의 지정 또는 변경	예외로함	LOGICAL	국토교통부장관과의 협의 및 국토교통부장관 또는 시ㆍ도지사의 승인	제8조④		제1호: 도시ㆍ군기본계획 반영 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+보전관리지역ㆍ생산관리지역ㆍ농림지역 또는 자연환경보전지역 내 특정 지역 지정	예외로함	LOGICAL	국토교통부장관과의 협의 및 국토교통부장관 또는 시ㆍ도지사의 승인	제8조④		제2호: 농업진흥지역, 수변구역, 상수원보호구역, 생태ㆍ경관보전지역, 야생생물 특별보호구역, 해양보호구역 지정 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+군사상 기밀을 지켜야 할 필요가 있는 구역등의 지정	예외로함	LOGICAL	국토교통부장관과의 협의 및 국토교통부장관 또는 시ㆍ도지사의 승인	제8조④		제3호: 군사상 기밀 유지 필요 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령으로 정하는 범위 내의 구역등의 변경	예외로함	LOGICAL	국토교통부장관과의 협의 및 국토교통부장관 또는 시ㆍ도지사의 승인	제8조④		제4호: 협의 또는 승인을 받은 구역등을 대통령령 범위에서 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도지사	절차를따름	ACTION	시ㆍ도도시계획위원회의 심의	제8조제7항		제6항 후단에 따라 도시ㆍ군관리계획의 변경이 필요한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+시ㆍ도도시계획위원회의 심의	간주함	LOGICAL	각 호에 따른 심의	제8조제7항		제6항 후단에 따라 도시ㆍ군관리계획의 변경이 필요한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농업진흥지역의 해제	조건임	LOGICAL	시ㆍ도 농업ㆍ농촌및식품산업정책심의회의 심의	제8조제7항제1호		「농지법」 제31조제1항|「농업ㆍ농촌 및 식품산업 기본법」 제15조|도시ㆍ군관리계획의 변경이 필요한 경우 시ㆍ도도시계획위원회의 심의를 거친 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보전산지의 지정해제	조건임	LOGICAL	지방산지관리위원회의 심의	제8조제7항제2호		「산지관리법」 제6조제3항|「산지관리법」 제22조제2항|도시ㆍ군관리계획의 변경이 필요한 경우 시ㆍ도도시계획위원회의 심의를 거친 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국토교통부장관	절차를따름	ACTION	관계 시ㆍ도지사, 시장 또는 군수의 의견 청취	제10조 ③		광역계획권 지정 또는 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부장관	절차를따름	ACTION	중앙도시계획위원회의 심의	제10조 ③		광역계획권 지정 또는 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부장관	권한을가짐	ACTION	광역계획권	제10조 ③		지정 또는 변경	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+도지사	절차를따름	ACTION	관계 중앙행정기관의 장, 관계 시ㆍ도지사, 시장 또는 군수의 의견 청취	제10조 ④		광역계획권 지정 또는 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+도지사	절차를따름	ACTION	지방도시계획위원회의 심의	제10조 ④		관계 중앙행정기관의 장, 관계 시ㆍ도지사, 시장 또는 군수의 의견을 들은 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+광역계획권의 지정 또는 변경	조건임	LOGICAL	관계 중앙행정기관의 장, 관계 시ㆍ도지사, 시장 또는 군수의 의견 청취 및 지방도시계획위원회의 심의	제10조 ④		의견 청취 후 심의를 거쳐야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	통보함	REPORT	관계 시ㆍ도지사, 시장 또는 군수	제10조 제5항		광역계획권 지정 또는 변경 사실|지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도지사	통보함	REPORT	관계 시ㆍ도지사, 시장 또는 군수	제10조 제5항		광역계획권 지정 또는 변경 사실|지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국토교통부장관	정함	LOGICAL	광역도시계획의 수립기준 등	제12조 ②		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관	조사함	ACTION	광역도시계획 수립 또는 변경에 필요한 사항	제13조 ①		광역도시계획 수립 또는 변경 시|미리|인구, 경제, 사회, 문화, 토지 이용, 환경, 교통, 주택, 그 밖에 대통령령으로 정하는 사항 중 필요한 사항|대통령령으로 정하는 바에 따라|측량 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사	조사함	ACTION	광역도시계획 수립 또는 변경에 필요한 사항	제13조 ①		광역도시계획 수립 또는 변경 시|미리|인구, 경제, 사회, 문화, 토지 이용, 환경, 교통, 주택, 그 밖에 대통령령으로 정하는 사항 중 필요한 사항|대통령령으로 정하는 바에 따라|측량 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장 또는 군수	조사함	ACTION	광역도시계획 수립 또는 변경에 필요한 사항	제13조 ①		광역도시계획 수립 또는 변경 시|미리|인구, 경제, 사회, 문화, 토지 이용, 환경, 교통, 주택, 그 밖에 대통령령으로 정하는 사항 중 필요한 사항|대통령령으로 정하는 바에 따라|측량 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+기초조사	정의함	LOGICAL	광역도시계획 수립 또는 변경에 필요한 사항에 대한 조사 또는 측량	제13조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관, 시ㆍ도지사, 시장 또는 군수	요구함	ACTION	관계 행정기관의 장	제13조②		제1항에 따른 기초조사에 필요한 자료 제출 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+관계 행정기관의 장	준수함	ACTION	국토교통부장관, 시ㆍ도지사, 시장 또는 군수의 자료 제출 요청	제13조②		특별한 사유가 없으면 요청에 따라야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+관계 행정기관의 장	제출함	ACTION	국토교통부장관, 시ㆍ도지사, 시장 또는 군수	제13조②		제1항에 따른 기초조사에 필요한 자료|특별한 사유가 없는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부장관, 시ㆍ도지사, 시장 또는 군수	허용함	ACTION	기초조사	제13조 제3항		효율적인 기초조사를 위하여 필요하면|전문기관에 의뢰	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+국토교통부장관, 시ㆍ도지사, 시장 또는 군수	점검함	ACTION	등록된 정보의 현황	제13조 제5항		5년마다|제4항에 따라 기초조사정보체계를 구축한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+국토교통부장관, 시ㆍ도지사, 시장 또는 군수	시정함	ACTION	등록된 정보의 변동사항	제13조 제5항		5년마다|제4항에 따라 기초조사정보체계를 구축한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+기초조사정보체계의 구축ㆍ운영에 필요한 사항	정함	LOGICAL	대통령령	제13조 제6항		제4항 및 제5항에 따른 기초조사정보체계의 구축ㆍ운영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관, 시ㆍ도지사, 시장 또는 군수	절차를따름	ACTION	공청회 개최	제14조 ①		광역도시계획 수립 또는 변경 시|미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관, 시ㆍ도지사, 시장 또는 군수	요구함	ACTION	주민과 관계 전문가 등의 의견	제14조 ①		공청회를 통하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제14조 제1항에 따른 공청회의 개최에 필요한 사항	제14조 ②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시ㆍ도지사	요구함	ACTION	관계 시ㆍ도 의회	제15조 ①		광역도시계획 수립 또는 변경 시|미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도지사	요구함	ACTION	시 또는 군의 의회	제15조 ①		광역도시계획 수립 또는 변경 시|미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도지사	요구함	ACTION	관계 시장 또는 군수	제15조 ①		광역도시계획 수립 또는 변경 시|미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장 또는 군수	요구함	ACTION	관계 시ㆍ도 의회	제15조 ①		광역도시계획 수립 또는 변경 시|미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장 또는 군수	요구함	ACTION	시 또는 군의 의회	제15조 ①		광역도시계획 수립 또는 변경 시|미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장 또는 군수	요구함	ACTION	관계 시장 또는 군수	제15조 ①		광역도시계획 수립 또는 변경 시|미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도, 시 또는 군의 의회 및 관계 시장 또는 군수	제출함	ACTION	시ㆍ도지사 또는 시장 또는 군수	제15조 ③		30일 이내|의견 제시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+관계 중앙행정기관의 장	제출함	ACTION	국토교통부장관	제16조제3항		제2항에 따른 협의 요청을 받은 경우|특별한 사유가 없으면|요청을 받은 날부터 30일 이내|의견 제시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+시장 또는 군수	절차를따름	ACTION	도지사	제16조제5항		광역도시계획 수립 또는 변경 시|도지사의 승인을 받아야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시장 또는 군수	요구함	ACTION	광역도시계획의 승인	제16조제5항		광역도시계획을 수립하거나 변경하려는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+광역도시계획을 수립하는 자	준수함	ACTION	광역도시계획	제17조제4항		제3항에 따른 조정 결과 반영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+도지사	준용함	STRUCTURE	제17조 제2항부터 제4항까지의 규정	제17조 제6항		제5항에 따라 광역도시계획을 조정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	간주함	LOGICAL	도지사	제17조 제6항		광역도시계획 조정 시 치환 규정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중앙도시계획위원회	간주함	LOGICAL	도의 지방도시계획위원회	제17조 제6항		광역도시계획 조정 시 치환 규정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+광역도시계획협의회의 협의·조정	조건임	LOGICAL	제17조의2제1항	제17조의2②		제1항에 따라 광역도시계획협의회에서 광역도시계획의 수립에 관하여 협의·조정을 한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시·도지사, 시장 또는 군수	준수함	ACTION	광역도시계획협의회의 조정 내용	제17조의2②		제1항에 따라 협의·조정을 한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	광역도시계획협의회의 구성 및 운영에 필요한 사항	제17조의2제3항		제1항 및 제2항에서 규정한 사항 외의 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 시 또는 군	예외로함	LOGICAL	도시ㆍ군기본계획 수립 의무	제18조 ①		시 또는 군의 위치, 인구의 규모, 인구감소율 등을 고려하여|수립하지 아니할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	협조함	REPORT	인접한 특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	제18조 ③		제2항에 따라 인접한 관할 구역을 포함하여 도시ㆍ군기본계획을 수립하는 경우|미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+도시ㆍ군기본계획	구성함	LOGICAL	지역적 특성 및 계획의 방향ㆍ목표에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	공간구조 및 인구의 배분에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	생활권의 설정과 생활권역별 개발ㆍ정비 및 보전 등에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	토지의 이용 및 개발에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	토지의 용도별 수요 및 공급에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	환경의 보전 및 관리에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	기반시설에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	공원ㆍ녹지에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	경관에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	기후변화 대응 및 에너지절약에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	방재ㆍ방범 등 안전에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	제2호부터 제8호까지, 제8호의2 및 제8호의3에 규정된 사항의 단계별 추진에 관한 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군기본계획	구성함	LOGICAL	대통령령으로 정하는 사항	제19조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제19조 제2항	삭제함	LOGICAL	도시ㆍ군기본계획의 내용	제19조 ②		삭제일자: 2011.4.14	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	정함	LOGICAL	도시ㆍ군기본계획의 수립기준 등	제19조 ③		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+생활권계획	준용함	STRUCTURE	제20조부터 제22조까지 및 제22조의2	제19조의2제2항		제1항에 따른 생활권계획 수립 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ도지사, 시장 또는 군수	준수함	ACTION	제20조 제1항에 따른 기초조사	제20조 ②		국토교통부장관이 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ도지사, 시장 또는 군수	요구함	ACTION	토지적성평가	제20조 ②		토지의 토양, 입지, 활용가능성 등 토지의 적성에 대한 평가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ도지사, 시장 또는 군수	요구함	ACTION	재해취약성분석	제20조 ②		재해 취약성에 관한 분석	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토지적성평가	조건임	LOGICAL	제20조 제1항에 따른 기초조사	제20조 ②		국토교통부장관이 정하는 바에 따라 실시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+재해취약성분석	조건임	LOGICAL	제20조 제1항에 따른 기초조사	제20조 ②		국토교통부장관이 정하는 바에 따라 실시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군기본계획 입안일부터 5년 이내에 토지적성평가를 실시한 경우 등 대통령령으로 정하는 경우	예외로함	LOGICAL	제20조제2항에 따른 토지적성평가 또는 재해취약성분석	제20조제3항		도시ㆍ군기본계획 입안일부터 5년 이내 토지적성평가 실시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	절차를따름	ACTION	지방의회	제21조 ①		도시·군기본계획 수립 시|도시·군기본계획 변경 시|미리 의견을 들어야 함|의무사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+도시·군기본계획	조건임	LOGICAL	지방의회 의견 청취	제21조 ①		수립 또는 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+특별시·광역시·특별자치시·특별자치도·시 또는 군의 의회	제출함	ACTION	특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	제21조 제2항		30일 이내|특별한 사유가 없으면|의견 제시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+특별시장·광역시장·특별자치시장 또는 특별자치도지사	절차를따름	ACTION	지방도시계획위원회의 심의	제22조 ①		도시·군기본계획을 수립하거나 변경할 때|관계 행정기관의 장과 협의한 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+도시·군기본계획	조건임	LOGICAL	관계 행정기관의 장과의 협의 및 지방도시계획위원회의 심의	제22조 ①		수립 또는 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+특별시장·광역시장·특별자치시장 또는 특별자치도지사	제출함	ACTION	관계 행정기관의 장	제22조 제3항		도시·군기본계획 수립 또는 변경 시|관계 서류	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특별시장·광역시장·특별자치시장 또는 특별자치도지사	공고함	ACTION	도시·군기본계획	제22조 제3항		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특별시장·광역시장·특별자치시장 또는 특별자치도지사	허용함	ACTION	일반인	제22조 제3항		도시·군기본계획 열람 가능하도록 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토의 계획 및 이용에 관한 법률 제22조의2제3항	준용함	STRUCTURE	국토의 계획 및 이용에 관한 법률 제22조제2항	제22조의2제3항		제2항에 따른 협의에 관하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+특별시장ㆍ광역시장ㆍ특별자치시장 또는 특별자치도지사	간주함	LOGICAL	도지사	제22조의2제3항		제22조의2제3항 적용 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+도지사	제출함	ACTION	관계 행정기관의 장	제22조의2④		관계 서류	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+도지사	제출함	ACTION	시장 또는 군수	제22조의2④		관계 서류	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시장 또는 군수	공고함	ACTION	도시ㆍ군기본계획	제22조의2④		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시장 또는 군수	허용함	ACTION	일반인	제22조의2④		도시ㆍ군기본계획 열람	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시장 또는 군수	절차를따름	ACTION	대통령령	제22조의2④		계획의 공고 및 열람 제공	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수	준수함	ACTION	광역도시계획의 내용	제23조 ②		도시ㆍ군기본계획에 반영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수	준수함	ACTION	국가계획의 내용	제23조 ②		도시ㆍ군기본계획에 반영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+광역도시계획의 내용	우선함	LOGICAL	도시ㆍ군기본계획의 내용	제23조 ②		제4조제2항 및 제3항에 따른 우선순위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국가계획의 내용	우선함	LOGICAL	도시ㆍ군기본계획의 내용	제23조 ②		도시ㆍ군기본계획에 대한 우선순위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	요구함	ACTION	도시ㆍ군관리계획	제24조 ①		관할 구역에 대하여|입안하여야 한다	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+관계 특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	요구함	ACTION	도시ㆍ군관리계획의 공동 입안	제24조 제3항		협의하여 공동으로 입안	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관계 특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	정함	LOGICAL	도시ㆍ군관리계획의 입안자	제24조 제3항		인접한 관할 구역에 대한 도시ㆍ군관리계획의 입안할 자를 정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관	허용함	ACTION	도시ㆍ군관리계획	제24조제5항		직접 또는 관계 중앙행정기관의 장의 요청에 의하여 입안 가능|제1항 또는 제2항에도 불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+국토교통부장관의 입안권	조건임	LOGICAL	국가계획과 관련된 경우	제24조제5항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+국토교통부장관의 입안권	조건임	LOGICAL	둘 이상의 시ㆍ도에 걸쳐 지정되는 용도지역ㆍ용도지구 또는 용도구역과 둘 이상의 시ㆍ도에 걸쳐 이루어지는 사업의 계획 중 도시ㆍ군관리계획으로 결정하여야 할 사항이 있는 경우	제24조제5항제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+국토교통부장관의 입안권	조건임	LOGICAL	특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수가 제138조에 따른 기한까지 국토교통부장관의 도시ㆍ군관리계획 조정 요구에 따라 도시ㆍ군관리계획을 정비하지 아니하는 경우	제24조제5항제3호		제138조에 따른 기한까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+국토교통부장관	절차를따름	ACTION	관할 시ㆍ도지사 및 시장ㆍ군수의 의견청취	제24조제5항		의견을 들어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+도시ㆍ군관리계획	준수함	ACTION	광역도시계획	제25조 ①		부합되어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획	준수함	ACTION	도시ㆍ군기본계획	제25조 ①		부합되어야 함|제19조의2에 따른 생활권계획 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관	작성함	ACTION	도시ㆍ군관리계획도서(계획도와 계획조서)	제25조 ②		대통령령으로 정하는 바에 따라|도시ㆍ군관리계획 입안 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	작성함	ACTION	계획설명서(기초조사결과ㆍ재원조달방안 및 경관계획 등을 포함)	제25조 ②		대통령령으로 정하는 바에 따라|도시ㆍ군관리계획 입안 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+해양수산부장관	작성함	ACTION	도시ㆍ군관리계획도서(계획도와 계획조서)	제25조 ②		제40조에 따른 수산자원보호구역의 경우|대통령령으로 정하는 바에 따라|도시ㆍ군관리계획 입안 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+해양수산부장관	작성함	ACTION	계획설명서(기초조사결과ㆍ재원조달방안 및 경관계획 등을 포함)	제25조 ②		제40조에 따른 수산자원보호구역의 경우|대통령령으로 정하는 바에 따라|도시ㆍ군관리계획 입안 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사	작성함	ACTION	도시ㆍ군관리계획도서(계획도와 계획조서)	제25조 ②		대통령령으로 정하는 바에 따라|도시ㆍ군관리계획 입안 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사	작성함	ACTION	계획설명서(기초조사결과ㆍ재원조달방안 및 경관계획 등을 포함)	제25조 ②		대통령령으로 정하는 바에 따라|도시ㆍ군관리계획 입안 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장 또는 군수	작성함	ACTION	도시ㆍ군관리계획도서(계획도와 계획조서)	제25조 ②		대통령령으로 정하는 바에 따라|도시ㆍ군관리계획 입안 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장 또는 군수	작성함	ACTION	계획설명서(기초조사결과ㆍ재원조달방안 및 경관계획 등을 포함)	제25조 ②		대통령령으로 정하는 바에 따라|도시ㆍ군관리계획 입안 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	정함	LOGICAL	도시ㆍ군관리계획의 수립기준	제25조 ④		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관	정함	LOGICAL	도시ㆍ군관리계획도서 및 계획설명서의 작성기준ㆍ작성방법 등	제25조 ④		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획의 입안을 제안받은 자	통보함	REPORT	제안자	제26조 ②		도시ㆍ군관리계획 입안 제안 처리 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	개발진흥지구의 지정 제안을 위하여 충족하여야 할 지구의 규모, 용도지역 등의 요건	제26조제4항		제26조제1항제3호에 따른 개발진흥지구 지정 제안 요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	도시ㆍ군관리계획의 제안, 제안을 위한 토지소유자의 동의 비율, 제안서의 처리 절차 등에 필요한 사항	제26조 제5항		제1항부터 제4항까지에 규정된 사항 외의 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ군관리계획 입안자	준용함	STRUCTURE	제13조	제27조 ①		도시ㆍ군관리계획 입안 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제13조	예외로함	LOGICAL	대통령령으로 정하는 경미한 사항을 입안하는 경우	제27조 ①		개정 2011.4.14	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관, 시ㆍ도지사, 시장 또는 군수	요구함	ACTION	제1항에 따른 기초조사의 내용에 토지적성평가와 재해취약성분석을 포함함	제27조 ③		제1항에 따른 기초조사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시ㆍ군관리계획 입안 지역	조건임	LOGICAL	대통령령으로 정하는 요건(도심지 위치, 나대지 부재 등)	제27조 ④		도심지에 위치하거나 개발이 끝나 나대지가 없는 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 요건(도심지 위치, 나대지 부재 등)	제외함	LOGICAL	제27조 제1항부터 제3항까지의 규정에 따른 기초조사, 환경성 검토, 토지적성평가 또는 재해취약성분석	제27조 ④		하지 아니할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제27조 제1항부터 제3항까지의 규정	예외로함	LOGICAL	대통령령으로 정하는 요건에 해당하는 도시ㆍ군관리계획 입안 지역	제27조 ④		기초조사, 환경성 검토, 토지적성평가 또는 재해취약성분석 면제 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	요구함	ACTION	주민의 의견	제28조 ①		제25조에 따라 도시ㆍ군관리계획을 입안할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도지사	요구함	ACTION	주민의 의견	제28조 ①		제25조에 따라 도시ㆍ군관리계획을 입안할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장 또는 군수	요구함	ACTION	주민의 의견	제28조 ①		제25조에 따라 도시ㆍ군관리계획을 입안할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+해양수산부장관	요구함	ACTION	주민의 의견	제28조 ①		제40조에 따른 수산자원보호구역의 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부장관	준수함	ACTION	도시ㆍ군관리계획안	제28조 ①		주민의 의견이 타당하다고 인정되면 반영하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도지사	준수함	ACTION	도시ㆍ군관리계획안	제28조 ①		주민의 의견이 타당하다고 인정되면 반영하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장 또는 군수	준수함	ACTION	도시ㆍ군관리계획안	제28조 ①		주민의 의견이 타당하다고 인정되면 반영하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+해양수산부장관	준수함	ACTION	도시ㆍ군관리계획안	제28조 ①		주민의 의견이 타당하다고 인정되면 반영하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국방상 또는 국가안전보장상 기밀사항	예외로함	LOGICAL	주민의 의견 청취	제28조 ①		관계 중앙행정기관의 장이 요청하는 경우에 한함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	제출함	ACTION	국토교통부장관 또는 도지사	제28조 ③		명시된 기한까지|도시ㆍ군관리계획안에 대한 주민의 의견 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	절차를따름	ACTION	제28조 ②	제28조 ③		도시ㆍ군관리계획안을 받은 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	요구함	ACTION	주민의 의견	제28조 ③		도시ㆍ군관리계획안에 대하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관 또는 도지사	준용함	STRUCTURE	제28조 제2항 및 제28조 제3항	제28조 제7항		제28조 제6항에 따라 지방의회의 의견을 듣는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제28조 제7항	간주함	LOGICAL	주민을 지방의회로 간주	제28조 제7항		지방의회의 의견을 듣는 경우에 한함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+시ㆍ도지사	결정함	ACTION	도시ㆍ군관리계획	제29조제1항		직접 결정|시장ㆍ군수의 신청에 따라 결정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장ㆍ군수	요구함	ACTION	시ㆍ도지사	제29조제1항		도시ㆍ군관리계획 결정을 위한 신청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대도시 시장	결정함	ACTION	도시ㆍ군관리계획	제29조제1항		인구 50만 이상의 대도시(「지방자치법」 제198조제1항에 따른)|직접 결정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장 또는 군수	결정함	ACTION	지구단위계획구역의 지정ㆍ변경과 지구단위계획의 수립ㆍ변경에 관한 도시ㆍ군관리계획	제29조제1항제1호		시장 또는 군수가 입안한 경우|직접 결정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장 또는 군수	결정함	ACTION	제52조제1항제1호의2에 따라 지구단위계획으로 대체하는 용도지구 폐지에 관한 도시ㆍ군관리계획	제29조제1항제2호		도지사와 미리 협의한 경우에 한정|직접 결정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장 또는 군수	협조함	REPORT	도지사	제29조제1항제2호		용도지구 폐지에 관한 도시ㆍ군관리계획 결정 전|미리 협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부장관	결정함	ACTION	제24조제5항에 따라 국토교통부장관이 입안한 도시ㆍ군관리계획	제29조②제1호		제1항에도 불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+국토교통부장관	결정함	ACTION	제38조에 따른 개발제한구역의 지정 및 변경에 관한 도시ㆍ군관리계획	제29조②제2호		제1항에도 불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+국토교통부장관	결정함	ACTION	제39조제1항 단서에 따른 시가화조정구역의 지정 및 변경에 관한 도시ㆍ군관리계획	제29조②제3호		제1항에도 불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+해양수산부장관	결정함	ACTION	제40조에 따른 수산자원보호구역의 지정 및 변경에 관한 도시ㆍ군관리계획	제29조②제4호		전체 구역 중 1제곱킬로미터 이상의 공유수면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시ㆍ도지사	결정함	ACTION	제40조에 따른 수산자원보호구역의 지정 및 변경에 관한 도시ㆍ군관리계획	제29조②제4호		공유수면에 인접한 토지|1제곱킬로미터 미만의 공유수면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+국토교통부장관	허용함	ACTION	도시ㆍ군관리계획의 전부 또는 일부에 대한 제30조제1항부터 제3항까지의 규정에 따른 절차 생략	제30조제4항		국방상 또는 국가안전보장상 기밀을 지켜야 할 필요가 있다고 인정되는 경우|관계 중앙행정기관의 장이 요청할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ도지사	허용함	ACTION	도시ㆍ군관리계획의 전부 또는 일부에 대한 제30조제1항부터 제3항까지의 규정에 따른 절차 생략	제30조제4항		국방상 또는 국가안전보장상 기밀을 지켜야 할 필요가 있다고 인정되는 경우|관계 중앙행정기관의 장이 요청할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획의 전부 또는 일부에 대한 제30조제1항부터 제3항까지의 규정에 따른 절차 생략	조건임	LOGICAL	관계 중앙행정기관의 장의 요청	제30조제4항		국방상 또는 국가안전보장상 기밀을 지켜야 할 필요가 있다고 인정될 것	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획의 변경	준용함	STRUCTURE	제30조 제1항부터 제4항까지의 규정	제30조 제5항		결정된 도시ㆍ군관리계획을 변경하려는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제30조 제1항부터 제4항까지의 규정	제외함	LOGICAL	대통령령으로 정하는 경미한 사항을 변경하는 경우	제30조 제5항		대통령령으로 정하는 경미한 사항을 변경하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+국토교통부장관	공시함	ACTION	도시ㆍ군관리계획 결정	제30조 제6항		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시ㆍ도지사	공시함	ACTION	도시ㆍ군관리계획 결정	제30조 제6항		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+국토교통부장관	제출함	ACTION	관계 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수	제30조 제6항		관계 서류를 송부하여 일반이 열람할 수 있도록 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+도지사	제출함	ACTION	관계 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수	제30조 제6항		관계 서류를 송부하여 일반이 열람할 수 있도록 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사	허용함	ACTION	일반인	제30조 제6항		관계 서류를 열람할 수 있도록 조치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+도시ㆍ군관리계획 결정의 효력	조건임	LOGICAL	제32조제4항에 따른 지형도면의 고시	제31조 ①		지형도면을 고시한 날부터	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획 결정 당시 이미 사업이나 공사에 착수한 자	허용함	ACTION	사업 또는 공사	제31조 제2항		도시ㆍ군관리계획 결정과 관계없이 계속 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시가화조정구역이나 수산자원보호구역의 지정에 관한 도시ㆍ군관리계획 결정	조건임	LOGICAL	사업 또는 공사의 계속	제31조 제2항		대통령령으로 정하는 바에 따라 신고 필요	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시가화조정구역이나 수산자원보호구역의 지정에 관한 도시ㆍ군관리계획 결정 당시 이미 사업이나 공사에 착수한 자	보고함	REPORT	특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수	제31조 제2항		신고함|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+도시ㆍ군관리계획 결정의 효력 발생 및 실효	준용함	STRUCTURE	「토지이용규제 기본법」 제8조제3항부터 제5항까지의 규정	제31조제3항		제1항에서 규정한 사항 외의 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	요구함	ACTION	지적(地籍)이 표시된 지형도에 도시ㆍ군관리계획에 관한 사항을 자세히 밝힌 도면	제32조 ①		제30조에 따른 도시ㆍ군관리계획 결정이 고시되면|지형도면 작성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	공시함	ACTION	지형도면	제32조 제4항		직접 지형도면을 작성하거나|지형도면을 승인한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도지사	공시함	ACTION	지형도면	제32조 제4항		직접 지형도면을 작성하거나|지형도면을 승인한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장 또는 군수	공시함	ACTION	지형도면	제32조 제4항		직접 지형도면을 작성하거나|지형도면을 승인한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+도시ㆍ군관리계획에 관한 지형도면의 작성기준 및 방법	준용함	STRUCTURE	「토지이용규제 기본법」 제8조제2항 및 제6항부터 제9항까지	제32조 제5항		제1항 및 제3항에 따른 지형도면의 작성기준 및 방법	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+도시ㆍ군관리계획에 관한 지형도면의 고시방법 및 절차	준용함	STRUCTURE	「토지이용규제 기본법」 제8조제2항 및 제6항부터 제9항까지	제32조 제5항		제4항에 따른 지형도면의 고시방법 및 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+국토교통부장관, 시ㆍ도지사, 시장 또는 군수	허용함	ACTION	도시ㆍ군관리계획	제35조 ①		조속히 입안할 필요가 있는 경우|광역도시계획이나 도시ㆍ군기본계획을 수립할 때에 함께 입안 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시ㆍ군관리계획 입안의 특례	조건임	LOGICAL	광역도시계획이나 도시ㆍ군기본계획의 수립	제35조 ①		광역도시계획 또는 도시ㆍ군기본계획 수립 시 병행 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	요구함	ACTION	공간재구조화계획	제35조의2 ①		용도구역 지정 및 계획 수립을 위한 입안 의무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공간재구조화계획	구성함	LOGICAL	도시혁신구역 및 도시혁신계획	제35조의2 ① 1호		제40조의3에 따른 구역 및 계획	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공간재구조화계획	구성함	LOGICAL	복합용도구역 및 복합용도계획	제35조의2 ① 2호		제40조의4에 따른 구역 및 계획	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공간재구조화계획	구성함	LOGICAL	도시ㆍ군계획시설입체복합구역	제35조의2 ① 3호		제40조의5에 따른 구역|제1호 또는 제2호와 함께 구역을 지정하거나 계획을 입안하는 경우로 한정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공간재구조화계획의 입안	준용함	STRUCTURE	제24조제2항부터 제6항	제35조의2제2항		공간재구조화계획 입안 시 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+도시ㆍ군관리계획	간주함	LOGICAL	공간재구조화계획	제35조의2제2항		공간재구조화계획의 입안과 관련하여 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	작성함	ACTION	공간재구조화계획도서 및 계획설명서	제35조의2 제4항		제1항부터 제3항까지에 따라 공간재구조화계획을 입안하려는 경우|계획설명서에는 기초조사결과, 재원조달방안 및 경관계획이 포함됨	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+해양수산부장관	작성함	ACTION	공간재구조화계획도서 및 계획설명서	제35조의2 제4항		제40조에 따른 수산자원보호구역의 경우|제1항부터 제3항까지에 따라 공간재구조화계획을 입안하려는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시·도지사	작성함	ACTION	공간재구조화계획도서 및 계획설명서	제35조의2 제4항		제1항부터 제3항까지에 따라 공간재구조화계획을 입안하려는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시장 또는 군수	작성함	ACTION	공간재구조화계획도서 및 계획설명서	제35조의2 제4항		제1항부터 제3항까지에 따라 공간재구조화계획을 입안하려는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공간재구조화계획 입안권자	정의함	LOGICAL	국토교통부장관, 해양수산부장관(수산자원보호구역의 경우), 시·도지사, 시장 또는 군수	제35조의2 제4항		공간재구조화계획을 입안하려는 주체	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관	정함	LOGICAL	공간재구조화계획의 입안범위와 기준, 공간재구조화계획도서 및 계획설명서의 작성기준·작성방법 등	제35조의2 제5항		공간재구조화계획의 입안 기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공간재구조화계획 입안권자	공고함	ACTION	제안 내용의 개요	제35조의3 ②		제1항에 따라 공간재구조화계획의 입안을 제안받은 경우|국유재산 또는 공유재산이 공간재구조화계획으로 지정된 용도구역 내에 포함된 경우|대통령령으로 정하는 경우|제3자에 의한 제안이 가능하도록 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국유재산 또는 공유재산이 공간재구조화계획으로 지정된 용도구역 내에 포함된 경우 등 대통령령으로 정하는 경우	조건임	LOGICAL	공간재구조화계획 입안권자의 제안 내용 개요 공고 의무	제35조의3 ②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공간재구조화계획 입안권자의 제안 내용 개요 공고 의무	예외로함	LOGICAL	제안받은 공간재구조화계획을 입안하지 아니하기로 결정한 경우	제35조의3 ②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공간재구조화계획 입안권자	요구함	ACTION	제1항에 따른 최초 제안자의 제안서 및 제2항에 따른 제3자 제안서	제35조의3제3항		토지이용계획의 적절성 등 대통령령으로 정하는 바에 따른 검토·평가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공간재구조화계획 입안권자	허용함	ACTION	제출한 제안서 내용의 전부 또는 일부를 공간재구조화계획의 입안에 반영	제35조의3제3항		토지이용계획의 적절성 등 대통령령으로 정하는 바에 따른 검토·평가 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공간재구조화계획 입안권자	통보함	REPORT	제안자	제35조의3④		제안서 내용의 채택 여부 등을 결정한 경우|공간재구조화계획 입안 제안 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공간재구조화계획 입안권자	통보함	REPORT	제3자	제35조의3④		제안서 내용의 채택 여부 등을 결정한 경우|공간재구조화계획 입안 제안 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	공간재구조화계획 제안의 기준, 절차 등에 필요한 사항	제35조의3 제6항		제1항부터 제5항까지에 규정된 사항 외의 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공간재구조화계획	구성함	LOGICAL	제35조의2제1항 각 호의 용도구역 지정 위치 및 용도구역에 대한 계획 등에 관한 사항	제35조의4		포함사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공간재구조화계획	구성함	LOGICAL	다음 각 호의 사항	제35조의4		복수의 사항 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+공간재구조화계획	구성함	LOGICAL	제35조의2제1항 각 호의 용도구역을 지정함에 따라 인근 지역의 주거ㆍ교통ㆍ기반시설 등에 미치는 영향 등 대통령령으로 정하는 사항	제35조의4		제2호 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+대통령령	정함	LOGICAL	제35조의2제1항 각 호의 용도구역을 지정함에 따라 인근 지역의 주거ㆍ교통ㆍ기반시설 등에 미치는 영향 등	제35조의4			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+공간재구조화계획의 고시	간주함	LOGICAL	도시ㆍ군기본계획의 수립ㆍ변경	제35조의7제2항		제1항에 따른 고시를 한 경우|해당 구역 지정 및 계획 수립에 필요한 내용에 대하여|인구의 배분 등은 대통령령으로 정하는 범위에서 변경하는 경우로 한정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+공간재구조화계획의 고시	간주함	LOGICAL	도시ㆍ군관리계획의 결정(변경결정 포함)	제35조의7제2항		제1항에 따른 고시를 한 경우|해당 구역 지정 및 계획 수립에 필요한 내용에 대하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+제35조의7제1항에 따른 지형도면 고시 등	준용함	STRUCTURE	제32조	제35조의7제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국토교통부장관, 시ㆍ도지사 또는 대도시 시장	결정함	ACTION	용도지구의 지정 또는 변경	제37조 ①		도시ㆍ군관리계획으로 결정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+경관지구	정의함	LOGICAL	경관의 보전ㆍ관리 및 형성을 위하여 필요한 지구	제37조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+고도지구	정의함	LOGICAL	쾌적한 환경 조성 및 토지의 효율적 이용을 위하여 건축물 높이의 최고한도를 규제할 필요가 있는 지구	제37조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+방화지구	정의함	LOGICAL	화재의 위험을 예방하기 위하여 필요한 지구	제37조 ① 3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+방재지구	정의함	LOGICAL	풍수해, 산사태, 지반의 붕괴, 그 밖의 재해를 예방하기 위하여 필요한 지구	제37조 ① 4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보호지구	정의함	LOGICAL	국가유산, 중요 시설물 및 문화적ㆍ생태적으로 보존가치가 큰 지역의 보호와 보존을 위하여 필요한 지구	제37조 ① 5호		「국가유산기본법」 제3조에 따른 국가유산|항만, 공항 등 대통령령으로 정하는 중요 시설물	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+취락지구	정의함	LOGICAL	녹지지역ㆍ관리지역ㆍ농림지역ㆍ자연환경보전지역ㆍ개발제한구역 또는 도시자연공원구역의 취락을 정비하기 위한 지구	제37조 ① 6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+개발진흥지구	정의함	LOGICAL	주거·상업·공업·유통물류·관광·휴양기능 등을 집중적으로 개발ㆍ정비할 필요가 있는 지구	제37조 ① 7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+특정용도제한지구	정의함	LOGICAL	주거 및 교육 환경 보호나 청소년 보호 등을 목적으로 오염물질 배출시설, 청소년 유해시설 등 특정시설의 입지를 제한할 필요가 있는 지구	제37조 ① 8호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복합용도지구	정의함	LOGICAL	효율적이고 복합적인 토지이용을 도모하기 위하여 특정시설의 입지를 완화할 필요가 있는 지구	제37조 ① 9호		지역의 토지이용 상황, 개발 수요 및 주변 여건 고려	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사 또는 대도시 시장	권한을가짐	ACTION	제37조 제1항 각 호의 용도지구 외의 용도지구의 지정 또는 변경을 도시ㆍ군관리계획으로 결정	제37조 제3항		지역여건상 필요하면|대통령령으로 정하는 기준에 따라|시ㆍ도 또는 대도시의 조례로	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 기준	조건임	LOGICAL	시ㆍ도지사 또는 대도시 시장의 용도지구 지정 또는 변경 결정	제37조 제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도 또는 대도시의 조례	조건임	LOGICAL	시ㆍ도지사 또는 대도시 시장의 용도지구 지정 또는 변경 결정	제37조 제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사 또는 대도시 시장	정함	LOGICAL	용도지구의 명칭 및 지정목적, 건축이나 그 밖의 행위의 금지 및 제한에 관한 사항 등	제37조 제3항		시ㆍ도 또는 대도시의 조례로	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사 또는 대도시 시장	허용함	ACTION	복합용도지구	제37조 제5항		대통령령으로 정하는 주거지역ㆍ공업지역ㆍ관리지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+복합용도지구의 지정기준 및 방법 등	위임함	STRUCTURE	대통령령	제37조 제5항		필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+국토교통부장관	권한을가짐	ACTION	개발제한구역의 지정 또는 변경	제38조 ①		도시의 무질서한 확산 방지|도시주변의 자연환경 보전|도시민의 건전한 생활환경 확보	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국토교통부장관	절차를따름	ACTION	도시ㆍ군관리계획	제38조 ①		결정수단	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국방부장관	요구함	ACTION	국토교통부장관	제38조 ①		보안상 도시의 개발을 제한할 필요가 있는 경우의 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+개발제한구역의 지정 또는 변경	조건임	LOGICAL	도시의 개발을 제한할 필요가 있는 경우	제38조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+개발제한구역의 지정 또는 변경	조건임	LOGICAL	국방부장관의 요청이 있는 경우	제38조 ①		보안상 도시의 개발을 제한할 필요가 있다고 인정되는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+개발제한구역의 지정 또는 변경에 필요한 사항	정함	LOGICAL	법률	제38조 ②		개발제한구역의 지정 또는 변경에 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도시자연공원구역의 지정 또는 변경에 필요한 사항	정함	LOGICAL	법률	제38조의2②		따로 법률로 정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공간재구조화계획 결정권자	허용함	ACTION	도시혁신구역	제40조의3 ①		제35조의6제1항에 따른 결정권자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시혁신구역	구성함	LOGICAL	도시ㆍ군기본계획에 따른 도심ㆍ부도심 또는 생활권의 중심지역	제40조의3 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시혁신구역	구성함	LOGICAL	주요 기반시설과 연계하여 지역의 거점 역할을 수행할 수 있는 지역	제40조의3 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시혁신구역	구성함	LOGICAL	도시공간의 창의적이고 혁신적인 개발이 필요하다고 인정되는 경우로서 대통령령으로 정하는 지역	제40조의3 ① 3호		대통령령으로 정하는 지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시혁신계획	구성함	LOGICAL	용도지역ㆍ용도지구, 도시ㆍ군계획시설 및 지구단위계획의 결정에 관한 사항	제40조의3②		도시혁신구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시혁신계획	구성함	LOGICAL	주요 기반시설의 확보에 관한 사항	제40조의3②		도시혁신구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시혁신계획	구성함	LOGICAL	건축물의 건폐율ㆍ용적률ㆍ높이에 관한 사항	제40조의3②		도시혁신구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시혁신계획	구성함	LOGICAL	건축물의 용도ㆍ종류 및 규모 등에 관한 사항	제40조의3②		도시혁신구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시혁신계획	구성함	LOGICAL	제83조의3에 따른 다른 법률 규정 적용의 완화 또는 배제에 관한 사항	제40조의3②		도시혁신구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시혁신계획	구성함	LOGICAL	도시혁신구역 내 개발사업 및 개발사업의 시행자 등에 관한 사항	제40조의3②		도시혁신구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시혁신계획	구성함	LOGICAL	그 밖에 도시혁신구역의 체계적 개발과 관리에 필요한 사항	제40조의3②		도시혁신구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시혁신구역의 지정 및 변경	조건임	LOGICAL	공간재구조화계획	제40조의3 제3항		제1항에 따름|종합적으로 고려하여 결정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+도시혁신계획	조건임	LOGICAL	공간재구조화계획	제40조의3 제3항		제2항에 따름|종합적으로 고려하여 결정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+공간재구조화계획	구성함	LOGICAL	도시혁신구역의 지정 목적	제40조의3 제3항 제1호		종합적으로 고려함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+공간재구조화계획	구성함	LOGICAL	해당 지역의 용도지역ㆍ기반시설 등 토지이용 현황	제40조의3 제3항 제2호		종합적으로 고려함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+공간재구조화계획	구성함	LOGICAL	도시ㆍ군기본계획 등 상위계획과의 부합성	제40조의3 제3항 제3호		종합적으로 고려함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+공간재구조화계획	구성함	LOGICAL	주변 지역의 기반시설, 경관, 환경 등에 미치는 영향 및 도시환경 개선ㆍ정비 효과	제40조의3 제3항 제4호		종합적으로 고려함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+공간재구조화계획	구성함	LOGICAL	도시의 개발 수요 및 지역에 미치는 사회적ㆍ경제적 파급효과	제40조의3 제3항 제5호		종합적으로 고려함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+도시혁신구역 및 도시혁신계획에 관한 도시ㆍ군관리계획 결정의 실효, 도시혁신구역에서의 건축	준용함	STRUCTURE	제53조 및 제54조	제40조의3 제6항		다른 특별한 규정이 없는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+지구단위계획구역	간주함	LOGICAL	도시혁신구역	제40조의3 제6항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+지구단위계획	간주함	LOGICAL	도시혁신계획	제40조의3 제6항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국토교통부장관	공고함	ACTION	도시혁신구역의 지정 및 변경과 도시혁신계획의 수립 및 변경에 관한 세부적인 사항	제40조의3 제7항		정하여 고시함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+복합용도계획	구성함	LOGICAL	용도지역ㆍ용도지구, 도시ㆍ군계획시설 및 지구단위계획의 결정에 관한 사항	제40조의4제2항제1호		복합용도구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+복합용도계획	구성함	LOGICAL	주요 기반시설의 확보에 관한 사항	제40조의4제2항제2호		복합용도구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+복합용도계획	구성함	LOGICAL	건축물의 용도별 복합적인 배치비율 및 규모 등에 관한 사항	제40조의4제2항제3호		복합용도구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+복합용도계획	구성함	LOGICAL	건축물의 건폐율ㆍ용적률ㆍ높이에 관한 사항	제40조의4제2항제4호		복합용도구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+복합용도계획	구성함	LOGICAL	제83조의4에 따른 특별건축구역계획에 관한 사항	제40조의4제2항제5호		복합용도구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+복합용도계획	구성함	LOGICAL	그 밖에 복합용도구역의 체계적 개발과 관리에 필요한 사항	제40조의4제2항제6호		복합용도구역의 지정 목적을 이루기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+복합용도구역의 지정 및 변경과 복합용도계획	절차를따름	ACTION	공간재구조화계획	제40조의4 제3항		제1항에 따른 복합용도구역의 지정 및 변경|제2항에 따른 복합용도계획|종합적으로 고려하여 결정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복합용도구역의 지정 및 변경과 복합용도계획	조건임	LOGICAL	복합용도구역의 지정 목적	제40조의4 제3항 제1호		종합적으로 고려	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복합용도구역의 지정 및 변경과 복합용도계획	조건임	LOGICAL	해당 지역의 용도지역ㆍ기반시설 등 토지이용 현황	제40조의4 제3항 제2호		종합적으로 고려	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복합용도구역의 지정 및 변경과 복합용도계획	조건임	LOGICAL	도시ㆍ군기본계획 등 상위계획과의 부합성	제40조의4 제3항 제3호		종합적으로 고려	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복합용도구역의 지정 및 변경과 복합용도계획	조건임	LOGICAL	주변 지역의 기반시설, 경관, 환경 등에 미치는 영향 및 도시환경 개선ㆍ정비 효과	제40조의4 제3항 제4호		종합적으로 고려	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복합용도구역 및 복합용도계획에 관한 도시ㆍ군관리계획 결정의 실효	준용함	STRUCTURE	제53조	제40조의4제4항		다른 특별한 규정이 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복합용도구역 및 복합용도계획에 관한 도시ㆍ군관리계획 결정의 실효	준용함	STRUCTURE	제54조	제40조의4제4항		다른 특별한 규정이 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복합용도구역에서의 건축 등	준용함	STRUCTURE	제53조	제40조의4제4항		다른 특별한 규정이 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복합용도구역에서의 건축 등	준용함	STRUCTURE	제54조	제40조의4제4항		다른 특별한 규정이 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지구단위계획구역	간주함	LOGICAL	복합용도구역	제40조의4제4항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지구단위계획	간주함	LOGICAL	복합용도계획	제40조의4제4항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	공고함	ACTION	복합용도구역의 지정 및 변경과 복합용도계획의 수립 및 변경에 관한 세부적인 사항	제40조의4 제5항		정하여 고시함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+도시ㆍ군관리계획 결정권자	권한을가짐	ACTION	도시ㆍ군계획시설입체복합구역	제40조의5 제1항		도시ㆍ군계획시설의 입체복합적 활용을 위하여|지정할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+도시ㆍ군계획시설입체복합구역 지정	조건임	LOGICAL	도시ㆍ군계획시설 준공 후 10년 경과 및 해당 시설의 개량 또는 정비 필요	제40조의5 제1항 제1호		지정권한의조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+도시ㆍ군계획시설입체복합구역 지정	조건임	LOGICAL	주변지역 정비 또는 지역경제 활성화를 위한 기반시설의 복합적 이용 필요	제40조의5 제1항 제2호		지정권한의조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+도시ㆍ군계획시설입체복합구역 지정	조건임	LOGICAL	첨단기술을 적용한 새로운 형태의 기반시설 구축 필요	제40조의5 제1항 제3호		지정권한의조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+도시ㆍ군계획시설입체복합구역 지정	조건임	LOGICAL	효율적이고 복합적인 도시ㆍ군계획시설의 조성을 위하여 필요한 경우로서 대통령령으로 정하는 경우	제40조의5 제1항 제4호		지정권한의조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+국토교통부장관	정함	LOGICAL	입체복합구역의 지정·변경 등에 필요한 사항	제40조의5 ④		입체복합구역의 지정·변경 등에 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+개발사업자 또는 개발행위를 하려는 자(제26조제1항제5호에 따른 도시ㆍ군관리계획 입안 제안자 및 제35조의3에 따른 공간재구조화계획 입안 제안자 포함)	제출함	ACTION	공공시설등의 부지 또는 공공시설등	제40조의6 ①		건축제한 완화 또는 행위제한 완화로 인한 토지가치 상승분의 범위에서|해당 구역에 따른 계획으로 정하는 바에 따라|제52조의2제1항 각 호의 시설(공공시설등)	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공공시설등	정의함	LOGICAL	제52조의2제1항 각 호의 시설	제40조의6 ①		이 조 및 제52조의2에서 공공시설등이라 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+토지가치 상승분	정의함	LOGICAL	「감정평가 및 감정평가사에 관한 법률」에 따른 감정평가법인등이 해당 구역에 따른 계획 등의 변경 전ㆍ후에 대하여 각각 감정평가한 토지가액의 차이	제40조의6 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+개발사업자 또는 개발행위를 하려는 자(제26조제1항제5호에 따른 도시ㆍ군관리계획 입안 제안자 및 제35조의3에 따른 공간재구조화계획 입안 제안자 포함)	적용대상임	SCOPE	도시혁신구역(제40조의3)	제40조의6 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+개발사업자 또는 개발행위를 하려는 자(제26조제1항제5호에 따른 도시ㆍ군관리계획 입안 제안자 및 제35조의3에 따른 공간재구조화계획 입안 제안자 포함)	적용대상임	SCOPE	복합용도구역(제40조의4)	제40조의6 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+개발사업자 또는 개발행위를 하려는 자(제26조제1항제5호에 따른 도시ㆍ군관리계획 입안 제안자 및 제35조의3에 따른 공간재구조화계획 입안 제안자 포함)	적용대상임	SCOPE	입체복합구역(제40조의5)	제40조의6 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+매립준공구역	간주함	LOGICAL	이웃하고 있는 용도지역	제41조 ①		매립 목적이 이웃 용도지역의 내용과 같은 경우|제25조 및 제30조에도 불구하고|도시ㆍ군관리계획의 입안 및 결정 절차 없이|매립의 준공인가일부터	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제25조	제외함	LOGICAL	매립준공구역의 용도지역 지정 절차	제41조 ①		도시ㆍ군관리계획의 입안 및 결정 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제30조	제외함	LOGICAL	매립준공구역의 용도지역 지정 절차	제41조 ①		도시ㆍ군관리계획의 입안 및 결정 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+관계 특별시장·광역시장·특별자치시장·특별자치도지사·시장 또는 군수	공시함	ACTION	매립준공구역의 용도지역 지정 사실	제41조 ①		지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+항만구역(도시지역에 연접한 공유수면)	간주함	LOGICAL	국토의 계획 및 이용에 관한 법률에 따른 도시지역	제42조 ① 1호		결정·고시된 것으로 봄	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+어항구역(도시지역에 연접한 공유수면)	간주함	LOGICAL	국토의 계획 및 이용에 관한 법률에 따른 도시지역	제42조 ① 2호		결정·고시된 것으로 봄	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가산업단지, 일반산업단지 및 도시첨단산업단지	간주함	LOGICAL	국토의 계획 및 이용에 관한 법률에 따른 도시지역	제42조 ① 3호		결정·고시된 것으로 봄	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+택지개발지구	간주함	LOGICAL	국토의 계획 및 이용에 관한 법률에 따른 도시지역	제42조 ① 4호		결정·고시된 것으로 봄	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전원개발사업구역 및 예정구역	간주함	LOGICAL	국토의 계획 및 이용에 관한 법률에 따른 도시지역	제42조 ① 5호		결정·고시된 것으로 봄|수력발전소 또는 송·변전설비만을 설치하기 위한 전원개발사업구역 및 예정구역은 제외함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+수력발전소 또는 송·변전설비만을 설치하기 위한 전원개발사업구역 및 예정구역	제외함	LOGICAL	국토의 계획 및 이용에 관한 법률에 따른 도시지역 결정·고시 의제	제42조 ① 5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부령	정함	LOGICAL	도시ㆍ군계획시설의 결정ㆍ구조 및 설치의 기준 등	제43조 제3항		필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시ㆍ도의 조례	허용함	ACTION	도시ㆍ군계획시설의 결정ㆍ구조 및 설치의 기준 등의 세부사항	제43조 제3항		국토교통부령으로 정하는 범위 내에서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+이 법 또는 다른 법률의 특별한 규정	우선함	LOGICAL	제43조 제3항의 규정	제43조 제3항		특별한 규정이 있는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2

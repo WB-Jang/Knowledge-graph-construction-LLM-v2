@@ -1,0 +1,575 @@
+﻿subject,relation,relation_category,object,article_number,confidence,concepts,created_at,pipeline_version,generator_model,evaluator_model,eval_score,retry_count
+상호저축은행법 시행령,정함,LOGICAL,「상호저축은행법」에서 위임된 사항과 그 시행에 필요한 사항,제1조,1.0,시행령의 목적,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상호저축은행법 제2조제4호의 대통령령으로 정하는 기준,정의함,LOGICAL,자기자본의 기준,제3조①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+기본자본,정의함,LOGICAL,"자본금, 적립금 등 상호저축은행의 실질순자산으로서 영구적 성격을 지닌 것",제3조①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+보완자본,정의함,LOGICAL,후순위채권 등 제1호에 준하는 성격의 자본으로서 상호저축은행의 영업활동에서 발생하는 손실을 보전할 수 있는 것,제3조①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+자기주식 등 실질적으로 자본을 충실히 유지하는 데에 기여하지 아니하는 것,제외함,LOGICAL,기본자본 및 보완자본,제3조①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+자기자본,정함,LOGICAL,자기자본 산정 주기 및 적용 기간,제3조①,1.0,6개월마다 산정,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+자기자본,정함,LOGICAL,자기자본 적용 기간,제3조①,1.0,산정일 이후 2개월이 지난 날부터 6개월간 적용,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,정함,LOGICAL,상호저축은행의 자기자본 금액,제3조②제1호,1.0,상호저축은행의 재무구조 및 경영정상화 기간 등을 고려|금융감독원장의 의견을 들을 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회에 의해 정해진 금액,조건임,LOGICAL,제3조①의 기준에 따라 산정한 자기자본,제3조②제1호,1.0,정해진 금액이 제3조①의 기준에 따라 산정한 자기자본보다 큰 경우로 한정,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+경영정상화를 추진하고 있는 상호저축은행,적용대상임,SCOPE,금융위원회가 따로 정하는 자기자본 금액,제3조②제1호가목,1.0,상호저축은행법 제24조의2부터 제24조의12 규정에 따라 경영정상화 추진 중,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+계약이전을 받은 상호저축은행,적용대상임,SCOPE,금융위원회가 따로 정하는 자기자본 금액,제3조②제1호나목,1.0,금융산업의 구조개선에 관한 법률 제10조제1항제8호 또는 제14조제2항에 따라 계약이전,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+경영정상화를 위하여 최대주주가 변경된 상호저축은행,적용대상임,SCOPE,금융위원회가 따로 정하는 자기자본 금액,제3조②제1호다목,1.0,제6조의3제3항 각 호의 어느 하나에 해당하는 경우|최대주주(특수관계인 포함)가 변경된 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+기존의 주요주주 및 주요주주의 특수관계인이 최대주주로 변경된 경우,제외함,LOGICAL,제3조②제1호다목의 상호저축은행,제3조②제1호다목,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+자기자본이 감소한 경우,정함,LOGICAL,감소하기 전의 금액,제3조②제2호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+"상호저축은행법 제24조제2항제2호, 제24조의2부터 제24조의12, 금융산업의 구조개선에 관한 법률 제10조제1항, 제14조제2항, 상호저축은행법 시행령 제6조의3제1항제1호, 같은 조 제7항제2호, 제11조의7제1항제1호",제외함,LOGICAL,자기자본 감소 시 감소 전 금액을 적용하는 규정,제3조②제2호,1.0,해당 조항들을 적용하는 경우는 제외함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,공시함,ACTION,자기자본의 산정에 필요한 사항,제3조④,1.0,제1항부터 제3항까지에서 규정한 사항 외의 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+예금등 및 신용공여의 범위,정의함,LOGICAL,상호저축은행이 어음을 발행함에 따라 부담하는 채무,제3조의2①,1.0,상호저축은행이 어음을 발행함에 따라 부담하는 채무|상호저축은행법 제2조제5호에 따른 대통령령으로 정하는 것|상호저축은행법 제11조제1항제16호에 따른 업무,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 시행령 제3조의2제2항,정의함,LOGICAL,법 제2조제6호 전단의 대통령령으로 정하는 것,제3조의2②,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+「예금자보호법」 제2조제2호에 따른 예금등,제외함,LOGICAL,상호저축은행법 시행령 제3조의2제2항의 대통령령으로 정하는 것,제3조의2②,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+상호저축은행법 시행령 제3조의2제2항제1호,구성함,LOGICAL,법 제2조제6호 전단의 대통령령으로 정하는 것,제3조의2②,1.0,회사채 매입|공모의 방법으로 발행하는 것은 제외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+상호저축은행법 시행령 제3조의2제2항제2호,구성함,LOGICAL,법 제2조제6호 전단의 대통령령으로 정하는 것,제3조의2②,1.0,기업어음 매입|기업이 자금조달을 목적으로 발행하는 어음,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+상호저축은행법 시행령 제3조의2제2항제3호,구성함,LOGICAL,법 제2조제6호 전단의 대통령령으로 정하는 것,제3조의2②,1.0,제11조의2제1호에 따른 보증,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+상호저축은행법 시행령 제3조의2제2항제4호,구성함,LOGICAL,법 제2조제6호 전단의 대통령령으로 정하는 것,제3조의2②,1.0,콜론(call loan)|30일 이내의 금융기관 간 단기자금 거래|금융감독원의 검사를 받는 기관|상호저축은행중앙회를 통하여 하는 콜론 거래 중 상대방을 지정하지 아니하는 거래는 제외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+상호저축은행법 시행령 제3조의2제2항제5호,구성함,LOGICAL,법 제2조제6호 전단의 대통령령으로 정하는 것,제3조의2②,1.0,할부금융|「여신전문금융업법」 제2조제13호에 따른 할부금융,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+신용위험을 공유하는 자,정의함,LOGICAL,기업집단에 속하는 회사(동일차주),제3조의3,1.0,상호저축은행법 제2조제8호나목에 따른 정의|「독점규제 및 공정거래에 관한 법률」 제2조제11호에 따른 기업집단 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+경영지도의 내용,정의함,LOGICAL,위법ㆍ부당한 행위의 시정에 관한 사항,제4조,1.0,상호저축은행법 제2조제9호다목에 따른 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 제2조제9호다목에서 대통령령으로 정하는 사항,정의함,LOGICAL,경영정상화계획의 수립 및 이행에 관한 사항,제4조,1.0,경영지도의 내용,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호저축은행법 시행령 제4조에서 대통령령으로 정하는 사항,구성함,LOGICAL,경영지도의 내용,제4조,1.0,상호저축은행법 제2조제9호다목,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+경영지도의 내용,구성함,LOGICAL,부실자산의 정리와 부동산의 취득 및 처분에 관한 사항,제4조,1.0,제3호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+경영지도의 내용,정의함,LOGICAL,영업 또는 주식의 양도ㆍ합병에 관한 사항,제4조,1.0,상호저축은행법 제2조제9호다목에 따른 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+경영지도의 내용,구성함,LOGICAL,제1호부터 제4호까지의 사항과 관련하여 해당 상호저축은행을 당사자로 하는 소송의 제기 및 소송에 응하는 것에 관한 사항,제4조,1.0,상호저축은행이 당사자인 경우|제1호부터 제4호까지의 사항과 관련됨,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+상호저축은행법 제2조제9호다목,위임함,STRUCTURE,경영지도의 내용,제4조,0.95,대통령령으로 정하는 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+경영지도의 내용,정의함,LOGICAL,상호저축은행의 경영합리화 및 효율화를 위한 사항,제4조,1.0,경비 절감|위험 관리,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행의 경영합리화 및 효율화를 위한 사항,근거함,STRUCTURE,상호저축은행법 제2조제9호다목,제4조,0.95,대통령령으로 정하는 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+특수한 관계에 있는 자,정의함,LOGICAL,「금융회사의 지배구조에 관한 법률 시행령」 제3조제1항 각 호의 어느 하나에 해당하는 자,제4조의2①,1.0,상호저축은행법 제2조제11호가목에 따른 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 시행령 제4조의2제2항,정의함,LOGICAL,상호저축은행법 제2조제11호나목에 따른 대통령령으로 정하는 자,제4조의2②,1.0,특수관계인의 범위,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 제2조제11호나목에 따른 대통령령으로 정하는 자,구성함,LOGICAL,단독으로 또는 다른 주주와의 합의ㆍ계약 등에 따라 대표이사 또는 이사의 과반수를 선임한 주주,제4조의2②,1.0,제1호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 제2조제11호나목에 따른 대통령령으로 정하는 자,구성함,LOGICAL,"경영전략, 조직 변경 등 주요 의사결정이나 업무집행에 지배적인 영향력을 행사한다고 인정되는 자로서 금융위원회가 정하는 주주",제4조의2②,1.0,제2호|금융위원회가 정하는 주주,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제5조(본점 또는 지점의 이전)의 대통령령으로 정하는 요건,정의함,LOGICAL,지점을 이전하는 경우의 자본금 증액 요건,제5조,1.0,법 제5조제2항 각 호 외의 부분,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+지점을 이전하는 자,충족함,ACTION,법 제7조제4항에 따라 적용되는 자본금 증액 요건,제5조,0.95,지점을 이전하는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,금융위원회,제6조제1항,1.0,인가신청서 제출,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+인가신청서,구성함,LOGICAL,상호,제6조제1항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+인가신청서,구성함,LOGICAL,본점의 소재지,제6조제1항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+인가신청서,구성함,LOGICAL,대표자 및 임원의 성명ㆍ주민등록번호 및 주소,제6조제1항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+인가신청서,구성함,LOGICAL,자본금에 관한 사항,제6조제1항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+인가신청서,구성함,LOGICAL,법 제4조제1항에 따른 영업구역,제6조제1항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+인가신청서,구성함,LOGICAL,시설ㆍ설비 및 인력에 관한 사항,제6조제1항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+인가신청서,구성함,LOGICAL,인가받으려는 업무,제6조제1항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,정관,제6조제2항제1호,1.0,영업인가 신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,업무방법서,제6조제2항제2호,1.0,영업인가 신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,업무개시 후 3년간의 사업계획서,제6조제2항제3호,1.0,추정 재무제표 포함|예상 수지계산서 포함|영업인가 신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,본점ㆍ지점등의 위치와 명칭을 적은 서류,제6조제2항제4호,1.0,법 제7조제3항 전단에 따른 지점등|영업인가 신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,임원의 이력서 및 경력증명서,제6조제2항제5호,1.0,영업인가 신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,발기인회의 의사록,제6조제2항제6호,1.0,영업인가 신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,발기인의 이력서 및 경력증명서,제6조제2항제7호,1.0,영업인가 신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,합작계약서,제6조제2항제8호,1.0,외국인과 합작하는 경우만 해당|영업인가 신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,자본금의 납입 및 납입금의 출처를 증명할 수 있는 서류,제6조제2항제9호,1.0,상호저축은행법 제5조제1항 관련|영업인가 신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,주주의 성명 또는 명칭과 소유 주식 수를 적은 서류,제6조제2항제10호,1.0,인가신청일 현재 발행주식 총수의 100분의 2 이상을 소유한 주주 대상|영업인가 신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행의 인가신청을 하려는 자,제출함,ACTION,금융위원회가 정하는 서류,제6조제2항제11호,1.0,상호저축은행법 또는 상호저축은행법 시행령에 따른 인가요건 심사 목적|영업인가 신청 시 첨부,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제6조의2제2항,구성함,LOGICAL,사업계획 인가의 세부 요건,제6조의2②,1.0,법 제6조의2제1항제3호에 따른 사업계획 인가,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+사업계획 인가의 세부 요건,조건임,LOGICAL,수지 전망의 타당성 및 실현가능성,제6조의2②,1.0,제1호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+사업계획 인가의 세부 요건,조건임,LOGICAL,자기자본비율 유지,제6조의2②,1.0,제11조의7제1항제1호에 따른 자기자본비율|100분의 5 이상|금융위원회가 정하는 비율 유지,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제6조의2제3항,정의함,LOGICAL,삭제,제6조의2제3항,1.0,삭제됨,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 제6조의2제1항제4호의 “대통령령으로 정하는 자”,정의함,LOGICAL,최대주주인 법인의 최대주주(최대주주인 법인을 사실상 지배하는 자가 그 법인의 최대주주와 다른 경우에는 그 사실상 지배하는 자를 포함한다) 및 최대주주인 법인의 대표자,제6조의2④,1.0,최대주주인 법인의 최대주주|사실상 지배하는 자 포함|최대주주인 법인의 대표자,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대주주,충족함,ACTION,별표 1의 요건,제6조의2제5항,1.0,상호저축은행법 제6조의2제1항제4호에 따른 대주주,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,정함,LOGICAL,"제6조의2제1항, 제2항 및 제5항의 세부 요건에 관한 구체적인 기준",제6조의2제7항,1.0,전문 인력과 물적 시설 등에 관한 인가의 세부 요건,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행,준수함,ACTION,지점 및 출장소 설치 요건,제6조의3①,1.0,지점의 설치신고 또는 지점등의 설치인가 시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행,충족함,ACTION,재무상태표상 자기자본 요건,제6조의3①제1호,1.0,최근 분기 말 현재|자산총액에서 부채총액을 뺀 금액|법 제5조제1항에 따른 금액의 100분의 200 이상|영업구역 밖에 출장소를 설치하려는 경우에는 100분의 100 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행,충족함,ACTION,금융위원회 조치 이력 요건,제6조의3①제2호,1.0,최근 1년 동안|법 제24조제1항제1호에 따른 경고 조치 사실이 없을 것|법 제24조제1항제5호에 따른 6개월 이내의 영업의 일부정지 조치 사실이 없을 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회 조치 이력 요건,예외로함,LOGICAL,최대주주 변경 전 발생한 사유로 인한 조치,제6조의3①제2호,1.0,최대주주가 변경된 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행,충족함,ACTION,자기자본비율 및 건전성 분류 기준,제6조의3①제3호,1.0,금융위원회가 정하는 제11조의7제1항제1호에 따른 자기자본비율 충족|같은 조 제2항제2호에 따른 자산에 대한 건전성 분류 단계 및 기준 충족,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제6조의3제1항,제외함,LOGICAL,"법 제24조의9, 제24조의11 및 제24조의15, 「예금자보호법」 제36조 및 제36조의2 또는 「금융산업의 구조개선에 관한 법률」 제10조제1항, 제14조제2항에 따른 계약이전, 영업 또는 주식의 양도ㆍ양수, 합병, 제3자에 의한 해당 상호저축은행의 인수, 그 밖에 경영정상화의 추진을 위한 조치를 마친 날부터 3년이 지나지 아니한 상호저축은행",제6조의3②,1.0,경영정상화의 추진을 위한 조치를 마친 날부터 3년이 지나지 아니함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제6조의3제1항,제외함,LOGICAL,법 제10조제1항제1호 또는 「금융산업의 구조개선에 관한 법률」 제4조에 따른 합병의 인가를 받아 합병을 한 날부터 3년이 지나지 아니한 합병상호저축은행,제6조의3②,1.0,합병을 한 날부터 3년이 지나지 아니함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제6조의3제1항,제외함,LOGICAL,"「금융지주회사법」 제2조제1항제1호에 따른 금융지주회사의 자회사, 손자회사 또는 증손회사로 편입된 날부터 3년이 지나지 아니한 상호저축은행",제6조의3②,1.0,편입된 날부터 3년이 지나지 아니함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제6조의3제1항,제외함,LOGICAL,계약이전에 따라 다른 상호저축은행의 본점 및 지점등을 승계하여 이를 자기 상호저축은행의 지점등으로 하는 상호저축은행,제6조의3②,1.0,계약이전에 따른 본점 및 지점등 승계,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,제한함,ACTION,최대주주변경상호저축은행이 영업구역 외의 지역에 설치하는 지점등의 총수,제6조의3⑥,1.0,5개 이하,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,정함,LOGICAL,지점등의 세부적인 설치 기준,제6조의3⑥,1.0,고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+최대주주변경상호저축은행,준수함,ACTION,지점등의 설치 총수 및 세부적인 설치 기준,제6조의3⑥,0.9,영업구역 외의 지역에 설치하는 지점등,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 금액,구성함,LOGICAL,제1호 금액과 제2호 금액 중 적은 금액,제6조의3⑦,1.0,제1호와 제2호 중 적은 금액을 선택,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제1호 금액,정함,LOGICAL,설치하려는 지점 소재지 기준 법 제5조제1항 각 호 금액의 100분의 50,제6조의3⑦,1.0,설치하려는 지점의 소재지 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제1호 금액의 단서,정함,LOGICAL,산정한 금액의 100분의 50에 해당하는 금액,제6조의3⑦,1.0,제2항 각 호 해당 상호저축은행|금융위원회가 정하여 고시하는 요건 충족 시|지점 개수 및 영업구역 범위 고려,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제2호 금액,구성함,LOGICAL,가목과 나목 금액의 합계에서 재무상태표상 자기자본을 뺀 금액,제6조의3⑦,1.0,(가목 + 나목) - 재무상태표상 자기자본,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제2호 가목,정함,LOGICAL,본점 소재지 기준 법 제5조제1항 각 호의 금액,제6조의3⑦,1.0,본점 소재지 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제2호 나목,정함,LOGICAL,모든 지점 소재지 기준 법 제5조제1항 각 호 금액의 100분의 50,제6조의3⑦,1.0,모든 지점(설치하려는 지점 포함) 소재지 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제2호 나목의 단서,정함,LOGICAL,산정한 금액의 100분의 50에 해당하는 금액,제6조의3⑦,1.0,제2항 각 호 해당 상호저축은행|금융위원회가 정하여 고시하는 요건 충족 시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회,정함,LOGICAL,"상호저축은행 요건(지점 개수, 영업구역 범위 등)",제6조의3⑦,0.9,고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+상호저축은행법 제10조제1항에 따른 인가의 구체적 기준,구성함,LOGICAL,해산 또는 폐업의 인가 기준,제6조의4①,1.0,해산 또는 폐업,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+해산 또는 폐업의 인가 기준,조건임,LOGICAL,상호저축은행의 경영상태나 재무구조 등에 비추어 해산이나 폐업이 불가피할 것,제6조의4①1가,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+해산 또는 폐업의 인가 기준,조건임,LOGICAL,거래자 보호 및 신용질서 유지에 지장을 줄 우려가 없을 것,제6조의4①1나,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+해산 또는 폐업의 인가 기준,조건임,LOGICAL,"「상법」, 「자본시장과 금융투자업에 관한 법률」, 그 밖의 관계 법령에 저촉되는 사항이 없을 것",제6조의4①1다,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 제10조제1항에 따른 인가의 구체적 기준,구성함,LOGICAL,합병 또는 양도·양수의 인가 기준,제6조의4①,1.0,합병 또는 양도·양수,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+합병 또는 양도·양수의 인가 기준,조건임,LOGICAL,금융산업 합리화 및 금융경쟁력 강화 등을 목적으로 할 것,제6조의4①2가,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+합병 또는 양도·양수의 인가 기준,조건임,LOGICAL,금융시장 안정 및 신용질서 유지에 지장이 없을 것,제6조의4①2나,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+합병 또는 양도·양수의 인가 기준,조건임,LOGICAL,"「상법」, 「자본시장과 금융투자업에 관한 법률」, 그 밖의 관계 법령에 저촉되는 사항이 없을 것",제6조의4①2다,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+합병 또는 양도·양수의 인가 기준,조건임,LOGICAL,금융기관 간 경쟁을 실질적으로 제한하지 않을 것,제6조의4①2라,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,협조함,REPORT,공정거래위원회,제6조의4①2라,1.0,경쟁의 제한 여부를 판단할 때 미리 협의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+합병 또는 양도·양수의 인가 기준,조건임,LOGICAL,합병 후 신설·존속하는 상호저축은행이나 양도받은 상호저축은행의 경영능력이나 재무상태 등이 적절할 것,제6조의4①2마,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 제10조제1항에 따른 인가의 구체적 기준,구성함,LOGICAL,자본금 감소의 인가 기준,제6조의4①,1.0,자본금 감소,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자본금 감소의 인가 기준,조건임,LOGICAL,상호저축은행의 경영상태나 재무구조 등에 비추어 자본금 감소가 불가피할 것,제6조의4①3가,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자본금 감소의 인가 기준,조건임,LOGICAL,거래자의 권익을 침해하지 않을 것,제6조의4①3나,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자본금 감소의 인가 기준,조건임,LOGICAL,"「상법」, 「자본시장과 금융투자업에 관한 법률」, 그 밖의 관계 법령에 저촉되는 사항이 없을 것",제6조의4①3다,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자본금 감소의 인가 기준,조건임,LOGICAL,상호저축은행법 제5조제1항에 따른 자본금 기준,제6조의4①3라,1.0,자본금 기준에 적합할 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,공시함,ACTION,제6조의4제1항에 따른 해산ㆍ합병 등의 구체적 인가 기준의 내용 및 운영 등에 필요한 세부 사항,제6조의4②,1.0,정하여 고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+경미한 사항을 변경하는 경우,정의함,LOGICAL,법 제10조의2제1항제1호에서 대통령령으로 정하는 경미한 사항을 변경하는 경우,제7조①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+경미한 사항을 변경하는 경우,구성함,LOGICAL,법령의 제정ㆍ개정에 따라 변경하는 경우,제7조①,1.0,제1호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+경미한 사항을 변경하는 경우,구성함,LOGICAL,관련 인가ㆍ허가ㆍ승인 등에 따라 변경하는 경우,제7조①,1.0,제2호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+경미한 사항을 변경하는 경우,구성함,LOGICAL,법 제22조에 따른 금융위원회 명령의 내용대로 변경하는 경우,제7조①,1.0,제3호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+경미한 사항을 변경하는 경우,구성함,LOGICAL,착오ㆍ오기 또는 누락임이 명백한 사항을 변경하는 경우,제7조①,1.0,제4호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+경미한 사항을 변경하는 경우,구성함,LOGICAL,금융위원회가 정하여 고시하는 사항을 변경하는 경우,제7조①,1.0,제5호|제1호부터 제4호까지에 준하는 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+상호저축은행법 시행령 제7조제2항,정의함,LOGICAL,상호저축은행법 제10조의2제1항제2호에 따른 경미한 사항을 변경하는 경우,제7조②,1.0,경미한 사항의 변경 범위 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 시행령 제7조제2항제1호,구성함,LOGICAL,상호저축은행법 시행령 제7조제1항제1호부터 제3호까지의 규정에 해당하는 경우,제7조②,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 시행령 제7조제2항제2호,구성함,LOGICAL,상호저축은행법 제11조제1항 각 호의 업무를 수행하지 않는 경우,제7조②,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 시행령 제7조제2항제3호,구성함,LOGICAL,상호저축은행법 제11조제1항 각 호의 업무에 따른 세부 업무를 변경하는 경우,제7조②,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,정함,LOGICAL,제1호부터 제3호까지의 규정에 준하는 사항,제7조②,0.9,고시를 통해 정함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,공시함,ACTION,제1호부터 제3호까지의 규정에 준하는 사항,제7조②,0.9,고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 시행령 제7조제3항에 따른 대통령령으로 정하는 경우,정의함,LOGICAL,자기주식의 취득 또는 처분,제7조제3항,1.0,상호저축은행법 제10조의2제1항제5호 관련,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 주주,정의함,LOGICAL,상호저축은행의 의결권 있는 발행주식 총수의 100분의 2 이상을 소유한 자,제7조④,1.0,상호저축은행의 의결권 있는 발행주식 총수의 100분의 2 이상 소유,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 주주,제외함,LOGICAL,법 제10조의2제4항제2호 및 제10조의6제1항에 따라 승인받은 경우,제7조④,1.0,법 제10조의2제4항제2호에 따른 승인|법 제10조의6제1항에 따른 승인,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+상호저축은행법 제10조의6제2항에 따른 주식 취득등의 사유 및 승인 신청의 기간,정함,LOGICAL,제7조의4제3항 각 호의 구분,제7조의4제3항,1.0,상속·유증·사인증여|담보권 실행|대물변제|감자 또는 주식처분,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+기존 주주가 사망한 날부터 3개월,조건임,LOGICAL,상속·유증·사인증여로 인한 취득등으로 대주주가 되는 경우,제7조의4제3항제1호,1.0,기존 주주의 사망,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,허용함,ACTION,3개월의 범위 내 기간 연장,제7조의4제3항제1호,1.0,불가피한 사유가 있는 경우|금융위원회의 승인을 받아,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+주식 취득등을 한 날부터 1개월,조건임,LOGICAL,"담보권의 실행, 대물변제의 수령 또는 금융위원회가 정하여 고시하는 원인에 따른 취득등",제7조의4제3항제2호,1.0,금융위원회가 정하여 고시하는 원인,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대주주가 된 날부터 1개월,조건임,LOGICAL,다른 주주의 감자 또는 주식처분에 의하여 대주주가 되는 경우,제7조의4제3항제3호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,심사함,ACTION,상호저축은행법 제10조의6제1항 또는 제2항에 따른 승인 신청,제7조의4④,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,승인 여부,제7조의4④,1.0,60일 이내,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,통보함,REPORT,신청인,제7조의4④,1.0,지체 없이|승인 결과와 이유|문서로 통지,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,요구함,ACTION,신청서의 흠결 보완,제7조의4④,1.0,신청서에 흠결이 있는 때,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,신청서 흠결의 보완기간 등 금융위원회가 정하여 고시하는 기간,제7조의4⑤,1.0,고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+신청서 흠결의 보완기간 등 금융위원회가 정하여 고시하는 기간,제외함,LOGICAL,제7조의4④에 따른 대주주의 자격심사 심사기간,제7조의4⑤,1.0,심사기간 계산 시 포함하지 아니함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상호저축은행법 제10조의6제3항 전단의 대통령령으로 정하는 기간,정의함,LOGICAL,2년,제7조의4⑦,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+동일계열상호저축은행 및 최근 회계연도 말 기준 자산총액이 2조원 이상인 상호저축은행,정함,LOGICAL,1년,제7조의4⑦,1.0,법 제12조제1항에 따른 동일계열상호저축은행|최근 회계연도 말 기준 자산총액 2조원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+상호저축은행법 제10조의6제3항 전단의 대통령령으로 정하는 요건,정의함,LOGICAL,별표 3에 따른 요건,제7조의4제8항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,요구함,ACTION,"주식예탁증서, 주식실물 사본, 특수관계인 범위 확인에 필요한 자료",제7조의4⑨1,1.0,대주주 대상|대주주 자격 심사 목적,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,요구함,ACTION,"주주명부, 대주주 및 그 특수관계인에 대한 정보",제7조의4⑨2,1.0,상호저축은행 대상|대주주 자격 심사 목적,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,요구함,ACTION,그 밖에 심사에 필요하다고 금융위원회가 인정하는 서류,제7조의4⑨3,1.0,대주주 자격 심사 목적,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+할부금융업의 영위 요건,정의함,LOGICAL,재무건전성 등 대통령령으로 정하는 요건,제7조의5,1.0,상호저축은행법 제11조제1항제15호 근거,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+재무건전성 등 대통령령으로 정하는 요건,구성함,LOGICAL,최근 2년간 법 제24조제1항제1호에 따른 경고 이상의 조치를 받은 사실이 없을 것,제7조의5,1.0,최근 2년간|상호저축은행법 제24조제1항제1호에 따른 경고 이상의 조치 미발생,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융위원회,권한을가짐,ACTION,부대업무 승인,제8조,1.0,상호저축은행법 제11조제1항제16호에 따른 부대업무|우선적으로 승인할 수 있음,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+합병상호저축은행,조건임,LOGICAL,금융위원회의 부대업무 우선 승인,제8조,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+계약이전을 받은 상호저축은행,조건임,LOGICAL,금융위원회의 부대업무 우선 승인,제8조,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+경영실적이 우수하고 재무상태가 우량한 상호저축은행,조건임,LOGICAL,금융위원회의 부대업무 우선 승인,제8조,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행,준수함,ACTION,개인과 중소기업에 대한 신용공여의 합계액 유지 기준,제8조의2,1.0,금융위원회가 정하여 고시하는 개인과 중소기업에 대한 신용공여 합계액|법 제11조제2항에 근거,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행(영업구역이 법 제4조제1항제1호ㆍ제2호의 구역인 경우),충족함,ACTION,신용공여 총액의 100분의 50 이상 유지,제8조의2,1.0,신용공여 합계액 유지 의무,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행(영업구역이 법 제4조제1항제1호ㆍ제2호의 구역 외의 구역인 경우),충족함,ACTION,신용공여 총액의 100분의 40 이상 유지,제8조의2,1.0,신용공여 합계액 유지 의무,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"상호저축은행(최대주주변경, 신규설립 승계, 또는 해당 승계기관의 승계인 경우)",충족함,ACTION,신용공여 총액의 100분의 30 이상 유지,제8조의2,1.0,신용공여 합계액 유지 의무,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행(기타),충족함,ACTION,신용공여 총액의 100분의 30 이상 100분의 50 이하 범위 내 금융위원회 기준 이상 유지,제8조의2,1.0,신용공여 합계액 유지 의무,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회가 정하여 고시하는 신용공여,제외함,LOGICAL,신용공여 유지비율 산정 시 신용공여,제8조의2,1.0,유지비율 산정 시 제외,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행,준수함,ACTION,금융위원회가 정하여 고시하는 업종 및 부문에 대한 신용공여의 합계액 제한,제8조의2,1.0,신용공여 합계액이 신용공여 총액의 100분의 70을 초과하지 않을 것|상호저축은행법 제11조제2항 근거,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행,준수함,ACTION,금융위원회가 정하여 고시하는 업종 및 부문별 신용공여 한도,제8조의2,1.0,해당 업종 및 부문별 신용공여가 금융위원회가 정하여 고시하는 비율이나 금액을 초과하지 않을 것|상호저축은행법 제11조제2항 근거,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행,준수함,ACTION,금융위원회가 정하여 고시하는 대출채권 매매 기준,제8조의2,1.0,대출채권을 매입하거나 매도하는 경우|거래 상대방|매매가격,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,정함,LOGICAL,대출채권 매매 기준,제8조의2,0.9,고시함|거래 상대방 및 매매가격에 관한 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행,준수함,ACTION,상호저축은행법 제11조제2항에 따른 사항,제8조의2,1.0,법 제11조제2항에 따른 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+상호저축은행,준수함,ACTION,제8조의2 제5호,제8조의2,1.0,상호저축은행법 제11조제2항에 근거함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행,금지함,ACTION,부채성 자본 조달을 위한 신용공여,제8조의2,1.0,부채성 자본 조달 목적,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행,준수함,ACTION,제8조의2 제6호(자기 주식 담보 신용공여 금지),제8조의2,1.0,자기 주식(출자증권 포함)을 담보로 신용공여 금지|상호저축은행법 제11조제2항에 근거,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제8조의2 제6호,금지함,ACTION,상호저축은행의 자기 주식(출자증권 포함) 담보 신용공여,제8조의2,1.0,자기 주식 및 출자증권 담보,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행,요구함,ACTION,금융위원회,제8조의2제7호,1.0,대주주등과 부동산 양도·양수계약을 체결하려는 경우|금융위원회의 승인을 받을 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행,준수함,ACTION,상호저축은행법 제11조제2항,제8조의2,0.95,업무 수행 시 준수사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대주주등과 부동산 양도·양수계약,조건임,LOGICAL,금융위원회의 승인,제8조의2제7호,0.9,대주주등(법 제37조제1항 각 호 외의 부분 본문에 따른 대주주등)과 체결 시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행,준수함,ACTION,제8조의2 각 호의 사항,제8조의2,1.0,상호저축은행법 제11조제2항에 근거,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제8조의2 제10호,정의함,LOGICAL,삭제,제8조의2,1.0,삭제됨,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행 및 중앙회,확인함,ACTION,별표 3의2에 따른 행정정보,제8조의3,1.0,법 제11조제1항 각 호 및 제25조의2제1항 각 호의 업무 수행을 위하여 필요한 경우|「전자정부법」 제36조제2항에 따른 행정정보의 공동이용을 통하여,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행 및 중앙회,요구함,ACTION,정보주체의 사전동의,제8조의3,1.0,「개인정보 보호법」 제2조제3호의 정보주체로부터|행정정보 확인 시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+연결 재무제표에 따른 자기자본의 100분의 20 이내에서 대통령령으로 정하는 한도,정의함,LOGICAL,연결 재무제표에 따른 자기자본의 100분의 20,제9조②,1.0,상호저축은행법 제12조제1항 관련 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 자,정의함,LOGICAL,제9조제1항제2호 및 제3호에 따라 신용공여를 받는 자,제9조③,1.0,상호저축은행법 제12조제2항에 따른 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행의 자기자본의 100분의 25 이내에서 대통령령으로 정하는 한도,정의함,LOGICAL,해당 상호저축은행의 자기자본의 100분의 25,제9조④,1.0,상호저축은행의 자기자본의 100분의 25,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행의 자기자본의 100분의 25 이내에서 대통령령으로 정하는 한도,근거함,STRUCTURE,상호저축은행법 제12조제3항,제9조④,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+연결 재무제표에 따른 자기자본의 100분의 25 이내에서 대통령령으로 정하는 한도,정의함,LOGICAL,연결 재무제표에 따른 자기자본의 100분의 25,제9조⑤,1.0,상호저축은행법 제12조제3항 관련 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행,허용함,ACTION,개별차주 및 동일차주에 대한 신용공여 한도 초과,제9조의2①,1.0,상호저축은행법 제12조제4항제1호에 따른 사유,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+신용공여 한도 초과 사유,구성함,LOGICAL,「채무자 회생 및 파산에 관한 법률」에 따른 회생절차 진행 중인 회사 또는 경영정상화 추진 중인 회사에 대한 추가 신용공여,제9조의2①제1호,1.0,회생절차 진행 중|금융기관 공동으로 경영정상화 추진 중,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+신용공여 한도 초과 사유,구성함,LOGICAL,제1호에 해당하는 회사를 인수한 자에 대한 인수계약에 따른 추가 신용공여,제9조의2①제2호,1.0,인수계약에서 정하는 바에 따름,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+신용공여 한도 초과 사유,구성함,LOGICAL,사회기반시설사업 추진 등 산업발전 또는 국민생활 안정을 위하여 불가피하다고 금융위원회가 인정하는 경우,제9조의2①제3호,1.0,금융위원회의 인정 필요,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행,허용함,ACTION,신용공여 한도 초과,제9조의2②,1.0,법 제12조제4항제2호에 따른 사유|개별차주 또는 동일차주에 대한 신용공여,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행의 자기자본 감소,조건임,LOGICAL,신용공여 한도 초과,제9조의2②1,0.9,자기자본이 줄어든 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+신용공여를 받은 기업 간의 합병 또는 영업의 양도ㆍ양수,조건임,LOGICAL,신용공여 한도 초과,제9조의2②3,0.9,개별차주 또는 동일차주의 구성 및 신용공여 금액이 변동된 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+「금융산업의 구조개선에 관한 법률」 제2조제1호에 따른 금융기관과의 합병 또는 영업의 양도ㆍ양수,조건임,LOGICAL,신용공여 한도 초과,제9조의2②3의2,0.9,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,권한을가짐,ACTION,신용공여 한도 초과 인정,제9조의2②4,0.9,급격한 경제 여건의 변화 등 불가피한 사유|상호저축은행의 귀책사유 없이 한도를 초과한 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 시행령 제9조의2제3항에 따른 공공기관,정의함,LOGICAL,"「공공기관의 운영에 관한 법률」에 따른 공공기관 및 「지방공기업법」에 따른 지방직영기업, 지방공사 및 지방공단",제9조의2제3항,1.0,상호저축은행법 제12조제4항제3호의 대통령령으로 정하는 공공기관,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지역개발사업,정의함,LOGICAL,법 제12조제4항제3호에서 대통령령으로 정하는 지역개발사업,제9조의2④,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+수도사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제1호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+공업용 수도사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제2호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+궤도사업(도시철도사업 포함),구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제3호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+공공운송사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제4호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+가스사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제5호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+지방도로사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제6호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+하수도사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제7호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+청소ㆍ위생사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제8호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+주택사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제9호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+의료사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제10호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+매장 및 묘지사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제11호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+주차장사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제12호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+토지개발사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제13호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+시장사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제14호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+관광사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제15호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,정함,LOGICAL,지역개발을 위하여 특히 필요하다고 정하는 공공적 사업,제9조의2④,1.0,제1호부터 제15호까지의 사업에 준하는 사업,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회가 정하는 공공적 사업,구성함,LOGICAL,지역개발사업,제9조의2④,1.0,제9조의2④제16호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,허용함,ACTION,신용공여 한도 초과기간의 연장,제9조의3,1.0,상호저축은행법 제12조제6항에 따른 승인|상호저축은행법 제12조제5항에 따른 기간 연장|이미 제공한 신용공여의 기한이 되지 아니하여 기간 내에 회수하기 곤란한 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+신용공여 한도 초과기간의 연장,조건임,LOGICAL,이미 제공한 신용공여의 기한이 되지 아니하여 기간 내에 회수하기 곤란한 경우,제9조의3,0.95,제1호의 사유,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+신용공여 한도 초과기간의 연장,근거함,STRUCTURE,상호저축은행법 제12조제6항,제9조의3,1.0,금융위원회의 승인을 통해 연장 가능,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융위원회,권한을가짐,ACTION,신용공여 한도 초과기간의 연장,제9조의3,1.0,상호저축은행법 제12조제6항에 따른 승인|상호저축은행법 제12조제5항에 따른 기간 연장,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제9조의2제2항제1호에 따른 사유가 오랫동안 지속되고 그 신용공여를 회수할 경우 신용공여를 받은 자의 경영 안정을 크게 해칠 우려가 있는 경우,조건임,LOGICAL,신용공여 한도 초과기간의 연장,제9조의3,0.95,제9조의3 제2호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+신용공여 한도 초과기간의 연장사유,근거함,STRUCTURE,상호저축은행법 제12조제6항,제9조의3,1.0,법 제12조제6항에 따라,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제3호의 경우,준용함,STRUCTURE,제1호 및 제2호,제9조의3,1.0,제1호 및 제2호에 준하는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,정함,LOGICAL,제3호의 인정 여부,제9조의3,0.9,한도초과 상태가 일정 기간 계속되어도 상호저축은행의 자산건전성을 크게 해치지 아니한다고 인정하는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+상호저축은행법 시행령 제9조의4제2항,정의함,LOGICAL,상호저축은행법 제12조의2제3항에 따른 대통령령으로 정하는 사항,제9조의4②,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행법 시행령 제9조의4제2항,구성함,LOGICAL,분기 말 현재 대주주가 발행한 주식을 취득한 규모,제9조의4②,1.0,제1호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행법 시행령 제9조의4제2항,구성함,LOGICAL,분기 중 보유주식의 증감액,제9조의4②,1.0,제2호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행법 시행령 제9조의4제2항,구성함,LOGICAL,분기 중 보유주식의 취득가격,제9조의4②,1.0,제3호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,그 밖에 금융위원회가 정하여 고시하는 사항,제9조의4②,1.0,제4호|고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행,공시함,ACTION,제9조의4제2항 각 호에 해당하는 사항,제9조의4제3항,1.0,매 분기 말이 지난 후 1개월 이내,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대주주의 부당한 영향력 행사의 범위,정의함,LOGICAL,상호저축은행으로 하여금 위법행위를 하도록 요구하는 행위,제9조의5,1.0,상호저축은행법 제12조의3제3호에 따른 대통령령으로 정하는 행위,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대주주,요구함,ACTION,상호저축은행,제9조의5,0.95,위법행위를 하도록 요구하는 행위,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대주주의 부당한 영향력 행사의 범위,정의함,LOGICAL,상호저축은행법 제12조의3제3호에 따른 대통령령으로 정하는 행위,제9조의5,1.0,법 제12조의3제3호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대주주,요구함,ACTION,"금리, 수수료, 담보 등에 있어서 통상적인 거래조건과 다른 조건으로 대주주 자신 또는 제3자와의 거래",제9조의5,0.95,통상적인 거래조건과 다른 조건으로 거래 요구,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 기준에 해당하는 상호저축은행,정의함,LOGICAL,상호저축은행,제10조①,1.0,최근 3개 사업연도 재무상태표상 자산총액의 평균금액이 3천억원 이상,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상호저축은행,조건임,LOGICAL,최근 3개 사업연도 재무상태표상 자산총액의 평균금액이 3천억원 이상,제10조①,0.95,최근 3개 사업연도 재무상태표 기준,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+여신심사위원회,절차를따름,ACTION,여신심사위원회 회의 의결,제10조제3항,1.0,재적위원 3분의 2 이상 출석|출석위원 3분의 2 이상 찬성,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+여신심사위원회 회의 의결,조건임,LOGICAL,재적위원 3분의 2 이상의 출석,제10조제3항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+여신심사위원회 회의 의결,조건임,LOGICAL,출석위원 3분의 2 이상의 찬성,제10조제3항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+감리업무를 담당하는 부서,구성함,LOGICAL,여신 관련 업무에 5년 이상 종사한 사람 1명 이상,제10조④,1.0,여신 관련 업무 5년 이상 종사자 1명 이상 포함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+감리업무를 담당하는 부서,준수함,ACTION,여신을 직접 취급하거나 심사하는 부서와의 독립적 운영,제10조④,1.0,여신 취급·심사 부서와 독립적 운영,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,공시함,ACTION,여신심사위원회 및 감리부서의 구성 및 운영에 관한 세부사항,제10조⑤,1.0,제10조제2항부터 제4항까지의 규정에 따른 구성 및 운영 세부사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,공시함,ACTION,금리인하 요구의 요건 및 절차 등에 관한 사항,제10조의3④,1.0,제1항부터 제3항까지에서 규정한 사항 외의 필요한 사항,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,정함,LOGICAL,지급준비율,제11조①,1.0,상호저축은행이 수입한 부금ㆍ예금 및 적금총액에 대한 지급준비자산의 비율,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,정함,LOGICAL,지급준비자산의 구성 비율 및 보유방법,제11조①,1.0,지급준비율의 범위 내에서 현금ㆍ예금ㆍ예탁금 및 유가증권 간의 비율과 보유방법,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,근거함,STRUCTURE,상호저축은행법 제15조,제11조①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 제15조에 따른 대통령령으로 정하는 유가증권,정의함,LOGICAL,지급준비자산의 유가증권 범위,제11조②,1.0,지급준비자산의 유가증권 범위 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지급준비자산의 유가증권 범위,구성함,LOGICAL,국채,제11조②,0.95,「국채법」에 따른 국채,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지급준비자산의 유가증권 범위,구성함,LOGICAL,지방채,제11조②,0.95,「지방재정법」에 따른 지방채,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지급준비자산의 유가증권 범위,구성함,LOGICAL,재정증권,제11조②,0.95,「국고금 관리법」에 따른 재정증권,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지급준비자산의 유가증권 범위,구성함,LOGICAL,한국은행통화안정증권,제11조②,0.95,「한국은행법」에 따른 한국은행통화안정증권,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지급준비자산의 유가증권 범위,구성함,LOGICAL,공기업 및 준정부기관 발행 채권,제11조②,0.95,「공공기관의 운영에 관한 법률」에 따른 공기업 및 준정부기관이 발행하는 채권,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,정함,LOGICAL,제1호부터 제4호까지에 준하는 유가증권,제11조②,0.9,금융위원회가 정하는 유가증권,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 제18조의2제1항제3호에 따른 대통령령으로 정하는 보증이나 담보의 제공,구성함,LOGICAL,제11조의2제1항제1호에 따른 예금등의 금액의 범위에서 담보권을 설정한 후 해당 예금자를 위하여 하는 보증,제11조의2①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 제18조의2제1항제3호에 따른 대통령령으로 정하는 보증이나 담보의 제공,구성함,LOGICAL,"제11조의2제1항제2호에 따른 다른 상호저축은행이 중앙회, 예금보험공사 또는 금융기관으로부터 차입을 하는 경우 그에 대한 보증 또는 담보의 제공",제11조의2①,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 시행령 제11조의2제2항에 따른 대통령령으로 정하는 자,정의함,LOGICAL,동일한 부동산 개발ㆍ공급 사업장에서 공동으로 사업을 수행하는 자,제11조의2②,1.0,상호저축은행법 제18조의2제1항제8호 관련|상호저축은행법 제18조의2제2항제2호 관련,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,사업장의 구체적인 범위,제11조의2②,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,공고함,ACTION,사업장의 구체적인 범위,제11조의2②,1.0,고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 신용공여,구성함,LOGICAL,해당 부동산 개발ㆍ공급사업의 사업성 평가,제11조의2③,1.0,사업성을 평가하여,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 신용공여,조건임,LOGICAL,미래 현금흐름을 차입원리금의 주된 상환재원으로 함,제11조의2③,1.0,해당 부동산 개발ㆍ공급사업에서 발생할 미래 현금흐름,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+상호저축은행법 제18조의2제1항제8호,참조함,STRUCTURE,대통령령으로 정하는 신용공여,제11조의2③,0.9,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+상호저축은행법 제18조의2제2항제2호,참조함,STRUCTURE,대통령령으로 정하는 신용공여,제11조의2③,0.9,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+상호저축은행법 제18조의2제1항제8호의 “자기자본의 100분의 25이내에서 대통령령으로 정하는 한도”,정의함,LOGICAL,자기자본의 100분의 25,제11조의2④,1.0,자기자본 한도 범위의 정의,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+재무건전성 등 대통령령으로 정하는 요건,정의함,LOGICAL,다음 각 호의 요건,제11조의2⑤,1.0,상호저축은행법 제18조의2제1항제9호 단서,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+위험 가중 자산에 대한 자기자본비율 등,충족함,ACTION,금융위원회가 정하여 고시하는 비율,제11조의2⑤1,0.9,제11조의7제1항제1호에 따른 위험 가중 자산|비율 이상일 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+상호저축은행이 발행하는 후순위채권,충족함,ACTION,자본시장과 금융투자업에 관한 법률에 따른 신용평가회사의 투자적격 이상 평가,제11조의2⑤2,0.9,투자적격 이상으로 평가받을 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+상호저축은행법 제18조의2제1항제10호의 대통령령으로 정하는 대주주,정의함,LOGICAL,최대주주 및 주요주주,제11조의2⑥,1.0,대통령령으로 정하는 대주주의 범위,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+자기자본의 변동 등 대통령령으로 정하는 사유,구성함,LOGICAL,자기자본의 감소,제11조의2제8항제1호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자기자본의 변동 등 대통령령으로 정하는 사유,구성함,LOGICAL,"다른 금융기관과의 계약이전, 영업 또는 주식의 양도ㆍ양수, 합병",제11조의2제8항제2호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자기자본의 변동 등 대통령령으로 정하는 사유,구성함,LOGICAL,"상호저축은행 또는 동일계열상호저축은행이 소유한 유가증권을 발행한 기업 간의 영업 또는 주식의 양도ㆍ양수, 합병",제11조의2제8항제3호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자기자본의 변동 등 대통령령으로 정하는 사유,구성함,LOGICAL,자산가격의 변동,제11조의2제8항제4호,1.0,법 제18조의2제1항제1호 또는 같은 조 제2항제1호에 따른 투자한도를 초과하게 된 경우로 한정,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+자기자본의 변동 등 대통령령으로 정하는 사유,구성함,LOGICAL,제1호부터 제4호까지의 규정에 준하는 사유로서 상호저축은행 또는 동일계열상호저축은행의 귀책사유 없이 법 제18조의2제1항 또는 제2항에 따른 한도를 초과했다고 금융위원회가 인정하는 경우,제11조의2제8항제5호,1.0,금융위원회가 인정하는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 제18조의2제3항 본문,정의함,LOGICAL,자기자본의 변동 등 대통령령으로 정하는 사유,제11조의2제8항,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,정함,LOGICAL,약관의 제정 및 개정 사유,제11조의3①,1.0,고시함|금융이용자 보호 등을 위하여,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+약관의 제정 및 개정 사유,구성함,LOGICAL,기존 금융서비스의 제공 내용·방식·형태 등과 차별성이 있는 약관의 제정,제11조의3①1,0.95,금융거래와 관련된 약관,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+약관의 제정 및 개정 사유,구성함,LOGICAL,금융이용자의 권리를 축소하거나 의무를 확대하기 위한 약관의 개정,제11조의3①2,0.95,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융이용자의 권리를 축소하거나 의무를 확대하기 위한 약관의 개정,조건임,LOGICAL,개정 전 약관을 적용받는 기존 이용자에게 개정된 약관을 적용하는 경우,제11조의3①2가,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융이용자의 권리를 축소하거나 의무를 확대하기 위한 약관의 개정,조건임,LOGICAL,기존 금융서비스의 제공 내용·방식·형태 등과 차별성이 있는 내용을 포함하는 경우,제11조의3①2나,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제11조의3제2항 각 호의 경우,제외함,LOGICAL,상호저축은행법 제18조의3제1항에 따른 약관 사전신고,제11조의3제2항,1.0,제11조의3제1항에도 불구하고 적용,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+동일하거나 유사한 내용의 약관 제정 또는 개정,제외함,LOGICAL,상호저축은행법 제18조의3제1항에 따른 약관 사전신고,제11조의3제2항제1호,1.0,상호저축은행법 제18조의3제1항에 따라 보고 또는 신고된 약관과 동일하거나 유사한 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+표준약관의 제정 또는 개정에 따른 약관 제정 또는 개정,제외함,LOGICAL,상호저축은행법 제18조의3제1항에 따른 약관 사전신고,제11조의3제2항제2호,1.0,상호저축은행법 제18조의3제3항에 따른 표준약관,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+변경명령에 따른 약관 제정 또는 개정,제외함,LOGICAL,상호저축은행법 제18조의3제1항에 따른 약관 사전신고,제11조의3제2항제3호,1.0,상호저축은행법 제18조의3제7항의 변경명령,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+법령의 제정 또는 개정에 따른 약관 제정 또는 개정,제외함,LOGICAL,상호저축은행법 제18조의3제1항에 따른 약관 사전신고,제11조의3제2항제4호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,공시함,ACTION,금융이용자의 권리나 의무에 중대한 영향을 미칠 우려가 없다고 인정하는 경우,제11조의3제2항제5호,0.9,정하여 고시함,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융이용자의 권리나 의무에 중대한 영향을 미칠 우려가 없다고 인정하는 경우로서 금융위원회가 정하여 고시하는 경우,제외함,LOGICAL,상호저축은행법 제18조의3제1항에 따른 약관 사전신고,제11조의3제2항제5호,1.0,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+집합투자재산 운용 기준,정의함,LOGICAL,자산운용방법 등 대통령령으로 정하는 기준,제11조의4①,1.0,상호저축은행법 제18조의4제1항 각 호 외의 부분,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+집합투자재산 운용 기준,구성함,LOGICAL,다른 투자자 등에게 원금 또는 일정한 이익의 보장을 부당하게 약속하거나 신용공여 등을 하는 행위 금지,제11조의4①1,0.95,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+집합투자재산 운용 기준,구성함,LOGICAL,내부통제기준,제11조의4①2,0.95,내부통제기준에 다음 각 목의 사항을 포함할 것,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+내부통제기준,구성함,LOGICAL,금융투자업자의 선정ㆍ해임 기준 및 절차에 관한 사항,제11조의4①2가,0.9,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+내부통제기준,구성함,LOGICAL,금융투자업자의 자산운용실적 평가에 관한 사항,제11조의4①2나,0.9,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+내부통제기준,구성함,LOGICAL,금융투자업자의 자산운용 적정성 여부 감시에 관한 사항,제11조의4①2다,0.9,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+내부통제기준,구성함,LOGICAL,자산의 통합관리시스템 구축에 관한 사항,제11조의4①2라,0.9,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+내부통제기준,구성함,LOGICAL,그 밖에 상호저축은행의 건전한 자산운용을 위하여 필요한 사항,제11조의4①2마,0.9,,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+집합투자재산 운용 기준 중 대통령령으로 정하는 경우,구성함,LOGICAL,상호저축은행이 「자본시장과 금융투자업에 관한 법률」 제214조 또는 제249조의14에 따른 업무집행사원인 경우,제11조의4②,1.0,법 제18조의4제1항제4호 관련,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자재산 운용 기준 중 대통령령으로 정하는 경우,구성함,LOGICAL,사모집합투자기구의 수익의 100분의 50 이상이 상호저축은행 및 그 특수관계인에게 배분되는 경우,제11조의4②,1.0,「자본시장과 금융투자업에 관한 법률」 제9조제22항에 따른 집합투자규약 적용|「자본시장과 금융투자업에 관한 법률」 제9조제19항에 따른 사모집합투자기구,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자재산 운용 기준 중 대통령령으로 정하는 경우,구성함,LOGICAL,상호저축은행이 투자하는 회사(유동화전문회사 또는 상법상 회사)의 수익의 100분의 50 이상이 상호저축은행 및 그 특수관계인에게 배분되는 경우,제11조의4②,1.0,사모집합투자기구를 통하여 투자하는 경우|「자산유동화에 관한 법률」 제2조제5호에 따른 유동화전문회사|「상법」 제170조에 따른 회사,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,인정함,ACTION,상호저축은행이 특수관계인 등을 통하여 사실상 자산을 운용하고 있는 경우,제11조의4②,1.0,제1호부터 제3호까지의 규정에 준하는 경우,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자재산 운용 기준 중 대통령령으로 정하는 사항,구성함,LOGICAL,법 제18조의4제2항제3호에서 정하는 사항,제11조의4제3항,1.0,법 제18조의4제2항제3호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자재산 운용 기준 중 대통령령으로 정하는 사항,구성함,LOGICAL,법 제18조의2제1항제2호에 따른 업무용부동산 외의 부동산 소유의 금지,제11조의4제3항제1호,1.0,법 제18조의2제1항제2호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자재산 운용 기준 중 대통령령으로 정하는 사항,구성함,LOGICAL,"법 제37조에 따른 대주주등에 대한 신용공여, 예금등 및 가지급금 지급의 금지",제11조의4제3항제2호,1.0,법 제37조,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+집합투자재산 운용 기준 중 대통령령으로 정하는 사항,구성함,LOGICAL,"제8조의2제2호, 제4호, 제8호 및 제9호에 따른 업무 수행 시 준수사항",제11조의4제3항제3호,1.0,제8조의2제2호|제8조의2제4호|제8조의2제8호|제8조의2제9호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,공고함,ACTION,제11조의4제4항에 따른 자산의 범위ㆍ규모의 계산에 필요한 세부사항,제11조의4⑤,1.0,고시,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+상호저축은행법 시행령 제11조의6 제1호,정의함,LOGICAL,법적 조치 등 대통령령으로 정하는 조치,제11조의6,1.0,상호저축은행법 제18조의7제1항제4호 관련,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+피해를 입은 직원,요구함,ACTION,관할 수사기관 등에 고발,제11조의6,0.9,"고객의 폭언이나 성희롱, 폭행 등(폭언등)이 관계 법률의 형사처벌규정에 위반된다고 판단되는 경우",2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+고객응대직원의 보호를 위한 법적 조치,구성함,LOGICAL,관할 수사기관 등에 필요한 조치 요구,제11조의6,1.0,상호저축은행법 제18조의7제1항제4호 관련,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+관할 수사기관 등에 필요한 조치 요구,조건임,LOGICAL,고객의 폭언등이 관계 법률의 형사처벌규정에 위반되지는 아니하나 그 행위로 피해를 입은 직원의 피해정도 및 그 직원과 다른 직원에 대한 장래 피해발생 가능성 등을 고려하여 필요하다고 판단되는 경우,제11조의6,0.95,피해정도 고려|장래 피해발생 가능성 고려,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+고객응대직원의 보호를 위한 법적 조치,정의함,LOGICAL,상호저축은행법 제18조의7제1항제4호에 따른 법적 조치 등 대통령령으로 정하는 조치,제11조의6,1.0,상호저축은행법 제18조의7제1항제4호 참조,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+고객응대직원의 보호를 위한 법적 조치,구성함,LOGICAL,"직원이 직접 폭언등의 행위를 한 고객에 대한 관할 수사기관 등에 고소, 고발, 손해배상 청구 등의 조치를 하는 데 필요한 행정적, 절차적 지원",제11조의6,1.0,제3호,2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+"직원이 직접 폭언등의 행위를 한 고객에 대한 고소, 고발, 손해배상 청구 등의 조치",절차를따름,ACTION,관할 수사기관 등,제11조의6,0.9,"행정적, 절차적 지원 필요",2026-07-11,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+금융위원회,정함,LOGICAL,고객의 폭언등으로부터 직원을 보호하기 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 조치,제11조의6,1.0,고객의 폭언등으로부터 직원을 보호하기 위하여 필요한 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,공시함,ACTION,고객의 폭언등으로부터 직원을 보호하기 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 조치,제11조의6,0.9,고시,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상호저축은행법 제18조의7제1항제4호의 법적 조치 등 대통령령으로 정하는 조치,구성함,LOGICAL,고객의 폭언등으로부터 직원을 보호하기 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 조치,제11조의6,0.95,제5호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,정함,LOGICAL,재무건전성 기준,제11조의7①,1.0,상호저축은행법 제22조의2제1항제1호에 따라,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+재무건전성 기준,구성함,LOGICAL,국제결제은행의 기준에 따른 위험 가중 자산에 대한 자기자본비율,제11조의7①,1.0,제1호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+재무건전성 기준,구성함,LOGICAL,적립필요금액에 대한 대손충당금 비율,제11조의7①,1.0,제2호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+재무건전성 기준,구성함,LOGICAL,퇴직금 추계액에 대한 퇴직급여충당금 비율,제11조의7①,1.0,제3호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+재무건전성 기준,구성함,LOGICAL,예금등에 대한 대출금 비율,제11조의7①,1.0,제4호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,정함,LOGICAL,자산건전성 분류 기준,제11조의7②,1.0,상호저축은행법 제22조의2제1항제2호에 따라,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+자산건전성 분류 기준,구성함,LOGICAL,분류 대상 자산의 범위,제11조의7②,1.0,제1호 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+자산건전성 분류 기준,구성함,LOGICAL,자산에 대한 건전성 분류 단계 및 그 기준,제11조의7②,1.0,제2호 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,정함,LOGICAL,회계 및 결산 기준,제11조의7③,1.0,상호저축은행법 제22조의2제1항제3호에 따라,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+회계 및 결산 기준,구성함,LOGICAL,회계처리 기준,제11조의7③,1.0,제1호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+회계 및 결산 기준,구성함,LOGICAL,결산처리 기준,제11조의7③,1.0,제2호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+회계 및 결산 기준,구성함,LOGICAL,대손충당금 적립 및 상각 기준,제11조의7③,1.0,제3호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,정함,LOGICAL,위험관리 기준,제11조의7④,1.0,상호저축은행법 제22조의2제1항제4호에 따라,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위험관리 기준,구성함,LOGICAL,여신심사 및 여신사후관리 등을 수행하기 위한 기준,제11조의7④제1호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+위험관리 기준,구성함,LOGICAL,"금융사고 관리 및 예방대책, 과거 발생한 금융사고에 대한 재발방지대책",제11조의7④제2호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,정함,LOGICAL,유동성 기준,제11조의7⑤,1.0,상호저축은행법 제22조의2제1항제5호에 따라,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+유동성 기준,구성함,LOGICAL,유동성 부채 및 유동성 자산의 범위,제11조의7⑤,1.0,상호저축은행법 제22조의2제1항제5호에 따라 정해진 기준,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+유동성 기준,구성함,LOGICAL,유동성 부채에 대한 유동성 자산의 보유비율,제11조의7⑤,1.0,상호저축은행법 제22조의2제1항제5호에 따라 정해진 기준,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융위원회,통보함,REPORT,"중앙회, 예금보험공사 및 상호저축은행",제11조의7제6항,1.0,경영건전성의 기준|지체 없이|제1항부터 제5항까지의 규정에 따라 경영건전성의 기준을 정하였을 때,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,권한을가짐,ACTION,금융감독원장,제11조의7⑦,1.0,경영건전성 세부기준을 정하도록 할 수 있음|제1항부터 제5항까지의 규정에 따른 기준의 세부기준,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융감독원장,정함,LOGICAL,경영건전성 세부기준,제11조의7⑦,0.9,제1항부터 제5항까지의 규정에 따른 기준의 세부기준|금융위원회의 권한에 의한 결정,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제12조의3(대주주와의 거래 제한 등)의 대통령령으로 정하는 경우,정의함,LOGICAL,대주주의 부채가 자산을 초과하는 경우,제12조의3,1.0,상호저축은행법 제22조의4제2항 관련,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대주주(회사인 특수관계인 포함),위반함,SANCTION,부채가 자산을 초과하는 경우,제12조의3,0.95,부채 > 자산,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제12조의3(대주주와의 거래 제한 등),근거함,STRUCTURE,상호저축은행법 제22조의4제2항 각 호 외의 부분,제12조의3,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제12조의3(대주주와의 거래 제한 등),정의함,LOGICAL,대주주가 다음 각 호의 어느 하나에 해당하는 경우,제12조의3,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대주주에 대한 신용공여가 가장 많은 금융기관,제외함,LOGICAL,신용공여를 한 금융기관의 대주주가 해당 상호저축은행의 대주주인 경우,제12조의3,1.0,제2호 제외 조건,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대주주에 대한 신용공여가 가장 많은 금융기관,준수함,ACTION,금융위원회가 정하는 자산건전성 분류 기준,제12조의3,0.9,상호저축은행법 제22조의2제1항제2호에 따름,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대주주에 대한 신용공여가 가장 많은 금융기관,점검함,ACTION,대주주의 신용위험,제12조의3,0.9,자산건전성 분류 기준에 따른 평가,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대주주의 신용위험 평가 결과,조건임,LOGICAL,금융위원회가 정하는 기준 이하로 분류된 경우,제12조의3,1.0,제12조의3 제2호의 성립 요건,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제12조의3,정의함,LOGICAL,법 제22조의4제2항 각 호 외의 부분에서 “대통령령으로 정하는 경우”,제12조의3,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 경우,구성함,LOGICAL,대주주가 둘 이상의 신용평가회사에 의하여 투자부적격 등급으로 평가받은 경우,제12조의3,1.0,둘 이상의 신용평가회사|투자부적격 등급으로 평가,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대주주,충족함,ACTION,투자부적격 등급 평가 조건,제12조의3,0.95,「자본시장과 금융투자업에 관한 법률」에 따른 신용평가회사|둘 이상의 신용평가회사에 의한 평가,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+경영 공시 사항,정의함,LOGICAL,상호저축은행법 제23조의2에서 대통령령으로 정하는 사항,제13조①,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+경영 공시 사항,구성함,LOGICAL,조직 및 인력에 관한 사항,제13조①제1호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+경영 공시 사항,구성함,LOGICAL,재무 및 손익에 관한 사항,제13조①제2호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+경영 공시 사항,구성함,LOGICAL,자금조달 및 운용에 관한 사항,제13조①제3호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+경영 공시 사항,구성함,LOGICAL,"상호저축은행법 제24조, 제24조의2, 제24조의3 또는 「금융산업의 구조개선에 관한 법률」 제10조 및 제14조에 따른 조치나 처분을 받은 경우 그 내용",제13조①제5호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융위원회,정함,LOGICAL,거래자 보호 및 신용질서 유지를 위하여 필요하다고 인정하여 정하는 사항,제13조①제6호,1.0,거래자 보호 및 신용질서 유지 목적,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융위원회,정함,LOGICAL,제13조제1항제1호부터 제5호까지의 공시사항에 관한 세부 기준,제13조제2항,1.0,정할 수 있음,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+신고자등,보고함,REPORT,금융위원회 또는 금융감독원장,제14조①,1.0,상호저축은행법 제23조의3제1항에 따른 위법행위|신고 또는 제보,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+신고자등,제출함,ACTION,금융위원회 또는 금융감독원장,제14조①,1.0,"신고자등의 신원|위반행위자, 위반 일시·장소, 위반 사실의 구체적 제시|증거 등",2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+신고자등의 신고 또는 제보,조건임,LOGICAL,신고 내용이 특정인의 위법행위와 관련이 있을 것,제14조①제1호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+신고자등의 신고 또는 제보,조건임,LOGICAL,"위반행위자, 위반 일시·장소, 위반 사실 및 증거를 구체적으로 제시할 것",제14조①제2호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+신고자등의 신고 또는 제보,조건임,LOGICAL,신고자등의 신원을 밝힐 것,제14조①제3호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+금융위원회 또는 금융감독원장,점검함,ACTION,"신고자등의 인적 사항, 신고 또는 제보의 경위 및 취지, 그 밖에 신고 또는 제보한 내용을 특정하는 데에 필요한 사항",제14조②,1.0,접수된 신고 또는 제보 사항에 대하여|신고자등을 상대로,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회 또는 금융감독원장,요구함,ACTION,신고자등,제14조제3항,1.0,접수된 신고 또는 제보 사항의 진위 확인에 필요한 범위 내|자료 제출,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회 또는 금융감독원장,통보함,REPORT,신고자등,제14조⑤,1.0,신고 또는 제보의 처리 결과|문서로 통지,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,정함,LOGICAL,구술 또는 정보통신망 등을 통한 통지 방법,제14조⑤,0.9,고시를 통해 정함,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회 또는 금융감독원장,제출함,ACTION,신고자등,제14조⑤,0.95,신고자등이 요청하는 경우|지체 없이|처리 결과에 관한 문서,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회 또는 금융감독원장,요구함,ACTION,신고자등의 소속 기관의 장,제14조⑦,1.0,제6항에 따른 신고자등의 요구가 타당하다고 인정되는 경우|원상회복 등 적절한 조치,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회 또는 금융감독원장,추천함,ACTION,소속 기관의 장 또는 관계 기관의 장,제14조⑦,1.0,신고자등의 소속 기관이 금융기관이 아닌 경우|적절한 조치,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,공시함,ACTION,"위법행위의 신고 또는 제보의 접수방법 및 처리절차, 포상금 지급 등에 필요한 사항",제14조제9항,1.0,고시,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 법 별표 1 제61호의 대통령령으로 정하는 경우,정의함,LOGICAL,상호저축은행법 시행령 별표 4 각 호의 어느 하나에 해당하는 경우,제14조의2,1.0,상호저축은행법 제24조제1항 관련,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+개별차주한도초과신용공여ㆍ불법거액신용공여 또는 대주주신용공여,정의함,LOGICAL,상호저축은행법 제24조의2제1항제1호에서 대통령령으로 정하는 개별차주한도초과신용공여ㆍ불법거액신용공여 또는 대주주신용공여,제15조①,1.0,상호저축은행법 제24조의2제1항제1호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+개별차주한도초과신용공여,구성함,LOGICAL,상호저축은행법 제2조제8호가목에 따른 개별차주한도초과신용공여의 합계액이 자기자본의 100분의 100을 초과하는 경우 그 초과분에 해당하는 신용공여,제15조①제1호,1.0,자기자본의 100분의 100 초과분,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+불법거액신용공여,구성함,LOGICAL,상호저축은행법 제2조제8호다목에 따른 불법거액신용공여의 합계액이 자기자본의 100분의 200을 초과하는 경우 그 초과분에 해당하는 신용공여,제15조①제2호,1.0,자기자본의 100분의 200 초과분,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대주주신용공여,구성함,LOGICAL,상호저축은행법 제2조제8호라목에 따른 대주주신용공여의 합계액이 자기자본의 100분의 10을 초과하는 경우 그 초과분에 해당하는 신용공여,제15조①제3호,1.0,자기자본의 100분의 10 초과분,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 제24조의2제1항제2호에서 대통령령으로 정하는 처분,정의함,LOGICAL,문책의 요구(면직 및 정직으로 한정),제15조②제1호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 제24조의2제1항제2호에서 대통령령으로 정하는 처분,정의함,LOGICAL,해임 권고 또는 직무정지의 요구,제15조②제2호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+경영지도의 요건,정의함,LOGICAL,상호저축은행법 제24조의2제1항제5호에서 대통령령으로 정하는 경우,제15조제3항,1.0,경영지도의 요건,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 제24조의2제1항제5호에서 대통령령으로 정하는 경우,구성함,LOGICAL,상호저축은행이 「금융산업의 구조개선에 관한 법률」 제10조제3항에 따라 적기시정조치를 유예받은 경우,제15조제3항제1호,1.0,적기시정조치 유예,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 제24조의2제1항제5호에서 대통령령으로 정하는 경우,구성함,LOGICAL,자금사정의 급격한 악화로 예금등 채무의 지급이나 차입금의 상환이 어렵게 되어 예금자의 권익이나 신용질서를 해칠 것이 우려되는 경우,제15조제3항제2호,1.0,자금사정 급격한 악화|예금등 채무 지급 또는 차입금 상환 곤란|예금자 권익 및 신용질서 저해 우려,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 제24조의2제1항제5호에서 대통령령으로 정하는 경우,구성함,LOGICAL,대규모 금융사고ㆍ부실채권 발생으로 부채가 자산을 초과하여 정상적인 경영이 어려울 것으로 예상되는 경우,제15조제3항제3호,1.0,대규모 금융사고 또는 부실채권 발생|부채가 자산을 초과|정상적 경영 곤란 예상,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+경영지도의 종료 요건,구성함,LOGICAL,경영지도,제15조의2①,1.0,법 제24조의2에 따른 경영지도,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+경영지도의 종료 요건,조건임,LOGICAL,개별차주한도초과신용공여의 합계액이 자기자본의 100분의 100 이내로 된 경우,제15조의2①1,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+경영지도의 종료 요건,조건임,LOGICAL,불법거액신용공여의 합계액이 자기자본의 100분의 200 이내로 된 경우,제15조의2①2,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+경영지도의 종료 요건,조건임,LOGICAL,대주주신용공여가 전액 회수된 경우,제15조의2①3,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+경영지도의 종료 요건,조건임,LOGICAL,법 제24조의2제1항제2호 및 제3호의 경영지도 사유의 시정이 완료되거나 경영지도가 필요하지 아니하다고 인정되는 경우,제15조의2①4,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+경영지도의 종료 요건,조건임,LOGICAL,법 제24조의2제1항제4호의 적기시정조치에 의한 경영지도 사유가 해소되었다고 인정되거나 경영개선명령에 따른 관리인이 선임된 경우,제15조의2①5,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+경영지도의 종료 요건,조건임,LOGICAL,제15조제3항 각 호에 따른 경영지도 사유가 해소되었다고 인정되는 경우,제15조의2①6,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,허용함,ACTION,경영지도 종료,제15조의2②,1.0,상호저축은행이 법 제24조의15제1항ㆍ제2항 또는 「예금자보호법」 제36조에 따라 영업을 양도하는 경우|제3자가 그 상호저축은행을 인수하는 경우|제1항에도 불구하고,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+영업 양도,조건임,LOGICAL,경영지도 종료,제15조의2②,0.9,상호저축은행이 법 제24조의15제1항ㆍ제2항 또는 「예금자보호법」 제36조에 따라 영업을 양도함,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제3자 인수,조건임,LOGICAL,경영지도 종료,제15조의2②,0.9,제3자가 그 상호저축은행을 인수함,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+경영지도,정의함,LOGICAL,현장지도,제15조의3①,1.0,금융감독원 또는 예금보험공사의 직원을 상호저축은행의 본점 또는 지점등에 파견하여 상주하면서 지도하는 것,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+경영지도인,정의함,LOGICAL,금융감독원 또는 예금보험공사의 직원 및 금융감독원장이 추천하는 사람,제15조의3①,1.0,금융감독원 또는 예금보험공사의 직원이 아닌 사람으로서 금융감독원장이 경영지도의 능력이 있다고 인정하여 추천하는 사람을 포함,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+서면지도,예외로함,LOGICAL,현장지도,제15조의3①,1.0,경영권이 이전되거나 불법ㆍ부실대출에 대한 담보의 확보 등 채권 보전조치가 이루어져 불법ㆍ부실경영의 가능성이 낮다고 금융감독원장이 인정하는 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융감독원장,권한을가짐,ACTION,서면지도 결정권,제15조의3①,0.9,불법ㆍ부실경영의 가능성이 낮다고 인정하는 경우 서면지도 가능,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+경영지도인,절차를따름,ACTION,현장지도,제15조의3②,1.0,상호저축은행의 업무에 관한 문서를 열람ㆍ확인|지도사항을 기록,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+현장지도,구성함,LOGICAL,경영지도인의 상호저축은행 업무 관련 문서 열람ㆍ확인 및 지도사항 기록,제15조의3②,0.9,문서 열람ㆍ확인|지도사항 기록,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+경영지도인,요구함,ACTION,상호저축은행,제15조의3③,0.9,보고서 제출,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+경영지도인,점검함,ACTION,경영지도 이행 여부,제15조의3③,1.0,필요한 경우|현장 출장,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+금융위원회,정함,LOGICAL,경영지도에 관한 세부 사항,제15조의3④,1.0,경영지도인의 선임·파견·출장|경영지도 사항의 보고,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+경영지도의 기간,정함,LOGICAL,6개월,제15조의4①,1.0,6개월,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+지급정지 제외 대상 채무,정의함,LOGICAL,제세공과금 등 대통령령으로 정하는 경우,제17조①,1.0,상호저축은행법 제24조의4제1항 관련,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지급정지 제외 대상 채무,구성함,LOGICAL,제세공과금 또는 임차료의 지급 채무,제17조①,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지급정지 제외 대상 채무,구성함,LOGICAL,「근로기준법」 제38조제2항에 따라 우선변제권이 인정되는 최종 3개월분의 임금ㆍ재해보상금 및 「근로자퇴직급여 보장법」 제12조제2항에 따라 우선변제권이 인정되는 최종 3년간의 퇴직급여등에 관한 채무,제17조①,1.0,최종 3개월분 임금·재해보상금|최종 3년간의 퇴직급여등,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지급정지 제외 대상 채무,구성함,LOGICAL,내국환 결제를 위한 자금,제17조①,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+지급정지 제외 대상 채무,구성함,LOGICAL,"국가, 공공단체, 중앙회 또는 금융기관의 업무 대리를 위하여 일시적으로 예치한 자금",제17조①,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,권한을가짐,ACTION,상호저축은행의 유지ㆍ관리를 위하여 필요한 채무의 인정,제17조①,0.9,상호저축은행의 유지ㆍ관리를 위하여 필요한 것,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행법 시행령 제17조제2항,정의함,LOGICAL,경영정상화가 가능한 경우 등 대통령령이 정하는 사유,제17조②,1.0,상호저축은행법 제24조의4제2항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+경영정상화가 가능한 경우 등 대통령령이 정하는 사유,참조함,STRUCTURE,상호저축은행법 제24조의4제2항,제17조②,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+경영정상화가 가능한 경우 등 대통령령이 정하는 사유,구성함,LOGICAL,불법ㆍ부실신용공여에 대한 채권 보전이 상당 부분 이루어져 상호저축은행의 재산으로 그 채무를 모두 변제할 수 있다고 인정되는 경우,제17조②,1.0,제1호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+경영정상화가 가능한 경우 등 대통령령이 정하는 사유,구성함,LOGICAL,자산ㆍ부채를 평가한 결과 상호저축은행의 재산으로 그 채무를 모두 변제할 수 있다고 인정되는 경우,제17조②,1.0,제2호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+경영정상화가 가능한 경우 등 대통령령이 정하는 사유,구성함,LOGICAL,재산 실사 결과 상호저축은행의 재산으로 그 채무를 모두 변제할 수 없다고 인정되나 계약이전을 받을 자가 지정된 경우,제17조②,1.0,제3호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+계약이전의 요구 기준,정의함,LOGICAL,상호저축은행법 제24조의8제1항제2호에 따른 대통령령으로 정하는 기준,제18조,1.0,상호저축은행법 제24조의8제1항제2호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+계약이전의 요구 기준,구성함,LOGICAL,계약을 이전받는 상호저축은행에 대하여 예금보험공사의 지원이 필요하지 아니한 경우,제18조,0.95,제1호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+계약이전의 요구 기준,구성함,LOGICAL,예금보험공사가 지원하는 경우 그 부담이 파산하는 경우보다 크지 아니하다고 인정되는 경우,제18조,0.95,제1호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+계약이전의 요구 기준,정의함,LOGICAL,상호저축은행의 파산보다 예금보험공사 또는 정리금융회사의 인수나 계약이전이 예금자 보호를 위하여 유리하다고 인정되는 경우,제18조,1.0,상호저축은행이 파산하는 경우보다 예금보험공사 또는 정리금융회사가 인수하거나 계약이전을 받는 것이 예금자 보호를 위하여 유리하다고 인정되는 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+계약이전의 요구 기준,근거함,STRUCTURE,상호저축은행법 제24조의8제1항제2호,제18조,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+정리금융회사,정의함,LOGICAL,「예금자보호법」 제36조의3에 따른 정리금융회사,제18조,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+계약이전의 요구 기준,정의함,LOGICAL,상호저축은행이 파산하는 경우 및 지역경제의 안정을 현저히 해친다고 인정되어 지방자치단체의 장 또는 해당 지역의 상호저축은행 등이 인수할 것을 건의하는 경우,제18조,1.0,상호저축은행 파산|지역경제 안정 저해|지방자치단체의 장 또는 지역 상호저축은행의 인수 건의|두 조건의 동시 충족(AND),2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,공고함,ACTION,제18조의2제1항에 따른 공개설명회 개최 계획,제18조의2②,1.0,미리|일간신문,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,통보함,REPORT,일반인,제18조의2②,1.0,미리|정보통신망 등을 이용하여|제18조의2제1항에 따른 공개설명회 개최 계획을 알림,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+계약이전을 받을 자로 지정된 자,준수함,ACTION,계약이전에 필요한 조치,제18조의2⑤,1.0,지체 없이|계약이전을 할 상호저축은행의 재산 실사|새로운 상호저축은행의 설립 등,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+계약이전을 받을 자로 지정된 자,절차를따름,ACTION,제18조의2④,제18조의2⑤,0.9,지체 없이|계약이전을 할 상호저축은행의 재산 실사|새로운 상호저축은행의 설립 등 계약이전에 필요한 조치 수행,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행,제출함,ACTION,금융위원회,제18조의3,1.0,계약이전의 인가를 받으려는 경우|인가신청서 및 부속서류 제출,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호저축은행,제출함,ACTION,계약당사자의 재무제표와 그 부속서류,제18조의3,1.0,계약이전의 인가를 받으려는 경우|인가신청서에 첨부하여 금융위원회에 제출,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+계약이전의 인가신청,조건임,LOGICAL,법 제24조의9제3항,제18조의3,0.9,상호저축은행이 인가를 받기 위한 근거,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+법 제24조의12제2항에 따른 계약이전의 공고,준용함,STRUCTURE,제16조제2항,제19조,1.0,계약이전 공고 시 제16조제2항의 규정을 적용함,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+감사인 지명 의뢰의 사유,구성함,LOGICAL,경영지도를 받고 있거나 경영지도를 받은 후 3년이 지나지 아니한 경우,제20조,1.0,법 제24조의2에 따른 경영지도|경영지도 종료 후 3년 이내,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 제24조의14에 따른 대통령령으로 정하는 사유,정의함,LOGICAL,다음 각 호의 어느 하나에 해당하는 경우,제20조,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호저축은행법 제24조의14에 따른 대통령령으로 정하는 사유,구성함,LOGICAL,법 제24조의3에 따라 경영관리를 받은 후 3년이 지나지 아니한 경우,제20조,1.0,경영관리를 받은 후 3년이 지나지 아니한 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+감사인 지명 의뢰의 사유,정의함,LOGICAL,상호저축은행법 제24조의14에서 대통령령으로 정하는 사유,제20조,1.0,계약이전을 받은 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+상호저축은행법 제24조의14에서 대통령령으로 정하는 사유,구성함,LOGICAL,계약이전을 받은 경우,제20조,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+상호저축은행법 제24조의14에 따른 대통령령으로 정하는 사유,구성함,LOGICAL,감사인 지명 의뢰의 사유,제20조,1.0,제20조,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,정함,LOGICAL,이익금 과대 계상 또는 손실금 과소 계상에 관한 기준,제20조,0.95,금융위원회가 정하는 기준 이상으로 이익금을 과대 계상하거나 손실금을 과소 계상하는 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회가 정하는 기준 이상으로 이익금을 과대 계상하거나 손실금을 과소 계상하는 경우,조건임,LOGICAL,감사인의 지명이 필요하다고 인정되는 경우,제20조,0.9,「주식회사 등의 외부감사에 관한 법률」 제11조제1항에 따른 감사인의 지명,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+상호저축은행법 제24조의14,위임함,STRUCTURE,상호저축은행법 시행령 제20조,제20조,1.0,대통령령으로 정하는 감사인 지명 의뢰의 사유,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+상호저축은행법 시행령 제20조,정의함,LOGICAL,감사인 지명 의뢰의 사유,제20조,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+감사인 지명 의뢰의 사유,구성함,LOGICAL,「금융산업의 구조개선에 관한 법률」 제10조제1항에 따른 적기시정조치를 받았거나 받은 후 3년이 지나지 아니한 경우,제20조,1.0,적기시정조치 수령|수령 후 3년 미경과,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+제20조,정의함,LOGICAL,상호저축은행법 제24조의14에 따른 대통령령으로 정하는 사유,제20조,1.0,다음 각 호의 어느 하나에 해당하는 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호저축은행법 제24조의14에 따른 대통령령으로 정하는 사유,구성함,LOGICAL,최대주주가 변경된 경우로서 상호저축은행의 재무건전성 유지를 위하여 특히 필요하다고 인정되는 경우,제20조,1.0,제7호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+"상호저축은행법 제24조의14에서 ""대통령령으로 정하는 사유""",정의함,LOGICAL,감사인 지명 의뢰의 사유,제20조,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+감사(사외이사가 아닌 감사위원회의 위원을 포함한다)의 임기가 끝나기 전에 감사를 해임한 경우,구성함,LOGICAL,감사인 지명 의뢰의 사유,제20조,0.95,제20조 제8호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+감사 본인의 귀책사유로 감사를 해임한 경우,제외함,LOGICAL,감사인 지명 의뢰의 사유,제20조,1.0,제20조 제8호 단서,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+주주의 범위,정의함,LOGICAL,대주주,제20조의2,1.0,상호저축은행법 제24조의15제2항에 따른 대통령령으로 정하는 주주,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대주주,구성함,LOGICAL,최대주주의 특수관계인,제20조의2,1.0,대주주의 범위에 포함됨,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+중앙회의 설립등기,구성함,LOGICAL,목적,제21조②,1.0,제1항에 따른 설립등기 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중앙회의 설립등기,구성함,LOGICAL,명칭,제21조②,1.0,제1항에 따른 설립등기 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중앙회의 설립등기,구성함,LOGICAL,주된 사무소 및 지회(支會)의 소재지,제21조②,1.0,제1항에 따른 설립등기 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중앙회의 설립등기,구성함,LOGICAL,임원의 성명 및 주소,제21조②,1.0,제1항에 따른 설립등기 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중앙회의 설립등기,구성함,LOGICAL,공고의 방법,제21조②,1.0,제1항에 따른 설립등기 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중앙회의 설립등기,구성함,LOGICAL,그 밖에 필요한 사항,제21조②,1.0,제1항에 따른 설립등기 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중앙회 총회,정함,LOGICAL,정관의 변경,제21조의2③,1.0,총회의 의결사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회 총회,정함,LOGICAL,임원의 선임,제21조의2③,1.0,총회의 의결사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회 총회,정함,LOGICAL,회원의 자격정지에 관한 사항,제21조의2③,1.0,총회의 의결사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회 총회,정함,LOGICAL,결산보고서 및 감사보고서의 승인,제21조의2③,1.0,총회의 의결사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회 총회,정함,LOGICAL,잉여금 처리에 관한 사항,제21조의2③,1.0,총회의 의결사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회 총회,정함,LOGICAL,회비 분담에 관한 사항,제21조의2③,1.0,총회의 의결사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회 총회,정함,LOGICAL,이사회의 의결 또는 회원 5분의 1 이상의 동의를 받아 총회에 부치는 사항,제21조의2③,1.0,총회의 의결사항|회원 5분의 1 이상의 동의,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회 총회,정함,LOGICAL,그 밖에 중앙회 회장이 필요하다고 인정하는 사항,제21조의2③,1.0,총회의 의결사항|중앙회 회장의 인정,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+총회 및 이사회의 운영에 관한 사항,조건임,LOGICAL,중앙회 정관,제21조의2⑤,1.0,제1항부터 제4항까지에서 규정한 사항 외의 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중앙회 정관,정함,LOGICAL,총회 및 이사회의 운영에 관한 사항,제21조의2⑤,1.0,제1항부터 제4항까지에서 규정한 사항 외의 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 제25조의2제1항제13호에서 대통령령으로 정하는 업무,구성함,LOGICAL,중앙회의 업무,제22조①,1.0,중앙회의 업무 범위 정의,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회의 업무,정의함,LOGICAL,상호저축은행의 건전한 영업질서 유지를 위한 자율규제 업무,제22조①1,0.95,자율규제 업무,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행의 건전한 영업질서를 위한 자율규제 업무,구성함,LOGICAL,"상호저축은행의 회계, 업무방법 등에 관한 표준화 및 지도",제22조①1가,0.95,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행의 건전한 영업질서를 위한 자율규제 업무,구성함,LOGICAL,상호저축은행 경영분석 및 그에 따른 지도,제22조①1나,0.95,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행의 건전한 영업질서를 위한 자율규제 업무,구성함,LOGICAL,상호저축은행법 제18조의6에 따른 광고의 자율심의,제22조①1다,0.95,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+상호저축은행의 건전한 영업질서를 위한 자율규제 업무,구성함,LOGICAL,거래자의 권익보호를 위하여 필요한 업무,제22조①1라,0.95,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회의 업무,구성함,LOGICAL,상호저축은행의 임직원에 대한 교육,제22조①2,0.95,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회의 업무,구성함,LOGICAL,상호저축은행의 공동이익을 위한 사업,제22조①3,0.95,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회의 업무,구성함,LOGICAL,상호저축은행을 위하여 필요한 사업,제22조①4,0.95,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+업무방법서,구성함,LOGICAL,예탁금과 지급준비예탁금의 수입 및 운용에 관한 사항,제22조②,1.0,상호저축은행법 제25조의2제2항에 근거,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+업무방법서,구성함,LOGICAL,대출 또는 어음의 매입에 관한 사항,제22조②,1.0,상호저축은행법 제25조의2제2항에 근거,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+업무방법서,구성함,LOGICAL,지급보증에 관한 사항,제22조②,1.0,상호저축은행법 제25조의2제2항에 근거,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+업무방법서,구성함,LOGICAL,제22조①제1호에 따른 업무수행에 필요한 인력과 조직에 관한 사항,제22조②,1.0,상호저축은행법 제25조의2제2항에 근거,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+업무방법서,구성함,LOGICAL,그 밖에 업무에 관한 중요한 사항,제22조②,1.0,상호저축은행법 제25조의2제2항에 근거,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+중앙회,준수함,ACTION,상호저축은행법 제25조의3제1항,제23조,1.0,상호저축은행법 제25조의3제1항에 따른 정관 기재 사항 준수,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회의 정관,구성함,LOGICAL,목적,제23조,1.0,정관에 적어야 하는 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+상호저축은행법 제25조의3제1항,근거함,STRUCTURE,중앙회의 정관 기재 사항,제23조,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중앙회,준수함,ACTION,중앙회의 정관 기재 사항,제23조,0.9,정관에 기재하여야 함,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중앙회의 정관 기재 사항,구성함,LOGICAL,회원의 권리와 의무에 관한 사항,제23조,1.0,제4호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중앙회 정관,구성함,LOGICAL,업무와 그 집행에 관한 사항,제23조,1.0,제23조제5호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 제25조의3제1항,근거함,STRUCTURE,중앙회 정관 기재 사항,제23조,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중앙회 정관,구성함,LOGICAL,회비에 관한 사항,제23조,1.0,정관 기재 필수 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회의 정관,구성함,LOGICAL,총회와 이사회에 관한 사항,제23조,1.0,정관 기재 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중앙회 정관,구성함,LOGICAL,회계에 관한 사항,제23조,1.0,상호저축은행법 제25조의3제1항에 따른 기재 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+중앙회 정관,구성함,LOGICAL,공고의 방법에 관한 사항,제23조,1.0,정관 기재 필수 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 제25조의3제1항,정함,LOGICAL,중앙회 정관 기재 사항,제23조,0.9,정관에 적어야 하는 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+중앙회 정관 기재 사항,구성함,LOGICAL,그 밖에 필요한 사항,제23조,0.85,제10호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+중앙회,구성함,ACTION,중앙회 이사,제23조의2②,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+회원이사,정의함,LOGICAL,상호저축은행의 대표자 중에서 선출된 비상근이사,제23조의2②제1호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+회원이사,정함,LOGICAL,6명 이내,제23조의2②제1호,1.0,인원수: 6명 이내,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+전문이사,정의함,LOGICAL,상호저축은행의 대표자가 아닌 사람으로서 금융에 대한 전문지식과 경험을 갖춘 이사,제23조의2②제2호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+전문이사,정함,LOGICAL,4명 이상,제23조의2②제2호,1.0,인원수: 4명 이상,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회 정관,정함,LOGICAL,임원의 구성 및 선출 방법,제23조의2③,1.0,제1항 및 제2항에서 규정한 사항 외의 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중앙회,허용함,ACTION,자금,제24조①,1.0,법 제25조의9에 따른 차입,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,허용함,ACTION,한국은행,제24조①,1.0,법 제25조의9에 따른 자금 차입,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,허용함,ACTION,은행,제24조①,1.0,법 제25조의9에 따른 자금 차입|「은행법」에 따른 은행,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,허용함,ACTION,한국산업은행,제24조①,1.0,법 제25조의9에 따른 자금 차입|「한국산업은행법」에 따른 한국산업은행,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,허용함,ACTION,중소기업은행,제24조①,1.0,법 제25조의9에 따른 자금 차입|「중소기업은행법」에 따른 중소기업은행,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,허용함,ACTION,농업협동조합중앙회,제24조①,1.0,법 제25조의9에 따른 자금 차입|「농업협동조합법」에 따른 농업협동조합중앙회,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,허용함,ACTION,수산업협동조합중앙회,제24조①,1.0,법 제25조의9에 따른 자금 차입|「수산업협동조합법」에 따른 수산업협동조합중앙회,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,허용함,ACTION,신탁업자,제24조①,1.0,법 제25조의9에 따른 자금 차입|「자본시장과 금융투자업에 관한 법률」에 따른 신탁업자,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,허용함,ACTION,종합금융회사,제24조①,1.0,법 제25조의9에 따른 자금 차입|「자본시장과 금융투자업에 관한 법률」에 따른 종합금융회사,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,허용함,ACTION,예금보험공사,제24조①,1.0,법 제25조의9에 따른 자금 차입,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,허용함,ACTION,한국자산관리공사,제24조①,1.0,법 제25조의9에 따른 자금 차입|「한국자산관리공사 설립 등에 관한 법률」에 따른 한국자산관리공사,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,허용함,ACTION,금융위원회가 지정하는 자,제24조①,1.0,법 제25조의9에 따른 자금 차입,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+중앙회,제한함,ACTION,차입할 수 있는 최고한도,제24조②,1.0,차입일 현재|상호저축은행의 예금ㆍ적금 등 수신 합계액의 100분의 30,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+차입할 수 있는 최고한도,정함,LOGICAL,상호저축은행의 예금ㆍ적금 등 수신 합계액의 100분의 30,제24조②,0.95,차입일 현재,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+중앙회 회장,공시함,ACTION,대리인의 성명 및 주소,제24조의2,1.0,법 제25조의10에 따른 대리인 선임 시|주된 사무소의 소재지에서 등기,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+중앙회 회장,공시함,ACTION,대리인 선임 사항의 변경 내용,제24조의2,1.0,등기한 사항이 변경된 경우|주된 사무소의 소재지에서 등기,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+대리인의 선임등기,근거함,STRUCTURE,상호저축은행법 제25조의10,제24조의2,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융감독원장,보고함,REPORT,금융위원회,제25조제3항,1.0,제1항에 따른 권한대행 업무 종료 사실|지체 없이,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,위임함,STRUCTURE,금융감독원장,제26조①,1.0,상호저축은행법 제35조제1항에 따른 업무 위탁,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제6조의2에 따른 인가 요건의 심사,제26조①제1호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,"법 제7조제1항 후단에 따른 지점 설치신고의 수리, 같은 조 제2항에 따른 출장소 설치보고의 접수 및 같은 조 제3항 전단에 따른 지점등의 설치인가",제26조①제2호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제10조제1항에 따른 인가 요건의 심사,제26조①제3호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제10조의2제1항제2호부터 제5호까지의 규정에 따른 신고의 수리 및 같은 조 제2항에 따른 시정명령 및 보완의 권고,제26조①제4호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제10조의2제4항제1호부터 제3호까지 및 제7호에 따른 보고의 수리,제26조①제5호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제10조의6제1항 또는 제2항에 따른 주식의 취득등 승인 요건의 심사,제26조①제6호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제10조의6제1항 또는 제2항에 따른 주식의 취득등(제7조의4제3항제1호의 사유로 상호저축은행의 의결권 있는 발행주식 총수의 100분의 5 이하를 보유하게 되는 경우로 한정),제26조①제6의2호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제10조의6제3항 전단에 따른 대주주적격성유지요건의 심사 및 같은 항 후단에 따른 자료나 정보의 제공 요구,제26조①제7호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제10조의6제6항ㆍ제8항에 따른 대주주적격성유지요건 충족 명령의 이행 확인 및 주식처분 명령의 이행 확인,제26조①제7의2호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제11조제1항제16호에 따른 승인,제26조①제8호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제12조제6항에 따른 기간의 연장 승인 및 같은 조 제7항에 따른 세부 계획서의 접수ㆍ승인ㆍ통보,제26조①제9호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제12조의2제2항ㆍ제3항에 따른 보고의 접수,제26조①제10호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제17조 단서에 따른 차입한도의 예외에 관한 승인,제26조①제11호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제18조의2제3항 단서에 따른 승인,제26조①제11의2호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,"법 제18조의3제1항 본문에 따른 약관 제정ㆍ개정 보고의 접수, 같은 항 단서에 따른 신고의 수리, 같은 조 제4항에 따른 표준약관 제정ㆍ개정 신고의 수리 및 같은 조 제6항에 따른 약관 또는 표준약관에 대한 변경 명령",제26조①제12호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제18조의3제6항 전단에 따른 약관 또는 표준약관의 공정거래위원회에 대한 통보,제26조①제13호,0.9,수신처: 공정거래위원회,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제22조제2항에 따른 감독명령(법 제23조에 따른 검사 또는 자료의 분석ㆍ평가 결과 시정이 필요하다고 인정되는 경우에 한정),제26조①제14호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제22조의2제3항에 따른 경영실태에 대한 분석ㆍ평가,제26조①제14의2호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제22조의4제1항에 따른 자료 제출 요구,제26조①제15호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제23조의3제4항에 따른 포상금의 지급,제26조①제16호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제24조제1항제1호 또는 제29조제1항제1호에 따른 조치,제26조①제17호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,법 제35조의3제1항에 따른 조치 내용의 결정 및 통보(법 제24조제1항제1호 또는 제29조제1항제1호에 해당하는 조치를 받았을 것으로 인정되는 경우에 한정),제26조①제17의2호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,상호저축은행법 일부개정법률 부칙 제4조제3항에 따른 승인 및 같은 조 제4항에 따른 세부계획서의 접수,제26조①제17의3호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,제3조제2항제1호에 따른 경영정상화를 추진 중인 상호저축은행에 대한 자기자본의 인정,제26조①제18호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,제8조의2제7호에 따른 대주주등과 체결하려는 부동산 양도ㆍ양수계약의 승인,제26조①제19호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,권한을가짐,ACTION,"제9조의2제2항제4호, 제9조의3제3호 및 제11조의4제2항제4호에 따른 인정",제26조①제19의2호,0.9,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,위탁함,ACTION,중앙회 회장,제26조②,1.0,상호저축은행법 제35조제1항에 따른 위탁,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+중앙회 회장,수행함,ACTION,상호저축은행법 제10조의2제1항제1호 및 제2항에 따른 정관의 변경에 관한 신고의 수리,제26조②제1호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+중앙회 회장,수행함,ACTION,정관의 변경에 관한 신고에 대한 시정명령 및 보완의 권고,제26조②제1호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+중앙회 회장,수행함,ACTION,상호저축은행법 제10조의2제4항제4호 및 제5호에 따른 보고의 수리,제26조②제2호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+중앙회 회장,수행함,ACTION,상호저축은행법 제22조에 따른 금융위원회의 권한 중 금융위원회가 정하는 사항에 대한 조사 및 시정 요구,제26조②제3호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+중앙회 회장,수행함,ACTION,상호저축은행법 제11조제1항제2호에 따른 지급준비자산 간의 비율과 보유방법의 결정,제26조②제4호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회(법 제38조의7제3항 및 이 영 제26조에 따라 금융위원회의 업무를 위탁받은 자를 포함한다) 또는 금융감독원장,허용함,ACTION,"범죄경력자료에 해당하는 정보, 주민등록번호, 여권번호 또는 외국인등록번호가 포함된 자료",제26조의2①,1.0,"불가피한 경우|각 호의 사무 수행을 위하여|「개인정보 보호법 시행령」 제18조제2호에 따른 범죄경력자료|「개인정보 보호법 시행령」 제19조제1호, 제2호 또는 제4호에 따른 주민등록번호, 여권번호 또는 외국인등록번호",2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+범죄경력자료에 해당하는 정보,제외함,LOGICAL,"제2호, 제5호 및 제10호의 사무",제26조의2①,1.0,"제2호, 제5호 및 제10호의 사무의 경우",2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행,허용함,ACTION,"주민등록번호, 여권번호 또는 외국인등록번호가 포함된 자료",제26조의2③,1.0,"불가피한 경우|「개인정보 보호법 시행령」 제19조제1호, 제2호 또는 제4호에 따른 자료",2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"주민등록번호, 여권번호 또는 외국인등록번호가 포함된 자료의 처리",조건임,LOGICAL,법 제11조제1항제7호에 따른 보호예수 업무에 관한 사무,제26조의2③1,0.95,사무 수행을 위하여 불가피한 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"주민등록번호, 여권번호 또는 외국인등록번호가 포함된 자료의 처리",조건임,LOGICAL,법 제11조제1항제8호에 따른 수납 및 지급대행 업무에 관한 사무,제26조의2③2,0.95,사무 수행을 위하여 불가피한 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"주민등록번호, 여권번호 또는 외국인등록번호가 포함된 자료의 처리",조건임,LOGICAL,법 제11조제1항제16호에 따른 금융위원회의 승인을 받은 부대업무에 관한 사무,제26조의2③3,0.95,사무 수행을 위하여 불가피한 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"주민등록번호, 여권번호 또는 외국인등록번호가 포함된 자료의 처리",조건임,LOGICAL,법 제11조제2항 및 상호저축은행법 시행령 제8조의2제10호 각 목의 어느 하나에 해당하는 행위의 확인에 관한 사무,제26조의2③4,0.95,사무 수행을 위하여 불가피한 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+상호저축은행법 시행령 제29조제1항,정의함,LOGICAL,대통령령으로 정하는 예금등,제29조①,1.0,상호저축은행법 제37조제1항 단서 관련,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 예금등,구성함,LOGICAL,중앙회가 상호저축은행의 대주주가 된 경우 상호저축은행이 중앙회에 예치하는 예치금,제29조①제1호,1.0,제6조의3제4항에 따른 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 예금등,구성함,LOGICAL,상호저축은행이 대주주인 금융기관에 개설한 계좌에 대출원리금 등의 납입을 위하여 입금한 금액,제29조①제2호,1.0,입금일부터 3영업일이 지나지 아니한 금액,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 예금등,구성함,LOGICAL,상호저축은행이 대주주인 금융기관에 예치한 주식 증거금 및 유가증권 거래 목적의 증권예탁계좌 예치금,제29조①제3호,1.0,유가증권의 거래를 목적으로 함,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 신용공여,정의함,LOGICAL,법 제37조제1항 각 호 외의 부분 단서에서 정하는 신용공여,제29조②,1.0,법 제37조제1항 각 호 외의 부분 단서,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 신용공여,구성함,LOGICAL,법 제37조제1항제1호부터 제3호까지의 자에 대한 예금등 담보 신용공여,제29조②,1.0,법 제37조제1항제1호부터 제3호까지의 자|해당 상호저축은행에 대한 예금등을 담보로 함,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 신용공여,구성함,LOGICAL,법 제37조제1항제1호의 대주주와 특수관계인에 대한 예금등 담보 신용공여,제29조②,1.0,법 제37조제1항제1호의 대주주|제30조제2항제5호부터 제8호까지의 규정에 따른 특수한 관계에 있는 자|해당 상호저축은행에 대한 예금등을 담보로 함,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행 직원 복리후생 목적 신용공여,조건임,LOGICAL,상호저축은행 자기자본의 100분의 15 한도,제29조②,1.0,복리후생을 위하여 상호저축은행 직원에게 하는 신용공여|자기자본의 100분의 15를 한도로 함,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행 직원 복리후생 목적 신용공여,조건임,LOGICAL,개별차주에 대한 가목부터 다목까지의 신용공여 합계액 5천만원 초과 금지,제29조②,1.0,복리후생을 위하여 상호저축은행 직원에게 하는 신용공여|개별차주에 대한 가목부터 다목까지의 신용공여 합계액은 5천만원을 초과할 수 없음,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행 직원 복리후생 목적 신용공여,구성함,LOGICAL,2천만원 이내의 일반자금대출,제29조②,1.0,가목: 2천만원 이내의 일반자금대출,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행 직원 복리후생 목적 신용공여,구성함,LOGICAL,5천만원 이내의 주택자금대출,제29조②,1.0,나목: 5천만원 이내의 주택자금대출,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+상호저축은행 직원 복리후생 목적 신용공여,구성함,LOGICAL,직원의 행위로 인한 손해보전 목적 5천만원 이내의 대출,제29조②,1.0,다목: 해당 직원의 행위로 상호저축은행이 입은 손해를 보전하기 위한 5천만원 이내의 대출,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 주주,정의함,LOGICAL,상호저축은행의 의결권 있는 발행주식 총수의 100분의 2 이상을 보유한 주주,제30조①,1.0,상호저축은행의 의결권 있는 발행주식 총수의 100분의 2 이상 보유,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호저축은행법 제37조제1항제1호,근거함,STRUCTURE,대통령령으로 정하는 주주,제30조①,0.95,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+친족 또는 특수한 관계에 있는 자,정의함,LOGICAL,상호저축은행법 제37조제1항제3호에 따른 대통령령으로 정하는 자,제30조②,1.0,법 제37조제1항제3호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+친족 또는 특수한 관계에 있는 자,구성함,LOGICAL,"상호저축은행법 제37조제1항제1호에 따른 대주주가 개인인 경우의 직계 존속ㆍ비속 및 배우자, 대주주 배우자의 부모, 대주주의 형제자매와 그 배우자, 대주주 직계비속의 배우자",제30조②제1호,1.0,대주주가 개인인 경우,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+친족 또는 특수한 관계에 있는 자,구성함,LOGICAL,"상호저축은행법 제37조제1항제1호에 따른 대주주가 법인등인 경우의 해당 법인등의 임원, 임원의 직계 존속ㆍ비속 및 배우자, 임원 배우자의 부모, 임원 직계비속의 배우자 또는 해당 법인등의 발행주식 총수 또는 출자총액의 100분의 30 이상을 소유하거나 출자한 자",제30조②제2호,1.0,대주주가 법인등인 경우|발행주식 총수 또는 출자총액의 100분의 30 이상 소유/출자,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+친족 또는 특수한 관계에 있는 자,구성함,LOGICAL,"상호저축은행 임원의 직계 존속ㆍ비속 및 배우자, 임원 배우자의 부모, 임원 직계비속의 배우자",제30조②제3호,1.0,상호저축은행의 임원,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+친족 또는 특수한 관계에 있는 자,구성함,LOGICAL,상호저축은행 직원의 배우자,제30조②제4호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+친족 또는 특수한 관계에 있는 자,구성함,LOGICAL,상호저축은행 발행주식 총수(의결권 있는 주식) 또는 출자총액의 100분의 30 이상을 소유하거나 출자한 자가 발행주식 총수 또는 출자총액의 100분의 30 이상을 소유하거나 출자한 법인등 및 그 법인등이 발행주식 총수 또는 출자총액의 100분의 30 이상을 소유하거나 출자한 법인등,제30조②제5호,1.0,의결권 있는 주식으로 한정,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+친족 또는 특수한 관계에 있는 자,구성함,LOGICAL,상호저축은행의 발행주식 총수 또는 출자총액의 100분의 30 이상을 소유하거나 출자한 사람이 임원으로 재직하고 있는 법인등,제30조②제6호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+친족 또는 특수한 관계에 있는 자,구성함,LOGICAL,제5호 및 제6호에 해당하는 법인등의 발행주식 총수 또는 출자총액의 100분의 30 이상을 소유하거나 출자한 법인등,제30조②제7호,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+친족 또는 특수한 관계에 있는 자,구성함,LOGICAL,"상호저축은행법 제37조제1항제1호에 따른 대주주, 상호저축은행의 임원 또는 상호저축은행이 사실상 그 경영을 지배하고 있다고 인정되는 법인등으로서 금융감독원장이 금융위원회의 승인을 받아 정하는 기준에 해당하는 법인등",제30조②제8호,1.0,사실상 경영 지배|금융감독원장이 금융위원회의 승인을 받아 정하는 기준,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+상호저축은행법 제38조의2에 따른 과징금의 부과기준,정함,LOGICAL,별표 4의2,제30조의2①,1.0,과징금 부과기준,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,통보함,REPORT,과징금,제30조의2②,1.0,법 제38조의2에 따라|서면으로 통지,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+금융위원회,통보함,REPORT,과징금 납부기한 연장 또는 분할납부 결정,제30조의2②,1.0,법 제38조의6제1항에 따라|서면으로 통지,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+과징금 통지서,구성함,LOGICAL,발행번호,제30조의2②,1.0,제1호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+과징금 통지서,구성함,LOGICAL,과징금 납부자,제30조의2②,1.0,제2호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+과징금 통지서,구성함,LOGICAL,위반일,제30조의2②,1.0,제3호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+과징금 통지서,구성함,LOGICAL,위반행위의 종류,제30조의2②,1.0,제4호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+과징금 통지서,구성함,LOGICAL,과징금 납부금액,제30조의2②,1.0,제5호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+과징금 통지서,구성함,LOGICAL,납부기한,제30조의2②,1.0,제6호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+과징금 통지서,구성함,LOGICAL,수납기관,제30조의2②,1.0,제7호,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+금융위원회,정함,LOGICAL,과징금 부과에 필요한 세부사항,제30조의2④,1.0,제1항부터 제3항까지에서 규정한 사항 외의 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,허용함,ACTION,과징금의 납부기한 연기,제30조의3①,1.0,「행정기본법」 제29조 단서에 따라|「상호저축은행법」 제38조의6제1항에 따른 과징금|연기하는 경우 그 납부기한의 다음 날부터 1년을 초과할 수 없음,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+과징금의 납부기한 연기,조건임,LOGICAL,납부기한의 다음 날부터 1년 이내,제30조의3①,0.95,연기 시 기간 제한|1년을 초과할 수 없음,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,근거함,STRUCTURE,「행정기본법」 제29조 단서,제30조의3①,0.9,연기 권한의 법적 근거,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+과징금 납부기한의 연기 또는 분할 납부 신청,구성함,LOGICAL,신청서,제30조의3④,1.0,법 제38조의6제2항에 따른 신청,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+신청서,구성함,LOGICAL,과징금 납부통지서 발행번호,제30조의3④,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+신청서,구성함,LOGICAL,위반일,제30조의3④,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+신청서,구성함,LOGICAL,위반행위의 종류,제30조의3④,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+신청서,구성함,LOGICAL,과징금 부과금액,제30조의3④,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+신청서,구성함,LOGICAL,납부기한,제30조의3④,1.0,,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+신청서,구성함,LOGICAL,납부기한의 연기 또는 분할 납부를 신청하는 사유,제30조의3④,1.0,증명 서류 첨부 필수,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,공시함,ACTION,"과징금의 납부기한의 연기, 분할 납부 및 서식 등에 관하여 필요한 사항",제30조의3⑤,1.0,제1항부터 제4항까지에서 규정한 사항 외의 사항,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+가산금,정의함,LOGICAL,체납된 과징금액에 연 100분의 6을 적용하여 계산한 금액,제30조의4,1.0,상호저축은행법 제38조의7제1항 관련,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+가산금 징수 기간,제한함,ACTION,60개월,제30조의4,1.0,60개월 초과 불가,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+상호저축은행법 제40조제1항부터 제4항까지의 규정에 따른 과태료,정함,LOGICAL,별표 5,제32조,1.0,과태료 부과기준,2026-07-12,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1

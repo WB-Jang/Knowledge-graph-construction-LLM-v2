@@ -1,0 +1,447 @@
+﻿subject,relation,relation_category,object,article_number,confidence,concepts,created_at,pipeline_version,generator_model,evaluator_model,eval_score,retry_count
+대부업 등의 등록 및 금융이용자 보호에 관한 법률 시행령,정함,LOGICAL,「대부업 등의 등록 및 금융이용자 보호에 관한 법률」에서 위임된 사항,제1조,1.0,시행령의 목적,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 등의 등록 및 금융이용자 보호에 관한 법률 시행령,정함,LOGICAL,「대부업 등의 등록 및 금융이용자 보호에 관한 법률」의 시행에 필요한 사항,제1조,1.0,시행령의 목적,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 제외 범위,구성함,LOGICAL,사업자가 그 종업원에게 대부하는 경우,제2조,1.0,대통령령으로 정하는 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사업자,허용함,ACTION,종업원에게 대부,제2조,0.9,대부업에서 제외되는 범위에 해당,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 제외 범위,정의함,LOGICAL,법 제2조제1호 각 목 외의 부분 단서,제2조,1.0,대통령령으로 정하는 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+노동조합,허용함,ACTION,구성원에게 대부,제2조,0.9,「노동조합 및 노동관계조정법」에 따라 설립된 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 제외 범위,구성함,LOGICAL,「노동조합 및 노동관계조정법」에 따라 설립된 노동조합이 그 구성원에게 대부하는 경우,제2조,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 제외 범위,정의함,LOGICAL,국가 또는 지방자치단체가 대부하는 경우,제2조,1.0,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제2조제1호 각 목 외의 부분 단서,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+국가 또는 지방자치단체,적용대상임,SCOPE,대부업 제외 범위,제2조,0.9,대부 행위 시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부업 제외 범위,구성함,LOGICAL,「민법」이나 그 밖의 법률에 따라 설립된 비영리법인이 정관에서 정한 목적의 범위에서 대부하는 경우,제2조,1.0,대통령령으로 정하는 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+「민법」이나 그 밖의 법률에 따라 설립된 비영리법인,허용함,ACTION,정관에서 정한 목적의 범위 내의 대부,제2조,0.95,대부업에서 제외됨,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 법령,정의함,LOGICAL,은행법,제2조의2,1.0,법 제2조제4호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+여신금융기관의 범위,정의함,LOGICAL,대통령령으로 정하는 법령,제2조의2,1.0,법 제2조제4호의 문구,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 법령,구성함,LOGICAL,한국산업은행법,제2조의2,1.0,제3호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+여신금융기관의 범위,정의함,LOGICAL,「한국수출입은행법」,제2조의2,1.0,법 제2조제4호의 대통령령으로 정하는 법령에 해당함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제2조의2(여신금융기관의 범위),정의함,LOGICAL,대통령령으로 정하는 법령,제2조의2,1.0,법 제2조제4호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 법령,구성함,LOGICAL,한국은행법,제2조의2,1.0,제5호에 해당,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+여신금융기관의 범위,정의함,LOGICAL,농업협동조합법,제2조의2,1.0,법 제2조제4호의 대통령령으로 정하는 법령에 해당함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+제2조의2,정의함,LOGICAL,여신금융기관의 범위,제2조의2,1.0,법 제2조제4호에서 대통령령으로 정하는 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+여신금융기관의 범위,구성함,LOGICAL,신용협동조합법,제2조의2,1.0,제10호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+대통령령으로 정하는 법령,구성함,LOGICAL,여신금융기관의 범위,제2조의2,1.0,법 제2조제4호의 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+여신금융기관의 범위,구성함,LOGICAL,「산림조합법」,제2조의2,1.0,제11호에 해당함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+대통령령으로 정하는 법령,정의함,LOGICAL,새마을금고법,제2조의2 제12호,1.0,법 제2조제4호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+여신금융기관의 범위,정의함,LOGICAL,「우체국예금ㆍ보험에 관한 법률」,제2조의2,1.0,법 제2조제4호에서 대통령령으로 정하는 법령에 해당함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 법령,정의함,LOGICAL,여신금융기관의 범위,제2조의2,1.0,법 제2조제4호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 법령,구성함,LOGICAL,「벤처투자 촉진에 관한 법률」,제2조의2,1.0,제17호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 법령,구성함,LOGICAL,「온라인투자연계금융업 및 이용자 보호에 관한 법률」,제2조의2,1.0,제17의2호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+특수관계인,정의함,LOGICAL,법 제2조제5호가목에서 정한 특수한 관계에 있는 자,제2조의3 ①,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 개인인 경우의 배우자(사실상의 혼인관계 포함),제2조의3 ① 1. 가,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 개인인 경우의 6촌 이내의 부계혈족 및 4촌 이내의 부계혈족의 처,제2조의3 ① 1. 나,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 개인인 경우의 3촌 이내의 부계혈족의 남편 및 자녀,제2조의3 ① 1. 다,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 개인인 경우의 3촌 이내의 모계혈족과 그 배우자 및 자녀,제2조의3 ① 1. 라,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 개인인 경우의 배우자의 2촌 이내의 부계혈족과 그 배우자,제2조의3 ① 1. 마,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 개인인 경우의 입양자 생가의 직계존속,제2조의3 ① 1. 바,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 개인인 경우의 출양자 및 그 배우자와 출양자 양가의 직계비속,제2조의3 ① 1. 사,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 개인인 경우의 혼인 외 출생자의 생모,제2조의3 ① 1. 아,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 개인인 경우의 본인의 금전이나 그 밖의 재산으로 생계를 유지하는 사람 및 생계를 함께 하는 사람,제2조의3 ① 1. 자,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 개인인 경우 본인과 100분의 30 이상 출자하거나 주요 경영사항에 사실상 영향력을 행사하는 법인등과 그 임원,"제2조의3 ① 1. 차, 카",1.0,100분의 30 이상 출자|주요 경영사항에 사실상 영향력 행사,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 법인등인 경우의 임원,제2조의3 ① 2. 가,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 법인등인 경우의 계열회사 및 그 임원,제2조의3 ① 2. 나,1.0,「독점규제 및 공정거래에 관한 법률」 제2조제12호에 따른 계열회사,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인,구성함,LOGICAL,본인이 법인등인 경우 본인에게 100분의 30 이상 출자하거나 주요 경영사항에 사실상 영향력을 행사하는 개인·법인·단체와 그 임원,"제2조의3 ① 2. 다, 라",1.0,100분의 30 이상 출자|주요 경영사항에 사실상 영향력 행사,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+특수관계인의 범위,정의함,LOGICAL,대통령령으로 정하는 자,제2조의3제2항,1.0,법 제2조제5호나목2)에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 자,구성함,LOGICAL,혼자서 또는 다른 주주와의 합의ㆍ계약 등에 따라 대표이사 또는 이사의 과반수를 선임한 주주,제2조의3제2항제1호,1.0,대표이사 또는 이사의 과반수 선임권 보유,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 자,구성함,LOGICAL,"경영전략, 조직 변경 등 주요 의사결정이나 업무집행에 지배적인 영향력을 행사한다고 인정되는 자로서 금융위원회가 정하는 주주",제2조의3제2항제2호,1.0,주요 의사결정 및 업무집행에 지배적 영향력 행사|금융위원회가 정하는 주주,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 금액,정의함,LOGICAL,「상법」 제30조제2항에 따른 대차대조표 상 납입자본금ㆍ자본잉여금 및 이익잉여금 등의 합계액에 결산상 오류에 따른 금액을 더하거나 뺀 금액,제2조의3제3항,1.0,"산정 기준: 상법 제30조제2항에 따른 대차대조표 상 납입자본금, 자본잉여금, 이익잉여금 등의 합계액 ± 결산상 오류 금액",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 금액,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제2조제6호,제2조의3제3항,1.0,법 제2조제6호에서 인용된 금액의 구체적 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부중개시스템을 활용한 대부중개업 방식,정의함,LOGICAL,전자적 장치ㆍ시스템 등을 통한 대통령령으로 정하는 방식,제2조의4,1.0,법 제3조제2항제6호 관련,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부중개시스템을 활용한 대부중개업 방식,구성함,LOGICAL,「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제2조제1항제9호에 따른 게시판 설치ㆍ운영,제2조의4,1.0,대부중개를 목적으로 함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부업자등,공시함,ACTION,대부업을 이용하려는 자의 개인정보,제2조의4,0.95,게시판을 설치ㆍ운영하여 공개 또는 제공,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부중개시스템을 활용한 대부중개업 방식,정함,LOGICAL,대부업을 이용하려는 자의 개인정보 공개 또는 제공,제2조의4,0.9,대상: 대부업을 이용하려는 자의 개인정보,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부중개시스템을 활용한 대부중개업 방식,구성함,LOGICAL,대부업자등 또는 대부업을 이용하려는 자에 대한 정보 공개 또는 제공,제2조의4,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부중개시스템을 활용한 대부중개업 방식,정함,LOGICAL,대부업자등의 전화번호 등 연락처,제2조의4,1.0,공개 또는 제공되는 정보의 내용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 기준,정의함,LOGICAL,발행주식총수 또는 출자총액의 100분의 1,제2조의5,1.0,출자자의 범위 기준,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 기준,구성함,LOGICAL,자산규모 100억원 초과 및 대부채권 잔액 50억원 이상,제2조의6제3항,1.0,직전 사업연도말 기준|자산규모 100억원 초과|대부채권 잔액 50억원 이상|모두 충족,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+대통령령으로 정하는 기준,정의함,LOGICAL,법 제3조제2항제5호의 기준,제2조의6제3항,1.0,법 제3조제2항제5호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+대통령령으로 정하는 서류,구성함,LOGICAL,법 제3조제3항 각 호 외의 부분에서 말하는 서류,제2조의6④,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 서류,구성함,LOGICAL,자기자본(법인이 아닌 경우에는 순자산액)을 갖추었음을 증명하는 서류,제2조의6④제1호,1.0,법 제3조의5제1항제1호 또는 같은 조 제2항제2호에 따른 자기자본,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 서류,구성함,LOGICAL,보증금을 예탁하거나 보험 또는 공제에 가입하였음을 증명하는 서류,제2조의6④제2호,1.0,법 제11조의4제2항에 따른 보증금 예탁 또는 보험·공제 가입,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,정함,LOGICAL,등록요건 심사를 위하여 필요한 서류로서 고시하는 서류,제2조의6④제3호,1.0,법 또는 대부업 등의 등록 및 금융이용자 보호에 관한 법률 시행령에 따른 등록요건 심사 목적,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,공고함,ACTION,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제3조제4항에 따른 등록증의 서식,제2조의6제6항,1.0,등록증의 서식 정함|고시함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 사항,정의함,LOGICAL,"등록신청인의 주소, 주주 또는 출자자 및 임원의 주소, 사용인의 주소",제2조의6제7항,1.0,법 제3조제5항 단서에 근거함|등록 신청 시 제출 사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 사항,구성함,LOGICAL,법 제3조제3항제1호에 따른 등록신청인의 주소,제2조의6제7항제1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 사항,구성함,LOGICAL,법 제3조제3항제2호에 따른 주주 또는 출자자 및 임원의 주소,제2조의6제7항제2호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 사항,구성함,LOGICAL,법 제3조제3항제3호에 따른 사용인의 주소,제2조의6제7항제3호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,공고함,ACTION,제2조의6제1항 또는 제5항에 따른 등록 등의 절차에 관하여 필요한 사항,제2조의6제9항,1.0,정하여 고시함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+등록갱신을 신청하려는 자,제출함,ACTION,시ㆍ도지사등,제2조의7 ①,1.0,대부업등 등록갱신신청서 제출|금융위원회가 정하여 고시하는 양식 사용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대부업등 등록갱신신청서,구성함,LOGICAL,영업소의 소재지를 증명할 수 있는 서류,제2조의7 ①,0.9,등기부등본 또는 임대차 등의 계약서 사본에 한정,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대부업등 등록갱신신청서,구성함,LOGICAL,교육이수증 사본,제2조의7 ①,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대부업등 등록갱신신청서,구성함,LOGICAL,그 밖에 금융위원회가 정하여 고시하는 서류,제2조의7 ①,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대부업 등록갱신 절차,준용함,STRUCTURE,제2조의6제1항 단서 및 제2조의6제2항,제2조의7제2항,1.0,제1항의 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 부득이한 사유,정의함,LOGICAL,법 제3조의4제1항 단서의 부득이한 사유,제2조의8 ①,1.0,천재지변|본인의 질병ㆍ사고|업무상 국외 출장 등|교육기관의 인적ㆍ물적 사정 등으로 교육을 받기 어려운 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+천재지변,구성함,LOGICAL,대통령령으로 정하는 부득이한 사유,제2조의8 ① 1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+"본인의 질병ㆍ사고, 업무상 국외 출장 등",구성함,LOGICAL,대통령령으로 정하는 부득이한 사유,제2조의8 ① 2호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+교육기관의 인적ㆍ물적 사정 등으로 교육을 받기 어려운 경우,구성함,LOGICAL,대통령령으로 정하는 부득이한 사유,제2조의8 ① 3호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 기간,정의함,LOGICAL,1개월,제2조의8 ②,1.0,법 제3조의4제1항 단서,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부업등의 교육 내용,구성함,LOGICAL,대부업자의 이자율 제한 및 이자율 계산 방법,제2조의8④제1호,1.0,법 제8조에 따른 사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업등의 교육 내용,구성함,LOGICAL,보고서 작성 방법,제2조의8④제2호,1.0,법 제12조제9항에 따른 사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업등의 교육 내용,구성함,LOGICAL,불법적 채권추심행위의 금지,제2조의8④제3호,1.0,「채권의 공정한 추심에 관한 법률」에 따른 사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업등의 교육 내용,구성함,LOGICAL,대부업자등의 광고에 관한 방법,제2조의8④제4호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업등의 교육 내용,구성함,LOGICAL,대부업자등이 대부업등을 경영하는 데 필요하다고 판단되는 사항,제2조의8④제5호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업등의 교육 내용,참조함,STRUCTURE,제2조의8③,제2조의8④,1.0,제3항에 따른 교육,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 금액,정의함,LOGICAL,3천만원,제2조의9 ①,1.0,자기자본 기준 금액,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 금액,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제3조의5제1항제1호가목,제2조의9 ①,0.95,자기자본 기준 금액,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 금액,정의함,LOGICAL,법 제3조의5제1항제1호나목의 자기자본 금액,제2조의9②,1.0,자기자본 금액 기준,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+법인인 등록신청인,정함,LOGICAL,3억원,제2조의9②제1호,1.0,자기자본 금액,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+법인이 아닌 등록신청인,정함,LOGICAL,1억원,제2조의9②제2호,1.0,자기자본 금액,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 금액,정의함,LOGICAL,1억원,제2조의9③,1.0,법 제3조의5제2항제2호가목에 따른 금액,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+대통령령으로 정하는 금액,정의함,LOGICAL,제2조의9제5항 각 호의 금액,제2조의9제5항,1.0,법 제3조의5제2항제2호다목,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+등록신청인이 대부업 등록을 하려는 경우,정함,LOGICAL,5억원,제2조의9제5항제1호,1.0,법 제3조제2항제2호에 따른 등록,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+그 밖의 경우,정함,LOGICAL,3억원,제2조의9제5항제2호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,정함,LOGICAL,자기자본 산정방법,제2조의9⑥,1.0,법 제3조의5제1항제1호에 따른 자기자본(법인이 아닌 경우에는 순자산액)|법 제3조의5제2항제2호에 따른 자기자본(법인이 아닌 경우에는 순자산액)|고시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,공시함,ACTION,자기자본 산정방법,제2조의9⑥,0.9,고시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"고정사업장, 인력과 전산설비 등",정의함,LOGICAL,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제3조의5제1항제3호,제2조의10,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"고정사업장, 인력과 전산설비 등",구성함,LOGICAL,"건축물대장에 기재된 건물로서 소유, 임차 또는 사용대차 등의 방법으로 6개월 이상의 사용권을 확보한 장소",제2조의10,0.95,6개월 이상의 사용권 확보,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"단독주택, 공동주택 및 숙박시설",제외함,LOGICAL,"고정사업장, 인력과 전산설비 등",제2조의10,0.98,건축법 제2조제2항제1호에 따른 단독주택|건축법 제2조제2항제2호에 따른 공동주택|건축법 제2조제2항제15호에 따른 숙박시설,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 등의 등록 및 금융이용자 보호에 관한 법률 시행령 제2조의10,정의함,LOGICAL,"고정사업장, 인력과 전산설비 등",제2조의10,1.0,법 제3조의5제1항제3호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부중개업을 등록하려는 자,적용대상임,SCOPE,전산설비와 시스템,제2조의10 제2호,0.95,법 제3조제2항제6호에 따른 대부중개업 등록 시 해당,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전산설비와 시스템,구성함,LOGICAL,컴퓨터 등 정보통신 설비,제2조의10 제2호 가목,1.0,"전자적 업무처리에 필요한 설비, 통신수단 및 사무장비 포함",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전산설비와 시스템,구성함,LOGICAL,대부중개업무 관련 자료의 보관 및 손실을 방지하는 설비,제2조의10 제2호 나목,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전산설비와 시스템,구성함,LOGICAL,전산설비 등을 안전하게 보호하는 설비,제2조의10 제2호 다목,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전산설비와 시스템,구성함,LOGICAL,개인정보 등 전산자료의 안전한 처리ㆍ보관 및 전자적 침해사고 대응 등을 위한 시스템,제2조의10 제2호 라목,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"고정사업장, 인력과 전산설비 등",정의함,LOGICAL,전산설비와 시스템을 운용ㆍ유지ㆍ관리하는 전문인력 1명 이상,제2조의10,1.0,법 제3조의5제1항제3호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전산설비와 시스템을 운용ㆍ유지ㆍ관리하는 전문인력 1명 이상,조건임,LOGICAL,대부중개업을 등록하려는 자,제2조의10,0.95,법 제3조제2항제6호에 따른 대부중개업 등록 시 해당,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제2조의10,정의함,LOGICAL,"고정사업장, 인력과 전산설비 등",제2조의10,1.0,법 제3조의5제1항제3호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제2조의10 제4호,정의함,LOGICAL,제2호의 전산설비와 시스템 관리방안,제2조의10,1.0,대부중개업을 등록하려는 자에 한하여 적용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제2호의 전산설비와 시스템 관리방안,조건임,LOGICAL,대부중개업을 등록하려는 자,제2조의10,0.9,법 제3조제2항제6호에 따른 대부중개업 등록 대상자,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회,공고함,ACTION,"그 밖에 고정사업장, 인력과 전산설비 등에 해당하는 사항",제2조의10,0.95,정하여 고시함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+"고정사업장, 인력과 전산설비 등",구성함,LOGICAL,제2조의10 각 호의 사항,제2조의10,0.9,제5호: 금융위원회가 정하여 고시하는 것 포함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+겸업금지업종,정의함,LOGICAL,대통령령으로 정하는 업,제2조의11 ①,1.0,법 제3조의5제2항제5호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+겸업금지업종,구성함,LOGICAL,전기통신사업 중 기간통신사업,제2조의11 ① 1. 가.,1.0,「전기통신사업법」 제5조제2항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+겸업금지업종,구성함,LOGICAL,전기통신사업 중 부가통신사업,제2조의11 ① 1. 다.,1.0,「전기통신사업법」 제5조제3항|이해상충 가능성이 있거나 대부업 이용자의 권익 및 신용질서를 저해할 우려가 있는 업종으로서 금융위원회가 구체적으로 정하여 고시하는 업,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,부가통신사업 중 이해상충 가능성이 있거나 대부업 이용자의 권익 및 신용질서를 저해할 우려가 있는 업종,제2조의11 ① 1. 다.,1.0,구체적으로 정하여 고시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+겸업금지업종,구성함,LOGICAL,사행산업,제2조의11 ① 2.,1.0,「사행산업통합감독위원회법」,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+겸업금지업종,구성함,LOGICAL,단란주점영업 및 유흥주점영업,제2조의11 ① 3.,1.0,「식품위생법 시행령」,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+겸업금지업종,구성함,LOGICAL,다단계판매업,제2조의11 ① 4.,1.0,「방문판매 등에 관한 법률」,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,이해상충 가능성이 있거나 대부업 이용자의 권익 및 신용질서를 현저히 저해할 우려가 있는 업종,제2조의11 ① 5.,1.0,정하여 고시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+사회적 신용을 갖출 것,정의함,LOGICAL,대통령령으로 정하는 사회적 신용을 갖출 것,제2조의11제3항,1.0,법 제3조의5제2항제6호 및 제7호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사회적 신용을 갖출 것,구성함,LOGICAL,"최근 5년간 법, 이 영, 금융관련법령, 독점규제 및 공정거래에 관한 법률 또는 조세범 처벌법 위반으로 벌금형 이상 형사처벌 사실이 없을 것",제2조의11제3항제1호,1.0,최근 5년간,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사회적 신용을 갖출 것,구성함,LOGICAL,최근 5년간 종합신용정보집중기관에 금융질서 문란정보 거래처 또는 채무불이행자로 등록된 사실이 없을 것,제2조의11제3항제2호,1.0,최근 5년간|신용정보의 이용 및 보호에 관한 법률 제25조제2항제1호에 따른 종합신용정보집중기관,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사회적 신용을 갖출 것,구성함,LOGICAL,부실금융기관 지정 또는 영업 허가·인가·등록 취소된 금융기관의 대주주 또는 특수관계인이 아닐 것,제2조의11제3항제3호,1.0,금융산업의 구조개선에 관한 법률에 따른 부실금융기관|독립경영자 또는 공정거래위원회로부터 분리된 자는 제외,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사회적 신용을 갖출 것,구성함,LOGICAL,금융위원회가 정하여 고시하는 건전한 금융거래질서를 해친 사실이 없을 것,제2조의11제3항제4호,1.0,금융위원회가 정하여 고시함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+위반 정도가 경미하다고 인정되는 경우,예외로함,LOGICAL,사회적 신용을 갖춘 것,제2조의11제3항,1.0,위반 정도가 경미하다고 인정되는 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법원의 판결에 따라 부실책임이 없다고 인정된 자,예외로함,LOGICAL,대주주 또는 그의 특수관계인(제3호 대상자),제2조의11제3항제3호,0.9,금융산업의 구조개선에 관한 법률에 따른 부실금융기관 관련,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회가 정하여 고시하는 기준에 해당하는 자,예외로함,LOGICAL,대주주 또는 그의 특수관계인(제3호 대상자),제2조의11제3항제3호,0.9,금융위 고시 기준,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융관련법령,구성함,LOGICAL,공인회계사법,제2조의12,1.0,법 제4조제1항제8호에서 정하는 대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융관련 법령의 범위,정의함,LOGICAL,금융관련 법령,제2조의12,1.0,대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융관련 법령,구성함,LOGICAL,「근로자퇴직급여 보장법」,제2조의12,1.0,제3호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융관련 법령,정의함,LOGICAL,한국자산관리공사 설립 등에 관한 법률,제2조의12,1.0,법 제4조제1항제8호의 대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+금융관련 법령,구성함,LOGICAL,「금융산업의 구조개선에 관한 법률」,제2조의12,1.0,제5호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융관련 법령,구성함,LOGICAL,「금융소비자 보호에 관한 법률」,제2조의12,1.0,제5의2호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융관련 법령의 범위,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제4조제1항제8호,제2조의12,0.95,위임 규정,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융관련 법령의 범위,구성함,LOGICAL,「금융지주회사법」,제2조의12,1.0,법 제4조제1항제8호에서 위임된 사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+금융관련 법령의 범위,구성함,LOGICAL,「농업협동조합법」,제2조의12,1.0,제10호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융관련 법령의 범위,구성함,LOGICAL,「담보부사채신탁법」,제2조의12,1.0,제11호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융관련 법령,구성함,LOGICAL,「문화산업진흥 기본법」,제2조의12,1.0,제12호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융관련 법령,구성함,LOGICAL,「벤처투자 촉진에 관한 법률」,제2조의12,1.0,제13호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융관련 법령의 범위,구성함,LOGICAL,「보험업법」,제2조의12,1.0,제14호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융관련 법령의 범위,구성함,LOGICAL,「감정평가 및 감정평가사에 관한 법률」,제2조의12,1.0,제15호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 금융관련 법령,구성함,LOGICAL,부동산투자회사법,제2조의12,1.0,법 제4조제1항제8호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융관련 법령의 범위,정의함,LOGICAL,대통령령으로 정하는 금융관련 법령,제2조의12,1.0,법 제4조제1항제8호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 금융관련 법령,구성함,LOGICAL,「사회기반시설에 대한 민간투자법」,제2조의12,1.0,제17호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융관련 법령의 범위,구성함,LOGICAL,「산업발전법」,제2조의12,1.0,제18호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+금융관련 법령의 범위,정의함,LOGICAL,상호저축은행법,제2조의12,1.0,법 제4조제1항제8호에서 정하는 대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제2조의12,정의함,LOGICAL,금융관련 법령,제2조의12,1.0,법 제4조제1항제8호에서 대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융관련 법령,구성함,LOGICAL,「새마을금고법」,제2조의12,1.0,제21호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융관련 법령의 범위,구성함,LOGICAL,「소재ㆍ부품ㆍ장비산업 경쟁력 강화 및 공급망 안정화를 위한 특별조치법」,제2조의12,1.0,제22호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금융관련 법령,구성함,LOGICAL,「수산업협동조합법」,제2조의12,1.0,제23호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융관련 법령,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제4조제1항제8호,제2조의12,1.0,대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융관련 법령,구성함,LOGICAL,「신용보증기금법」,제2조의12,1.0,제24호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융관련 법령,정의함,LOGICAL,「신용정보의 이용 및 보호에 관한 법률」,제2조의12,1.0,대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융관련법령,정의함,LOGICAL,「신용협동조합법」,제2조의12,1.0,법 제4조제1항제8호에 따른 대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융관련 법령,정의함,LOGICAL,「여신전문금융업법」,제2조의12,1.0,법 제4조제1항제8호에 따른 대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 금융관련 법령,정의함,LOGICAL,금융관련 법령,제2조의12,1.0,법 제4조제1항제8호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융관련 법령,구성함,LOGICAL,「예금자보호법」,제2조의12,1.0,제28호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융관련 법령,구성함,LOGICAL,「온라인투자연계금융업 및 이용자 보호에 관한 법률」,제2조의12,1.0,제28의2호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융관련 법령,구성함,LOGICAL,「외국인투자 촉진법」,제2조의12,1.0,제29호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융관련 법령,정의함,LOGICAL,대통령령으로 정하는 금융관련 법령,제2조의12,1.0,법 제4조제1항제8호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 금융관련 법령,구성함,LOGICAL,「외국환거래법」,제2조의12,1.0,제30호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융관련 법령,구성함,LOGICAL,「유사수신행위의 규제에 관한 법률」,제2조의12,1.0,제31호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융관련 법령의 범위,구성함,LOGICAL,「은행법」,제2조의12,1.0,제32호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융관련 법령,구성함,LOGICAL,이자제한법,제2조의12,1.0,제33호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융관련 법령,구성함,LOGICAL,「자본시장과 금융투자업에 관한 법률」,제2조의12,1.0,제34호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융관련 법령,정의함,LOGICAL,「자산유동화에 관한 법률」,제2조의12,1.0,법 제4조제1항제8호에 따른 대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융관련 법령,구성함,LOGICAL,「전자금융거래법」,제2조의12,1.0,제36호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융관련 법령,구성함,LOGICAL,「주식ㆍ사채 등의 전자등록에 관한 법률」,제2조의12,1.0,제36의2호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융관련 법령,정의함,LOGICAL,법 제4조제1항제8호에서 “대통령령으로 정하는 금융관련 법령”,제2조의12,1.0,대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융관련 법령,구성함,LOGICAL,「주식회사 등의 외부감사에 관한 법률」,제2조의12,1.0,제37호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융관련 법령,구성함,LOGICAL,「주택법」,제2조의12,1.0,제38호에 명시된 구성 법률,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+대통령령으로 정하는 금융관련 법령,근거함,STRUCTURE,법 제4조제1항제8호,제2조의12,0.95,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+금융관련 법령,구성함,LOGICAL,「중소기업은행법」,제2조의12,1.0,제39호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 금융관련 법령,구성함,LOGICAL,각 호의 법률,제2조의12,1.0,제40호는 2022. 8. 23. 삭제됨,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 금융관련 법령,정의함,LOGICAL,제2조의12(금융관련법령),제2조의12,1.0,법 제4조제1항제8호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 금융관련 법령,구성함,LOGICAL,「채권의 공정한 추심에 관한 법률」,제2조의12,1.0,제41호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융관련 법령,구성함,LOGICAL,특정 금융거래정보의 보고 및 이용 등에 관한 법률,제2조의12,1.0,법 제4조제1항제8호에서 대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융관련 법령,구성함,LOGICAL,「한국수출입은행법」,제2조의12,1.0,제44호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융관련 법령의 범위,정의함,LOGICAL,「한국주택금융공사법」,제2조의12,1.0,법 제4조제1항제8호에 따른 대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융관련 법령의 범위,근거함,STRUCTURE,법 제4조제1항제8호,제2조의12,1.0,대통령령으로 정하는 금융관련 법령,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융관련 법령의 범위,구성함,LOGICAL,「해외자원개발 사업법」,제2조의12,1.0,제47호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금융관련 법령,정의함,LOGICAL,다음 각 호의 법률,제2조의12,1.0,법 제4조제1항제8호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+경미한 사항이 변경된 경우,정의함,LOGICAL,대통령령으로 정하는 경미한 사항이 변경된 경우,제3조제2항,1.0,법 제5조제1항 단서 참조,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 경미한 사항이 변경된 경우,구성함,LOGICAL,"대표자, 임원, 출자자 및 업무총괄 사용인의 주소가 변경된 경우",제3조제2항제1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 경미한 사항이 변경된 경우,구성함,LOGICAL,출자총액이 100분의 5 이하인 출자자의 명칭 또는 성명 및 지분율이 변경된 경우,제3조제2항제2호,1.0,출자총액 100분의 5 이하,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 경미한 사항이 변경된 경우,구성함,LOGICAL,둘 이상의 영업소를 설치한 경우로서 영업소의 명칭 또는 소재지가 변경된 경우,제3조제2항제3호,1.0,명칭 또는 소재지가 변경된 해당 영업소는 제외,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 경미한 사항이 변경된 경우,구성함,LOGICAL,자기자본(법인이 아닌 경우에는 순자산액)의 변경사항이 법 제12조제9항에 따른 보고서에 반영되어 제출되는 경우,제3조제2항제4호,1.0,법 제12조제9항에 따른 보고서 반영 및 제출,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,공시함,ACTION,법 제5조에 따른 변경등록 및 폐업신고에 관하여 필요한 사항,제3조④,1.0,제1항부터 제3항까지에서 규정한 사항 외의 사항|정하여 고시함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 기준,정의함,LOGICAL,총영업수익 중 대부업등에서 생기는 영업수익의 비율이 100분의 50 미만인 경우,제3조의2 ①,1.0,법 제5조의2제3항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제1항에 해당하여 상호 중에 “대부” 또는 “대부중개”라는 문자를 사용하지 아니한 대부업자등,준수함,ACTION,상호와 함께 “대부” 또는 “대부중개”라는 글자를 쉽게 알아볼 수 있도록 적어야 함,제3조의2 제2항,1.0,대부업등과 관련하여 광고 등의 영업행위를 할 때,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제3조의2제1항의 영업수익의 비율,정함,LOGICAL,직전 사업연도 말 손익계산서,제3조의2제3항,1.0,직전 사업연도 말 손익계산서 기준,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제3조의2제1항의 영업수익의 비율,구성함,LOGICAL,대부업등의 이자수익,제3조의2제3항,1.0,대부업등 외의 영업 매출액과 합산하여 계산,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제3조의2제1항의 영업수익의 비율,구성함,LOGICAL,대부업등 외의 영업의 매출액,제3조의2제3항,1.0,대부업등의 이자수익과 합산하여 계산,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+유가증권에 대한 투자 및 금융회사에의 예치금 등 금융상품의 운용에 따른 수익,제외함,LOGICAL,제3조의2제1항의 영업수익의 비율,제3조의2제3항,1.0,영업수익의 비율 계산에서 제외,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+업무총괄 사용인의 업무범위,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제5조의3제2항,제3조의3,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부업자의 업무총괄 사용인,구성함,LOGICAL,대부계약의 체결 및 이행에 관한 업무,제3조의3,1.0,업무범위 제1호 가목,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부업자의 업무총괄 사용인,구성함,LOGICAL,채권추심에 관한 업무,제3조의3,1.0,업무범위 제1호 나목,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부업자의 업무총괄 사용인,구성함,LOGICAL,민원의 상담ㆍ처리에 관한 업무,제3조의3,1.0,업무범위 제1호 다목,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부업자의 업무총괄 사용인,구성함,LOGICAL,광고 등을 통한 거래상대방 모집에 관한 업무,제3조의3,1.0,업무범위 제1호 라목,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부업자의 업무총괄 사용인,구성함,LOGICAL,그 밖에 거래상대방의 편의를 위하여 대부업자를 갈음하여 행하는 영업에 관한 업무,제3조의3,1.0,업무범위 제1호 마목,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부중개업자의 업무총괄 사용인의 업무범위,구성함,LOGICAL,대부계약의 중개에 관한 업무,제3조의3 제2호 가목,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부중개업자의 업무총괄 사용인의 업무범위,구성함,LOGICAL,대부업자와의 중개계약 체결 및 이행에 관한 업무,제3조의3 제2호 나목,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부중개업자의 업무총괄 사용인의 업무범위,구성함,LOGICAL,민원의 상담ㆍ처리에 관한 업무,제3조의3 제2호 다목,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부중개업자의 업무총괄 사용인의 업무범위,구성함,LOGICAL,광고 등을 통한 거래상대방 모집에 관한 업무,제3조의3 제2호 라목,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부중개업자의 업무총괄 사용인의 업무범위,구성함,LOGICAL,그 밖에 거래상대방의 편의를 위하여 대부중개업자를 갈음하여 행하는 영업에 관한 업무,제3조의3 제2호 마목,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부중개업자의 업무총괄 사용인의 업무범위,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제5조의3제2항,제3조의3,0.95,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부계약서 등의 기재사항,정의함,LOGICAL,대통령령으로 정하는 사항,제4조제1항,1.0,대부계약서 등의 기재사항은 법 제6조제1항제12호 및 같은 조 제3항제7호에서 정하는 사항을 의미함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부계약서 등의 기재사항,구성함,LOGICAL,대부업등 등록번호,제4조제1항제1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부계약서 등의 기재사항,구성함,LOGICAL,기한의 이익 상실에 관한 약정 내용,제4조제1항제3호,1.0,기한의 이익 상실에 관한 약정이 있는 경우에 한함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부계약서 등의 기재사항,구성함,LOGICAL,대부원리금의 변제 순서에 관한 약정 내용,제4조제1항제4호,1.0,대부원리금의 변제 순서에 관한 약정이 있는 경우에 한함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부계약서 등의 기재사항,구성함,LOGICAL,채무 및 보증채무와 관련된 증명서의 발급비용과 발급기한,제4조제1항제5호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 계약관계서류,정의함,LOGICAL,"대부계약대장, 채무자와 날짜별로 원리금 및 부대비용을 주고 받은 내역, 담보 관련 서류 등 거래상대방(보증인을 포함한다)이 대부계약 또는 그와 관련된 보증계약의 체결과 관련하여 제출한 서류(채무자가 채무를 변제하고 관련 서류의 반환을 서면으로 요구하여 반환한 경우에는 그 반환요구서)",제4조제2항,1.0,법 제6조제5항 및 같은 조 제6항 전단에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+중요 사항의 범위,정의함,LOGICAL,연체이자율,제4조의2 ①,1.0,법 제6조의2제1항제4호 및 제2항제4호에서 대통령령으로 정하는 사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+음성 녹음 등 대통령령으로 정하는 방법,구성함,LOGICAL,유무선 통신을 이용한 본인 확인 및 법 제6조의2제1항 각 호 사항에 대한 질문·설명과 거래상대방의 답변·확인내용 음성 녹음,제4조의2제2항제1호,1.0,유무선 통신 이용|거래상대방 본인 여부 확인|법 제6조의2제1항 각 호 사항 질문 및 설명|거래상대방의 답변 또는 확인내용 음성 녹음,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+음성 녹음 등 대통령령으로 정하는 방법,구성함,LOGICAL,제1호에 따른 음성 녹음 내용을 거래상대방이 요청하는 방법으로 확인 가능한 상태,제4조의2제2항제2호,1.0,"거래상대방이 요청하는 방법으로 확인 가능할 것|확인 방법: 전화, 인터넷 홈페이지, 서면확인서",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 증명서류,정의함,LOGICAL,법 제7조제1항 본문의 증명서류,제4조의3①,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 증명서류,구성함,LOGICAL,개인 거래상대방의 소득증명서류,제4조의3①1.가,1.0,「소득세법」 제143조에 따른 근로소득 원천징수영수증|「소득세법」 제144조에 따른 사업소득 원천징수영수증|소득금액증명원|급여통장 사본|연금증서 중 어느 하나,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 증명서류,구성함,LOGICAL,개인 거래상대방의 부채 잔액 증명서,제4조의3①1.나,1.0,법 제6조제6항 전단에 따른 증명서|신용정보조회 결과를 제출하지 아니하는 경우만 해당,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 증명서류,구성함,LOGICAL,개인 거래상대방의 재산상 권리관계 증명서류,제4조의3①1.다,1.0,부동산 등기권리증|부동산 임대차계약서|담보대출인 경우만 해당,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 증명서류,구성함,LOGICAL,개인 거래상대방의 신용정보조회 결과,제4조의3①1.라,1.0,법 제3조제2항에 따라 등록한 대부업자가 대부계약을 체결하려는 경우만 해당,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 증명서류,구성함,LOGICAL,개인 거래상대방의 기타 소득·재산·부채 파악 서류,제4조의3①1.마,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 증명서류,구성함,LOGICAL,법인 거래상대방의 감사보고서,제4조의3①2.가,1.0,「주식회사 등의 외부감사에 관한 법률」 제4조에 따른 외부감사의 대상인 법인만 해당,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 증명서류,구성함,LOGICAL,법인 거래상대방의 사업자등록증 및 납세증명서,제4조의3①2.나,1.0,「부가가치세법 시행령」 제11조제5항에 따른 사업자등록증|지방세 세목별 과세증명서|지방세 납세증명서,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 증명서류,구성함,LOGICAL,"법인 거래상대방의 개인 관련 서류(1호나목, 다목, 마목)",제4조의3①2.다,1.0,제1호나목 서류|제1호다목 서류|제1호마목 서류,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+총자산한도 배수,정의함,LOGICAL,10배,제4조의4 ①,1.0,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제7조의3제1항에 따른 배수,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부업 등의 등록 및 금융이용자 보호에 관한 법률 시행령 제4조의4제2항의 총자산한도,조건임,LOGICAL,「상법」 제30조제2항에 따른 대차대조표상 자산,제4조의4제2항,1.0,상법 제30조제2항에 따른 대차대조표상 자산을 기준으로 산정,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+대부업 등의 등록 및 금융이용자 보호에 관한 법률 시행령 제5조제1항,제외함,LOGICAL,이자율의 제한,제5조제1항,1.0,삭제됨|2017. 8. 29. 삭제,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+이자율의 제한,정의함,LOGICAL,연 100분의 20,제5조제2항,1.0,법 제8조제1항에 따른 대통령령으로 정하는 율,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제5조제2항의 이자율,조건임,LOGICAL,월 또는 일 기준으로 적용하는 경우,제5조제3항,1.0,월 또는 일 기준으로 적용 시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제5조제2항의 이자율,정함,LOGICAL,연 100분의 20을 단리로 환산,제5조제3항,1.0,월 또는 일 기준으로 적용하는 경우|단리로 환산,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정한 사항,정의함,LOGICAL,담보권 설정비용,제5조제4항제1호,1.0,법 제8조제2항 단서에 따른 사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정한 사항,정의함,LOGICAL,신용조회비용,제5조제4항제2호,1.0,"「신용정보의 이용 및 보호에 관한 법률」에 따른 개인신용평가회사, 개인사업자신용평가회사 또는 기업신용조회회사에 거래상대방의 신용을 조회하는 경우만 해당",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,정함,LOGICAL,연체이자율,제5조제5항,1.0,대부자금의 조달비용 고려|연체금의 관리비용 고려|연체금액 고려|연체기간 고려|대부계약의 특성 고려,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+연체이자율,제한함,ACTION,연 100분의 20,제5조제5항,1.0,연 100분의 20을 초과할 수 없음,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대부업 등의 등록 및 금융이용자 보호에 관한 법률 제8조제3항,근거함,STRUCTURE,제5조제5항,제5조제5항,0.9,대통령령으로 정하는 율,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대부계약 전부가 무효가 되는 대부이자율,정의함,LOGICAL,연 100분의 60,제5조의2 ①,1.0,대부계약 전부가 무효가 되는 대부이자율은 연 100분의 60을 의미함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부계약 전부가 무효가 되는 대부이자율,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제8조의2제1항제4호,제5조의2 ①,0.95,법 제8조의2제1항제4호에서 위임한 대통령령으로 정하는 율,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제5조의2제1항의 대부이자율을 월 또는 일 기준으로 적용하는 경우,정함,LOGICAL,연 100분의 60을 단리로 환산함,제5조의2제2항,1.0,월 또는 일 기준으로 적용하는 경우|연 100분의 60|단리로 환산,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 중요 사항,구성함,LOGICAL,대부업 등록번호,제6조제1항제1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 중요 사항,제외함,LOGICAL,제6조제1항제2호,제6조제1항제2호,1.0,2010. 4. 20. 삭제됨,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 중요 사항,구성함,LOGICAL,대부계약과 관련한 부대비용의 내용,제6조제1항제3호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 중요 사항,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제9조제1항,제6조제1항,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대부조건의 게시 사항,구성함,LOGICAL,대통령령으로 정하는 사항,제6조제2항,1.0,법 제9조제2항제6호에 따른 사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부조건의 게시 사항,구성함,LOGICAL,영업소의 주소와 광고에 사용되는 전화번호,제6조제2항제1호,1.0,2 이상의 시·도에 영업소를 설치한 대부업자인 경우 본점의 주소와 광고에 사용되는 전화번호를 포함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부조건의 게시 사항,구성함,LOGICAL,시·도 또는 금융위원회의 명칭과 등록정보를 확인할 수 있는 전화번호,제6조제2항제2호,1.0,시·도등의 명칭 및 등록정보 확인 가능 수단,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부조건의 게시 사항,구성함,LOGICAL,과도한 채무의 위험성 및 신용등급·개인신용평점 하락 가능성을 알리는 경고문구,제6조제2항제3호,1.0,별표 1 제2호 가목에 따른 경고문구,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부조건의 게시 사항,구성함,LOGICAL,법 제9조제3항제6호에서 대통령령으로 정하는 사항,제6조제3항,1.0,영업소의 주소|광고에 사용되는 전화번호|등록된 시ㆍ도등의 명칭 및 전화번호|중개수수료 요구/수취 불법 문구|채무 위험성 및 신용등급 하락 경고문구,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부조건의 게시 사항,정의함,LOGICAL,영업소의 주소와 법 제3조제3항제6호에 따라 등록된 광고에 사용되는 전화번호,제6조제3항제1호,1.0,2 이상의 시ㆍ도에 영업소를 설치한 대부중개업자인 경우 본점의 주소와 광고에 사용되는 전화번호를 의미함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부조건의 게시 사항,정의함,LOGICAL,현재 등록되어 있는 시ㆍ도등의 명칭과 등록정보를 확인할 수 있는 시ㆍ도등의 전화번호,제6조제3항제2호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부조건의 게시 사항,정의함,LOGICAL,“중개수수료를 요구하거나 받는 것은 불법”이라는 문구,제6조제3항제3호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부조건의 게시 사항,정의함,LOGICAL,과도한 채무의 위험성 및 대부계약과 관련된 신용등급 또는 개인신용평점의 하락 가능성을 알리는 별표 1 제2호 가목에 따른 경고문구,제6조제3항제4호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업자등의 광고 방식,정의함,LOGICAL,대부업자등의 상호의 글자가 상표의 글자보다 크고 쉽게 알아볼 수 있도록 하는 방식,제6조의2,1.0,법 제9조제4항에 따른 대통령령으로 정하는 방식,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대부업자등,준수함,ACTION,대부업자등의 상호의 글자가 상표의 글자보다 크고 쉽게 알아볼 수 있도록 하는 방식,제6조의2,0.95,상호의 글자를 상표의 글자보다 크게 함|상호의 글자를 쉽게 알아볼 수 있도록 함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대부업자등의 광고 방식,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제9조제4항,제6조의2,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대부업자등,준수함,ACTION,대부업자등의 광고 방식,제6조의2,1.0,"등록번호, 전화번호, 대부이자율, 대부계약과 관련된 부대비용, 제6조제2항제3호 및 제3항제3호·제4호의 문구 표시 의무",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+"등록번호, 전화번호, 대부이자율, 대부계약과 관련된 부대비용, 제6조제2항제3호 및 제3항제3호·제4호의 문구",조건임,LOGICAL,상호의 글자와 글자 크기,제6조의2,0.95,상호의 글자와 글자 크기를 같거나 크게 할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+"등록번호, 전화번호, 대부이자율, 대부계약과 관련된 부대비용, 제6조제2항제3호 및 제3항제3호·제4호의 문구",제한함,ACTION,그 밖의 광고사항,제6조의2,0.9,그 밖의 광고사항과 쉽게 구별할 수 있도록 할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대부업자등,준수함,ACTION,별표 1에 따른 대부업자등의 광고 표시기준,제6조의2,1.0,대통령령으로 정하는 방식,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 광고 행위,정의함,LOGICAL,대부업자등의 허위·과장 광고,제6조의3,1.0,법 제9조의3제1항제3호에 근거함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부업자등의 허위·과장 광고,구성함,LOGICAL,다른 법률에 따라 허가ㆍ인가ㆍ등록 등을 받은 금융기관으로 오인될 수 있는 표현 등을 사용하는 광고 행위,제6조의3,1.0,제1호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부업자등의 허위·과장 광고 범위,구성함,LOGICAL,서민금융상품으로 오인될 수 있는 표현 등을 사용하는 광고 행위,제6조의3,1.0,법 제9조의3제1항제3호에서 대통령령으로 정하는 광고 행위,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+서민금융상품,정의함,LOGICAL,서민 등 금융 소외계층을 지원하기 위한 상품,제6조의3,1.0,금융위원회가 정하여 고시하는 상품,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,정함,LOGICAL,서민금융상품,제6조의3,0.9,고시를 통해 정함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"대부업자, 여신금융기관 등 대통령령으로 정한 자",정의함,LOGICAL,"법 제9조의4제3항의 대부업자, 여신금융기관 등 대통령령으로 정한 자",제6조의4,1.0,법 제9조의4제3항의 범위 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+"법 제9조의4제3항의 대부업자, 여신금융기관 등 대통령령으로 정한 자",구성함,LOGICAL,법 제3조제2항제2호에 따라 등록한 대부업자,제6조의4,1.0,제1호에 해당,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+"대부업자, 여신금융기관 등 대통령령으로 정한 자",구성함,LOGICAL,예금보험공사 및 정리금융회사,제6조의4,1.0,「예금자보호법」에 따른,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+"대부업자, 여신금융기관 등 대통령령으로 정한 자",근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제9조의4제3항,제6조의4,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+"대부업자, 여신금융기관 등 대통령령으로 정한 자",정의함,LOGICAL,불법사금융업자 등에 대한 채권양도 금지 대상,제6조의4,1.0,법 제9조의4제3항에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+불법사금융업자 등에 대한 채권양도 금지 대상,구성함,LOGICAL,한국자산관리공사,제6조의4,1.0,「한국자산관리공사 설립 등에 관한 법률」에 따른 한국자산관리공사,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법 제9조의6제1항에서 “시ㆍ도지사 등 대통령령으로 정하는 자”,정의함,LOGICAL,"시ㆍ도지사, 검찰총장, 경찰청장, 금융감독원장, 서민금융진흥원의 원장, 신용회복위원회의 위원장",제6조의5제1항,1.0,불법 대부행위 등에 사용된 전화번호의 이용중지 등 권한 주체 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+시ㆍ도지사,구성함,LOGICAL,법 제9조의6제1항에서 “시ㆍ도지사 등 대통령령으로 정하는 자”,제6조의5제1항제1호,0.9,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+검찰총장,구성함,LOGICAL,법 제9조의6제1항에서 “시ㆍ도지사 등 대통령령으로 정하는 자”,제6조의5제1항제2호,0.9,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+경찰청장,구성함,LOGICAL,법 제9조의6제1항에서 “시ㆍ도지사 등 대통령령으로 정하는 자”,제6조의5제1항제3호,0.9,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,구성함,LOGICAL,법 제9조의6제1항에서 “시ㆍ도지사 등 대통령령으로 정하는 자”,제6조의5제1항제4호,0.9,「금융위원회의 설치 등에 관한 법률」에 따른 금융감독원의 원장,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+서민금융진흥원의 원장,구성함,LOGICAL,법 제9조의6제1항에서 “시ㆍ도지사 등 대통령령으로 정하는 자”,제6조의5제1항제5호,0.9,「서민의 금융생활 지원에 관한 법률」 제3조에 따름,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+신용회복위원회의 위원장,구성함,LOGICAL,법 제9조의6제1항에서 “시ㆍ도지사 등 대통령령으로 정하는 자”,제6조의5제1항제6호,0.9,「서민의 금융생활 지원에 관한 법률」 제56조에 따름,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+전기통신역무 제공이 중지된 이용자,제출함,ACTION,제공중지요청기관,제6조의5제2항,1.0,전기통신역무 제공이 중지된 날부터 30일 이내|문서|이의신청,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+이의신청 문서,구성함,LOGICAL,이의신청인의 명칭 또는 성명과 주소 및 연락처,제6조의5제2항제1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+이의신청 문서,구성함,LOGICAL,이의신청의 사유,제6조의5제2항제2호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+이의신청 문서,구성함,LOGICAL,전기통신역무 제공이 중지된 날,제6조의5제2항제3호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제공중지요청기관,요구함,ACTION,제출된 문서의 보완,제6조의5제4항,1.0,제2항에 따라 제출된 문서|흠결이 있거나 추가적인 사실 확인이 필요한 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+보완에 소요된 기간,제외함,LOGICAL,제6조의5제3항 본문의 기간,제6조의5제4항,1.0,보완 요청 시 산입되지 아니함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제공중지요청기관,요구함,ACTION,과학기술정보통신부장관,제6조의5제5항,1.0,이의신청이 이유가 있다고 인정할 때|지체 없이|해당 전기통신역무 제공의 중지를 해제하도록 요청,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+시·도지사 등 대통령령으로 정하는 자,정의함,LOGICAL,제6조의5제1항 각 호의 자,제6조의5제6항,1.0,법 제9조의6제4항에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+법 제9조의6제4항에 따른 신고를 하려는 자,제출함,ACTION,제6조의5제1항 각 호의 어느 하나에 해당하는 자,제6조의5제7항,1.0,별지 제1호서식의 불법 대부행위 등에 사용된 전화번호 신고서,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+법 제9조의6제4항에 따른 신고를 하려는 자,허용함,ACTION,전화 또는 구두로 신고,제6조의5제7항,0.95,긴급하거나 부득이한 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대부업 이용자 보호기준,구성함,LOGICAL,업무의 분장 및 조직구조에 관한 사항,제6조의6②,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 이용자 보호기준,구성함,LOGICAL,임직원이 업무를 수행할 때 준수하여야 하는 절차에 관한 사항,제6조의6②,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 이용자 보호기준,구성함,LOGICAL,임직원의 보호기준 준수 여부를 확인하는 절차 및 방법과 보호기준을 위반한 임직원의 처리에 관한 사항,제6조의6②,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 이용자 보호기준,구성함,LOGICAL,보호기준의 제정 또는 변경 절차에 관한 사항,제6조의6②,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 이용자 보호기준,구성함,LOGICAL,대부업 이용자 보호기준에 따른 보호감시인의 임면절차에 관한 사항,제6조의6②,1.0,법 제9조의7제2항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 이용자 보호기준,구성함,LOGICAL,대부채권 추심 관련 불법행위를 방지하기 위한 채권의 추심ㆍ관리ㆍ매매 등에 대한 절차나 기준에 관한 사항,제6조의6②,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 이용자 보호기준,구성함,LOGICAL,채무자 보호를 위한 대출채권의 소멸시효 관리 등에 관한 사항,제6조의6②,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,정함,LOGICAL,대부업 이용자 보호를 위하여 필요한 사항,제6조의6②,1.0,고시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업자등,절차를따름,ACTION,이사회의 결의,제6조의6제3항,1.0,대부업 이용자 보호기준 제정 또는 변경 시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+이사회가 없는 경우,예외로함,LOGICAL,대부업자등의 이사회 결의 의무,제6조의6제3항,0.95,이사회가 없는 경우 이사회 결의 절차를 거치지 아니함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보호감시인,정함,LOGICAL,대부업 이용자 보호를 위한 계획,제6조의6제5항제1호,1.0,계획의 수립,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보호감시인,점검함,ACTION,법령 준수 여부와 관련한 영업실태와 관행,제6조의6제5항제2호,1.0,정기적인 점검,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보호감시인,시정함,ACTION,법령 준수 여부와 관련한 영업실태와 관행,제6조의6제5항제2호,1.0,개선,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보호감시인,정함,LOGICAL,임직원에 대한 교육 계획,제6조의6제5항제3호,1.0,교육 계획의 수립,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보호감시인,준수함,ACTION,금융위원회가 정하여 고시하는 대부업 이용자 보호를 위한 사항,제6조의6제5항제4호,1.0,금융위원회 고시 사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+보호감시인,금지함,ACTION,다른 영리법인의 상시적인 업무에 종사하는 행위,제6조의6 제6항,1.0,상시적인 업무 종사 금지,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,공시함,ACTION,보호기준 및 보호감시인에 관하여 필요한 사항,제6조의6제8항,1.0,제1항부터 제7항까지에서 규정한 사항 외에,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대주주와의 거래제한 대상 범위,정의함,LOGICAL,대통령령으로 정하는 것,제6조의7 ①,1.0,법 제10조제1항에 근거함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 것,구성함,LOGICAL,대주주를 위하여 담보를 제공하는 거래,제6조의7 ① 1호,1.0,대주주에는 특수관계인이 포함됨,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 것,구성함,LOGICAL,대주주를 위하여 어음을 배서하는 거래,제6조의7 ① 2호,1.0,「어음법」 제15조제1항에 따른 담보적 효력이 없는 배서는 제외,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 것,구성함,LOGICAL,대주주에 대하여 출자의 이행을 약정하는 거래,제6조의7 ① 3호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 것,구성함,LOGICAL,"부동산, 증권 등 경제적 가치가 있는 재산의 대여",제6조의7 ① 4호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 것,구성함,LOGICAL,"대부, 지급보증, 자금 지원적 성격의 유가증권의 매입",제6조의7 ① 5호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 것,구성함,LOGICAL,제1호부터 제5호까지의 거래 제한을 회피할 목적으로 하는 거래,제6조의7 ① 6호,1.0,"가목: 제3자와의 계약 또는 담합 등에 의한 교차 거래|나목: 장외파생상품거래, 신탁계약 또는 연계거래 이용 거래",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대통령령으로 정하는 것,구성함,LOGICAL,실질적으로 제1호부터 제6호에 해당하는 결과를 가져올 수 있는 거래,제6조의7 ① 7호,1.0,대부업자가 직접적으로 해당 거래를 한 것은 아니더라도 실질적 결과 기준,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,허용함,ACTION,대주주와의 거래 중 신용공여의 범위에서 제외하는 것,제6조의7②,1.0,제1항에도 불구하고|대부업자에게 손실을 끼칠 가능성이 매우 적은 것으로 판단되는 거래|금융시장에 미치는 영향 등 해당 거래의 상황에 비추어 신용공여의 범위에 포함시키지 아니하는 것이 타당하다고 판단되는 거래,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대주주와의 거래 중 신용공여의 범위에서 제외하는 것,조건임,LOGICAL,대부업자에게 손실을 끼칠 가능성이 매우 적은 것으로 판단되는 거래,제6조의7②,0.9,제1호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대주주와의 거래 중 신용공여의 범위에서 제외하는 것,조건임,LOGICAL,금융시장에 미치는 영향 등 해당 거래의 상황에 비추어 신용공여의 범위에 포함시키지 아니하는 것이 타당하다고 판단되는 거래,제6조의7②,0.9,제2호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 금액,정의함,LOGICAL,금융위원회가 정하는 기준에 따른 단일거래금액이 자기자본의 1만분의 10에 해당하는 금액 또는 10억원 중 적은 금액,제6조의7제3항,1.0,법 제10조제2항 근거,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,단일거래금액 기준,제6조의7제3항,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대통령령으로 정하는 기간,정의함,LOGICAL,1년,제6조의7④,1.0,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제10조제3항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대통령령으로 정하는 소규모 법인,정의함,LOGICAL,「중소기업기본법」 제2조제2항에 따른 소기업에 해당하는 법인,제6조의8 ①,1.0,법 제11조의2제3항에 근거함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 율에 해당하는 금액,정의함,LOGICAL,다음 표의 구분에 따른 금액,제6조의8제2항,1.0,법 제11조의2제3항 근거,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대부업 등의 등록 및 금융이용자 보호에 관한 법률 제11조의2제3항,근거함,STRUCTURE,대통령령으로 정하는 율에 해당하는 금액,제6조의8제2항,0.95,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대부업 이용 시 유의사항 등을 안내하는 방안,구성함,LOGICAL,대부업자 및 대부계약에 관한 유의사항,제6조의8제3항,1.0,법 제11조의2제7항에 따른 안내방안,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부업 이용 시 유의사항 등을 안내하는 방안,구성함,LOGICAL,대부중개를 위탁한 대부업자의 목록 및 연락처와 대부업 등록 여부를 확인하는 방법에 관한 사항,제6조의8제3항제1호가목,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부업 이용 시 유의사항 등을 안내하는 방안,구성함,LOGICAL,"대부계약 체결 절차, 이자율 제한 및 대부계약의 효력 등에 관한 사항",제6조의8제3항제1호나목,1.0,"법 제6조, 제6조의2, 제8조 및 제8조의2 관련",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부업 이용 시 유의사항 등을 안내하는 방안,구성함,LOGICAL,"불법대부행위등에 사용된 전화번호의 이용중지, 대부업 이용자의 개인정보 보호 및 불법사금융업자와의 계약 효력에 관한 사항",제6조의8제3항제1호다목,1.0,"법 제9조의6, 제9조의9 및 제11조 관련",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부업 이용 시 유의사항 등을 안내하는 방안,구성함,LOGICAL,대부업자등의 거래상대방에 대한 배상책임에 관한 사항,제6조의8제3항제1호라목,1.0,법 제11조의4 관련,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부업 이용 시 유의사항 등을 안내하는 방안,구성함,LOGICAL,금융위원회가 정하여 고시하는 대부업 이용자 보호에 필요한 사항,제6조의8제3항제1호마목,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+대부업 이용 시 유의사항 등을 안내하는 방안,공시함,ACTION,대부업자 및 대부계약에 관한 유의사항,제6조의8제3항제2호,1.0,대부업등을 이용하려는 자에게 이용 전 안내|인터넷 홈페이지 게시|전화|서면|문자 메시지|전자우편|팩스,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+시ㆍ도지사등,요구함,ACTION,보증금 증액,제6조의9②,1.0,"대부업 이용자 보호를 위하여|대부업자등의 거래규모, 법령 위반 등을 고려하여 필요하다고 인정하는 경우|제6조의9제1항 각 호에 따른 금액",2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+금융위원회,공고함,ACTION,제6조의9제1항부터 제3항까지의 규정에 따른 보증금 예탁 등의 절차에 관한 사항,제6조의9제4항,1.0,정하여 고시함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장 검사 요청 대상,정의함,LOGICAL,대통령령으로 정하는 경우,제7조,1.0,법 제12조제3항,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+대통령령으로 정하는 경우,구성함,LOGICAL,제1호(삭제),제7조,1.0,삭제된 조항 포함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+대부업자등의 영업행위가 법령에 위반되는 경우,정의함,LOGICAL,금융감독원장에 대한 검사 요청 대상,제7조,1.0,법 제12조제3항에 따른 대통령령으로 정하는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대부업자등의 영업행위가 거래상대방(대부계약과 관련된 보증계약을 체결하는 경우에는 보증인을 포함한다)에게 불이익을 줄 가능성이 크고 「금융위원회의 설치 등에 관한 법률」 제38조에 따라 금융감독원의 검사를 받는 기관과 연계된 경우,정의함,LOGICAL,법 제12조제3항에서 대통령령으로 정하는 경우,제7조,1.0,대부계약과 관련된 보증계약을 체결하는 경우에는 보증인을 포함함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+법 제12조제3항에서 대통령령으로 정하는 경우,구성함,LOGICAL,금융기관,제7조,0.95,「금융위원회의 설치 등에 관한 법률」 제38조에 따라 금융감독원의 검사를 받는 기관,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대부업자등의 영업행위,조건임,LOGICAL,거래상대방에게 불이익을 줄 가능성이 큼,제7조,0.9,거래상대방(대부계약과 관련된 보증계약을 체결하는 경우에는 보증인을 포함한다) 대상,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대부업자등의 영업행위,조건임,LOGICAL,금융기관과 연계됨,제7조,0.9,금융기관(「금융위원회의 설치 등에 관한 법률」 제38조에 따라 금융감독원의 검사를 받는 기관),2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 사항,정의함,LOGICAL,"영업소 일반현황, 대부현황, 대부중개현황, 차입현황",제7조의2제2항,1.0,법 제12조제9항제1호다목 및 제2호다목에 따른 사항,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 사항,구성함,LOGICAL,제1항에 따른 보고서,제7조의2제2항,0.9,보고서에 기재되는 사항,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제7조의2제2항,참조함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제12조제9항제1호다목,제7조의2제2항,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+제7조의2제2항,참조함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제12조제9항제2호다목,제7조의2제2항,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+신고를 하려는 자,제출함,ACTION,금융감독원장,제7조의3,1.0,별지 제2호서식의 불법사금융업자 등의 법 위반 사실 신고서|법 제12조의2제1항에 따른 신고,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+신고를 하려는 자,허용함,ACTION,전화 또는 구두 신고,제7조의3,0.95,긴급하거나 부득이한 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 기준,정의함,LOGICAL,별표 2에 따른 기준,제7조의4제1항,1.0,법 제13조제1항 각 호 외의 부분 참조,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+일시적으로 요건을 유지하지 못하는 등 대통령령으로 정하는 경우,정의함,LOGICAL,법 제13조제2항제2호 단서의 요건 미달 상황,제7조의4②,1.0,요건을 갖추지 못한 경우|6개월 이내에 같은 호에 따른 요건을 다시 갖추게 된 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+일시적으로 요건을 유지하지 못하는 등 대통령령으로 정하는 경우,구성함,LOGICAL,법 제3조의5제1항제1호 또는 제2항제2호에 따른 자기자본 요건 미달,제7조의4②,0.95,6개월 이내에 요건 재충족 조건,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+일시적으로 요건을 유지하지 못하는 등 대통령령으로 정하는 경우,구성함,LOGICAL,법 제3조의5제1항제3호에 따른 요건 미달,제7조의4②,0.95,6개월 이내에 요건 재충족 조건,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+대부중개업자 외의 대부업자등,제한함,ACTION,제1호(자기자본 요건) 및 제3호의 고정사업장 요건,제7조의4②,0.9,법 제3조제2항제6호에 따라 등록한 대부중개업자 제외,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+임원의 퇴임이나 직원의 퇴직 외의 사유로 인한 제2호(인력 요건) 미달,제외함,LOGICAL,일시적으로 요건을 유지하지 못하는 등 대통령령으로 정하는 경우,제7조의4②,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+대부업자등의 고의 또는 중과실로 인한 제3호 요건 미달,제외함,LOGICAL,일시적으로 요건을 유지하지 못하는 등 대통령령으로 정하는 경우,제7조의4②,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+대통령령으로 정하는 횟수,정의함,LOGICAL,별표 2에서 정한 횟수,제7조의4제3항,1.0,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제13조제2항제5호에 따른 정의,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+과징금의 부과기준,정함,LOGICAL,별표 2의2,제8조의2,1.0,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제14조의2제1항에 따른 기준,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,공고함,ACTION,과징금의 부과절차에 관한 사항,제8조의3제3항,1.0,제1항 및 제2항에서 규정한 사항 외에 필요한 사항,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+가산금,정의함,LOGICAL,체납된 과징금에 연 100분의 6을 적용하여 계산한 금액,제8조의4,1.0,법 제14조의2제2항 전단에 따른 정의,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+가산금,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제14조의2제2항 전단,제8조의4,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,허용함,ACTION,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제14조의4에 따른 과징금의 납부기한 연기 및 분할 납부,제8조의5,1.0,행정기본법 제29조 단서에 따름,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+과징금 납부기한의 연기,조건임,LOGICAL,납부기한의 다음 날부터 1년을 초과할 수 없음,제8조의5,1.0,기산점: 납부기한의 다음 날|기간: 1년 이내,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+분할 납부,조건임,LOGICAL,각 분할된 납부기한 간의 간격은 6개월 이내,제8조의5,1.0,간격: 6개월 이내,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+분할 납부,조건임,LOGICAL,분할 납부의 횟수는 3회 이내,제8조의5,1.0,횟수: 3회 이내,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 율,정의함,LOGICAL,연 100분의 20,제9조 제1항,1.0,법 제15조제1항에 따른 이자율 제한,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대통령령으로 정하는 율,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제15조제1항,제9조 제1항,0.95,이자율 제한의 법적 근거,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제9조제1항의 이자율,조건임,LOGICAL,월 또는 일 기준 적용,제9조제2항,1.0,월 또는 일 기준으로 적용하는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제9조제1항의 이자율을 월 또는 일 기준으로 적용하는 경우,정함,LOGICAL,연 100분의 20을 단리로 환산,제9조제2항,1.0,연 100분의 20|단리로 환산,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+연체이자율,조건임,LOGICAL,연 100분의 20,제9조④,1.0,연 100분의 20을 초과할 수 없음,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+대부업 등의 등록 및 금융이용자 보호에 관한 법률 제15조제3항,근거함,STRUCTURE,연체이자율,제9조④,0.9,대통령령으로 정하는 율,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+시ㆍ도지사,제출함,ACTION,행정안전부장관,제9조의2제2항,1.0,제1항에 따른 실태조사 결과|법 제16조제1항에 따름|금융감독원장이 지정하는 전산정보시스템을 통하여|전자문서로|할 수 있다,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+시ㆍ도지사,제출함,ACTION,금융위원회,제9조의2제2항,1.0,제1항에 따른 실태조사 결과|법 제16조제1항에 따름|금융감독원장이 지정하는 전산정보시스템을 통하여|전자문서로|할 수 있다,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+시ㆍ도지사,절차를따름,ACTION,금융감독원장이 지정하는 전산정보시스템,제9조의2제2항,0.9,실태조사 결과 제출 시|전자문서 형태|할 수 있다,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+행정안전부장관,공시함,ACTION,대부업자등의 현황 및 영업실태 조사결과,제9조의2제3항,1.0,매년 6월 30일 및 12월 31일 기준|기준일부터 6개월 내|관보 또는 인터넷 홈페이지,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회,공시함,ACTION,대부업자등의 현황 및 영업실태 조사결과,제9조의2제3항,1.0,매년 6월 30일 및 12월 31일 기준|기준일부터 6개월 내|관보 또는 인터넷 홈페이지,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+대부업자등의 현황 및 영업실태 조사결과,근거함,STRUCTURE,대부업 등의 등록 및 금융이용자 보호에 관한 법률 제16조제3항,제9조의2제3항,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+시ㆍ도지사등,공시함,ACTION,행정처분 또는 시정명령 사실,제9조의3①,1.0,법 제16조의2제1항에 따른 공개|공개 사항 포함 의무,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+행정처분 또는 시정명령 사실의 공개,구성함,LOGICAL,행정처분 또는 시정명령 사실의 공개임을 알 수 있는 제목,제9조의3①제1호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+행정처분 또는 시정명령 사실의 공개,구성함,LOGICAL,"상호, 소재지 및 성명(법인의 경우 대표자 성명)",제9조의3①제2호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+행정처분 또는 시정명령 사실의 공개,구성함,LOGICAL,대부업등 등록번호(여신금융기관의 경우 사업자등록번호),제9조의3①제3호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+행정처분 또는 시정명령 사실의 공개,구성함,LOGICAL,위반행위,제9조의3①제4호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+행정처분 또는 시정명령 사실의 공개,구성함,LOGICAL,위반행위에 대한 행정처분 또는 시정명령의 내용,제9조의3①제5호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+행정처분 또는 시정명령 사실의 공개,구성함,LOGICAL,행정처분일ㆍ시정명령일 및 그 기간,제9조의3①제6호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제9조의3제2항에 따른 공개,조건임,LOGICAL,제9조의3제1항,제9조의3제2항,0.9,제1항에 따른 공개 방법 규정,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+시ㆍ도지사,권한을가짐,ACTION,분쟁조정위원회 위원,제11조제3항,1.0,해임하거나 해촉할 수 있음|제1항 각 호에 따른 위원 대상,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+심신장애로 인하여 직무를 수행할 수 없게 된 경우,조건임,LOGICAL,시ㆍ도지사의 위원 해임 또는 해촉,제11조제3항제1호,0.95,해임 및 해촉 사유,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+직무와 관련된 비위사실이 있는 경우,조건임,LOGICAL,시ㆍ도지사의 위원 해임 또는 해촉,제11조제3항제2호,0.95,해임 및 해촉 사유,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+"직무태만, 품위손상이나 그 밖의 사유로 인하여 위원으로 적합하지 아니하다고 인정하는 경우",조건임,LOGICAL,시ㆍ도지사의 위원 해임 또는 해촉,제11조제3항제3호,0.95,해임 및 해촉 사유,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+위원 스스로 직무를 수행하는 것이 곤란하다고 의사를 밝히는 경우,조건임,LOGICAL,시ㆍ도지사의 위원 해임 또는 해촉,제11조제3항제4호,0.95,해임 및 해촉 사유,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+분쟁조정위원회,정함,LOGICAL,분쟁조정위원회의 효율적인 운영에 필요한 세부사항,제11조 제5항,1.0,제1항부터 제4항까지에서 규정한 사항 외의 사항,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+대부업 및 대부중개업 협회의 설립등기,구성함,LOGICAL,목적,제11조의2②,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부업 및 대부중개업 협회의 설립등기,구성함,LOGICAL,명칭,제11조의2②,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부업 및 대부중개업 협회의 설립등기,구성함,LOGICAL,주된 사무소 및 지회(支會)의 소재지,제11조의2②,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부업 및 대부중개업 협회의 설립등기,구성함,LOGICAL,임원의 성명 및 주소,제11조의2②,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+대부업 및 대부중개업 협회의 설립등기,구성함,LOGICAL,공고의 방법,제11조의2②,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+설립등기를 신청하는 자,제출함,ACTION,제11조의2제1항에 따른 설립등기 신청서,제11조의2제3항,1.0,정관|정관인가서 사본,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제11조의2제1항에 따른 설립등기 신청서,구성함,LOGICAL,정관,제11조의2제3항,1.0,첨부서류,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제11조의2제1항에 따른 설립등기 신청서,구성함,LOGICAL,정관인가서 사본,제11조의2제3항,1.0,첨부서류,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+대통령령으로 정하는 업무,구성함,LOGICAL,대부업자등의 임직원에 대한 교육,제11조의2제4항제1호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 업무,구성함,LOGICAL,대부업등의 발전을 위한 조사ㆍ연구,제11조의2제4항제2호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 업무,구성함,LOGICAL,대부업자등의 광고에 대한 자율심의,제11조의2제4항제3호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 업무,구성함,LOGICAL,대부업자등 및 미등록 대부업자등의 법령위반사항 등에 대한 자율감시,제11조의2제4항제4호,1.0,법 제3조에 따라 등록을 하지 아니하고 사실상 대부업등을 하는 자 포함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 업무,구성함,LOGICAL,대부업자등의 손해배상책임을 보장하기 위한 보증금 예탁 및 공제업무,제11조의2제4항제5호,1.0,법 제11조의4에 따른 손해배상책임 보장 목적,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 업무,구성함,LOGICAL,대부업자등의 건전한 영업질서 유지를 위한 업무방법 표준화 및 지도 등 자율규제 업무,제11조의2제4항제6호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 업무,구성함,LOGICAL,대부업자등의 공동이익을 위한 사업,제11조의2제4항제7호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 업무,구성함,LOGICAL,협회의 목적을 달성하기 위하여 필요한 업무,제11조의2제4항제8호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+대통령령으로 정하는 자,정의함,LOGICAL,법 제3조제1항에 따라 등록한 법인인 대부업자등,제11조의2제5항,1.0,법 제18조의5제1항 단서에 따른 정의,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,위임함,STRUCTURE,금융감독원장,제11조의3제2항,1.0,법 제18조의7제2항에 따라,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,절차를따름,ACTION,"대부업등의 등록, 등록갱신, 등록증의 반납과 등록증의 분실신고 접수 등의 절차",제11조의3제2항제1호,0.9,"법 제3조, 제3조의2 및 제3조의3에 따른",2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,심의·의결함,ACTION,대부업등의 등록요건 심사,제11조의3제2항제2호,0.9,법 제3조의5에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,심의·의결함,ACTION,대부업자등의 임원 및 업무총괄 사용인의 자격심사,제11조의3제2항제3호,0.9,법 제4조제1항 및 제2항에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,절차를따름,ACTION,대부업등의 변경등록 및 폐업신고 접수,제11조의3제2항제4호,0.9,법 제5조에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,보고함,REPORT,상호출자제한기업집단 대부업자의 신용공여 사실에 관한 보고의 접수,제11조의3제2항제5호,0.9,법 제10조제2항에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,제출함,ACTION,세부계획서의 접수,제11조의3제2항제6호,0.9,법 제10조제5항에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,요구함,ACTION,신용공여한도 위반 혐의 대부업자 및 그 대주주에 대한 자료제출명령,제11조의3제2항제7호,0.9,법 제10조제8항에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,심의·의결함,ACTION,시정명령 심사,제11조의3제2항제7의2호,0.9,법 제11조의2제5항에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,요구함,ACTION,"대부업자등의 업무 및 업무와 관련된 재산에 관한 보고, 자료의 제출 및 그 밖에 필요한 명령",제11조의3제2항제8호,0.9,법 제12조제1항에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,보고함,REPORT,보고서의 접수,제11조의3제2항제9호,0.9,법 제12조제9항에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,통보함,REPORT,조치 내용의 결정 및 통보,제11조의3제2항제10의2호,0.9,법 제13조제7항에 따른|조치를 받았을 것으로 인정되는 경우의 조치 내용의 결정 및 통보에 한정,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,조사함,ACTION,대부업자의 실태조사 등,제11조의3제2항제11호,0.9,법 제16조에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,공시함,ACTION,행정처분 사실 등의 공개,제11조의3제2항제12호,0.9,법 제16조의2에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,정함,LOGICAL,등록수수료에 관한 업무,제11조의3제2항제13호,0.9,법 제17조제1항에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,협조함,REPORT,관계 기관,제11조의3제2항제14호,0.9,법 제18조의8에 따른 대부업자등의 관리ㆍ감독 등을 위하여 사실확인이 필요한 경우의 협조 요청,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+대통령령으로 정하는 조치,구성함,LOGICAL,경영이나 업무방법의 개선요구 또는 개선권고,제11조의4제1항제1호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+대통령령으로 정하는 조치,구성함,LOGICAL,변상 요구,제11조의4제1항제2호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+대통령령으로 정하는 조치,구성함,LOGICAL,법을 위반한 경우의 고발 또는 수사기관에의 통보,제11조의4제1항제3호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+대통령령으로 정하는 조치,구성함,LOGICAL,다른 법률을 위반한 경우의 관련기관이나 수사기관에의 통보,제11조의4제1항제4호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+대통령령으로 정하는 조치,구성함,LOGICAL,금융위원회가 대부업 등의 등록 및 금융이용자 보호에 관한 법률 및 관련 법령에 따라 취할 수 있는 기타 조치,제11조의4제1항제5호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회,요구함,ACTION,협회의 경영이나 업무방법의 개선,제11조의4제1항제1호,0.9,개선요구|개선권고,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회,요구함,ACTION,협회의 변상,제11조의4제1항제2호,0.9,변상 요구,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회,통보함,REPORT,수사기관,제11조의4제1항제3호,0.9,법 위반 시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회,통보함,REPORT,관련기관 또는 수사기관,제11조의4제1항제4호,0.9,다른 법률 위반 시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+대통령령으로 정하는 조치,정의함,LOGICAL,제11조의4제1항제3호부터 제5호까지의 어느 하나에 해당하는 조치,제11조의4제2항,1.0,법 제18조의10제2항제6호 및 같은 조 제3항제7호의 문언 정의,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+법 제18조의10제2항제6호,참조함,STRUCTURE,제11조의4제2항,제11조의4제2항,0.9,대통령령으로 정하는 조치의 근거 규정,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+법 제18조의10제3항제7호,참조함,STRUCTURE,제11조의4제2항,제11조의4제2항,0.9,대통령령으로 정하는 조치의 근거 규정,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+시ㆍ도지사등(제11조의3에 따라 시ㆍ도지사등의 업무를 위탁받은 자를 포함한다),허용함,ACTION,주민등록번호등의 처리,제11조의5 ①,1.0,"불가피한 경우|「개인정보 보호법 시행령」 제19조제1호, 제2호 또는 제4호에 따른 주민등록번호, 여권번호 또는 외국인등록번호",2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,조건임,LOGICAL,다음 각 호의 사무 수행,제11조의5 ①,1.0,불가피한 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,법 제3조에 따른 등록에 관한 사무,제11조의5 ① 1호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,법 제3조의2에 따른 등록갱신에 관한 사무,제11조의5 ① 2호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,법 제3조의3에 따른 등록증 반납 등에 관한 사무,제11조의5 ① 3호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,법 제3조의4에 따른 대부업등 교육에 관한 사무,제11조의5 ① 4호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,"법 제4조에 따른 대부업자등의 대표자, 임원 또는 업무총괄 사용인의 자격요건 확인 등에 관한 사무",제11조의5 ① 5호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,법 제5조에 따른 변경등록 및 폐업신고에 관한 사무,제11조의5 ① 6호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,법 제9조의7에 따른 보호기준 및 보호감시인에 관한 사무,제11조의5 ① 7호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,"법 제10조에 따른 상호출자제한기업집단 대부업자의 대주주와의 거래 관련 보고, 신용공여기간 연장 승인, 자료 제출명령 등에 관한 사무",제11조의5 ① 8호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,법 제11조의4제2항에 따른 손해배상책임을 보장하기 위한 보증금 예탁 등에 관한 사무,제11조의5 ① 9호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,"법 제12조, 제13조에 따른 검사, 영업정지, 등록취소 및 이에 따른 사후 조치 등에 관한 사무",제11조의5 ① 10호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,법 제14조의2에 따른 과징금 부과ㆍ징수에 관한 사무,제11조의5 ① 11호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,법 제16조에 따른 대부업자의 실태조사 등에 관한 사무,제11조의5 ① 12호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+주민등록번호등의 처리,구성함,LOGICAL,법 제18조에 따른 분쟁 조정에 관한 사무,제11조의5 ① 13호,0.9,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+대부업자등,허용함,ACTION,주민등록번호등이 포함된 자료,제11조의5제3항,1.0,법 제9조의5에 따른 고용 제한 또는 업무 위임ㆍ대리 제한의 사유 확인을 위한 사무 수행|불가피한 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,점검함,ACTION,제6조의8제1항 및 제2항에 따른 중개수수료의 제한,제11조의6,1.0,2년마다|매 2년이 되는 해의 1월 1일 전까지|2015년 1월 1일 기준,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+금융위원회,시정함,ACTION,제6조의8제1항 및 제2항에 따른 중개수수료의 제한,제11조의6,0.9,2년마다|매 2년이 되는 해의 1월 1일 전까지|개선 등의 조치,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+금융위원회,점검함,ACTION,제2조의9제2항제1호에 따른 자기자본 요건,제11조의6,1.0,2년마다|매 2년이 되는 해의 1월 1일 전까지|타당성 검토|개선 등의 조치,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+과태료 부과기준,정함,LOGICAL,별표 3,제12조,1.0,과태료 부과기준은 별표 3과 같음,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0

@@ -4,7 +4,7 @@ import os
 from datetime import datetime
 from pathlib import Path
 from typing import List, Optional
-from models.schemas import LegalDocument, LegalEntity, GraphTriplet
+from models.schemas import LegalDocument, LegalEntity, GraphTriplet, EXTRACT_CONFIDENCE
 OUTPUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))), "data", "output")
 def _make_output_dir(base_name: str) -> str:
     """타임스탬프 기반 출력 디렉토리 생성"""
@@ -71,7 +71,7 @@ def export_triplets_csv(triplets: List[GraphTriplet], filepath: str):
                 "relation_category": t.relation_category or "",
                 "object": t.object,
                 "article_number": t.article_number,
-                "confidence": t.confidence,
+                "confidence": t.confidence if EXTRACT_CONFIDENCE else "",
                 "concepts": "|".join(t.concepts),
                 "created_at": t.created_at,
                 "pipeline_version": t.pipeline_version or "",
@@ -129,7 +129,7 @@ def export_triplets_tsv(triplets: List[GraphTriplet], filepath: str):
                 "relation_category": t.relation_category or "",
                 "object": t.object,
                 "article_number": t.article_number,
-                "confidence": t.confidence,
+                "confidence": t.confidence if EXTRACT_CONFIDENCE else "",
                 "concepts": "|".join(t.concepts),
                 "created_at": t.created_at,
                 "pipeline_version": t.pipeline_version or "",

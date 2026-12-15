@@ -1,0 +1,273 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+도시 및 주거환경정비법	정함	LOGICAL	도시기능의 회복이 필요하거나 주거환경이 불량한 지역을 계획적으로 정비하고 노후ㆍ불량건축물을 효율적으로 개량하기 위하여 필요한 사항	제1조		규정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+도시 및 주거환경정비법	구성함	LOGICAL	도시환경 개선	제1조		목적으로 함|이바지함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+도시 및 주거환경정비법	구성함	LOGICAL	주거생활의 질 향상	제1조		목적으로 함|이바지함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+정비구역	정의함	LOGICAL	정비사업을 계획적으로 시행하기 위하여 제16조에 따라 지정ㆍ고시된 구역	제2조 제1호		정비사업을 계획적으로 시행하기 위한 목적|제16조에 따른 지정 및 고시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+정비구역	근거함	STRUCTURE	제16조	제2조 제1호		지정ㆍ고시의 근거	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+도시 및 주거환경정비법	정의함	LOGICAL	노후ㆍ불량건축물	제2조 제3호		다음 각 목의 어느 하나에 해당하는 건축물	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+노후ㆍ불량건축물	구성함	LOGICAL	건축물이 훼손되거나 일부가 멸실되어 붕괴, 그 밖의 안전사고의 우려가 있는 건축물	제2조 제3호 가목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+노후ㆍ불량건축물	구성함	LOGICAL	내진성능이 확보되지 아니한 건축물 중 중대한 기능적 결함 또는 부실 설계ㆍ시공으로 구조적 결함 등이 있는 건축물	제2조 제3호 나목		대통령령으로 정하는 건축물	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+노후ㆍ불량건축물	구성함	LOGICAL	주변 토지의 이용 상황 등에 비추어 주거환경이 불량한 곳에 위치하고, 건축물 철거 후 신축 시 효용의 현저한 증가가 예상되는 건축물	제2조 제3호 다목		대통령령으로 정하는 바에 따라 시ㆍ도조례로 정하는 건축물|요건 1: 주변 토지 이용 상황 및 주거환경 불량|요건 2: 건설 비용 대비 효용의 현저한 증가 예상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+노후ㆍ불량건축물	구성함	LOGICAL	도시미관을 저해하거나 노후화된 건축물	제2조 제3호 라목		대통령령으로 정하는 바에 따라 시ㆍ도조례로 정하는 건축물	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비기반시설	구성함	LOGICAL	도로	제2조 제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정비기반시설	구성함	LOGICAL	상하수도	제2조 제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정비기반시설	구성함	LOGICAL	구거	제2조 제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정비기반시설	구성함	LOGICAL	공원	제2조 제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정비기반시설	구성함	LOGICAL	공용주차장	제2조 제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정비기반시설	구성함	LOGICAL	공동구	제2조 제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정비기반시설	구성함	LOGICAL	열ㆍ가스 등의 공급시설로서 대통령령으로 정하는 시설	제2조 제4호		주민의 생활에 필요한 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공동구	준용함	STRUCTURE	「국토의 계획 및 이용에 관한 법률」 제2조제9호	제2조 제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대지	정의함	LOGICAL	정비사업으로 조성된 토지	제2조 제6호		도시 및 주거환경정비법상 용어 정의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시 및 주거환경정비법	정의함	LOGICAL	주택단지	제2조 제7호		주택 및 부대시설ㆍ복리시설을 건설하거나 대지로 조성되는 일단의 토지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+주택단지	구성함	LOGICAL	「주택법」 제15조에 따른 사업계획승인을 받아 주택 및 부대시설ㆍ복리시설을 건설한 일단의 토지	제2조 제7호 가목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+주택단지	구성함	LOGICAL	가목에 따른 일단의 토지 중 「국토의 계획 및 이용에 관한 법률」 제2조제7호에 따른 도시ㆍ군계획시설(도로 등)로 분리되어 관리되는 토지	제2조 제7호 나목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+주택단지	구성함	LOGICAL	가목에 따른 일단의 토지 둘 이상이 공동으로 관리되는 전체 토지	제2조 제7호 다목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+주택단지	구성함	LOGICAL	제67조에 따라 분할된 토지 또는 분할되어 나가는 토지	제2조 제7호 라목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+주택단지	구성함	LOGICAL	「건축법」 제11조에 따라 건축허가를 받아 아파트 또는 연립주택을 건설한 일단의 토지	제2조 제7호 마목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+도시 및 주거환경정비법	정의함	LOGICAL	사업시행자: 정비사업을 시행하는 자	제2조 제8호		용어의 정의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+토지등소유자	구성함	LOGICAL	정비구역 내 토지 또는 건축물의 소유자 또는 그 지상권자(주거환경개선사업 및 재개발사업)	제2조 제9호 가목		주거환경개선사업|재개발사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+토지등소유자	구성함	LOGICAL	정비구역 내 건축물 및 그 부속토지의 소유자(재건축사업)	제2조 제9호 나목		재건축사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+위탁자	간주함	LOGICAL	토지등소유자	제2조 제9호 단서		신탁업자가 사업시행자로 지정된 경우|정비사업을 목적으로 신탁업자에게 신탁한 토지 또는 건축물	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+신탁업자	조건임	LOGICAL	위탁자를 토지등소유자로 간주하는 경우	제2조 제9호 단서		제27조제1항에 따라 「자본시장과 금융투자업에 관한 법률」 제8조제7항에 따른 신탁업자|사업시행자로 지정된 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+토지주택공사등	정의함	LOGICAL	「한국토지주택공사법」에 따라 설립된 한국토지주택공사 또는 「지방공기업법」에 따라 주택사업을 수행하기 위하여 설립된 지방공사	제2조 제10호		도시 및 주거환경정비법상 용어 정의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+정관등	구성함	LOGICAL	제40조에 따른 조합의 정관	제2조 제11호 가목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+정관등	구성함	LOGICAL	사업시행자인 토지등소유자가 자치적으로 정한 규약	제2조 제11호 나목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+정관등	구성함	LOGICAL	시장ㆍ군수등, 토지주택공사등 또는 신탁업자가 제53조에 따라 작성한 시행규정	제2조 제11호 다목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시 및 주거환경정비법	정의함	LOGICAL	정관등	제2조 제11호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+특별시장·광역시장·특별자치시장·특별자치도지사 또는 시장	요구함	ACTION	도시ㆍ주거환경정비기본계획	제4조 제1항		10년 단위로 수립	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+도지사	허용함	ACTION	도시ㆍ주거환경정비기본계획의 미수립	제4조 제1항		대도시가 아닌 시로서 기본계획을 수립할 필요가 없다고 인정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+도시ㆍ주거환경정비기본계획의 미수립	예외로함	LOGICAL	특별시장·광역시장·특별자치시장·특별자치도지사 또는 시장의 기본계획 수립 의무	제4조 제1항		도지사가 대도시가 아닌 시로서 수립 필요 없다고 인정하는 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	정비사업의 기본방향	제5조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	정비사업의 계획기간	제5조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	인구ㆍ건축물ㆍ토지이용ㆍ정비기반시설ㆍ지형 및 환경 등의 현황	제5조 ① 3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	주거지 관리계획	제5조 ① 4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	토지이용계획ㆍ정비기반시설계획ㆍ공동이용시설설치계획 및 교통계획	제5조 ① 5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	녹지ㆍ조경ㆍ에너지공급ㆍ폐기물처리 등에 관한 환경계획	제5조 ① 6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	사회복지시설 및 주민문화시설 등의 설치계획	제5조 ① 7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	도시의 광역적 재정비를 위한 기본방향	제5조 ① 8호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	정비예정구역의 개략적 범위	제5조 ① 9호		제16조에 따라 정비구역으로 지정할 예정인 구역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	단계별 정비사업 추진계획	제5조 ① 10호		정비예정구역별 정비계획의 수립시기 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	건폐율ㆍ용적률 등에 관한 건축물의 밀도계획	제5조 ① 11호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	세입자에 대한 주거안정대책	제5조 ① 12호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시ㆍ주거환경정비기본계획	구성함	LOGICAL	주거환경 개선을 위하여 필요한 사항으로서 대통령령으로 정하는 사항	제5조 ① 13호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국토교통부장관	공고함	ACTION	기본계획의 작성기준 및 작성방법	제5조 ③		정하여 고시함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+기본계획의 수립권자	공시함	ACTION	기본계획(수립 또는 변경)	제6조 ①		14일 이상 주민에게 공람	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+기본계획의 수립권자	요구함	ACTION	주민의견	제6조 ①		의견을 들어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+기본계획의 수립권자	준수함	ACTION	주민의견 반영	제6조 ①		제시된 의견이 타당하다고 인정되는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령으로 정하는 경미한 사항의 변경	예외로함	LOGICAL	주민공람과 지방의회의 의견청취 절차	제6조제3항		제1항 및 제2항에도 불구하고|경미한 사항 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기본계획의 수립권자(대도시의 시장이 아닌 시장 제외)	절차를따름	ACTION	관계 행정기관의 장과의 협의 및 지방도시계획위원회 심의	제7조①		기본계획 수립 또는 변경 시|「국토의 계획 및 이용에 관한 법률」 제113조제1항 및 제2항에 따른 지방도시계획위원회 심의 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+관계 행정기관의 장과의 협의 및 지방도시계획위원회의 심의	예외로함	LOGICAL	대통령령으로 정하는 경미한 사항의 변경	제7조①		경미한 사항을 변경하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+기본계획의 수립권자	보고함	REPORT	국토교통부장관	제7조④		제3항에 따라 기본계획을 고시한 때|국토교통부령으로 정하는 방법 및 절차에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+정비구역의 지정권자	허용함	ACTION	정비계획	제8조④		정비구역 지정을 위하여|직접 입안 가능|제9조에 따른 정비계획	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+구청장등	절차를따름	ACTION	제9조에 따른 정비계획 입안	제8조⑤		자치구의 구청장 또는 광역시의 군수	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+구청장등	제출함	ACTION	특별시장ㆍ광역시장	제8조⑤		정비구역 지정 신청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+구청장등	제출함	ACTION	제15조제2항에 따른 지방의회의 의견	제8조⑤		지방의회 의견 첨부 의무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정비계획	구성함	LOGICAL	정비사업의 명칭	제9조제1항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	정비구역 및 그 면적	제9조제1항제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	토지등소유자 유형별 분담금 추산액 및 산출근거	제9조제1항제2의2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	도시ㆍ군계획시설의 설치에 관한 계획	제9조제1항제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	공동이용시설 설치계획	제9조제1항제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	건축물의 주용도ㆍ건폐율ㆍ용적률ㆍ높이에 관한 계획	제9조제1항제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	환경보전 및 재난방지에 관한 계획	제9조제1항제6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	정비구역 주변의 교육환경 보호에 관한 계획	제9조제1항제7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	세입자 주거대책	제9조제1항제8호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	정비사업시행 예정시기	제9조제1항제9호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	공공지원민간임대주택 또는 임대관리 위탁주택 관련 사항	제9조제1항제10호		공공지원민간임대주택 공급 또는 주택임대관리업자 위탁 목적 시|나목 및 다목은 임대관리 위탁주택 비율 100분의 20 이상, 임대기간 8년 이상 등 대통령령 요건 충족 시로 한정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	「국토의 계획 및 이용에 관한 법률」 제52조제1항 각 호의 사항에 관한 계획	제9조제1항제11호		필요한 경우로 한정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획	구성함	LOGICAL	그 밖에 정비사업의 시행을 위하여 필요한 사항으로서 대통령령으로 정하는 사항	제9조제1항제12호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비계획의 입안권자	요구함	ACTION	임대주택 및 주택규모별 건설비율	제10조 ①		정비계획에 반영|주택수급의 안정과 저소득 주민의 입주기회 확대 목적|국토교통부장관이 정하여 고시하는 범위 내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국민주택규모 주택	조건임	LOGICAL	전체 세대수의 100분의 90 이하에서 대통령령으로 정하는 범위	제10조 ① 제1호		「주택법」 제2조제6호에 따른 국민주택규모의 주택	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+임대주택	조건임	LOGICAL	전체 세대수 또는 전체 연면적의 100분의 30 이하에서 대통령령으로 정하는 범위	제10조 ① 제2호		공공임대주택 및 「민간임대주택에 관한 특별법」에 따른 민간임대주택 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+기본계획의 수립권자 또는 정비계획의 입안권자	허용함	ACTION	용도지역의 변경을 통한 용적률 완화	제11조 ②		천재지변|그 밖의 불가피한 사유로 건축물이 붕괴할 우려가 있는 경우|긴급히 정비사업을 시행할 필요가 있다고 인정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+기본계획의 수립권자, 정비계획의 입안권자 및 정비구역의 지정권자	금지함	ACTION	기부채납 요구	제11조 ②		용도지역의 변경을 이유로	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제12조제1항에 따른 재건축사업의 재건축진단	대상임	SCOPE	주택단지(연접한 단지를 포함한다)의 건축물	제12조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령으로 정하는 주택단지의 건축물	제외함	LOGICAL	제12조제1항에 따른 재건축사업의 재건축진단	제12조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+재건축진단기관	준수함	ACTION	국토교통부장관이 정하여 고시하는 기준	제12조제5항		건축물의 내진성능 확보를 위한 비용 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+재건축진단기관	작성함	ACTION	재건축진단 결과보고서	제12조제5항		국토교통부령으로 정하는 방법 및 절차에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+재건축진단기관	제출함	ACTION	시장ㆍ군수등	제12조제5항		재건축진단 결과보고서 제출	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+재건축진단기관	제출함	ACTION	제2항에 따라 재건축진단의 실시를 요청한 자	제12조제5항		재건축진단 결과보고서 제출	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령	정함	LOGICAL	재건축진단의 대상ㆍ기준ㆍ실시기관ㆍ지정절차ㆍ수수료 및 결과에 대한 조치 등에 필요한 사항	제12조제7항		제12조제1항부터 제6항까지의 규정에 따른 재건축진단 관련 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시ㆍ도지사	요구함	ACTION	국토안전관리원	제13조제2항		필요한 경우|재건축진단 결과의 적정성에 대한 검토 의뢰 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시ㆍ도지사	요구함	ACTION	한국건설기술연구원	제13조제2항		필요한 경우|재건축진단 결과의 적정성에 대한 검토 의뢰 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시ㆍ도지사	요구함	ACTION	재건축진단 결과의 적정성	제13조제2항		필요한 경우|검토 의뢰 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+특별시장ㆍ광역시장ㆍ도지사	요구함	ACTION	시장ㆍ군수등	제13조④		제2항 및 제3항에 따른 검토결과에 따라|필요한 경우|재건축진단에 대한 시정요구 등 대통령령으로 정하는 조치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시장ㆍ군수등	준수함	ACTION	특별시장ㆍ광역시장ㆍ도지사의 재건축진단에 대한 시정요구 등 대통령령으로 정하는 조치 요청	제13조④		특별한 사유가 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대통령령	정함	LOGICAL	재건축진단 결과의 평가 등에 필요한 사항	제13조 제5항		제1항부터 제4항까지의 규정에 따른 재건축진단 결과의 평가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+정비구역의 지정요청을 위한 요청서의 작성, 토지등소유자의 동의, 요청서의 처리 및 정비계획의 기본방향 작성을 위하여 필요한 사항	위임함	STRUCTURE	대통령령	제13조의2제4항		요청서의 작성|토지등소유자의 동의|요청서의 처리|정비계획의 기본방향 작성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+토지등소유자	요구함	ACTION	정비계획의 입안권자	제14조 제1항		정비계획의 입안 제안|제5호의 경우 제26조제1항제1호 및 제27조제1항제1호에 따라 사업시행자가 되려는 자 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+추진위원회	요구함	ACTION	정비계획의 입안권자	제14조 제1항		정비계획의 입안 제안	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비계획의 입안 제안	조건임	LOGICAL	제5조제1항제10호에 따른 단계별 정비사업 추진계획상 정비예정구역별 정비계획의 입안시기가 지났음에도 불구하고 정비계획이 입안되지 아니하거나 정비계획의 수립시기를 정하고 있지 아니한 경우	제14조 제1항 제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비계획의 입안 제안	조건임	LOGICAL	토지등소유자가 제26조제1항제7호 및 제8호에 따라 토지주택공사등을 사업시행자로 지정 요청하려는 경우	제14조 제1항 제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비계획의 입안 제안	조건임	LOGICAL	대도시가 아닌 시 또는 군으로서 시ㆍ도조례로 정하는 경우	제14조 제1항 제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비계획의 입안 제안	조건임	LOGICAL	정비사업을 통하여 공공지원민간임대주택을 공급하거나 임대할 목적으로 주택을 주택임대관리업자에게 위탁하려는 경우로서 제9조제1항제10호 각 목을 포함하는 정비계획의 입안을 요청하려는 경우	제14조 제1항 제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비계획의 입안 제안	조건임	LOGICAL	제26조제1항제1호 및 제27조제1항제1호에 따라 정비사업을 시행하려는 경우	제14조 제1항 제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비계획의 입안 제안	조건임	LOGICAL	토지등소유자(조합이 설립된 경우에는 조합원)가 3분의 2 이상의 동의로 정비계획의 변경을 요청하는 경우	제14조 제1항 제6호		3분의 2 이상의 동의|단, 제15조제3항에 따른 경미한 사항을 변경하는 경우에는 토지등소유자의 동의절차를 거치지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비계획의 입안 제안	조건임	LOGICAL	토지등소유자가 공공재개발사업 또는 공공재건축사업을 추진하려는 경우	제14조 제1항 제7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	정비계획 입안 제안을 위한 토지등소유자의 동의 및 제안서의 처리 등에 필요한 사항	제14조제2항		정비계획 입안 제안|토지등소유자의 동의|제안서의 처리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+경미한 사항 변경	예외로함	LOGICAL	주민에 대한 서면통보, 주민설명회, 주민공람 및 지방의회의 의견청취 절차	제15조제3항		대통령령으로 정하는 경미한 사항인 경우|제15조제1항 및 제2항에도 불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비구역의 지정권자	절차를따름	ACTION	지방도시계획위원회	제16조 ①		정비구역의 지정 또는 변경지정 시|지방도시계획위원회의 심의를 거침	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방도시계획위원회의 심의	예외로함	LOGICAL	제15조제3항에 따른 경미한 사항을 변경하는 경우	제16조 ①		심의를 거치지 아니할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+정비구역의 지정권자	공고함	ACTION	정비계획을 포함한 정비구역 지정의 내용	제16조②		해당 지방자치단체의 공보	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비구역 지정의 내용	조건임	LOGICAL	정비구역의 지정(변경지정 포함) 또는 정비계획의 결정(변경결정 포함)	제16조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지형도면 고시	절차를따름	ACTION	「토지이용규제 기본법」 제8조	제16조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비구역의 지정권자	보고함	REPORT	국토교통부장관	제16조 ③		제2항에 따라 정비계획을 포함한 정비구역을 지정·고시한 때|국토교통부령으로 정하는 방법 및 절차에 따라|정비구역 지정의 내용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+정비구역의 지정권자	공시함	ACTION	관계 서류	제16조 ③		일반인이 열람할 수 있도록	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+「국토의 계획 및 이용에 관한 법률」 제52조제3항에 따른 건폐율ㆍ용적률 등의 완화규정	준용함	STRUCTURE	제9조제1항에 따른 정비계획	제17조제3항		토지의 효율적 활용을 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지구단위계획구역	간주함	LOGICAL	정비구역	제17조제3항		정비계획을 통한 토지의 효율적 활용을 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지구단위계획	간주함	LOGICAL	정비계획	제17조제3항		정비계획을 통한 토지의 효율적 활용을 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+용적률이 완화되는 경우	조건임	LOGICAL	사업시행자의 현금 납부	제17조 ④		용적률 완화 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+사업시행자	제출함	ACTION	대지의 가액 일부에 해당하는 금액	제17조 ④		현금 납부	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+사업시행자가 현금으로 납부한 경우	간주함	LOGICAL	대통령령으로 정하는 공공시설 또는 기반시설의 부지 제공 또는 설치 제공	제17조 ④		공공시설등의 부지 제공 또는 설치 제공으로 간주	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+공공시설등	정의함	LOGICAL	대통령령으로 정하는 공공시설 또는 기반시설	제17조 ④		이 항에서의 약칭	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대통령령	정함	LOGICAL	제17조제5항에 따른 현금납부 및 부과 방법 등에 필요한 사항	제17조제5항		제4항에 따른 현금납부 및 부과 방법	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시·도조례	정함	LOGICAL	정비구역의 분할·통합 및 결합의 시행 방법과 절차에 관한 세부사항	제18조 제2항		제1항에 따른 정비구역의 분할·통합|서로 떨어진 구역을 하나의 정비구역으로 결합하여 지정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+행위를 하려는 자	요구함	ACTION	시장ㆍ군수등	제19조①		건축물의 건축|공작물의 설치|토지의 형질변경|토석의 채취|토지분할|물건을 쌓아 놓는 행위|그 밖에 대통령령으로 정하는 행위|허가를 받아야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+건축물의 건축	조건임	LOGICAL	시장ㆍ군수등의 허가	제19조①		정비구역 내 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+공작물의 설치	조건임	LOGICAL	시장ㆍ군수등의 허가	제19조①		정비구역 내 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+토지의 형질변경	조건임	LOGICAL	시장ㆍ군수등의 허가	제19조①		정비구역 내 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+토석의 채취	조건임	LOGICAL	시장ㆍ군수등의 허가	제19조①		정비구역 내 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+토지분할	조건임	LOGICAL	시장ㆍ군수등의 허가	제19조①		정비구역 내 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+물건을 쌓아 놓는 행위	조건임	LOGICAL	시장ㆍ군수등의 허가	제19조①		정비구역 내 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대통령령으로 정하는 행위	조건임	LOGICAL	시장ㆍ군수등의 허가	제19조①		정비구역 내 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+재해복구 또는 재난수습에 필요한 응급조치를 위한 행위	허용함	ACTION	제19조제1항에 따른 허가	제19조제2항제1호		허가를 받지 아니하고 할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기존 건축물의 붕괴 등 안전사고의 우려가 있는 경우 해당 건축물에 대한 안전조치를 위한 행위	허용함	ACTION	제19조제1항에 따른 허가	제19조제2항제2호		허가를 받지 아니하고 할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령으로 정하는 행위	허용함	ACTION	제19조제1항에 따른 허가	제19조제2항제3호		허가를 받지 아니하고 할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제19조제2항 각 호의 행위	예외로함	LOGICAL	제19조제1항의 허가 규정	제19조제2항		제1항에도 불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사 또는 사업에 착수한 자	보고함	REPORT	시장ㆍ군수등	제19조제3항		대통령령으로 정하는 바에 따라|신고함|제1항에 따라 허가를 받아야 하는 행위로서 정비구역의 지정 및 고시 당시 이미 관계 법령에 따라 행위허가를 받았거나 허가를 받을 필요가 없는 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사 또는 사업에 착수한 자	허용함	ACTION	해당 행위의 계속 시행	제19조제3항		대통령령으로 정하는 바에 따라 시장ㆍ군수등에게 신고한 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장ㆍ군수등	요구함	ACTION	제19조제1항을 위반한 자	제19조제4항		원상회복 명령	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+시장ㆍ군수등	권한을가짐	ACTION	「행정대집행법」에 따른 대집행	제19조제4항		제19조제1항 위반자가 원상회복 명령을 이행하지 아니하는 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+제19조제1항에 따른 허가	준용함	STRUCTURE	「국토의 계획 및 이용에 관한 법률」 제57조부터 제60조까지 및 제62조	제19조⑤		도시 및 주거환경정비법에 규정된 사항을 제외하고 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제19조제1항에 따라 허가를 받은 경우	간주함	LOGICAL	「국토의 계획 및 이용에 관한 법률」 제56조에 따른 허가	제19조제6항		의제 규정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+정비예정구역 또는 정비구역	금지함	ACTION	「주택법」 제2조제11호가목에 따른 지역주택조합의 조합원 모집	제19조제8항		정비구역등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+정비구역의 지정권자	허용함	ACTION	정비구역등의 해제 유예	제20조제6항		제1항제1호부터 제3호까지의 규정에 따른 해당 기간을 2년의 범위에서 연장|제1항에도 불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+정비구역등의 토지등소유자(조합을 설립한 경우에는 조합원)	요구함	ACTION	정비구역 지정 기간 연장	제20조제6항제1호		100분의 30 이상의 동의|제1항제1호부터 제3호까지의 규정에 따른 해당 기간이 도래하기 전까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+정비사업의 추진 상황	조건임	LOGICAL	정비구역등의 존치 필요성	제20조제6항제2호		주거환경의 계획적 정비 등을 위하여 정비구역등의 존치가 필요하다고 인정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+정비구역의 지정권자	공고함	ACTION	정비구역등의 해제 사실	제20조 제7항		해당 지방자치단체의 공보|제5항에 따라 정비구역등을 해제하는 경우|제6항에 따라 해제하지 아니한 경우를 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비구역의 지정권자	허용함	ACTION	일반인	제20조 제7항		관계 서류 열람 허용|제5항에 따라 정비구역등을 해제하는 경우|제6항에 따라 해제하지 아니한 경우를 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정비구역의 지정권자	권한을가짐	ACTION	정비구역등	제21조 ①		직권해제|지방도시계획위원회의 심의를 거쳐	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비구역등의 직권해제	조건임	LOGICAL	정비사업의 시행으로 토지등소유자에게 과도한 부담이 발생할 것으로 예상되는 경우	제21조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비구역등의 직권해제	조건임	LOGICAL	정비구역등의 추진 상황으로 보아 지정 목적을 달성할 수 없다고 인정되는 경우	제21조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비구역등의 직권해제	조건임	LOGICAL	토지등소유자의 100분의 30 이상이 정비구역등(추진위원회가 구성되지 아니한 구역으로 한정한다)의 해제를 요청하는 경우	제21조 ① 3호		토지등소유자 30% 이상 해제 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비구역등의 직권해제	조건임	LOGICAL	제23조제1항제1호에 따른 방법으로 시행 중인 주거환경개선사업의 정비구역이 지정ㆍ고시된 날부터 10년 이상 지나고, 추진 상황으로 보아 지정 목적을 달성할 수 없다고 인정되는 경우로서 토지등소유자의 과반수가 정비구역의 해제에 동의하는 경우	제21조 ① 4호		지정·고시된 날부터 10년 이상 경과|토지등소유자 과반수 동의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비구역등의 직권해제	조건임	LOGICAL	추진위원회 구성 또는 조합 설립에 동의한 토지등소유자의 2분의 1 이상 3분의 2 이하의 범위에서 시ㆍ도조례로 정하는 비율 이상의 동의로 정비구역의 해제를 요청하는 경우(사업시행계획인가를 신청하지 아니한 경우로 한정한다)	제21조 ① 5호		시·도조례로 정하는 비율 이상의 동의|사업시행계획인가를 신청하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비구역등의 직권해제	조건임	LOGICAL	추진위원회가 구성되거나 조합이 설립된 정비구역에서 토지등소유자 과반수의 동의로 정비구역의 해제를 요청하는 경우(사업시행계획인가를 신청하지 아니한 경우로 한정한다)	제21조 ① 6호		토지등소유자 과반수 동의|사업시행계획인가를 신청하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정비구역등의 직권해제	위임함	STRUCTURE	시ㆍ도조례	제21조 ①		제1호 및 제2호에 따른 구체적인 기준 등에 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제21조제2항	준용함	STRUCTURE	제20조제3항부터 제5항까지 및 제7항	제21조제2항		제1항에 따른 정비구역등의 해제의 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+정비구역의 지정권자	허용함	ACTION	추진위원회 또는 조합이 사용한 비용의 일부	제21조제3항		제1항에 따라 정비구역등을 해제하여 추진위원회 구성승인 또는 조합설립인가가 취소되는 경우|대통령령으로 정하는 범위|시ㆍ도조례로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정비구역 해제로 인한 추진위원회 구성승인 또는 조합설립인가 취소	조건임	LOGICAL	정비구역의 지정권자의 비용 보조	제21조제3항		제1항에 따른 정비구역등의 해제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+비용 보조의 범위	정함	LOGICAL	대통령령 및 시ㆍ도조례	제21조제3항		대통령령으로 정하는 범위|시ㆍ도조례로 정하는 바	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정비구역의 지정권자	허용함	ACTION	해제된 정비구역등의 주거환경개선구역 지정	제22조제2항		제20조 및 제21조에 따라 정비구역등이 해제된 경우|재개발사업 및 재건축사업을 시행하려는 경우로 한정|제23조제1항제1호의 방법으로 시행하는 주거환경개선구역으로 지정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+주거환경개선구역	정의함	LOGICAL	주거환경개선사업을 시행하는 정비구역	제22조제2항		이 항에서 정의함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+주거환경개선구역	간주함	LOGICAL	제7조에 따른 기본계획	제22조제2항		주거환경개선구역으로 지정된 구역은 제7조에 따른 기본계획에 반영된 것으로 봄	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+주거환경개선사업	구성함	LOGICAL	제24조에 따른 사업시행자가 정비구역에서 정비기반시설 및 공동이용시설을 새로 설치하거나 확대하고 토지등소유자가 스스로 주택을 보전ㆍ정비하거나 개량하는 방법	제23조 ① 1호		정비기반시설 설치 및 확대|공동이용시설 설치 및 확대|토지등소유자의 주택 보전·정비·개량	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+주거환경개선사업	구성함	LOGICAL	제24조에 따른 사업시행자가 제63조에 따라 정비구역의 전부 또는 일부를 수용하여 주택을 건설한 후 토지등소유자에게 우선 공급하거나 대지를 토지등소유자 또는 토지등소유자 외의 자에게 공급하는 방법	제23조 ① 2호		정비구역 전부 또는 일부 수용|주택 건설 후 토지등소유자 우선 공급|대지 공급(토지등소유자 또는 외의 자)	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+주거환경개선사업	구성함	LOGICAL	제24조에 따른 사업시행자가 제69조제2항에 따라 환지로 공급하는 방법	제23조 ① 3호		환지 공급	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+주거환경개선사업	구성함	LOGICAL	제24조에 따른 사업시행자가 정비구역에서 제74조에 따라 인가받은 관리처분계획에 따라 주택 및 부대시설ㆍ복리시설을 건설하여 공급하는 방법	제23조 ① 4호		관리처분계획에 따른 주택 및 부대시설·복리시설 건설 및 공급	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+재개발사업	조건임	LOGICAL	제74조에 따라 인가받은 관리처분계획	제23조제2항		정비구역에서 시행|건축물을 건설하여 공급하는 방법의 전제조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+재개발사업	조건임	LOGICAL	제69조제2항에 따른 환지 공급	제23조제2항		정비구역에서 시행|환지로 공급하는 방법의 전제조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+재개발사업	절차를따름	ACTION	건축물을 건설하여 공급하는 방법	제23조제2항		정비구역 내 시행|제74조에 따라 인가받은 관리처분계획에 근거	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+재개발사업	절차를따름	ACTION	환지로 공급하는 방법	제23조제2항		정비구역 내 시행|제69조제2항에 근거	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공동주택 외 건축물	조건임	LOGICAL	제23조제3항에 따른 건축물 건설 및 공급	제23조제4항		제3항에 따라 건축물을 건설하여 공급하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공동주택 외 건축물	제한함	ACTION	준주거지역 및 상업지역	제23조제4항		「국토의 계획 및 이용에 관한 법률」에 따른 준주거지역 및 상업지역에서만 건설 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공동주택 외 건축물의 연면적	정함	LOGICAL	전체 건축물 연면적의 100분의 30 이하	제23조제4항		연면적 비율 제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+시장ㆍ군수등	권한을가짐	ACTION	주거환경개선사업 직접 시행	제24조제2항		제23조제1항제2호부터 제4호까지의 규정에 따른 방법	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장ㆍ군수등	권한을가짐	ACTION	주거환경개선사업 시행자 지정	제24조제2항		제23조제1항제2호부터 제4호까지의 규정에 따른 방법	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장ㆍ군수등	권한을가짐	ACTION	토지주택공사등을 사업시행자로 지정	제24조제2항제1호가목		제23조제1항제2호부터 제4호까지의 규정에 따른 방법	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장ㆍ군수등	권한을가짐	ACTION	지분 50% 초과 출자 법인을 사업시행자로 지정	제24조제2항제1호나목		국가, 지방자치단체, 토지주택공사등 또는 「공공기관의 운영에 관한 법률」 제4조에 따른 공공기관이 총지분의 100분의 50을 초과하는 출자로 설립한 법인|제23조제1항제2호부터 제4호까지의 규정에 따른 방법	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장ㆍ군수등	권한을가짐	ACTION	제1호에 해당하는 자와 건설업자 또는 등록사업자의 공동시행자 지정	제24조제2항제2호		제23조제1항제2호부터 제4호까지의 규정에 따른 방법|제1호에 해당하는 자와 공동시행|건설업자 또는 등록사업자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+건설업자	적용대상임	SCOPE	제24조제2항제2호가목에 따른 공동시행자	제24조제2항제2호가목		「건설산업기본법」 제9조에 따른 건설업자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+등록사업자	적용대상임	SCOPE	제24조제2항제2호나목에 따른 공동시행자	제24조제2항제2호나목		「주택법」 제7조제1항에 따라 건설업자로 보는 등록사업자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장ㆍ군수등	권한을가짐	ACTION	주거환경개선사업 직접 시행 또는 토지주택공사등을 사업시행자로 지정하여 시행	제24조 ④		천재지변 또는 그 밖의 불가피한 사유로 건축물이 붕괴할 우려가 있는 경우|긴급히 정비사업을 시행할 필요가 있다고 인정하는 경우|제1항 및 제3항에도 불구하고|토지등소유자 및 세입자의 동의 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+시장ㆍ군수등	통보함	REPORT	토지등소유자	제24조 ④		지체 없이|긴급한 정비사업의 시행 사유·방법 및 시기 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제1항 및 제3항	예외로함	LOGICAL	시장ㆍ군수등의 긴급 정비사업 시행	제24조 ④		천재지변, 그 밖의 불가피한 사유로 건축물이 붕괴할 우려가 있는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+재개발사업	허용함	ACTION	조합이 시행하거나 조합이 조합원의 과반수의 동의를 받아 시장ㆍ군수등, 토지주택공사등, 건설업자, 등록사업자 또는 대통령령으로 정하는 요건을 갖춘 자와 공동으로 시행하는 방법	제25조 ① 제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+재개발사업	허용함	ACTION	토지등소유자가 20인 미만인 경우 토지등소유자가 시행하거나 토지등소유자의 과반수의 동의를 받아 시장ㆍ군수등, 토지주택공사등, 건설업자, 등록사업자 또는 대통령령으로 정하는 요건을 갖춘 자와 공동으로 시행하는 방법	제25조 ① 제2호		토지등소유자 20인 미만인 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시장ㆍ군수등	예외로함	LOGICAL	제25조	제26조제1항		재개발사업 및 재건축사업의 공공시행자 지정 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수등	허용함	ACTION	재개발사업 및 재건축사업	제26조제1항		직접 정비사업을 시행하거나|토지주택공사등을 사업시행자로 지정하여 정비사업을 시행하게 할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+재개발사업 및 재건축사업	조건임	LOGICAL	시장ㆍ군수등의 공공시행자 지정	제26조제1항		다음 각 호의 어느 하나에 해당하는 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수등의 공공시행자 지정	조건임	LOGICAL	천재지변, 「재난 및 안전관리 기본법」 제27조 또는 「시설물의 안전 및 유지관리에 관한 특별법」 제23조에 따른 사용제한ㆍ사용금지, 그 밖의 불가피한 사유로 긴급하게 정비사업을 시행할 필요가 있는 경우	제26조제1항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수등의 공공시행자 지정	조건임	LOGICAL	제16조제2항 전단에 따라 고시된 정비계획에서 정한 정비사업시행 예정일부터 2년 이내에 사업시행계획인가를 신청하지 아니하거나 신청 내용이 위법 또는 부당하다고 인정하는 경우	제26조제1항제2호		2년 이내|재건축사업은 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수등의 공공시행자 지정	조건임	LOGICAL	추진위원회가 시장ㆍ군수등의 구성승인을 받은 날부터 3년 이내에 조합설립인가를 신청하지 아니하거나, 조합이 조합설립인가를 받은 날부터 3년 이내에 사업시행계획인가를 신청하지 아니한 경우	제26조제1항제3호		3년 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수등의 공공시행자 지정	조건임	LOGICAL	지방자치단체의 장이 시행하는 「국토의 계획 및 이용에 관한 법률」 제2조제11호에 따른 도시ㆍ군계획사업과 병행하여 정비사업을 시행할 필요가 있는 경우	제26조제1항제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수등의 공공시행자 지정	조건임	LOGICAL	제59조제1항에 따른 순환정비방식으로 정비사업을 시행할 필요가 있는 경우	제26조제1항제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수등의 공공시행자 지정	조건임	LOGICAL	제113조에 따라 사업시행계획인가가 취소된 경우	제26조제1항제6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수등의 공공시행자 지정	조건임	LOGICAL	해당 정비구역의 국ㆍ공유지 면적 또는 국ㆍ공유지와 토지주택공사등이 소유한 토지를 합한 면적이 전체 토지면적의 2분의 1 이상으로서 토지등소유자의 과반수가 시장ㆍ군수등 또는 토지주택공사등을 사업시행자로 지정하는 것에 동의하는 경우	제26조제1항제7호		면적 2분의 1 이상|토지등소유자 과반수 동의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수등의 공공시행자 지정	조건임	LOGICAL	해당 정비구역의 토지면적 2분의 1 이상의 토지소유자와 토지등소유자의 3분의 2 이상에 해당하는 자가 시장ㆍ군수등 또는 토지주택공사등을 사업시행자로 지정할 것을 요청하는 경우	제26조제1항제8호		토지면적 2분의 1 이상|토지등소유자 3분의 2 이상 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+토지등소유자의 정비계획 입안 제안 동의자	간주함	LOGICAL	토지주택공사등의 사업시행자 지정에 동의한 것	제26조제1항제8호		제14조제1항제2호에 따른 입안제안 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+토지주택공사등의 사업시행자 지정 동의 간주	예외로함	LOGICAL	사업시행자의 지정 요청 전에 시장ㆍ군수등 및 제47조에 따른 주민대표회의에 사업시행자의 지정에 대한 반대의 의사표시를 한 토지등소유자	제26조제1항제8호 단서		지정 요청 전 반대 의사표시 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수등	공고함	ACTION	추진위원회의 구성승인 또는 조합설립인가 취소 내용	제26조 제3항		해당 지방자치단체의 공보|고시하여야 한다	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+추진위원회의 구성승인 또는 조합설립인가	간주함	LOGICAL	취소된 것으로 봄	제26조 제3항		제2항에 따라 시장ㆍ군수등이 직접 정비사업을 시행하거나 토지주택공사등을 사업시행자로 지정ㆍ고시한 때|고시일 다음 날	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+토지등소유자로 구성된 자	허용함	ACTION	협약등 체결	제26조제4항		제1항에 따른 사업시행자 지정 이전	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+토지등소유자로 구성된 자	제출함	ACTION	시장ㆍ군수등	제26조제4항		대통령령으로 정하는 절차를 거친 사실에 대한 확인	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+협약등 체결	조건임	LOGICAL	대통령령으로 정하는 비율 이상의 토지등소유자의 동의	제26조제4항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+협약등 체결	조건임	LOGICAL	시장ㆍ군수등으로부터 대통령령으로 정하는 절차를 거친 사실을 확인받는 것	제26조제4항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	제26조제4항에 따른 협약등의 체결에 필요한 사항	제26조제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제27조제1항제3호에 따른 토지등소유자의 동의	절차를따름	ACTION	국토교통부령으로 정하는 동의서에 동의를 받는 방법	제27조제4항		제1항제3호에 따른 동의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+국토교통부령으로 정하는 동의서	구성함	LOGICAL	건설되는 건축물의 설계의 개요	제27조제4항		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+국토교통부령으로 정하는 동의서	구성함	LOGICAL	건축물의 철거 및 새 건축물의 건설에 드는 공사비 등 정비사업에 드는 비용(정비사업비)	제27조제4항		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+국토교통부령으로 정하는 동의서	구성함	LOGICAL	정비사업비의 분담기준(신탁업자에게 지급하는 신탁보수 등의 부담에 관한 사항 포함)	제27조제4항		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+국토교통부령으로 정하는 동의서	구성함	LOGICAL	사업 완료 후 소유권의 귀속	제27조제4항		제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+국토교통부령으로 정하는 동의서	구성함	LOGICAL	정비사업의 시행방법 등에 필요한 시행규정	제27조제4항		제5호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+국토교통부령으로 정하는 동의서	구성함	LOGICAL	신탁계약의 내용	제27조제4항		제6호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수등	간주함	LOGICAL	추진위원회의 구성승인 또는 조합설립인가의 취소	제27조 제5항		제2항에 따라 지정개발자를 사업시행자로 지정·고시한 때|고시일 다음 날	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장ㆍ군수등	공고함	ACTION	추진위원회의 구성승인 또는 조합설립인가의 취소 내용	제27조 제5항		해당 지방자치단체의 공보	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부장관	요구함	ACTION	표준 계약서 및 표준 시행규정의 사용	제27조제6항		공정한 계약의 체결을 위하여|대통령령으로 정하는 바에 따라|사용을 권장할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국토교통부장관	구성함	LOGICAL	표준 계약서 및 표준 시행규정	제27조제6항		대통령령으로 정하는 바에 따라 마련함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+표준 계약서 및 표준 시행규정	조건임	LOGICAL	신탁업자와 토지등소유자 상호 간의 공정한 계약의 체결	제27조제6항		공정한 계약 체결을 위한 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	제27조제7항에 따른 공개모집 및 협약등의 체결에 필요한 사항	제27조제8항		제7항에 따른 공개모집 및 협약등의 체결에 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+시장ㆍ군수등	허용함	ACTION	정비사업	제28조 ①		해당 조합 또는 토지등소유자를 대신하여 직접 시행|토지주택공사등 또는 지정개발자에게 대신하여 시행하게 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시장ㆍ군수등	조건임	LOGICAL	장기간 정비사업이 지연되거나 권리관계에 관한 분쟁 등으로 해당 조합 또는 토지등소유자가 시행하는 정비사업을 계속 추진하기 어렵다고 인정하는 경우	제28조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시장ㆍ군수등	조건임	LOGICAL	토지등소유자(조합을 설립한 경우에는 조합원을 말함)의 과반수 동의로 요청하는 경우	제28조 ① 2호		토지등소유자 또는 조합원의 과반수 동의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시장·군수등, 토지주택공사등 또는 지정개발자	권한을가짐	ACTION	사업시행자에게 귀속될 대지 또는 건축물	제28조 제2항		사업시행자에게 청구할 수 있는 보수 또는 비용의 상환에 대한 권리로써 압류 가능|사업대행자(시장·군수등, 토지주택공사등 또는 지정개발자)의 권한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+사업시행자에게 청구할 수 있는 보수 또는 비용의 상환에 대한 권리	조건임	LOGICAL	대지 또는 건축물의 압류	제28조 제2항		압류의 전제조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	사업대행의 개시결정, 그 결정의 고시 및 효과, 사업대행자의 업무집행, 사업대행의 완료와 그 고시 등에 필요한 사항	제28조제3항		제28조제1항에 따른 정비사업 대행 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국토교통부장관	정함	LOGICAL	계약의 방법 및 절차 등에 필요한 사항	제29조제3항		제1항 및 제2항에 따라 계약을 체결하는 경우|고시함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부장관	공고함	ACTION	계약의 방법 및 절차 등에 필요한 사항	제29조제3항		제1항 및 제2항에 따라 계약을 체결하는 경우|고시함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국토교통부령	정함	LOGICAL	제29조제8항에 따른 합동설명회의 개최 방법이나 시기 등	제29조제9항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+재개발사업ㆍ재건축사업의 사업시행자	제외함	LOGICAL	시장ㆍ군수등 또는 토지주택공사등이 단독 또는 공동으로 정비사업을 시행하는 경우	제29조의2 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+재개발사업ㆍ재건축사업의 사업시행자	제출함	ACTION	제114조에 따른 정비사업 지원기구	제29조의2 ①		시공자와 계약 체결 후|공사비 검증 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사비 검증 요청 조건	조건임	LOGICAL	토지등소유자 또는 조합원 5분의 1 이상이 사업시행자에게 검증 의뢰를 요청하는 경우	제29조의2 ① 1호		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사비 검증 요청 조건	조건임	LOGICAL	공사비의 증액 비율이 다음 각 목의 어느 하나에 해당하는 경우	제29조의2 ① 2호		당초 계약금액 대비 누적 증액 규모의 비율(생산자물가상승률 제외)	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사비 증액 비율 조건(사업시행계획인가 이전 시공자 선정)	조건임	LOGICAL	100분의 10 이상	제29조의2 ① 2호 가목		사업시행계획인가 이전에 시공자를 선정한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사비 증액 비율 조건(사업시행계획인가 이후 시공자 선정)	조건임	LOGICAL	100분의 5 이상	제29조의2 ① 2호 나목		사업시행계획인가 이후에 시공자를 선정한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사비 검증 요청 조건	조건임	LOGICAL	제1호 또는 제2호에 따른 공사비 검증 완료 이후 공사비 증액 비율이 100분의 3 이상인 경우	제29조의2 ① 3호		검증 당시 계약금액 대비 누적 증액 규모의 비율(생산자물가상승률 제외)	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국토교통부장관	공고함	ACTION	공사비 검증의 방법 및 절차, 검증 수수료, 그 밖에 필요한 사항	제29조의2제2항		제1항에 따른 공사비 검증	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국토교통부장관	정함	LOGICAL	임대사업자의 선정절차 등에 필요한 사항	제30조 제2항		고시할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+임대사업자의 선정절차 등에 필요한 사항	참조함	STRUCTURE	제30조 제1항	제30조 제2항		제1항에 따른 임대사업자의 선정절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+추진위원회	구성함	ACTION	정비구역으로 지정ㆍ고시된 지역	제31조제2항제1호		제16조에 따라 정비구역으로 지정ㆍ고시된 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+추진위원회	구성함	ACTION	정비구역으로 지정ㆍ고시되지 아니한 지역	제31조제2항제2호		제16조에 따라 정비구역으로 지정ㆍ고시되지 아니한 지역 중 다음 각 목에 해당하는 지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+추진위원회	구성함	ACTION	기본계획을 수립하지 아니한 지역 또는 기본계획의 특정 사항이 생략된 지역	제31조제2항제2호가목		제4조제1항 단서에 따라 기본계획을 수립하지 아니한 지역|제5조제2항에 따라 기본계획에 제5조제1항제9호 및 제10호의 사항을 생략한 지역|대통령령으로 정하는 지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+추진위원회	구성함	ACTION	정비예정구역이 설정된 지역	제31조제2항제2호나목		기본계획에 제5조제1항제9호에 따른 정비예정구역이 설정된 지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+추진위원회	구성함	ACTION	정비계획의 입안이 결정된 지역	제31조제2항제2호다목		제13조의2에 따른 입안 요청에 따라 정비계획의 입안을 결정한 지역|제14조에 따른 입안 제안에 따라 정비계획의 입안을 결정한 지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+추진위원회	구성함	ACTION	정비계획의 입안을 위하여 주민에게 공람한 지역	제31조제2항제2호라목		제15조에 따라 정비계획의 입안을 위하여 주민에게 공람한 지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+추진위원회 동의자	간주함	LOGICAL	조합의 설립에 대한 동의	제31조제3항		제31조제1항에 따라 추진위원회의 구성에 동의한 토지등소유자|제35조제1항부터 제5항까지의 규정에 따른 조합의 설립	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+조합설립인가를 신청하기 전 시장·군수등 및 추진위원회에 조합설립에 대한 반대의 의사표시를 한 추진위원회 동의자	제외함	LOGICAL	조합의 설립에 대한 동의 간주	제31조제3항		조합설립인가를 신청하기 전|시장·군수등 및 추진위원회에 반대의 의사표시를 한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+승인받은 조합설립추진위원회	간주함	LOGICAL	기존 추진위원회의 업무와 관련된 권리ㆍ의무	제31조 제5항		제4항에 따른 승인이 있는 경우|포괄승계	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제1항 및 제4항에 따른 토지등소유자의 동의를 받으려는 자	절차를따름	ACTION	대통령령으로 정하는 방법 및 절차	제31조 제6항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제1항 및 제4항에 따른 토지등소유자의 동의를 받으려는 자	요구함	ACTION	제3항의 내용 설명 및 고지	제31조 제6항		동의를 받기 전	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+추진위원회	수행함	ACTION	정비사업전문관리업자의 선정 및 변경	제32조 ① 1호		제102조에 따른 정비사업전문관리업자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+추진위원회	수행함	ACTION	설계자의 선정 및 변경	제32조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+추진위원회	수행함	ACTION	개략적인 정비사업 시행계획서의 작성	제32조 ① 3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+추진위원회	수행함	ACTION	조합설립인가를 받기 위한 준비업무	제32조 ① 4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+추진위원회	수행함	ACTION	조합설립을 추진하기 위하여 대통령령으로 정하는 업무	제32조 ① 5호		대통령령으로 정하는 업무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+추진위원회	구성함	LOGICAL	추진위원장	제33조 ①		추진위원회를 대표함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+추진위원회	구성함	LOGICAL	감사	제33조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+추진위원의 교체ㆍ해임 절차 등	절차를따름	ACTION	제34조제1항에 따른 운영규정	제33조제4항		제33조제3항에 따른 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+추진위원	준용함	STRUCTURE	제43조제1항부터 제3항까지	제33조제5항		결격사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+추진위원회	간주함	LOGICAL	조합	제33조제5항		의제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+추진위원	간주함	LOGICAL	조합임원	제33조제5항		의제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제31조에 따른 추진위원회 승인권자	간주함	LOGICAL	제35조에 따른 조합설립 인가권자	제33조제5항		의제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+국토교통부장관	공고함	ACTION	추진위원회의 운영규정	제34조 ①		추진위원회의 공정한 운영을 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+추진위원회의 운영규정	구성함	LOGICAL	추진위원의 선임방법 및 변경	제34조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+추진위원회의 운영규정	구성함	LOGICAL	추진위원의 권리ㆍ의무	제34조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+추진위원회의 운영규정	구성함	LOGICAL	추진위원회의 업무범위	제34조 ① 3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+추진위원회의 운영규정	구성함	LOGICAL	추진위원회의 운영방법	제34조 ① 4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+추진위원회의 운영규정	구성함	LOGICAL	토지등소유자의 운영경비 납부	제34조 ① 5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+추진위원회의 운영규정	구성함	LOGICAL	추진위원회 운영자금의 차입	제34조 ① 6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+추진위원회의 운영규정	구성함	LOGICAL	그 밖에 추진위원회의 운영에 필요한 사항으로서 대통령령으로 정하는 사항	제34조 ① 7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+대통령령	정함	LOGICAL	추진위원회의 운영에 필요한 사항	제34조제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시장ㆍ군수등, 토지주택공사등 또는 지정개발자가 아닌 자	요구함	ACTION	토지등소유자로 구성된 조합	제35조 제1항		정비사업을 시행하려는 경우|조합을 설립하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제35조 제1항 본문	예외로함	LOGICAL	토지등소유자가 제25조제1항제2호에 따라 재개발사업을 시행하려는 경우	제35조 제1항		재개발사업을 시행하려는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	제35조제2항부터 제5항까지의 규정에 따른 토지등소유자에 대한 동의의 대상 및 절차, 조합설립 신청 및 인가 절차, 인가받은 사항의 변경 등에 필요한 사항	제35조제9항		제2항부터 제5항까지의 규정 참조|토지등소유자 관련	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	제37조제1항에 따른 토지등소유자의 동의서 재사용의 요건, 방법 및 절차	제37조제3항		정비사업의 내용 및 정비계획의 변경범위 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3

@@ -1,0 +1,417 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+지방공기업	준수함	ACTION	기업의 경제성과 공공복리 증대	제3조①		항상|운영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체	준수함	ACTION	민간경제 위축·경제질서 해침·환경 훼손 방지	제3조②		지방공기업을 설치·설립 또는 경영할 때|노력하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방공기업에 관한 법령, 조례, 규칙, 그 밖의 규정	준수함	ACTION	제3조에 따른 지방공기업의 경영 기본원칙	제4조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체	정함	LOGICAL	지방직영기업의 설치ㆍ운영의 기본사항	제5조		조례로 정함|지방직영기업을 설치ㆍ경영하려는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방공기업법	우선함	LOGICAL	지방직영기업에 대한 규정	제6조		이 법에서 규정한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방직영기업	준수함	ACTION	「지방자치법」, 「지방재정법」, 그 밖의 관계 법령	제6조		지방공기업법에서 규정한 사항을 제외한 나머지 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+관리자	준수함	ACTION	지방직영기업의 업무 관리·집행	제8조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+결산을 의회의 승인에 부치는 사항	제외함	LOGICAL	관리자의 지방직영기업 업무 관리·집행	제8조		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+법령에 특별한 규정이 있는 경우	예외로함	LOGICAL	관리자의 지방직영기업 업무 관리·집행 제외 규정	제8조		단서 조항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+의회의 의결이 필요한 사항으로서 그 의안을 의회에 제출하는 사항	제외함	LOGICAL	관리자의 지방직영기업 업무 관리·집행 권한	제8조		관리자의 업무 범위에서 제외됨	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+법령의 특별한 규정	예외로함	LOGICAL	관리자의 지방직영기업 업무 관리·집행 권한	제8조		법령에 특별한 규정이 있는 경우 관리자의 권한 범위가 달라질 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+관리자	준수함	ACTION	지방직영기업의 업무 관리ㆍ집행	제8조		제1호부터 제3호까지의 사항을 제외함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방자치법 제156조제2항에 따른 과태료를 부과하는 사항	제외함	LOGICAL	관리자의 지방직영기업 업무 관리ㆍ집행 권한	제8조		제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+법령에 특별한 규정이 있는 경우	예외로함	LOGICAL	관리자의 지방직영기업 업무 관리ㆍ집행 제한	제8조		다만	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+관리자	준수함	ACTION	제8조	제9조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+관리자	작성함	ACTION	지방직영기업에 관한 조례안 및 규칙안	제9조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+관리자	제출함	ACTION	지방자치단체의 장	제9조		지방직영기업에 관한 조례안 및 규칙안 제출	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+관리자	작성함	ACTION	지방직영기업의 사업운영계획 및 예산안	제9조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+관리자	작성함	ACTION	결산	제9조제3호		제8조에 따른 주요 업무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+관리자	근거함	STRUCTURE	제8조	제9조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관리자	요구함	ACTION	지방직영기업의 자산 취득·관리·처분	제9조		주요 업무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제9조의 관리자	근거함	STRUCTURE	제8조	제9조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제9조의 관리자	준수함	ACTION	계약을 체결하는 사항	제9조		주요 업무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+관리자	절차를따름	ACTION	제8조	제9조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+관리자	징수함	ACTION	요금, 사용료 또는 수수료	제9조		관리자의 주요 업무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+관리자	보존함	ACTION	증명서 및 공문서류	제9조		주요 업무 중 하나	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+관리자의 주요 업무	구성함	LOGICAL	지방직영기업의 조직 및 인사 운영에 관한 사항	제9조		제10호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+관리자의 주요 업무	구성함	LOGICAL	법령이나 해당 지방자치단체의 조례 또는 규칙에 따라 관리자의 권한에 속하는 사항	제9조		기타 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+관리자	요구함	ACTION	지방직영기업의 조직 및 인사 운영에 관한 사항	제9조		담당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지방직영기업의 중장기경영관리계획	구성함	LOGICAL	5회계연도 이상의 중장기 경영목표	제9조의2②		5회계연도 이상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방직영기업의 중장기경영관리계획	구성함	LOGICAL	사업계획 및 재정운용방안	제9조의2②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방직영기업의 중장기경영관리계획	구성함	LOGICAL	경영적자의 증감에 대한 전망과 그 근거 및 개선계획, 요금 적정화 계획 등이 포함된 경영관리계획	제9조의2②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방직영기업의 중장기경영관리계획	구성함	LOGICAL	전년도 중장기경영관리계획 대비 변동사항, 변동요인 및 관리계획 등에 대한 평가ㆍ분석	제9조의2②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방직영기업의 중장기경영관리계획	구성함	LOGICAL	그 밖에 지방직영기업의 경영과 관련된 사항으로서 대통령령으로 정하는 사항	제9조의2②		대통령령으로 정하는 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+관리자	허용함	ACTION	기업관리규정	제11조		법령, 조례 또는 규칙에 위반되지 아니하는 범위|지방직영기업 업무에 관하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+기업관리규정	조건임	LOGICAL	법령, 조례 또는 규칙	제11조		위반되지 아니하는 범위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방직영기업의 특별회계	허용함	ACTION	지방자치단체의 일반회계 또는 다른 특별회계	제14조②		재해복구 또는 그 밖의 특별한 사유로 인하여 필요한 경우|예산에서 정하는 바에 따라|재정적 지원을 받을 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지방직영기업의 사업연도	준수함	ACTION	지방자치단체의 일반회계의 회계연도	제15조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방직영기업의 특별회계	구성함	LOGICAL	경영 성과 및 재무 상태의 명확화	제16조①		목적: 경영 성과 및 재무 상태를 명확히 하기 위함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지방직영기업의 특별회계	준수함	ACTION	회계거래	제16조①		회계거래: 재산의 증감 및 변동|기준: 발생 사실에 따라 회계처리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+회계거래	정의함	LOGICAL	재산의 증감 및 변동	제16조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지방직영기업	준수함	ACTION	대통령령으로 정하는 회계연도 소속 구분 방식	제16조②		회계거래|회계연도 소속 구분	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방직영기업의 회계거래	정함	LOGICAL	회계연도 소속 구분	제16조②		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방직영기업의 특별회계	구성함	LOGICAL	자산, 부채 및 자본 계정	제16조제3항		대차대조표 계정|설정하여 회계처리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방직영기업의 특별회계	구성함	LOGICAL	수익 및 비용 계정	제16조제3항		손익계산서 계정|설정하여 회계처리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방직영기업의 특별회계	허용함	ACTION	보조 계정	제16조⑤		대통령령으로 정하는	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방자치단체의 일반회계나 다른 특별회계	허용함	ACTION	지방직영기업의 특별회계	제17조①		필요한 출자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방직영기업의 특별회계	허용함	ACTION	지방자치단체의 일반회계	제17조제3항		전년도 이익금의 일부|재해복구|사회간접자본시설의 건설|대통령령으로 정하는 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+재해복구, 사회간접자본시설의 건설, 그 밖에 대통령령으로 정하는 사유	조건임	LOGICAL	지방직영기업의 특별회계의 전년도 이익금 일부의 일반회계 전출	제17조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방직영기업의 특별회계의 전년도 이익금 일부의 일반회계 전출	조건임	LOGICAL	제2조제1항제7호 또는 제8호의 사업을 하는 지방직영기업	제17조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방자치단체	허용함	ACTION	지방채 발행	제19조①		해당 지방직영기업의 특별회계의 부담으로|경상적인 운전자금 충당|회전기금의 재원 충당|건설비 또는 개량비 충당|유사사업의 매수 자금	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+지방채 발행	조건임	LOGICAL	경상적인 운전자금 충당	제19조①		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+지방채 발행	조건임	LOGICAL	회전기금의 재원 충당	제19조①		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+지방채 발행	조건임	LOGICAL	건설비 또는 개량비 충당 또는 유사사업의 매수 자금	제19조①		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+조례로 정하는 자	요구함	ACTION	지역개발채권	제19조③		매입 의무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+지방자치단체로부터 면허ㆍ허가ㆍ인가를 받는 자 또는 지방자치단체에 등록을 신청하거나 신고하는 자	조건임	LOGICAL	조례로 정하는 자	제19조③		제19조③제1호에 해당하는 자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+지방자치단체 또는 지방자치단체가 자본금 전액을 출자ㆍ출연한 법인과 건설공사 도급계약을 체결하는 자	조건임	LOGICAL	조례로 정하는 자	제19조③		제19조③제2호에 해당하는 자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+지방자치단체 또는 지방자치단체가 자본금 전액을 출자ㆍ출연한 법인과 용역 계약 또는 물품 구매ㆍ수리ㆍ제조 계약을 체결하는 자	조건임	LOGICAL	조례로 정하는 자	제19조③		제19조③제3호에 해당하는 자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+지방자치단체로부터 면허ㆍ허가ㆍ인가를 받는 자 또는 지방자치단체에 등록을 신청하거나 신고하는 자 중 조례로 정하는 자	요구함	ACTION	지역개발채권	제19조③		매입 의무|제19조③제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+지방자치단체 또는 지방자치단체가 자본금 전액을 출자ㆍ출연한 법인과 건설공사 도급계약을 체결하는 자 중 조례로 정하는 자	요구함	ACTION	지역개발채권	제19조③		매입 의무|제19조③제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+지방자치단체 또는 지방자치단체가 자본금 전액을 출자ㆍ출연한 법인과 용역 계약 또는 물품 구매ㆍ수리ㆍ제조 계약을 체결하는 자 중 조례로 정하는 자	요구함	ACTION	지역개발채권	제19조③		매입 의무|제19조③제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+시ㆍ도 또는 특례시	정함	LOGICAL	지역개발채권의 매입 절차, 매입 대상별 금액, 채권등록 방법, 이율 및 상환, 그 밖에 필요한 사항	제19조④		조례로 정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+관리자	허용함	ACTION	지방직영기업의 특별회계 부담 일시차입	제20조①		예산 내의 지출을 하는 경우|현금이 부족할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제20조제1항에 따른 일시차입금	준수함	ACTION	해당 연도 내 상환 의무	제20조②		해당 연도 내 상환	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제20조제1항에 따른 일시차입금	정함	LOGICAL	상환 시기	제20조②		해당 연도	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방직영기업	허용함	ACTION	대금의 전부 또는 일부를 미리 받는 행위	제20조의2		대통령령으로 정하는 바에 따라|재산을 분양받으려는 자|시설을 이용하려는 자|용역을 제공받으려는 자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제21조(원가계산)	정함	LOGICAL	사업의 능률적 추진, 경영 관리 및 요금 결정의 기초	제21조		원가계산의 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대통령령	정함	LOGICAL	기능별ㆍ급부별 원가계산 방법	제21조		원가계산의 방식	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+지방직영기업의 특별회계	준수함	ACTION	대통령령으로 정하는 바에 따른 기능별ㆍ급부별 원가계산	제21조		기능별ㆍ급부별 원가계산 수행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+지방자치단체	허용함	ACTION	지방직영기업의 급부에 대한 요금	제22조①		조례로 정하는 바에 따라|징수할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방공기업법 제22조제1항에 따른 요금	조건임	LOGICAL	적정성	제22조②		요금은 적정하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방공기업법 제22조제1항에 따른 요금	조건임	LOGICAL	지역 간 요금수준의 형평	제22조②		지역 간 요금수준의 형평을 도모하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방공기업법 제22조제1항에 따른 요금	조건임	LOGICAL	급부의 원가 보상 및 기업의 계속성 유지	제22조②		급부의 원가를 보상할 것|기업으로서의 계속성을 유지할 수 있도록 결정할 것	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방공기업법 요금 및 연체금의 징수	절차를따름	ACTION	지방세 징수 및 체납처분의 예	제22조⑤		요금 및 연체금 징수	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방직영기업	요구함	ACTION	경비의 예산 계상	제23조①		합리적인 원가기준에 따라|경비를 산정하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관리자	허용함	ACTION	사업량의 증가로 인한 수입 증가분에 상당한 금액	제27조		사업량이 증가하여 경비가 부족하게 된 경우|수입 증가분과 관련된 업무의 직접비로 사용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관리자	보고함	REPORT	지방자치단체의 장 및 의회	제27조		수입 증가분을 직접비에 사용한 사실	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관리자	준수함	ACTION	해당 연도의 예산	제28조①		해당 연도|예산에 따른 업무 집행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+예산통제계정 설정	조건임	LOGICAL	제28조제2항에 따른 예산 집행	제28조제3항		제2항에 따라 예산을 집행할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+예산통제계정 설정	절차를따름	ACTION	대통령령	제28조제3항		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+예산통제계정 설정	정함	LOGICAL	예산통제계정	제28조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+관리자	허용함	ACTION	예산의 전용	제29조		세출예산에서 정한 각 정책사업 내의 예산액 범위|각 단위사업 또는 목의 금액|예산총칙에서 정하는 과목은 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+예산의 전용	제외함	LOGICAL	예산총칙에서 정하는 과목	제29조		세출예산 내 정책사업 범위 내에서만 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+매 사업연도의 세출예산	금지함	ACTION	다음 연도로의 이월 사용	제30조①		매 사업연도|다음 연도로 이월하여 사용할 수 없음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+세출예산 중 다음 각 호의 어느 하나에 해당하는 경비	허용함	ACTION	다음 회계연도로의 이월 사용	제30조①		다음 회계연도 이월 허용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방직영기업의 시설 건설 또는 개량에 필요한 경비 중 해당 연도에 지출원인행위를 하지 아니하고 지방자치단체의 장의 승인을 받은 경비	구성함	LOGICAL	세출예산 중 다음 각 호의 어느 하나에 해당하는 경비	제30조①		지방자치단체의 장의 승인 필요|해당 연도 내 지출원인행위 미발생	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+해당 연도에 지출원인행위를 하고도 부득이한 사유로 그 연도에 집행하지 못한 경비와 지출원인행위를 하지 아니한 그 부대경비	구성함	LOGICAL	세출예산 중 다음 각 호의 어느 하나에 해당하는 경비	제30조①		부득이한 사유로 인한 미집행|지출원인행위 미발생 부대경비 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방공기업법 제30조 제3항	제외함	LOGICAL	예산의 이월	제30조③		삭제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+이월하는 과목별 금액	간주함	LOGICAL	이월예산으로 배정된 것	제30조제5항		제30조제1항에 따라|제30조제4항에 따라|예산을 이월할 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+관리자	허용함	ACTION	발생된 경비의 계상	제32조①		현금을 수반하지 아니하는 경비|예산 없이|제23조제1항에도 불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	제32조제1항에 따른 현금 지출을 수반하지 아니하는 경비의 범위	제32조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+관리자	수행함	ACTION	지방직영기업의 업무에 관한 출납	제33조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+관리자	허용함	ACTION	지정금융회사에 의한 현금출납사무 일부 수행	제33조①		지방직영기업 업무의 관리·집행에 필요한 경우|지방자치단체의 장의 승인을 받아|관리자가 지정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지정금융회사	수행함	ACTION	현금출납사무의 일부	제33조①		지방자치단체의 장의 승인을 득한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지정금융회사	정의함	LOGICAL	금융회사등	제33조①		「은행법」에 따른 은행|그 밖의 법률에 따라 금융업무를 수행하는 기관으로서 대통령령으로 정하는 기관	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방자치단체의 장	권한을가짐	ACTION	지정금융회사 지정에 대한 승인	제33조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방자치단체의 장	공고함	ACTION	금융회사등의 지정 승인 사실	제33조③		제1항 단서에 따라 금융회사등의 지정을 승인하였을 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관리자	점검함	ACTION	지정금융회사가 취급하는 현금의 출납 상황	제33조④		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관리자	요구함	ACTION	지정금융회사	제33조④		필요한 경우|시정조치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관리자	구성함	LOGICAL	지방직영기업의 회계업무	제34조①		회계업무 총괄	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+관리자	허용함	ACTION	기업출납원, 현금취급원, 그 밖에 대통령령으로 정하는 회계관계공무원	제34조②		회계사무를 처리하기 위하여 필요한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+행정안전부장관	허용함	ACTION	예산ㆍ회계 정보처리장치의 개발 및 운영	제34조의2		지방직영기업의 예산ㆍ회계 업무의 효율적 관리 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+관리자	준수함	ACTION	결산	제35조①		매 사업연도의 말일을 기준으로|모든 장부를 마감하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+관리자	요구함	ACTION	장부 마감	제35조①		매 사업연도의 말일을 기준으로	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방자치단체의 장	구성함	ACTION	회계감사인선임위원회	제35조의2①		회계감사인을 선임하기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+회계감사인선임위원회의 구성ㆍ운영에 관한 사항	정함	LOGICAL	지방자치단체의 규칙	제35조의2②		제35조의2제1항에 따른 회계감사인선임위원회	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+회계감사인의 자격 제한, 회계감사인 선임 시 문서로 정할 사항 및 회계감사인의 권한	준용함	STRUCTURE	「주식회사 등의 외부감사에 관한 법률」 제9조제3항부터 제6항까지, 제10조제5항 및 제21조제1항	제35조의2③		용어의 특례 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+"「주식회사 등의 외부감사에 관한 법률」 상의 ""감사인"""	정의함	LOGICAL	"지방공기업법 상의 ""회계감사인"""	제35조의2③		용어의 해석 특례	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+"「주식회사 등의 외부감사에 관한 법률」 상의 ""회사"""	정의함	LOGICAL	"지방공기업법 상의 ""지방직영기업"""	제35조의2③		용어의 해석 특례	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+"「주식회사 등의 외부감사에 관한 법률」 상의 ""감사인선임위원회"""	정의함	LOGICAL	"지방공기업법 상의 ""회계감사인선임위원회"""	제35조의2③		용어의 해석 특례	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+관리자	구성함	LOGICAL	시산표, 자금운용보고서 및 해당 기업의 회계처리 상황을 명확히 하는 데에 필요한 서류	제36조		매월 말일 기준|작성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제37조제1항의 이익적립금	제한함	ACTION	결손금을 보전하는 목적 외의 사용	제37조제2항		결손금 보전 목적 외 사용 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제37조제1항의 감채적립금	제한함	ACTION	지방채를 상환하는 목적 외의 사용	제37조제3항		지방채 상환 목적 외 사용 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제37조제1항의 건설개량적립금	제한함	ACTION	건설개량 목적 외의 용도	제37조④		건설개량 목적 외 사용 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+건설개량 목적 외의 용도	제외함	LOGICAL	제37조제1항의 건설개량적립금	제37조④		건설개량 목적 외 사용 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+자본잉여금	제한함	ACTION	자본잉여금의 처분	제37조⑥		대통령령으로 정하는 경우 외에는 처분 불가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+자본잉여금의 처분	조건임	LOGICAL	대통령령으로 정하는 경우	제37조⑥		대통령령으로 정하는 경우에만 처분 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방직영기업	조건임	LOGICAL	해당 사업연도 손실 발생 및 전 사업연도 이월 이익금 존재	제38조		해당 사업연도에 손실이 생긴 경우|전 사업연도로부터 이월된 이익금이 있는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방직영기업	요구함	ACTION	이익금을 통한 결손금 보전	제38조		이익금이 있는 경우 그 이익금으로 결손금을 보전함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+이익금으로 보전하지 못한 결손금	절차를따름	ACTION	대통령령	제38조		대통령령으로 정하는 바에 따라 이월	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+이익금으로 보전하지 못한 결손금	정함	LOGICAL	이월	제38조		대통령령으로 정하는 바에 따라 이월함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방직영기업	허용함	ACTION	회전기금	제39조①		사업을 능률적으로 운영하기 위하여|필요한 경우|조례로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+회전기금	정의함	LOGICAL	지방직영기업의 사업 능률적 운영을 위한 기금	제39조①		조례로 정하는 바에 따라 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+회전기금	구성함	LOGICAL	지방직영기업의 특별회계 예산	제39조②		특별회계의 예산에서 정하는 바에 따라 조성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제39조제1항의 회전기금	절차를따름	ACTION	조례	제39조③		조례로 정하는 바에 따라 운용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+사업예산 및 자본예산	제외함	LOGICAL	제39조제1항의 회전기금	제39조③		회전기금 운용 시 적용 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방직영기업	요구함	ACTION	중요한 자산의 취득 및 처분에 관한 예산 계상	제40조①		대통령령으로 정하는 중요한 자산	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+지방직영기업	절차를따름	ACTION	지방의회의 의결	제40조①		대통령령으로 정하는 중요한 자산의 취득 및 처분 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제40조제1항에 따른 지방직영기업의 중요 자산 취득ㆍ처분에 대한 의회의 의결	간주함	LOGICAL	「공유재산 및 물품 관리법」 제10조의2제1항 및 「지방자치법」 제47조제1항제6호에 따른 의회의 의결	제40조제2항		제40조제1항에 따라 의회의 의결을 받았을 때|개정 2021.1.12|개정 2025.4.1	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+지방직영기업이 소유ㆍ관리하는 공유재산 및 물품과 해당 기업이 보유하는 채권, 유가증권 및 현금	정의함	LOGICAL	기업자산	제41조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+기업자산의 관리ㆍ운영에 관한 사항	위임함	STRUCTURE	대통령령	제41조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+관리자	공고함	ACTION	매매, 대차, 도급, 그 밖의 계약	제42조		대통령령으로 정하는 바에 따라|일반경쟁에 부침	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지명경쟁 또는 수의계약	허용함	ACTION	관리자의 매매, 대차, 도급, 그 밖의 계약	제42조		대통령령으로 정하는 바에 따라|예외적 허용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	지방직영기업의 재무에 관한 사항	제43조		이 절에서 규정한 사항 외의 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+조합이 경영하는 지방직영기업	예외로함	LOGICAL	제7조제1항(관리자 임명 규정)	제45조①		제7조제1항에도 불구하고|관리자를 두지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+조합장	권한을가짐	ACTION	지방직영기업 관리자의 권한	제45조①		조합이 경영하는 지방직영기업에 대하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+관계 지방자치단체의 장	요구함	ACTION	조합장	제45조②		공동으로 임명	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+조합장의 자격 및 임기	준용함	STRUCTURE	제7조제2항	제45조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+행정안전부장관	공시함	ACTION	지방직영기업이 공시하는 사항 중 주요 사항	제46조③		표준화|통합하여 공시|통합공시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+통합공시	정의함	LOGICAL	행정안전부장관이 지방직영기업이 공시하는 사항 중 주요 사항을 표준화하고 이를 통합하여 공시하는 것	제46조③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제46조③	참조함	STRUCTURE	제46조②	제46조③		지방직영기업이 공시하는 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+행정안전부장관	요구함	ACTION	지방직영기업	제46조④		통합공시를 하기 위하여|필요한 자료의 제출 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방직영기업	준수함	ACTION	행정안전부장관의 자료 제출 요청	제46조④		특별한 사정이 없으면|요청에 따라야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	통합공시의 기준과 방법 등에 관한 필요한 사항	제46조⑥		통합공시의 기준과 방법	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+행정안전부장관	절차를따름	ACTION	주무부장관	제47조②		제47조제1항에 따라 조정을 하려는 경우|협의하여야 한다	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+관리자 또는 그 대리자 또는 분임자	책임이있음	SANCTION	변상책임	제48조②		선량한 관리자로서의 주의를 게을리하여|보관하는 현금 또는 물품이 없어지거나 훼손되었을 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+변상책임	조건임	LOGICAL	선량한 관리자로서의 주의를 게을리함	제48조②		현금 또는 물품의 분실·훼손	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+변상책임	조건임	LOGICAL	현금 또는 물품의 분실·훼손	제48조②		보관 중인 현금 또는 물품이 없어지거나 훼손됨	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방자치단체	정함	LOGICAL	공사의 설립, 업무 및 운영에 관한 기본적인 사항	제49조②		공사를 설립하는 경우|조례로	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방자치단체	점검함	ACTION	지방공기업으로서의 타당성	제49조③		공사를 설립하는 경우|대통령령으로 정하는 바에 따라|주민복리 및 지역경제에 미치는 효과|사업성 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체	공시함	ACTION	지방공기업으로서의 타당성 검토 결과	제49조③		공사를 설립하는 경우|대통령령으로 정하는 바에 따라|미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체	허용함	ACTION	다른 지방자치단체와 공동으로 공사를 설립함	제50조①		상호 규약을 정하여|다른 지방자치단체와 공동으로	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지방공기업법 제50조 제2항	제외함	LOGICAL	지방공기업법 제50조 제2항의 규정	제50조②		삭제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제50조제1항의 규약	구성함	LOGICAL	공사의 명칭	제50조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조제1항의 규약	구성함	LOGICAL	사무소의 위치	제50조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조제1항의 규약	구성함	LOGICAL	설립 지방자치단체	제50조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조제1항의 규약	구성함	LOGICAL	사업 내용	제50조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조제1항의 규약	구성함	LOGICAL	공동 처리 사항	제50조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조제1항의 규약	구성함	LOGICAL	의결기관 대표자의 선임 방법	제50조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조제1항의 규약	구성함	LOGICAL	출자 방법	제50조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조제1항의 규약	구성함	LOGICAL	그 밖에 필요한 사항	제50조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공사	정의함	LOGICAL	법인	제51조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공사	정함	LOGICAL	공사의 주된 사무소의 위치	제52조①		정관으로 정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	허용함	ACTION	지사 또는 출장소	제52조②		지방자치단체의 장의 승인을 받아	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체의 장	권한을가짐	ACTION	지사 또는 출장소 설치에 대한 승인	제52조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사의 자본금	구성함	LOGICAL	지방자치단체의 출자금	제53조①		전액	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+지방공기업법 제53조 제2항에 따른 공사의 자본금	구성함	LOGICAL	주식	제53조③		주식으로 분할하여 발행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+조례	정함	LOGICAL	주식의 종류, 1주의 금액, 주식 발행의 시기, 발행 주식의 총수, 주금의 납입시기 및 납입방법	제53조③		공사의 자본금 발행 세부 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사가 제2항에 따라 해당 지방자치단체가 설립한 다른 공사로부터 출자를 받거나 제54조에 따라 해당 지방자치단체가 설립한 다른 공사에 출자하는 경우	간주함	LOGICAL	해당 지방자치단체가 출자한 것	제53조④		제53조제2항에 따른 출자|제54조에 따른 출자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	허용함	ACTION	지방자치단체 외의 다른 법인에 대한 출자	제54조①		공사의 사업과 관계되는 사업을 효율적으로 수행하기 위하여|지방자치단체의 장의 승인을 받아	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체의 장	권한을가짐	ACTION	공사의 다른 법인에 대한 출자 승인	제54조①		공사가 다른 법인에 출자하기 위한 전제 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제54조제1항에 따른 출자의 한도	제54조④			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+지방자치단체의 장 또는 지방자치단체의 장이 지정하는 소속 공무원	권한을가짐	ACTION	지방자치단체가 소유하는 주식에 대한 주주권	제55조		주식에 대한 주주권 행사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	구성함	LOGICAL	공사의 정관	제56조①		다음 각 호의 사항을 포함하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	목적	제56조①		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	명칭	제56조①		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	사무소의 소재지	제56조①		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	사업에 관한 사항	제56조①		제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	임직원에 관한 사항	제56조①		제5호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	이사회에 관한 사항	제56조①		제6호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	재무회계에 관한 사항	제56조①		제7호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	공고에 관한 사항	제56조①		제8호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	자본금에 관한 사항	제56조①		제9호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	사채 발행에 관한 사항	제56조①		제10호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	정관 변경에 관한 사항	제56조①		제11호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 정관	구성함	LOGICAL	대통령령으로 정하는 사항	제56조①		제12호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사	준수함	ACTION	제56조제1항 각 호의 사항	제56조제2항		제53조제2항에 따른 공사의 정관	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사	구성함	LOGICAL	제56조제2항 각 호의 사항	제56조제2항		제53조제2항에 따른 공사의 정관|제56조제1항 각 호의 사항 외에 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제56조제2항제1호	정의함	LOGICAL	주식 발행에 관한 사항	제56조제2항		공사의 정관 포함 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제56조제2항제2호	정의함	LOGICAL	주주총회에 관한 사항	제56조제2항		공사의 정관 포함 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사	요구함	ACTION	지방자치단체의 장의 정관 변경 인가	제56조③		정관 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+제50조제1항에 따라 설립된 공사	절차를따름	ACTION	지방자치단체 간의 규약	제56조③		지방자치단체 간의 규약으로 정하는 바에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+공사	절차를따름	ACTION	설립등기	제57조①		주된 사무소의 소재지에서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+설립등기	조건임	LOGICAL	공사의 성립	제57조①		주된 사무소의 소재지에서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	공사의 설립등기 및 그 밖의 등기에 필요한 사항	제57조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제57조의2	구성함	LOGICAL	공사의 해산 사유	제57조의2			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+공사의 임원	구성함	LOGICAL	사장, 이사(상임이사와 비상임이사), 감사	제58조①		임원의 구성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+임원의 수	정함	LOGICAL	정관	제58조①		정관에 의한 결정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+지방자치단체의 장	요구함	ACTION	사장과 감사	제58조제3항		임원추천위원회가 추천한 사람 중에서 임명	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+임원추천위원회	구성함	LOGICAL	사장과 감사의 임명 대상자	제58조제3항		대통령령으로 정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+조례 또는 정관으로 정하는 당연히 감사로 선임되는 사람	제외함	LOGICAL	사장과 감사의 임명 대상	제58조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+임원추천위원회의 추천 절차	예외로함	LOGICAL	지방자치단체의 장의 사장과 감사 임명	제58조제3항		「지방자치법」 제47조의2에 따른 인사청문회 실시 시 생략 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+지방자치단체의 장	권한을가짐	ACTION	사장	제58조⑤		임기 중 해임 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+제78조의2제3항에 의한 경영 개선 명령 불이행	조건임	LOGICAL	지방자치단체의 장의 사장 해임 권한	제58조⑤		정당한 사유 없이 이행하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+관계 법령의 중대하고 명백한 위반	조건임	LOGICAL	지방자치단체의 장의 사장 해임 권한	제58조⑤		업무 수행 중 발생	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+대통령령	정함	LOGICAL	제58조제4항에 따른 사장의 연임 또는 해임의 기준 등	제58조⑥		필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체의 장	요구함	ACTION	사장과의 경영성과계약	제58조의2①		사장을 임명하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제58조의2제1항에 따른 경영성과계약	구성함	LOGICAL	임기 중 사장이 수행하여야 할 경영목표, 권한과 성과에 따른 보상 및 책임	제58조의2제2항		임기 중	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+행정안전부령	정함	LOGICAL	제58조의2제1항 및 제2항에 따른 경영성과계약의 방법 및 절차 등에 관한 사항	제58조의2③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사의 사장, 이사 및 감사	정함	LOGICAL	임기 3년	제59조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방자치단체의 장	허용함	ACTION	임기가 만료된 임원의 직무 수행	제59조①		대통령령으로 정하는 바에 따라|후임자가 임명될 때까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 사장	권한을가짐	ACTION	공사	제59조③		공사를 대표함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사의 사장	수행함	ACTION	공사의 업무	제59조③		업무를 총괄함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사의 사장	책임이있음	SANCTION	공사의 경영성과	제59조③		임기 중	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사의 사장	금지함	ACTION	공사의 이익과 자신의 이익이 상반되는 사항에 대한 공사 대표	제59조④		공사의 이익과 자신의 이익이 상반되는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+감사	권한을가짐	ACTION	공사의 대표권	제59조④		공사의 사장이 공사의 이익과 자신의 이익이 상반되는 사항에 대하여 공사를 대표하지 못하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정관	정함	LOGICAL	공사의 사장, 이사 및 감사의 직무에 필요한 사항	제59조⑤		그 밖에 직무에 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+미성년자	제한함	ACTION	공사의 임원	제60조①		결격사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+「지방공무원법」 제31조 각 호의 어느 하나에 해당하는 사람	제한함	ACTION	공사의 임원	제60조①		결격사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+「지방공무원법」 제31조 각 호의 어느 하나에 해당하는 사람	제한함	ACTION	공사의 직원	제60조①		결격사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제58조제4항 또는 제5항에 따라 해임된 후 3년이 지나지 아니한 사람	제한함	ACTION	공사의 임원	제60조①		해임 후 3년이 지나지 아니한 경우|결격사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+이 법을 위반하여 벌금형을 선고받고 2년이 지나지 아니한 사람	제한함	ACTION	공사의 임원	제60조①		벌금형 선고 후 2년이 지나지 아니한 경우|결격사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공사의 직원	위반함	SANCTION	지방공무원법 제61조제1호	제60조제3항		해당하게 된 경우|임용 당시 해당하였음이 판명된 경우|당연퇴직	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방공무원법 제61조제1호	조건임	LOGICAL	공사의 직원의 당연퇴직	제60조제3항		해당하게 되거나 해당하였음이 판명됨	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제60조제2항 또는 제60조제3항에 따라 퇴직한 임직원의 퇴직 전 관여 행위	정함	LOGICAL	해당 행위의 효력	제60조제4항		제60조제2항 또는 제60조제3항에 따라 퇴직한 경우|퇴직 전 관여한 행위|효력을 잃지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사의 임원 및 직원	금지함	ACTION	영리를 목적으로 하는 업무 종사	제61조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+공사의 임원	제한함	ACTION	다른 직무의 겸직	제61조①		지방자치단체의 장의 허가 필요	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+공사의 직원	제한함	ACTION	다른 직무의 겸직	제61조①		사장의 허가 필요	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+상근이 아닌 임원	예외로함	LOGICAL	공사의 임원 및 직원의 겸직 제한	제61조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+공사	구성함	LOGICAL	이사회	제62조①		공사의 업무에 관한 중요 사항을 의결하기 위함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방공기업 이사회	구성함	LOGICAL	사장 및 이사	제62조②		사장을 포함함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+정관	정함	LOGICAL	이사회의 권한과 운영에 필요한 사항	제62조③		이사회 운영 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공사의 직원	충족함	ACTION	시험성적, 근무성적, 그 밖의 능력의 실증	제63조②		임용 기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공사의 직원	절차를따름	ACTION	시험성적, 근무성적, 그 밖의 능력의 실증에 따른 임용	제63조②		임용 방식	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공사의 사장	정함	LOGICAL	직원의 채용절차와 방법 등에 관한 사항	제63조제3항		사전에 규정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사의 사장	공시함	ACTION	직원의 채용 시 구체적인 절차와 방법 등	제63조제3항		공고 등을 통하여|직원의 채용 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사의 사장	준수함	ACTION	공개경쟁시험 채용 원칙	제63조④		직원 채용 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사의 사장	금지함	ACTION	특정 인물 우대 채용	제63조④		직원 채용 시|임직원의 가족 또는 임직원과 이해관계가 있는 등 채용의 공정성을 해칠 우려가 있는 사람을 특별히 우대하는 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사의 사장	요구함	ACTION	임직원에 대한 교육훈련	제63조의2		제3조에 따른 경영의 기본원칙을 달성하기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+임직원에 대한 교육훈련	조건임	LOGICAL	제3조에 따른 경영의 기본원칙 달성	제63조의2			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+임직원에 대한 교육훈련	준수함	ACTION	제3조(지방공기업의 경영 기본원칙)	제63조의2		경영의 기본원칙 달성을 위한 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사의 사장이 정관으로 정하는 바에 따라 지명하는 임직원	허용함	ACTION	공사의 업무수행에 필요한 재판상 또는 재판 외의 모든 행위	제63조의4		정관으로 정하는 바에 따라 지명	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+행정안전부장관	통보함	REPORT	지방자치단체의 장	제63조의5		공사의 인사운영에 공통적으로 적용하여야 할 사항에 관한 기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+행정안전부장관	정함	LOGICAL	인사운영에 관한 공통기준	제63조의5		공사의 인사운영에 공통적으로 적용하여야 할 사항에 관한 기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	허용함	ACTION	공사의 임직원 징계	제63조의6①		정관에서 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사	요구함	ACTION	윤리경영 강화	제63조의7①		투명하고 공정한 인사운영 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+합격취소등	정의함	LOGICAL	해당 채용비위로 인하여 채용시험에 합격하거나 승진 또는 임용된 사람에 대하여 해당 공사의 사장에게 취할 합격ㆍ승진ㆍ임용의 취소 또는 인사상의 불이익 조치	제63조의7⑤			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방자치단체의 장	요구함	ACTION	공사의 사장	제63조의7⑤		공사의 임직원이 비위행위 중 채용비위와 관련하여 유죄판결이 확정된 경우|채용비위로 인하여 채용시험에 합격하거나 승진 또는 임용된 사람에 대한 합격취소등 요구 권한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+공사의 사장	통보함	REPORT	당사자	제63조의7⑤		합격취소등의 내용과 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+공사의 사장	허용함	ACTION	당사자	제63조의7⑤		소명할 기회 부여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제5항에 따른 합격ㆍ승진ㆍ임용의 취소 처분	정함	LOGICAL	합격ㆍ승진ㆍ임용 당시로 소급하여 효력이 발생함	제63조의7⑥		소급효|합격ㆍ승진ㆍ임용 당시로 소급	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+대통령령	정함	LOGICAL	제63조의7제4항에 따른 명단 공개의 구체적인 내용ㆍ절차 등에 필요한 사항	제63조의7제7항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제63조의7제5항에 따른 합격취소등의 기준ㆍ내용ㆍ소명 절차 등에 필요한 사항	제63조의7제7항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체의 장	점검함	ACTION	공사의 인사운영의 적정 여부	제63조의8①		채용비위의 근절 등을 위하여|대통령령으로 정하는 바에 따라|인사감사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체의 장	요구함	ACTION	공사의 관계 서류	제63조의8①		필요한 경우|제출하도록 요구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사의 사장	준수함	ACTION	제63조의8제2항에 따른 요구	제63조의8③		정당한 사유가 없으면|즉시 이행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 사장	보고함	REPORT	해당 지방자치단체의 장	제63조의8③		이행결과 통보|즉시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사	준수함	ACTION	지방자치단체의 일반회계의 회계연도	제64조		사업연도 결정 기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공사	준수함	ACTION	기업회계기준	제64조의2①		회계거래를 발생 사실에 따라 회계처리함|경영 성과 및 재무 상태를 명확히 하기 위함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	요구함	ACTION	회계거래의 발생 사실에 따른 회계처리	제64조의2①		경영 성과 및 재무 상태를 명확히 하기 위함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	허용함	ACTION	사업 분야별 회계처리	제64조의2②		사업 분야별로 구분	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	준수함	ACTION	일반경쟁의 방식에 의한 계약 체결	제64조의2③		계약 체결 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	허용함	ACTION	참가자의 자격을 제한하거나 참가자를 지명하여 경쟁에 부치는 방식	제64조의2③		계약의 목적·성질 및 규모 등을 고려하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	허용함	ACTION	수의계약	제64조의2③		계약의 목적·성질 및 규모 등을 고려하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	금지함	ACTION	제4항에 따라 입찰참가자격을 제한받은 자와 수의계약을 체결하는 행위	제64조의2⑤		수의계약 체결 제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+부득이한 사유(적합한 시공자·제조자가 존재하지 아니하는 등)	예외로함	LOGICAL	공사의 입찰참가자격 제한자 대상 수의계약 체결 금지	제64조의2⑤		제4항에 따라 입찰참가자격을 제한받은 자 외의 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	제64조의2제1항부터 제5항까지의 규정에 따른 회계처리, 계약의 기준 및 절차, 입찰참가자격의 제한 등에 관한 사항	제64조의2⑥		회계처리|계약의 기준 및 절차|입찰참가자격의 제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중장기재무관리계획	구성함	LOGICAL	5회계연도 이상의 중장기 경영목표	제64조의3②		5회계연도 이상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중장기재무관리계획	구성함	LOGICAL	사업계획 및 투자방향	제64조의3②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중장기재무관리계획	구성함	LOGICAL	재무 전망과 그 근거 및 관리계획	제64조의3②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중장기재무관리계획	구성함	LOGICAL	부채의 증감에 대한 전망과 그 근거 및 관리계획 등이 포함된 부채관리계획	제64조의3②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+중장기재무관리계획	구성함	LOGICAL	전년도 중장기재무관리계획 대비 변동사항, 변동요인 및 관리계획 등에 대한 평가ㆍ분석	제64조의3②		전년도 대비	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공사	요구함	ACTION	입찰참가자 또는 수의계약의 계약상대자	제64조의4①		청렴서약서 제출|계약의 투명성과 공정성을 높이기 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+입찰참가자 또는 수의계약의 계약상대자	제출함	ACTION	공사	제64조의4①		청렴서약서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제64조의4제1항에 따른 청렴서약서	구성함	LOGICAL	입찰, 낙찰, 계약의 체결 및 이행 등의 과정에서 직접 또는 간접적인 사례, 증여, 금품·향응, 취업특혜 제공 금지에 관한 사항	제64조의4②		준공·납품 이후 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제64조의4제1항에 따른 청렴서약서	구성함	LOGICAL	특정인의 낙찰을 위한 담합 등 입찰의 자유경쟁을 방해하는 행위나 불공정한 행위의 금지에 관한 사항	제64조의4②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제64조의4제1항에 따른 청렴서약서	구성함	LOGICAL	계약의 투명성과 공정성을 높이기 위하여 대통령령으로 정하는 사항	제64조의4②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제64조의6제1항에 따른 이의신청의 절차	준용함	STRUCTURE	「지방자치단체를 당사자로 하는 계약에 관한 법률」 제34조제2항 및 제3항	제64조의6②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+「지방자치단체를 당사자로 하는 계약에 관한 법률」 제34조제2항 및 제3항	간주함	LOGICAL	지방자치단체의 장을 공사의 사장으로 봄	제64조의6②		지방자치단체의 장은 공사의 사장으로 본다	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이의가 있는 자	요구함	ACTION	지방계약심의조정위원회	제64조의6③		통지를 받은 날부터 20일 이내|조정을 위한 재심 청구|「지방자치단체를 당사자로 하는 계약에 관한 법률」 제35조에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+지방계약심의조정위원회	심의·의결함	ACTION	제64조의6제3항에 따른 재심청구	제64조의6④		심사·조정할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제64조의6 제3항에 따른 재심청구의 절차	준용함	STRUCTURE	「지방자치단체를 당사자로 하는 계약에 관한 법률」 제36조 및 제37조	제64조의6⑤			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체의 장	간주함	LOGICAL	공사의 사장	제64조의6⑤		재심청구 절차 적용 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사의 사장	요구함	ACTION	사업계획	제65조①		매 사업연도|해당 사업연도가 시작되기 전까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공사의 사장	요구함	ACTION	예산	제65조①		매 사업연도|해당 사업연도가 시작되기 전까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+이사회	심의·의결함	ACTION	제65조제1항에 따라 편성된 예산	제65조②		의결로 확정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이사회	심의·의결함	ACTION	불가피한 사유로 인한 예산 변경안	제65조②		예산 확정 후 불가피한 사유 발생 시|제1항의 절차와 동일하게 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 사장	보고함	REPORT	지방자치단체의 장	제65조제3항		지체 없이|제65조제2항에 따른 예산 성립 또는 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	준수함	ACTION	전년도 예산	제65조의2①		부득이한 사유로 회계연도가 시작되기 전까지 예산이 확정되지 못한 경우|전년도 예산에 준하여 예산 집행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+예산 불성립 시의 예산집행	조건임	LOGICAL	회계연도가 시작되기 전까지 예산이 확정되지 못한 경우	제65조의2①		부득이한 사유|회계연도 시작 전	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사의 사장	공시함	ACTION	제65조의3제1항에 따른 신규 투자사업의 내용 및 사업의 결정 또는 집행과 관련하여 이에 참여한 자 등	제65조의4①		제65조의3제1항에 따른 신규 투자사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+「공공기관의 정보공개에 관한 법률」 제9조에 따른 비공개 대상 정보	예외로함	LOGICAL	공사의 사장의 신규 투자사업 내용 및 참여자 등의 공개 의무	제65조의4①		정보가 기간의 경과 등으로 인하여 비공개의 필요성이 없어지기 전까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령	정함	LOGICAL	제65조의4제1항에 따른 기록ㆍ관리 및 공개의 범위, 방법 및 절차 등	제65조의4②		기록ㆍ관리 및 공개의 범위|방법|절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	금지함	ACTION	채무에 대한 상환 보증이 포함된 계약	제65조의5		채무보증 계약 체결 제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	금지함	ACTION	공사의 자산 매각 시 환매를 조건으로 하는 계약	제65조의5		채무보증 계약 등의 제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	금지함	ACTION	주택 건설 및 토지 개발 등의 사업에서 미분양 발생 시 미분양 자산에 대한 매입 확약이 포함된 계약	제65조의5		채무보증 계약 체결 제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공사	작성함	ACTION	결산서	제66조②		결산 완료 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+공사	제출함	ACTION	지방자치단체의 장이 선임하는 회계감사인	제66조②		결산 완료 후|결산서 제출	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+공사	준수함	ACTION	회계감사	제66조②		결산 완료 후|지방자치단체의 장이 선임하는 회계감사인으로부터 회계감사를 받음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방공기업법 제66조 제2항에 따른 회계감사인의 선임	준용함	STRUCTURE	지방공기업법 제35조의2제1항 및 제2항	제66조④		회계감사인 선임 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제66조제5항	준용함	STRUCTURE	「주식회사 등의 외부감사에 관한 법률」 제9조제3항부터 제6항까지, 제10조제5항, 제21조제1항, 제31조제1항부터 제5항까지 및 제7항	제66조제5항		회계감사인의 자격 제한|회계감사인 선임 시 문서로 정할 사항|회계감사인의 권한|회계감사인, 이사 또는 감사 등의 공사 또는 제3자에 대한 손해배상책임	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제66조제5항의 용어 치환	정의함	LOGICAL	감사인 → 회계감사인	제66조제5항		용어 치환 규정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제66조제5항의 용어 치환	정의함	LOGICAL	회사 → 공사	제66조제5항		용어 치환 규정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제66조제5항의 용어 치환	정의함	LOGICAL	감사인선임위원회 → 회계감사인선임위원회	제66조제5항		용어 치환 규정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제66조제5항의 용어 치환	정의함	LOGICAL	제10조 → 제66조제2항	제66조제5항		용어 치환 규정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+행정안전부장관	통보함	REPORT	공사의 예산 및 결산에 공통적으로 적용하여야 할 사항에 관한 기준	제66조의2①		기준을 작성하여 통보할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체의 장	정함	LOGICAL	공사의 예산 및 결산의 제출 및 운영에 필요한 사항	제66조의2②		제66조의2①의 공통기준의 범위 내에서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	절차를따름	ACTION	손익금의 처리	제67조①		결산 결과 이익이 생긴 경우|다음 각 호의 순서에 따라 처리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+공사	정함	LOGICAL	이익금의 처리 순서	제67조①		1. 전 사업연도로부터 이월된 결손금 보전|2. 대통령령으로 정하는 바에 따른 이익준비금 적립|3. 대통령령으로 정하는 바에 따른 감채적립금 적립|4. 이익 배당 또는 정관으로 정하는 바에 따른 적립	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+이익금	조건임	LOGICAL	결손금 보전	제67조①		전 사업연도로부터 이월된 결손금이 있는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+이익금	조건임	LOGICAL	이익준비금 적립	제67조①		대통령령으로 정하는 바에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+이익금	조건임	LOGICAL	감채적립금 적립	제67조①		대통령령으로 정하는 바에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+이익금	조건임	LOGICAL	이익 배당 또는 적립	제67조①		정관으로 정하는 바에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+감채적립금	제한함	ACTION	공사의 사채를 상환하는 목적	제67조②		목적 외 사용 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	허용함	ACTION	사채 발행 및 외국차관	제68조①		지방자치단체의 장의 승인을 받아야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체의 장	권한을가짐	ACTION	공사의 사채 발행 및 외국차관 승인	제68조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사채 발행의 한도	정함	LOGICAL	대통령령	제68조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방공기업법 제68조 제2항	제외함	LOGICAL	사채 발행 및 차관에 관한 규정	제68조②		삭제|2002.3.25 삭제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+지방자치단체	허용함	ACTION	사채의 상환 보증	제68조④		사채 상환 보증 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+사채의 발행, 매각 및 상환에 필요한 사항	정함	LOGICAL	조례	제68조⑥		사채의 발행|사채의 매각|사채의 상환	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+도시철도의 건설 및 운영 또는 주택건설사업 등을 목적으로 설립된 공사가 제68조제1항부터 제6항까지의 규정에 따라 발행하는 채권	간주함	LOGICAL	「자본시장과 금융투자업에 관한 법률」 제4조제3항에 따른 특수채증권	제68조제7항		「자본시장과 금융투자업에 관한 법률」 적용 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사	허용함	ACTION	국가 또는 지방자치단체의 사업 대행	제71조①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가 또는 지방자치단체	요구함	ACTION	대행사업에 필요한 비용 부담	제71조①		대행사업에 필요한 비용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+조례	정함	LOGICAL	제71조제1항에 따른 비용의 부담에 필요한 사항	제71조②		대통령령으로 정하는 사항은 제외함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령으로 정하는 사항	제외함	LOGICAL	제71조제1항에 따른 비용의 부담에 필요한 사항	제71조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지방자치단체	허용함	ACTION	공사에 대한 보조금 교부 또는 장기대부	제71조의2		사업의 운영을 위하여 필요하다고 인정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공사	요구함	ACTION	물품의 표준화	제71조의4		소관 물품의 적정한 관리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사	요구함	ACTION	물품의 분류	제71조의4		사용 및 처분의 목적에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사	요구함	ACTION	물품관리계획의 수립	제71조의4		물품수급계획을 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사의 재산 분양, 시설 이용 및 용역 제공에 대한 선수금	준용함	STRUCTURE	지방공기업법 제20조의2	제72조		공사의 재산 분양|시설 이용|용역 제공	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+행정안전부장관	점검함	ACTION	공사의 업무, 회계 및 재산	제73조②		검사할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+행정안전부장관	요구함	ACTION	공사	제73조②		필요한 보고를 명할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사	준용함	STRUCTURE	「상법」 중 주식회사에 관한 규정	제75조		지방공기업법에서 규정한 사항을 제외한 범위|그 성질에 반하지 아니하는 범위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+「상법」 제292조	제외함	LOGICAL	공사	제75조		준용하지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공사의 업무 상황의 공표 등	준용함	STRUCTURE	지방공기업법 제46조	제75조의2			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+관리자	간주함	LOGICAL	사장	제75조의2		제75조의2 준용 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+지방자치단체의 장	허용함	ACTION	소속 공무원의 공사 파견 및 겸임	제75조의3		공사가 수행하는 사업을 지원하기 위하여 필요한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+지방자치단체의 장	허용함	ACTION	공사의 사장	제75조의4		지방자치단체의 장의 권한 일부를 위탁|공사의 목적을 수행하기 위하여 필요한 경우|조례로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+지방자치단체의 장의 권한	위탁함	ACTION	공사의 사장	제75조의4		권한의 일부|공사의 목적 수행을 위해 필요한 경우|조례에 근거함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+공사	절차를따름	ACTION	재정경제부장관과의 협의	제75조의6②		제1항에 따른 합병 시|합병 등기 전까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사	요구함	ACTION	지방자치단체의 장의 승인	제75조의6②		제1항에 따른 합병 시|재정경제부장관과 협의를 거친 후|합병 등기 전까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+재정경제부장관과의 협의	예외로함	LOGICAL	공공기관 지정이 해제된 기관과 합병하는 경우	제75조의6②		협의절차를 생략할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방자치단체	허용함	ACTION	지방공단	제76조①		"제2조의 사업을 효율적으로 수행하기 위하여 필요한 경우|지방공단(이하 ""공단""이라 한다)"	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방공단 설립	근거함	STRUCTURE	제2조의 사업	제76조①		제2조의 사업을 효율적으로 수행하기 위하여 필요한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공단	권한을가짐	ACTION	수익자	제77조		지방자치단체의 장의 승인을 받아|해당 사업에 필요한 비용을 부담하게 할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공단	절차를따름	ACTION	지방자치단체의 장의 승인	제77조		수익자에게 사업 비용을 부담하게 하기 위한 전제 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+설립 목적의 달성	조건임	LOGICAL	공단	제77조의2①1호		해산 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+존립기간의 만료	조건임	LOGICAL	공단	제77조의2①1호		해산 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+정관으로 정한 사유의 발생	조건임	LOGICAL	공단	제77조의2①1호		해산 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+합병	조건임	LOGICAL	공단	제77조의2①2호		해산 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+파산	조건임	LOGICAL	공단	제77조의2①3호		해산 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+법원의 명령 또는 판결	조건임	LOGICAL	공단	제77조의2①4호		해산 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+이사회의 결의	조건임	LOGICAL	공단	제77조의2①5호		해산 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+행정안전부장관	요구함	ACTION	공단	제77조의2①6호		제78조의3에 따른 해산 요구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+공단의 해산	준용함	STRUCTURE	「상법」 중 주식회사의 해산에 관한 규정	제77조의2②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+행정안전부장관	점검함	ACTION	지방공기업	제78조①		제3조에 따른 지방공기업의 경영 기본원칙을 고려하여|대통령령으로 정하는 바에 따라|경영평가를 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+행정안전부장관	시정함	ACTION	지방공기업	제78조①		경영평가 결과에 따라|필요한 조치를 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+행정안전부장관	권한을가짐	ACTION	지방자치단체의 장	제78조①		행정안전부장관이 필요하다고 인정하는 경우|지방자치단체의 장으로 하여금 경영평가를 하게 할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+지방공기업법 제78조제1항에 따른 경영평가	구성함	LOGICAL	지방공기업의 경영목표 달성도, 업무의 능률성, 공익성, 고객서비스 등에 관한 평가	제78조②		경영평가 항목 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+행정안전부장관	요구함	ACTION	지방공기업	제78조③		제1항에 따른 경영평가를 위하여 필요한 경우|고객 명부 등 관련 자료의 제출	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지방공기업	준수함	ACTION	행정안전부장관의 고객 명부 등 관련 자료 제출 요청	제78조③		정당한 사유가 없는 한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+행정안전부장관	허용함	ACTION	지방공기업에 대한 지도, 조언 또는 권고	제78조⑤		지방공기업의 효율적인 경영을 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ도지사	허용함	ACTION	시ㆍ군ㆍ자치구의 지방공기업에 대한 지도, 조언 또는 권고	제78조⑤		지방공기업의 효율적인 경영을 위하여|특별자치시장 및 특별자치도지사는 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+행정안전부장관	요구함	ACTION	해당 지방공기업의 평가급 조정	제78조⑥		수신처: 지방자치단체의 장|제78조제3항에 따른 경영평가 자료 미제출 또는 거짓 작성·제출 시|불공정한 인사운영, 비리 등으로 윤리경영을 저해하여 대통령령으로 정하는 경우|지방공기업정책위원회의 심의를 거쳐야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+행정안전부장관	시정함	ACTION	해당 지방공기업에 대한 주의·경고 등의 조치	제78조⑥		제78조제3항에 따른 경영평가 자료 미제출 또는 거짓 작성·제출 시|불공정한 인사운영, 비리 등으로 윤리경영을 저해하여 대통령령으로 정하는 경우|지방공기업정책위원회의 심의를 거쳐야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+행정안전부장관의 경영평가 결과 조정 및 조치	조건임	LOGICAL	지방공기업정책위원회의 심의	제78조⑥		제78조의5에 따른 지방공기업정책위원회 심의 필수	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+경영평가 결과 조정 및 조치	조건임	LOGICAL	제78조제3항에 따른 경영평가 자료 미제출 또는 거짓 작성·제출	제78조⑥		제1호 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+경영평가 결과 조정 및 조치	조건임	LOGICAL	불공정한 인사운영, 비리 등으로 인한 윤리경영 저해(대통령령 정함)	제78조⑥		제2호 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지방자치단체의 장	준수함	ACTION	제78조의2제3항에 따른 경영 개선 명령	제78조의2④		지체 없이|특별한 사유가 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공사의 사장	준수함	ACTION	제78조의2제3항에 따른 경영 개선 명령	제78조의2④		지체 없이|특별한 사유가 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공단의 이사장	준수함	ACTION	제78조의2제3항에 따른 경영 개선 명령	제78조의2④		지체 없이|특별한 사유가 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체의 장, 공사의 사장 또는 공단의 이사장	준수함	ACTION	제78조의3제1항에 따른 해산 요구	제78조의3②		지체 없이|정당한 사유가 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제78조의3제1항에 따른 해산 요구	조건임	LOGICAL	정당한 사유	제78조의3②		정당한 사유가 없으면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방공기업평가원	정의함	LOGICAL	법인	제78조의4②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지방공기업평가원	구성함	LOGICAL	설립등기	제78조의4②		주된 사무소의 소재지에서|설립등기를 함으로써 성립	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+지방자치단체 또는 지방공기업	허용함	ACTION	지방공기업평가원	제78조의4③		평가원의 업무수행 지원을 위한 출연	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+출연의 지급, 사용 및 관리 등에 필요한 사항	위임함	STRUCTURE	대통령령	제78조의4③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+지방공기업평가원	구성함	LOGICAL	이사회와 감사 1명	제78조의4④			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방공기업평가원 이사장	정함	LOGICAL	임기	제78조의4⑦		3년	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방공기업평가원 이사장	허용함	ACTION	연임	제78조의4⑦		한 차례만	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+정관	정함	LOGICAL	이사 및 감사의 임기, 선임 방법 등 평가원의 설립ㆍ운영에 관한 사항	제78조의4⑧		지방공기업평가원의 설립ㆍ운영에 관한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+행정안전부장관	점검함	ACTION	지방공기업평가원	제78조의4⑨		지도·감독	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+행정안전부장관	요구함	ACTION	지방공기업평가원	제78조의4⑨		필요한 경우|업무에 관한 사항 보고|자료 제출 명령	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지방공기업정책위원회의 구성 및 운영 등에 필요한 사항	위임함	STRUCTURE	대통령령	제78조의5③		구성 및 운영 등에 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체의 장	보고함	REPORT	지방의회	제78조의6①		지방공기업을 설립할 때|행정안전부장관으로부터 제78조의2에 따른 경영 개선 명령을 받은 때|행정안전부장관으로부터 제78조의3에 따른 해산 요구를 받은 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+지방자치단체의 장	요구함	ACTION	주민 및 관계 전문가 등	제78조의6①		의견 청취|지방공기업을 설립할 때|행정안전부장관으로부터 제78조의2에 따른 경영 개선 명령을 받은 때|행정안전부장관으로부터 제78조의3에 따른 해산 요구를 받은 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	제78조의6제1항에 따른 주민의견 청취의 방법ㆍ절차와 그 밖에 필요한 사항	제78조의6②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+행정안전부장관	제출함	ACTION	국회 소관 상임위원회	제78조의7		지방공기업보고서 제출|매년 경영진단 및 경영개선 조치 실시 후 3개월 이내|보고서 포함 내용: 제78조에 따른 경영평가, 제78조의2에 따른 경영진단 결과 및 경영개선을 위한 조치, 제78조의3에 따른 해산 요구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+지방공기업보고서	구성함	LOGICAL	제78조에 따른 경영평가	제78조의7		명확하게 기록	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+지방공기업보고서	구성함	LOGICAL	제78조의2에 따른 경영진단 결과 및 경영개선을 위한 조치	제78조의7		명확하게 기록	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+지방공기업보고서	구성함	LOGICAL	제78조의3에 따른 해산 요구	제78조의7		명확하게 기록	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국가	허용함	ACTION	지방자치단체에 대한 자본금 또는 경비 보조	제79조		지방공기업의 원활한 경영을 위하여 필요한 경우|지방자치단체가 출자할 자본금|그 밖에 필요한 경비의 일부	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+행정안전부장관	위임함	ACTION	시ㆍ도지사	제79조의3		지방공기업법에 따른 권한의 일부|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+행정안전부장관의 권한	위임함	ACTION	시ㆍ도지사	제79조의3		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+공사	허용함	ACTION	공단으로의 조직변경	제80조①		사업의 효율적 운영을 위하여 필요한 경우|청산절차를 거치지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공단	허용함	ACTION	공사로의 조직변경	제80조①		사업의 효율적 운영을 위하여 필요한 경우|청산절차를 거치지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공사의 사장 또는 공단의 이사장	통보함	REPORT	채권자 등 이해관계자	제80조④		제2항에 따른 의회의 의결이 있은 날부터 20일 이내|조직변경 사실	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공사 또는 공단	조건임	LOGICAL	제80조제2항에 따른 의결	제80조제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공사 또는 공단	제출함	ACTION	종전의 공사 또는 공단에 관한 해산등기	제80조제5항		3주 내에|주된 사무소의 소재지에서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+공사 또는 공단	제출함	ACTION	변경된 공사 또는 공단에 관한 설립등기	제80조제5항		3주 내에|주된 사무소의 소재지에서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령	정함	LOGICAL	조직변경의 방법 및 절차에 관한 사항	제80조제7항		제1항부터 제6항까지에서 규정한 사항 외에	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+「상법」 제635조제1항에 규정된 자 또는 공사ㆍ공단의 임원 및 그 밖에 회계업무를 담당하는 자	위반함	SANCTION	지방공기업법 제66조제2항(제76조제2항에서 준용하는 경우를 포함한다)	제81조②		결산서를 작성하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+「상법」 제635조제1항에 규정된 자 또는 공사ㆍ공단의 임원 및 그 밖에 회계업무를 담당하는 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제81조②		결산서 미작성 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+회계감사인 또는 그에 소속된 공인회계사	위반함	SANCTION	회계감사 보고서에 적어야 할 사항을 적지 아니하거나 거짓으로 적는 행위	제81조③		회계감사 보고서 기재 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+회계감사 보고서에 적어야 할 사항을 적지 아니하거나 거짓으로 적는 행위	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제81조③		회계감사인 또는 그에 소속된 공인회계사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+「상법」 제635조제1항에 규정된 자, 공사·공단의 임원 및 그 밖에 회계업무를 담당하는 자	위반함	SANCTION	회계감사인에게 거짓 자료를 제시하거나 거짓이나 그 밖의 부정한 방법으로 회계감사인의 정상적인 회계감사를 방해하는 행위	제81조④제1호		2년 이하의 징역 또는 2천만원 이하의 벌금	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+「상법」 제635조제1항에 규정된 자, 공사·공단의 임원 및 그 밖에 회계업무를 담당하는 자	위반함	SANCTION	회계감사인의 장부와 서류의 열람 또는 복사 요구, 회계에 관한 자료의 제출 요구, 회사의 업무와 재산상태에 대한 조사 및 관련 자료의 제출 요구를 거부·방해·기피하는 행위	제81조④제2호		2년 이하의 징역 또는 2천만원 이하의 벌금	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+「상법」 제635조제1항에 규정된 자, 공사·공단의 임원 및 그 밖에 회계업무를 담당하는 자	위반함	SANCTION	제66조제2항에 따라 회계감사인에게 결산서를 제출하지 아니하는 행위	제81조④제3호		2년 이하의 징역 또는 2천만원 이하의 벌금	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+회계감사인, 회계감사인에 소속된 공인회계사, 감사(제78조의4에 따른 평가원의 감사는 제외), 회계감사인선임위원회 위원	위반함	SANCTION	제82조제1항	제82조①		직무에 관하여 부정한 청탁을 받고 그 대가로서 금품이나 이익을 받거나 요구한 경우|직무에 관하여 부정한 청탁을 받고 그 대가로서 금품이나 이익을 받기로 약속한 경우|3년 이하의 징역 또는 3천만원 이하의 벌금	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+회계감사인, 회계감사인에 소속된 공인회계사, 감사(제78조의4에 따른 평가원의 감사는 제외), 회계감사인선임위원회 위원	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제82조①		직무에 관하여 부정한 청탁을 받고 그 대가로서 금품이나 이익을 받거나 요구한 경우|직무에 관하여 부정한 청탁을 받고 그 대가로서 금품이나 이익을 받기로 약속한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+경제적 이익의 5배에 해당하는 금액이 3천만원을 초과하는 경우	조건임	LOGICAL	직무와 관련하여 얻은 경제적 이익의 5배에 상당하는 금액 이하의 벌금	제82조①		벌금형에 처하는 경우|경제적 이익의 5배가 3천만원을 초과할 시 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제82조제1항에 따른 금품이나 이익을 약속 또는 제공하거나 제공의 의사를 표시한 자	처벌대상임	SANCTION	제82조제1항	제82조②		금품이나 이익을 약속 또는 제공|제공의 의사를 표시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공사 또는 공단의 임원(감사는 제외한다)	위반함	SANCTION	제65조	제83조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제65조 위반	처벌대상임	SANCTION	500만원 이하의 벌금	제83조		500만원 이하의 벌금	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+평가원의 임직원 및 지방공기업정책위원회의 위원 중 공무원이 아닌 사람	간주함	LOGICAL	공무원	제85조		형법 제129조부터 제132조까지의 규정을 적용할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+형법 제129조부터 제132조까지의 규정	적용대상임	SCOPE	평가원의 임직원 및 지방공기업정책위원회의 위원 중 공무원이 아닌 사람	제85조		공무원으로 간주하여 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0

@@ -1,0 +1,874 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+여신전문금융업법	정의함	LOGICAL	신용카드업, 시설대여업, 할부금융업 및 신기술사업금융업을 하는 자의 건전하고 창의적인 발전 지원	제1조	1.0	법의 목적|지원 대상	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융업법	구성함	LOGICAL	국민의 금융편의 도모 및 국민경제의 발전	제1조	1.0	법의 목적|사회적 가치	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업을 하려는 자	요구함	ACTION	금융위원회의 허가	제3조①	1.0	신용카드업 허가|금융위원회 허가 의무	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제3조③제2호에 해당하는 자	절차를따름	ACTION	금융위원회 등록	제3조①	1.0	신용카드업 등록|등록을 통한 영업 가능	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제3조③제2호에 해당하는 자	허용함	ACTION	신용카드업	제3조①	0.9	신용카드업 수행|등록 시 영업 허용	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시설대여업자·할부금융업자·신기술사업금융업자	절차를따름	ACTION	금융위원회 등록	제3조②	1.0	업종별 등록 의무|여신전문금융업법 적용	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시설대여업자·할부금융업자·신기술사업금융업자	준수함	ACTION	여신전문금융업법	제3조②	0.95	법 적용 대상|등록 의무	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+업별(業別) 등록	근거함	STRUCTURE	여신전문금융업법	제3조②	0.9	등록 절차|업종별 구분	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+제3조제1항 또는 제3조제2항에 따라 허가를 받거나 등록을 할 수 있는 자	제한함	ACTION	여신전문금융회사 또는 여신전문금융회사가 되려는 자	제3조③	1.0	영업 허가 및 등록 자격 제한|자격 범위	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+다른 법률에 따라 설립되거나 금융위원회의 인가 또는 허가를 받은 금융기관으로서 대통령령으로 정하는 자	예외로함	LOGICAL	제3조제1항 또는 제3조제2항에 따라 허가를 받거나 등록을 할 수 있는 자의 제한	제3조③제1호	0.95	자격 제한의 예외|금융기관 예외	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+경영하고 있는 사업의 성격상 신용카드업을 겸하여 경영하는 것이 바람직하다고 인정되는 자로서 대통령령으로 정하는 자	예외로함	LOGICAL	제3조제1항 또는 제3조제2항에 따라 허가를 받거나 등록을 할 수 있는 자의 제한	제3조③제2호	0.95	자격 제한의 예외|신용카드업 겸영 예외	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	허용함	ACTION	제3조제1항에 따른 허가에 조건을 붙이는 행위	제3조④	1.0	영업 허가|조건 부과	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	참조함	STRUCTURE	제3조제1항	제3조④	0.95	신용카드업의 허가 및 등록	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+허가를 받거나 등록을 하려는 자	절차를따름	ACTION	제3조제1항 또는 제3조제2항에 따른 허가 및 등록 신청 절차	제4조	1.0	허가 신청|등록 신청|신청 절차	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+허가를 받거나 등록을 하려는 자	요구함	ACTION	금융위원회	제4조	0.95	서류 제출|신청 접수	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+허가신청서 또는 등록신청서	구성함	LOGICAL	상호 및 주된 사무소의 소재지, 자본금 및 출자자 정보, 임원의 성명, 경영하려는 여신전문금융업, 여신전문금융회사가 되려는 자의 취지, 겸영여신업자가 되려는 자의 사업 내용	제4조	1.0	신청서 기재사항|필수 정보	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+허가신청서 또는 등록신청서	조건임	LOGICAL	대통령령으로 정하는 서류	제4조	0.95	첨부 서류|제출 요건	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+여신전문금융업의 허가를 받거나 등록을 하여 여신전문금융회사가 될 수 있는 자	충족함	ACTION	자본금 요건	제5조①	1.0	자본금|여신전문금융회사 설립 요건	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업을 하려는 경우로서 시설대여업ㆍ할부금융업 또는 신기술사업금융업을 함께 하지 아니하거나 그 중 하나의 업을 함께 하려는 경우	정함	LOGICAL	200억원 이상의 자본금	제5조①제1호	1.0	자본금 최소 금액|신용카드업 단독 또는 병행	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업을 하려는 경우로서 시설대여업ㆍ할부금융업 또는 신기술사업금융업 중 둘 이상의 업을 함께 하려는 경우	정함	LOGICAL	400억원 이상의 자본금	제5조①제2호	1.0	자본금 최소 금액|신용카드업 및 다수 업종 병행	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시설대여업ㆍ할부금융업 또는 신기술사업금융업 중 어느 하나 또는 둘 이상의 업을 하려는 경우로서 신용카드업을 하지 아니하는 경우	정함	LOGICAL	200억원 이상의 자본금	제5조①제3호	1.0	자본금 최소 금액|비신용카드업종	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신기술사업금융업을 하려는 경우로서 신기술사업금융전문회사가 되려는 경우	정함	LOGICAL	100억원 이상의 자본금	제5조①제4호	1.0	자본금 최소 금액|신기술사업금융전문회사	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+겸영여신업자로서 신용카드업의 등록을 할 수 있는 자	충족함	ACTION	자본금 및 자기자본 20억원 이상	제5조②	1.0	신용카드업 등록 자본금 요건|자본금 및 자기자본	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+겸영여신업자로서 신용카드업의 등록을 할 수 있는 자	제한함	ACTION	주식회사로서 자본금과 자기자본이 20억원 이상인 자	제5조②	0.95	신용카드업 등록 자본금 요건|자격 제한	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신용카드업의 등록 자본금 요건	근거함	STRUCTURE	제3조제3항제2호	제5조②	1.0	겸영여신업자 정의|법적 근거	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신용카드업의 허가를 받으려는 자	준수함	ACTION	제3조제1항 본문에 따른 신용카드업 허가 요건	제6조②	1.0	신용카드업 허가 요건|허가 절차	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업의 허가를 받으려는 자	충족함	ACTION	제5조에 따른 자본금	제6조②제1호	1.0	자본금 요건|자본금 보유	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업의 허가를 받으려는 자	충족함	ACTION	전문인력 및 전산설비 등 물적 시설	제6조②제2호	1.0	전문인력|전산설비|물적 시설	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업의 허가를 받으려는 자	충족함	ACTION	타당하고 건전한 사업계획	제6조②제3호	1.0	사업계획|사업계획의 타당성	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업의 허가를 받으려는 자	충족함	ACTION	대주주의 출자능력, 재무상태 및 사회적 신용	제6조②제4호	1.0	대주주 요건|출자능력|재무상태|사회적 신용	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제6조제2항의 허가 요건	근거함	STRUCTURE	제3조제1항	제6조②	0.95	허가 근거|신용카드업 허가	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제6조제3항	제외함	LOGICAL	허가ㆍ등록의 요건	제6조③	1.0	조항 삭제|법률 효력 상실	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제6조제4항	제외함	LOGICAL	허가ㆍ등록의 요건	제6조④	1.0	조항 삭제|법률 효력 상실	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제6조제5항	제외함	LOGICAL	허가ㆍ등록의 요건	제6조⑤	1.0	조항 삭제|법률 효력 상실	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	제6조제2항에 따른 허가의 세부 요건	제6조⑥	1.0	허가의 세부 요건|위임규정	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제6조제2항에 따른 허가의 세부 요건	참조함	STRUCTURE	제6조제2항	제6조⑥	0.95	허가 요건|법적 근거	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제3조제1항 본문에 따라 허가를 받아 신용카드업을 하고 있는 자	준수함	ACTION	제6조제2항제2호에서 정한 요건	제6조의2	1.0	신용카드업 허가요건 유지 의무|허가요건의 지속적 유지	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제6조제2항제2호에서 정한 요건	조건임	LOGICAL	제6조의2 단서에 따른 요건 유지 예외	제6조의2	0.9	예외 조건|경영건전성 확보|거래자 등의 이익 보호	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 경우로서 금융위원회의 승인을 받는 경우	예외로함	LOGICAL	제6조제2항제2호에서 정한 요건의 유지 의무	제6조의2	1.0	경영건전성 확보|거래자 등의 이익 보호|금융위원회 승인	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	권한을가짐	ACTION	제6조제2항제2호 요건 유지 예외에 대한 승인권	제6조의2	0.95	승인 절차|예외 허용 권한	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	통보함	REPORT	신청인	제7조①	1.0	허가 여부 통보|결정 사항 통보	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	준수함	ACTION	3개월 이내 결정 및 통보	제7조①	0.95	처리 기간 준수|행정 절차	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+허가 여부 결정 및 통보	조건임	LOGICAL	제4조에 따른 허가신청서 제출	제7조①	0.9	절차적 선행 조건|허가신청서 제출	2026-06-30	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	요구함	ACTION	서류 보완	제7조③	1.0	서류 보완 요청|제4조에 따라 제출받은 서류	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+서류 보완 요청	조건임	LOGICAL	서류를 제출받은 날부터 10일 안	제7조③	0.95	보완 요청 기한|10일 이내	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보완에 걸린 기간	제외함	LOGICAL	제7조①에 따른 기간	제7조③	1.0	기간 계산 제외|보완 소요 기간	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+허가를 받으려는 자	허용함	ACTION	예비허가 신청	제8조①	1.0	예비허가 신청권|금융위원회	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+허가를 받으려는 자	절차를따름	ACTION	금융위원회	제8조①	0.9	예비허가 신청 대상|금융위원회	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예비허가 신청	조건임	LOGICAL	본허가 이전	제8조①	0.95	시간적 선행 조건|미리	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+예비허가	참조함	STRUCTURE	제3조제1항	제8조①	1.0	본허가 정의|신용카드업의 허가 및 등록	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	준수함	ACTION	제8조제1항에 따른 예비허가 여부 결정	제8조②	1.0	예비허가 결정|절차 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	점검함	ACTION	예비허가를 받으려는 자의 본허가 요건 충족 여부	제8조②	1.0	본허가 요건 확인|충족 여부 점검	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	권한을가짐	ACTION	제8조제2항에 따른 예비허가에 조건을 부과할 권한	제8조③	1.0	예비허가|조건부 허가	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제8조제2항에 따른 예비허가	조건임	LOGICAL	금융위원회의 조건 부과	제8조③	0.9	예비허가|조건 부과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	점검함	ACTION	제8조제3항에 따른 예비허가 조건의 이행 여부	제8조④	1.0	예비허가 조건 이행 확인|금융위원회 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	점검함	ACTION	본허가 요건	제8조④	1.0	본허가 요건 충족 확인|금융위원회 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	정함	LOGICAL	본허가 여부	제8조④	1.0	본허가 결정|금융위원회 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+예비허가를 받은 자	절차를따름	ACTION	본허가 신청 절차	제8조④	0.9	본허가 신청|예비허가자	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+예비허가	준용함	STRUCTURE	제4조 및 제6조제1항ㆍ제2항ㆍ제6항	제8조⑤	1.0	예비허가 준용 규정|준용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+등록의 말소	조건임	LOGICAL	신청	제10조①	0.9	등록의 말소|신청에 의한 말소	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+등록의 말소	정함	LOGICAL	여신전문금융업법 제10조①	제10조①	0.85	등록의 말소|절차 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+등록을 한 자	허용함	ACTION	등록의 말소 신청	제10조②	1.0	등록의 말소 신청|신청에 의한 등록의 말소	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+등록의 말소 신청	절차를따름	ACTION	대통령령	제10조②	0.95	대통령령으로 정하는 바|절차적 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제10조①항에 따른 신청	조건임	LOGICAL	등록의 말소	제10조①	1.0	신청에 의한 등록의 말소|말소 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+등록의 말소	절차를따름	ACTION	지체 없이	제10조①	0.95	지체 없는 처리|시간적 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제10조①항에 따른 신청	준수함	ACTION	지체 없이 그 등록을 말소함	제10조①	0.9	신청 처리 절차|지체 없는 말소	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융위원회	절차를따름	ACTION	허가 등의 공고	제11조	1.0	지체 없이|관보 공고|인터넷 홈페이지 활용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	통보함	REPORT	허가·등록·말소·업무정지·취소 내용	제11조	0.95	일반인 대상|지체 없이|관보 및 인터넷 홈페이지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+허가 등의 공고	조건임	LOGICAL	제3조제1항 또는 제2항에 따른 허가 및 등록	제11조	0.9	제3조제1항|제3조제2항|허가 및 등록	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+허가 등의 공고	조건임	LOGICAL	제10조제2항에 따른 등록의 말소	제11조	0.9	제10조제2항|등록의 말소	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+허가 등의 공고	조건임	LOGICAL	제57조제1항부터 제3항까지의 규정에 따른 업무정지·허가취소·등록취소	제11조	0.9	제57조제1항|제57조제2항|제57조제3항|업무정지|허가취소|등록취소	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드업자	허용함	ACTION	부대업무	제13조①	1.0	신용카드업자의 부대업무|대통령령으로 정하는 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+부대업무	조건임	LOGICAL	대통령령으로 정하는 기준	제13조①	0.95	대통령령 준수|부대업무 수행 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+부대업무	구성함	LOGICAL	신용카드회원에 대한 자금의 융통	제13조①	1.0	부대업무의 종류|자금의 융통	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+부대업무	구성함	LOGICAL	직불카드의 발행 및 대금의 결제	제13조①	1.0	부대업무의 종류|직불카드 관련 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+부대업무	구성함	LOGICAL	선불카드의 발행ㆍ판매 및 대금의 결제	제13조①	1.0	부대업무의 종류|선불카드 관련 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업자	허용함	ACTION	제3자의 부대업무 대행	제13조①	1.0	신용카드업자의 부대업무|제3자 대행 허용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제3자의 부대업무 대행	절차를따름	ACTION	대통령령	제13조①	0.95	대통령령에 따른 절차|업무 대행 방식	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제13조①항에 따른 업무	조건임	LOGICAL	대통령령으로 정하는 바	제13조①	0.9	업무 대행의 요건|대통령령 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신용카드업자	준수함	ACTION	신용카드나 직불카드 발급 시 발급신청 접수	제14조①	1.0	신용카드 발급 요건|발급신청 접수 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드나 직불카드의 갱신 또는 대체 발급	예외로함	LOGICAL	신용카드업자의 발급신청 접수 의무	제14조①	0.95	갱신 및 대체 발급|예외 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드나 직불카드의 갱신 또는 대체 발급	조건임	LOGICAL	대통령령으로 정하는 바에 따른 신용카드회원 또는 직불카드회원의 동의	제14조①	1.0	회원 동의|대통령령 위임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드나 직불카드의 갱신 또는 대체 발급	위임함	STRUCTURE	대통령령	제14조①	1.0	위임 입법|동의 절차	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드업자	점검함	ACTION	제14조①항에 따른 발급신청 요건	제14조①	1.0	신용카드 및 직불카드 발급 요건 확인|발급신청 요건 점검	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제14조①제1호에 따른 발급신청	조건임	LOGICAL	본인이 신청할 것	제14조①제1호	1.0	발급신청 요건|본인 신청 원칙	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제14조①제2호에 따른 신용카드 한도액	조건임	LOGICAL	신용카드업자가 정하는 신용한도 산정 기준에 따른 개인신용한도	제14조①제2호	1.0	신용카드 한도액 제한|개인신용한도 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+신용카드업자의 신용한도 산정 기준	구성함	LOGICAL	소득과 재산에 관한 사항, 타인에 대한 지급 보증에 관한 사항, 신용카드이용대금을 결제할 수 있는 능력에 관한 사항, 신청인이 신용카드 발급 당시 다른 금융기관으로부터 받은 신용공여액에 관한 사항, 대통령령으로 정하는 중요한 사항	제14조①제2호	0.95	신용한도 산정 기준 필수 포함 사항|신용도 평가 요소	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제14조①제2호	예외로함	LOGICAL	신용카드 발급신청인 경우	제14조①	1.0	적용 범위 제한|신용카드 발급 한정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+신용카드업자	허용함	ACTION	신용카드 발급	제14조③	1.0	신용카드업자의 신용카드 발급 권한|발급 요건 충족	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신용카드 발급	조건임	LOGICAL	다음 각 호의 요건을 갖춘 자	제14조③	0.95	신용카드 발급 요건|대상자 자격	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신용카드 및 직불카드 발급 신청자	충족함	ACTION	제14조제2항 각 호의 요건	제14조제2항	1.0	신용카드 및 직불카드 발급 요건|발급 신청 자격	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+신용카드 및 직불카드 발급 신청자	충족함	ACTION	대통령령으로 정하는 연령 요건	제14조제2항제2호	1.0	연령 요건|신용카드 발급 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+신용카드 및 직불카드 발급 신청자	충족함	ACTION	대통령령으로 정하는 신용카드 발급의 중요한 요건	제14조제2항제3호	1.0	중요 요건|신용카드 발급 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+신용카드업자	금지함	ACTION	다단계판매를 통한 신용카드회원 모집	제14조④제1호	1.0	신용카드회원 모집 방법의 제한|다단계판매 모집 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업자	금지함	ACTION	대통령령으로 정하는 인터넷을 통한 신용카드회원 모집	제14조④제2호	1.0	신용카드회원 모집 방법의 제한|인터넷 모집 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업자	금지함	ACTION	대통령령으로 정하는 기타 신용카드회원 모집 방법	제14조④제3호	1.0	신용카드회원 모집 방법의 제한|기타 모집 방법 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업자	준수함	ACTION	신용카드·직불카드 발급 시 약관 및 대통령령 사항 제공 의무	제14조⑤	1.0	신용카드업자|약관 제공|대통령령 사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+신용카드업자	절차를따름	ACTION	서면, 팩스, 전자문서 중 어느 하나의 방법	제14조⑤	1.0	제공 방법|서면|팩스|전자문서	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+신청자	요구함	ACTION	특정 제공 방법(서면, 팩스, 전자문서 중 하나)	제14조⑤	0.95	신청자 요청|제공 방법 선택권	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+신용카드업자	충족함	ACTION	신청자가 요청하는 제공 방법	제14조⑤	0.95	신청자 요청 준수|제공 방법	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+신용카드회원을 모집할 수 있는 자	충족함	ACTION	제14조의2제1항 각 호의 요건	제14조의2①	1.0	신용카드회원 모집 자격|모집 자격 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드회원을 모집할 수 있는 자	구성함	LOGICAL	해당 신용카드업자의 임직원	제14조의2①1호	1.0	신용카드회원 모집 자격|임직원	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드회원을 모집할 수 있는 자	구성함	LOGICAL	모집인	제14조의2①2호	1.0	신용카드회원 모집 자격|신용카드 발급계약 중개자	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드회원을 모집할 수 있는 자	구성함	LOGICAL	신용카드업자와 업무 제휴 계약을 체결한 자 및 그 임직원	제14조의2①3호	1.0	신용카드회원 모집 자격|업무 제휴 계약자	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드회원의 모집을 주된 업으로 하는 자	제외함	LOGICAL	신용카드업자와 신용카드회원의 모집에 관하여 업무 제휴 계약을 체결한 자	제14조의2①3호	1.0	모집 자격 예외|주된 업종 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	신용카드회원을 모집하는 자가 모집할 때 지켜야 할 사항과 모집방법	제14조의2②	1.0	신용카드회원 모집 시 준수사항|모집방법	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드업자	절차를따름	ACTION	소속 모집인이 되고자 하는 자의 금융위원회 등록	제14조의3①	1.0	모집인 등록|금융위원회 등록 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+소속 모집인이 되고자 하는 자	적용대상임	SCOPE	모집인의 등록	제14조의3①	0.9	모집인 등록 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제14조의3② 각 호의 어느 하나에 해당하는 자	금지함	ACTION	모집인	제14조의3②	1.0	모집인 결격사유|모집인 등록 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+피성년후견인 또는 피한정후견인	구성함	LOGICAL	제14조의3② 모집인의 결격사유	제14조의3②제1호	1.0	결격사유|피성년후견인|피한정후견인	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+파산선고를 받고 복권되지 아니한 자	구성함	LOGICAL	제14조의3② 모집인의 결격사유	제14조의3②제2호	1.0	결격사유|파산선고|복권미이행	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융업법 또는 「금융소비자 보호에 관한 법률」에 따라 벌금 이상의 실형을 선고받고 집행 종료 또는 면제 후 2년이 지나지 아니한 자	구성함	LOGICAL	제14조의3② 모집인의 결격사유	제14조의3②제3호	1.0	결격사유|형사처벌|집행 종료 후 기간 미경과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제14조의4에 따라 모집인의 등록이 취소된 후 2년이 지나지 아니한 자	구성함	LOGICAL	제14조의3② 모집인의 결격사유	제14조의3②제4호	0.95	결격사유|등록취소|취소 후 기간 미경과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제1호 또는 제2호에 해당하여 등록이 취소된 자	예외로함	LOGICAL	제14조의3②제4호의 결격사유	제14조의3②제4호	1.0	예외 규정|등록취소 제외	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+영업에 관하여 성년과 같은 능력을 가지지 아니한 미성년자로서 그 법정대리인이 제1호부터 제4호까지의 어느 하나에 해당하는 자	구성함	LOGICAL	제14조의3② 모집인의 결격사유	제14조의3②제5호	1.0	결격사유|미성년자|법정대리인 결격	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+법인 또는 법인이 아닌 사단·재단으로서 그 임원이나 관리인 가운데 제1호부터 제4호까지의 어느 하나에 해당하는 자가 있는 자	구성함	LOGICAL	제14조의3② 모집인의 결격사유	제14조의3②제6호	1.0	결격사유|법인|임원 결격	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+모집인의 등록에 관한 업무	위임함	STRUCTURE	여신전문금융업협회장	제14조의3①	1.0	모집인 등록 업무 위탁|업무 위탁	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융업협회장	권한을가짐	ACTION	모집인의 등록에 관한 업무	제14조의3①	0.95	업무 수탁|모집인 등록 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융업협회장	근거함	STRUCTURE	제62조제1항	제14조의3①	1.0	여신전문금융업협회 설립 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융업협회	허용함	ACTION	모집인운영협의회	제14조의3④	1.0	모집인운영협의회 설치|모집인의 등록·관리|건전한 모집질서 유지|신용카드회원등의 보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+모집인운영협의회	구성함	LOGICAL	모집인의 등록·관리, 건전한 모집질서 유지 및 신용카드회원등의 보호	제14조의3④	0.9	설치 목적|모집인 관리|질서 유지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융위원회	권한을가짐	ACTION	모집인의 업무 정지 명령	제14조의4①	1.0	업무 정지|행정 처분	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	권한을가짐	ACTION	모집인의 등록 취소	제14조의4①	1.0	등록 취소|행정 처분	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+모집인의 업무 정지 명령	조건임	LOGICAL	모집인이 여신전문금융업법에 따른 명령이나 처분을 위반한 경우	제14조의4①제1호	0.95	위반 행위|처분 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+모집인의 업무 정지 명령	조건임	LOGICAL	모집인이 모집에 관한 여신전문금융업법 규정을 위반한 경우	제14조의4①제2호	0.95	위반 행위|처분 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+모집인의 업무 정지 명령	조건임	LOGICAL	모집인이 금융소비자 보호에 관한 법률 제51조제1항제3호부터 제5호까지의 어느 하나에 해당하는 경우	제14조의4①제3호	0.9	타법 위반|처분 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+모집인의 업무 정지 명령	조건임	LOGICAL	모집인이 금융소비자 보호에 관한 법률 제51조제2항 각 호 외의 부분 본문 중 대통령령으로 정하는 경우	제14조의4①제4호	0.9	타법 위반|업무 정지 한정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+모집인	위반함	SANCTION	여신전문금융업법에 따른 명령이나 처분	제14조의4①제1호	0.95	법규 위반|제재 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+모집인 등록 취소 사유	조건임	LOGICAL	금융위원회의 모집인 등록 취소	제14조의4②	0.95	등록 취소 요건|법적 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+모집인 등록 취소 사유	구성함	LOGICAL	제14조의3제2항 각 호의 어느 하나에 해당함	제14조의4②제1호	0.9	업종별 등록 의무 위반|등록 요건 미달	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+모집인 등록 취소 사유	구성함	LOGICAL	등록 당시 제14조의3제2항 각 호의 어느 하나에 해당하는 자였음이 밝혀짐	제14조의4②제2호	0.9	등록 결격 사유 사후 발견	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+모집인 등록 취소 사유	구성함	LOGICAL	거짓이나 그 밖의 부정한 방법으로 제14조의3제1항에 따른 등록을 한 경우	제14조의4②제3호	0.9	부정한 등록 방법	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+모집인 등록 취소 사유	구성함	LOGICAL	제14조의5제2항제4호 또는 제5호를 위반함	제14조의4②제3의2호	0.9	법령 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+모집인 등록 취소 사유	구성함	LOGICAL	정당한 사유 없이 제14조의5제4항에 따른 조사를 거부함	제14조의4②제4호	0.9	조사 거부	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	통보함	REPORT	모집인	제14조의4④	1.0	업무정지|등록취소|이유를 적은 문서 통보	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회의 업무정지 또는 등록취소	조건임	LOGICAL	지체 없이 이유를 적은 문서로 모집인에게 통보함	제14조의4④	0.95	통보 의무 발생 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+신용카드업자	금지함	ACTION	제14조의2제1항 각 호의 어느 하나에 해당하는 자 외의 자에게 신용카드 회원의 모집을 하게 하는 행위	제14조의5①	1.0	신용카드 회원 모집|모집 위탁 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업자	금지함	ACTION	제14조의2제1항 각 호의 어느 하나에 해당하는 자 외의 자에게 신용카드 회원 모집과 관련하여 수수료ㆍ보수, 그 밖의 대가를 지급하는 행위	제14조의5①	1.0	신용카드 회원 모집|대가 지급 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제14조의5①	참조함	STRUCTURE	제14조의2제1항	제14조의5①	0.95	모집 자격 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+모집인	금지함	ACTION	자신이 소속된 신용카드업자 외의 자를 위하여 신용카드회원을 모집하는 행위	제14조의5②제1호	1.0	모집질서 유지|소속 외 모집 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+모집인	금지함	ACTION	발급신청인의 개인식별정보, 신용정보 및 사생활 등 개인적 비밀을 업무 목적 외의 목적으로 누설하거나 이용하는 행위	제14조의5②제4호	1.0	모집질서 유지|개인정보 보호|비밀누설 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+모집인	금지함	ACTION	거짓이나 그 밖의 부정한 수단 또는 방법으로 취득하거나 제공받은 개인식별정보 또는 신용정보를 모집에 이용하는 행위	제14조의5②제5호	1.0	모집질서 유지|부정한 정보 이용 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+개인식별정보	정의함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」 제34조에 따른 정보	제14조의5②제4호	0.95	개인식별정보 정의|타법 참조	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용정보	정의함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」 제2조제1호에 따른 신용정보	제14조의5②제4호	0.95	신용정보 정의|타법 참조	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드회원을 모집하는 자	금지함	ACTION	제14조제4항 각 호의 행위	제14조의5③	1.0	신용카드회원 모집 질서 유지|모집 행위 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	권한을가짐	ACTION	신용카드회원을 모집하는 자에 대한 조사	제24조의2④	1.0	금융위원회|조사권|신용카드회원 모집자 조사	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	절차를따름	ACTION	대통령령	제24조의2④	0.95	금융위원회|조사 절차|대통령령	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+건전한 모집질서의 확립	조건임	LOGICAL	금융위원회의 조사	제24조의2④	0.85	건전한 모집질서 확립|조사 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자	보고함	REPORT	금융위원회	제24조의2⑤	1.0	모집인 위반행위 신고 의무|신용카드회원 모집행위 위반 사실	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+모집인의 행위	조건임	LOGICAL	여신전문금융업법 또는 이 법에 따른 명령이나 조치 위반	제24조의2⑤	0.95	위반 사실 인지|신고 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제24조의2에 따른 금지행위	금지함	ACTION	신용카드회원 모집행위와 관련된 행위	제24조의2	0.95	금지행위|신용카드회원 모집행위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	정함	LOGICAL	제24조의2제6항에 따른 교육 내용 및 방법	제24조의2⑥	1.0	교육 내용 및 방법의 고시|금융위원회 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+신용카드	금지함	ACTION	신용카드의 양도·양수	제15조	1.0	신용카드의 양도 및 양수 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드	금지함	ACTION	신용카드의 질권 설정	제15조	1.0	신용카드의 질권 설정 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드회원 또는 직불카드회원의 카드 분실·도난 통지	조건임	LOGICAL	신용카드업자의 카드 사용에 따른 책임 발생	제16조①	0.95	통지 시점|책임 발생 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+신용카드회원등	책임이있음	SANCTION	제16조제1항에 따른 통지 전에 생긴 신용카드의 사용	제16조①	1.0	신용카드 사용 책임|통지 전 사용분 책임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+제16조제1항에 따른 통지 전에 생긴 신용카드의 사용에 대한 책임 범위	정함	LOGICAL	대통령령	제16조①	0.95	책임 기간의 범위|대통령령 위임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+신용카드업자	허용함	ACTION	신용카드 회원의 책임 부담	제16조②	0.95	신용카드 분실·도난 책임|계약에 따른 책임 전가	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드 회원의 고의 또는 과실이 없는 경우	예외로함	LOGICAL	신용카드업자의 책임 전가	제16조②	0.98	비밀번호 누설의 불가항력적 사유|책임 면제 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자와 신용카드 회원 간의 계약	조건임	LOGICAL	신용카드 회원의 책임 부담	제16조②	0.9	계약 체결|책임의 전부 또는 일부	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제16조①항에 따른 통지 접수자	통보함	REPORT	통지인	제16조①	0.9	통지 접수 사실의 통지|접수사항 통보 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+제16조①항에 따른 통지 접수자	절차를따름	ACTION	통지의 접수자, 접수번호, 그 밖에 접수사실을 확인할 수 있는 사항의 통지	제16조①	0.85	접수사실 확인 사항|즉시 통지 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+통지의 접수자, 접수번호, 그 밖에 접수사실을 확인할 수 있는 사항	구성함	LOGICAL	접수사실 확인 사항	제16조①	0.95	접수사실 확인 사항|통지 내용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+신용카드업자	책임이있음	SANCTION	신용카드등의 사용으로 생기는 책임	제16조⑤	1.0	신용카드업자의 책임 범위|신용카드등의 사용으로 인한 책임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드등의 사용으로 생기는 책임	구성함	LOGICAL	위조되거나 변조된 신용카드등의 사용	제16조⑤1	0.95	위조·변조 신용카드 사용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드등의 사용으로 생기는 책임	구성함	LOGICAL	부정한 방법으로 얻은 신용카드등의 정보를 이용한 신용카드등의 사용	제16조⑤2	0.95	부정한 정보 이용 사용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드등의 사용으로 생기는 책임	구성함	LOGICAL	다른 사람의 명의를 도용하여 발급받은 신용카드등의 사용	제16조⑤3	0.95	명의도용 발급 사용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+명의도용 발급받은 신용카드등의 사용	예외로함	LOGICAL	신용카드회원등의 고의 또는 중대한 과실	제16조⑤3	0.98	신용카드회원등의 고의·중과실 제외	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제16조⑥항에 따른 계약	조건임	LOGICAL	서면 또는 전자문서	제16조⑥	1.0	계약의 효력 발생 요건|서면 또는 전자문서	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제16조⑥항에 따른 계약	정함	LOGICAL	신용카드회원등의 중대한 과실 범위	제16조⑥	0.95	중대한 과실의 인정 범위|계약서 기재 사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드회원등의 중대한 과실	조건임	LOGICAL	계약서에 적혀 있는 것	제16조⑥	1.0	과실 책임의 한계|계약서 명시 사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제16조(신용카드회원등에 대한 책임)	정의함	LOGICAL	신용카드회원등에 대한 책임	제16조①	1.0	신용카드회원등에 대한 책임|조항의 주제 정의	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+여신전문금융업법	구성함	LOGICAL	제16조(신용카드회원등에 대한 책임)	제16조①	0.9	법률 구조|조항의 소속	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+대통령령	정함	LOGICAL	신용카드회원등의 고의 또는 중대한 과실의 범위	제16조⑦	1.0	신용카드회원등의 책임 범위|고의 또는 중대한 과실	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드회원	절차를따름	ACTION	서면, 전화, 전자문서 등을 통한 이용금액 이의제기	제16조⑩	1.0	이의제기 수단|이용금액 이의제기	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드업자	금지함	ACTION	신용카드회원으로부터의 이용금액 수취	제16조⑩	1.0	대금 청구 제한|이용금액 수취 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드업자의 이용금액 수취 금지	조건임	LOGICAL	신용카드업자의 이의제기에 대한 조사 완료	제16조⑩	0.95	조사 완료 시점|청구 제한 해제 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드가맹점 모집 자격	정함	LOGICAL	신용카드가맹점을 모집할 수 있는 자	제16조의2①	1.0	신용카드가맹점 모집 자격|모집 자격 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드가맹점을 모집할 수 있는 자	충족함	ACTION	해당 신용카드업자의 임직원 또는 가맹점모집인	제16조의2①	0.95	모집 자격|자격 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+해당 신용카드업자의 임직원	적용대상임	SCOPE	신용카드가맹점을 모집할 수 있는 자	제16조의2①	0.9	모집 자격|임직원	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+가맹점모집인	적용대상임	SCOPE	신용카드가맹점을 모집할 수 있는 자	제16조의2①	0.9	모집 자격|가맹점모집인	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	신용카드가맹점 모집 시 준수사항 및 모집방법에 필요한 사항	제16조의2②	1.0	신용카드가맹점 모집 시 준수사항|모집방법에 필요한 사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드가맹점을 모집하는 자	준수함	ACTION	대통령령으로 정하는 신용카드가맹점 모집 시 준수사항 및 모집방법	제16조의2②	0.95	모집 시 준수사항|모집방법	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	권한을가짐	ACTION	신용카드가맹점을 모집하는 자	제16조의2③	1.0	가맹점 모집자 조사|건전한 가맹점모집질서 확립	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회의 조사	절차를따름	ACTION	대통령령	제16조의2③	0.95	조사 절차|대통령령 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회의 조사	조건임	LOGICAL	건전한 가맹점모집질서의 확립을 위하여 필요하다고 인정하는 경우	제16조의2③	0.9	조사 요건|질서 확립의 필요성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+부가통신업자	절차를따름	ACTION	가맹점모집인이 되려는 자의 금융위원회 등록	제16조의3①	1.0	가맹점모집인 등록|등록 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+부가통신업자	요구함	ACTION	가맹점모집인이 되려는 자	제16조의3①	0.9	가맹점모집인 등록|등록 절차	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령	정함	LOGICAL	가맹점모집인의 등록요건 및 영업기준 등에 필요한 사항	제16조의3③	1.0	가맹점모집인의 등록요건|영업기준|위임사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+가맹점모집인의 등록요건 및 영업기준 등에 필요한 사항	위임함	STRUCTURE	대통령령	제16조의3③	0.9	법률의 위임|대통령령에 의한 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	권한을가짐	ACTION	6개월 이내의 기간을 정한 가맹점모집인의 업무 정지 명령	제16조의4①	1.0	업무 정지 명령 권한|기간 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	권한을가짐	ACTION	가맹점모집인의 등록 취소	제16조의4①	1.0	등록 취소 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+가맹점모집인의 업무 정지 또는 등록 취소	조건임	LOGICAL	가맹점모집인이 여신전문금융업법에 따른 명령이나 처분을 위반한 경우	제16조의4①제1호	0.95	위반 행위|행정 처분 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+가맹점모집인의 업무 정지 또는 등록 취소	조건임	LOGICAL	가맹점모집인이 가맹점모집에 관한 여신전문금융업법의 규정을 위반한 경우	제16조의4①제2호	0.95	규정 위반|행정 처분 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+가맹점모집인 등록 취소	조건임	LOGICAL	제16조의2제3항에 따른 조사 거부	제16조의4②제1호	0.95	정당한 사유 없는 조사 거부|등록 취소 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+가맹점모집인 등록 취소	조건임	LOGICAL	거짓이나 그 밖의 부정한 방법에 의한 제16조의3제1항에 따른 등록	제16조의4②제2호	0.95	부정한 방법의 등록|등록 취소 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+가맹점모집인 등록 취소	조건임	LOGICAL	제16조의3제2항에 해당함	제16조의4②제3호	0.95	등록 요건 미달|등록 취소 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+가맹점모집인 등록 취소	조건임	LOGICAL	등록 당시 제16조의3제2항에 해당하는 자였음이 밝혀짐	제16조의4②제4호	0.95	등록 결격 사유의 사후 발견|등록 취소 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제16조의4 제3항에 따른 등록취소의 절차	준용함	STRUCTURE	제14조의4 제3항 및 제4항	제16조의4 제3항	1.0	등록취소 절차|준용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+신용카드회원의 계약 해지	조건임	LOGICAL	신용카드업자의 연회비 반환 의무	제16조의5①	0.9	계약 해지|반환 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제16조의5제1항에 따른 연회비 반환사유, 반환금액, 그 밖에 필요한 사항	제16조의5①	1.0	연회비 반환사유|반환금액|위임사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업자	금지함	ACTION	신용카드가맹점의 손실 부담	제17조①	1.0	가맹점에 대한 손실 부담 제한|손실 부담 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드가맹점의 손실 부담	조건임	LOGICAL	신용카드가맹점의 고의 또는 중대한 과실	제17조①	0.95	예외 조건|고의 또는 중대한 과실 증명	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드업자	허용함	ACTION	신용카드가맹점의 손실 전부 또는 일부 부담 계약 체결	제17조①	0.95	예외적 계약 허용|손실 분담 계약	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드가맹점의 손실 부담 금지 대상 거래	구성함	LOGICAL	분실·도난 신용카드 사용 거래	제17조①	1.0	제1호 거래 유형|분실·도난	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드가맹점의 손실 부담 금지 대상 거래	구성함	LOGICAL	위조·변조 신용카드 사용 거래	제17조①	1.0	제2호 거래 유형|위조·변조	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드가맹점의 손실 부담 금지 대상 거래	구성함	LOGICAL	부정정보 이용 거래	제17조①	1.0	제3호 거래 유형|부정정보 이용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드가맹점의 손실 부담 금지 대상 거래	구성함	LOGICAL	명의도용 신용카드 사용 거래	제17조①	1.0	제4호 거래 유형|명의도용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제17조제1항 각 호 외의 부분 단서에 따른 계약	조건임	LOGICAL	서면 또는 전자문서	제17조②	1.0	계약의 효력 발생 조건|서면 또는 전자문서	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드가맹점의 중대한 과실	정함	LOGICAL	계약서에 적혀 있는 사항	제17조②	1.0	과실의 범위|계약서 기재 사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드업자	준수함	ACTION	거래조건의 주지의무	제18조	1.0	거래조건의 주지의무|알릴 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자	통보함	REPORT	신용카드회원등	제18조	0.95	거래조건|고지 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자	통보함	REPORT	신용카드가맹점	제18조	0.95	거래조건|고지 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+거래조건의 주지의무	조건임	LOGICAL	총리령으로 정하는 방법	제18조	0.9	고지 방법|절차 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+거래조건	구성함	LOGICAL	각종 요율	제18조	0.9	이자율|할인율|연체료율|가맹점수수료율	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+거래조건	구성함	LOGICAL	결제방법	제18조	0.9	신용카드 이용금액 결제|직불카드 이용금액 결제	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+거래조건	참조함	STRUCTURE	제16조에 따른 신용카드회원등에 대한 책임	제18조	0.95	회원 책임|법적 책임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+거래조건	참조함	STRUCTURE	제17조와 제19조에 따른 신용카드가맹점에 대한 책임과 준수 사항	제18조	0.95	가맹점 책임|가맹점 준수 사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드가맹점	허용함	ACTION	신용카드 가맹점 단체 설립	제18조의2①	1.0	연간 매출규모 등 대통령령으로 정하는 기준 충족|단체 설립 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드 가맹점 단체 설립	조건임	LOGICAL	연간 매출규모 등 대통령령으로 정하는 기준	제18조의2①	0.95	설립 요건|대통령령 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드 가맹점 단체 설립	정함	LOGICAL	신용카드업자와의 거래조건 관련 합리적 계약 체결 및 유지	제18조의2①	0.9	설립 목적|거래조건 협상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	요구함	ACTION	신용카드업자	제18조의2②	1.0	자료 제출 요구권|거래조건의 합리적 체결 및 유지 확인	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	점검함	ACTION	신용카드가맹점과의 거래조건 체결 및 유지 여부	제18조의2②	0.9	거래조건의 합리성 확인|계약의 체결 및 유지 여부	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신용카드업자	준수함	ACTION	금융위원회의 자료 제출 요구	제18조의2②	0.85	자료 제출 의무|금융위원회 자료 요구	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	요구함	ACTION	국가기관·지방자치단체	제18조의2③	1.0	자료 제공 요청|업무상 필요성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	조건임	LOGICAL	신용카드업자의 계약 체결·유지 합리성 확인 및 매출규모 조사 등 업무상 필요	제18조의2③	0.95	자료 제공 요청의 전제 조건|업무상 필요성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	근거함	STRUCTURE	제18조의2②	제18조의2③	1.0	자료 요청의 법적 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+국가기관·지방자치단체	준수함	ACTION	자료 제공 요청에 대한 거부 금지 의무	제18조의2③	1.0	정당한 사유 없는 거부 금지|자료 제공 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+국가기관·지방자치단체	제한함	ACTION	정당한 사유 없는 자료 제공 거부	제18조의2③	0.95	거부 금지|자료 제공 협조	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드업자	준수함	ACTION	가맹점수수료율의 공정하고 합리적인 결정	제18조의3①	1.0	가맹점수수료율|공정성|합리성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업자	금지함	ACTION	가맹점수수료율의 부당한 차별	제18조의3①	1.0	가맹점수수료율|차별금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	정함	LOGICAL	신용카드업자의 가맹점수수료율 준수사항	제18조의3②	1.0	가맹점수수료율 준수사항 결정|금융위원회의 규정 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자의 가맹점수수료율 준수사항	조건임	LOGICAL	제18조의3①에 따른 가맹점수수료율 결정	제18조의3②	0.9	수수료율 결정 조건|제1항 준수사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대형신용카드가맹점	금지함	ACTION	거래상의 우월적 지위를 이용한 부당 행위	제18조의3④	1.0	가맹점수수료율 차별금지|우월적 지위 남용 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대형신용카드가맹점	금지함	ACTION	신용카드업자에게 부당하게 낮은 가맹점수수료율을 정할 것을 요구하는 행위	제18조의3④제1호	1.0	부당한 수수료율 요구 금지|신용카드업자 보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대형신용카드가맹점	금지함	ACTION	신용카드 관련 거래를 이유로 부당하게 보상금등을 요구하거나 받는 행위	제18조의3④제2호	1.0	부당한 대가 요구 금지|보상금등 수령 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대형신용카드가맹점	정함	LOGICAL	대통령령으로 정하는 규모 이상의 가맹점	제18조의3④	0.9	대형신용카드가맹점의 정의|규모 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	요구함	ACTION	신용카드업자 및 신용카드가맹점의 제18조의3제1항ㆍ제3항 또는 제4항 위반 사항에 대한 가맹점수수료율 조정	제18조의4	1.0	가맹점수수료율 조정요구|위반사항 시정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	통보함	REPORT	관계 기관	제18조의4	0.95	관계 기관 통보|필요한 조치	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자 및 신용카드가맹점	위반함	SANCTION	여신전문금융업법 제18조의3제1항ㆍ제3항 또는 제4항	제18조의4	1.0	가맹점수수료율 관련 규정 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드가맹점	금지함	ACTION	신용카드로 거래한다는 이유로 신용카드 결제를 거절하는 행위	제19조①	1.0	결제 거절 금지|신용카드 거래 이유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드가맹점	금지함	ACTION	신용카드로 거래한다는 이유로 신용카드회원을 불리하게 대우하는 행위	제19조①	1.0	불리한 대우 금지|신용카드 회원 보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드가맹점	준수함	ACTION	신용카드 거래 시 신용카드의 본인 정당 사용 확인	제19조②	1.0	신용카드가맹점의 본인 확인 의무|신용카드 정당 사용 확인	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+신용카드가맹점	준수함	ACTION	제19조제3항	제19조③	1.0	가맹점의 준수사항|신용카드 단말기 설치 및 이용 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드가맹점	충족함	ACTION	금융위원회에 등록된 신용카드 단말기 설치ㆍ이용	제19조③	0.95	신용카드 단말기 설치 및 이용 의무|금융위원회 등록 단말기	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드 단말기 설치ㆍ이용	조건임	LOGICAL	신용카드회원의 정보보호	제19조③	0.9	정보보호 목적|단말기 이용 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드가맹점	금지함	ACTION	가맹점수수료를 신용카드회원이 부담하게 하는 행위	제19조④	1.0	가맹점수수료 전가 금지|신용카드회원 부담 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+가맹점수수료	제한함	ACTION	신용카드회원의 부담	제19조④	0.9	가맹점수수료 전가 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드가맹점	금지함	ACTION	물품의 판매 또는 용역의 제공 등이 없이 신용카드로 거래한 것처럼 꾸미는 행위	제19조⑤1호	1.0	가맹점 준수사항|허위거래 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드가맹점	금지함	ACTION	신용카드로 실제 매출금액 이상의 거래를 하는 행위	제19조⑤2호	1.0	가맹점 준수사항|과다거래 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드가맹점	금지함	ACTION	다른 신용카드가맹점의 명의를 사용하여 신용카드로 거래하는 행위	제19조⑤3호	1.0	가맹점 준수사항|명의도용 거래 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드가맹점	금지함	ACTION	신용카드가맹점의 명의를 타인에게 빌려주는 행위	제19조⑤4호	1.0	가맹점 준수사항|명의대여 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드가맹점	금지함	ACTION	신용카드에 의한 거래를 대행하는 행위	제19조⑤5호	1.0	가맹점 준수사항|거래대행 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+결제대행업체	예외로함	LOGICAL	제19조⑤1호, 제4호 및 제5호	제19조⑤	1.0	적용예외|결제대행업체	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+수납대행가맹점	예외로함	LOGICAL	제19조⑤3호 및 제5호(제2조제5호의2에 따라 대행하는 행위에 한함)	제19조⑤	1.0	적용예외|수납대행가맹점|제2조제5호의2 참조	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대형신용카드가맹점 및 특수관계인	금지함	ACTION	신용카드부가통신서비스 이용을 이유로 부가통신업자에게 부당하게 보상금등을 요구하거나 받는 행위	제19조⑥	1.0	부당 보상금 요구 금지|신용카드부가통신서비스	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대형신용카드가맹점 및 그와 대통령령으로 정하는 특수한 관계에 있는 자	정의함	LOGICAL	특수관계인	제19조⑥	1.0	특수관계인 정의	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+결제대행업체	준수함	ACTION	제19조제7항 각 호의 사항	제19조제7항	1.0	가맹점 준수사항|결제대행업체의 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+결제대행업체	보고함	REPORT	물품 판매 또는 용역 제공자의 신용정보 및 거래 대행 내용	제19조제7항제1호	0.9	신용정보 제공|거래 대행 내용 통보	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+결제대행업체	허용함	ACTION	신용카드회원등이 물품 판매 또는 용역 제공자의 상호 및 주소를 알 수 있게 함	제19조제7항제2호	0.95	정보 공개 의무|상호 및 주소 고지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+결제대행업체	준수함	ACTION	신용카드회원등의 거래 취소 또는 환불 요구	제19조제7항제3호	1.0	취소 및 환불 이행|소비자 권리 보장	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제19조제7항제4호	위임함	STRUCTURE	대통령령	제19조제7항제4호	1.0	신용정보보호|건전한 신용카드거래	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+수납대행가맹점	준수함	ACTION	제19조의2 각 호의 사항	제19조의2	1.0	수납대행가맹점의 준수사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+수납대행가맹점	금지함	ACTION	신용카드회원등의 신용정보를 업무 외의 목적으로 사용하거나 외부에 유출하는 행위	제19조의2제1호	1.0	신용정보 보호|정보 유출 방지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+수납대행가맹점	점검함	ACTION	신용카드의 정당한 본인 사용 여부	제19조의2제2호	1.0	본인 사용 확인	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	신용카드회원등의 신용정보보호 및 건전한 신용카드거래를 위한 사항	제19조의2제3호	0.9	위임 사항|신용정보보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드가맹점	금지함	ACTION	신용카드에 따른 거래로 생긴 채권의 신용카드업자등 외의 자에 대한 양도	제20조①	1.0	매출채권 양도 금지|신용카드 거래 채권	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업자등 외의 자	금지함	ACTION	신용카드에 따른 거래로 생긴 채권의 양수	제20조①	1.0	매출채권 양수 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드에 따른 거래로 생긴 채권	정의함	LOGICAL	신용카드업자에게 가지는 매출채권	제20조①	1.0	매출채권의 범위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+자산유동화를 위한 매출채권 양도	예외로함	LOGICAL	신용카드가맹점의 매출채권 양도 금지	제20조①	0.95	자산유동화 예외|「자산유동화에 관한 법률」 제2조제1호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드가맹점	허용함	ACTION	「자산유동화에 관한 법률」 제2조제1호에 따른 자산유동화를 위한 채권 양도	제20조①	0.95	자산유동화 허용|매출채권 양도	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업자등 외의 자	허용함	ACTION	「자산유동화에 관한 법률」 제2조제1호에 따른 자산유동화를 위한 채권 양수	제20조①	0.95	자산유동화 허용|매출채권 양수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드가맹점이 아닌 자	금지함	ACTION	신용카드가맹점의 명의로 신용카드등에 의한 거래를 하는 행위	제20조②	1.0	신용카드 거래 명의 도용 금지|명의 도용 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드가맹점이 아닌 자	위반함	SANCTION	신용카드가맹점의 명의로 신용카드등에 의한 거래를 하는 행위	제20조②	0.9	신용카드 거래 명의 도용 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+겸영여신업자	준수함	ACTION	신용카드가맹점 모집 범위	제23조①	1.0	신용카드업 등록 겸영여신업자|가맹점 모집 범위 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신용카드가맹점 모집 범위	정함	LOGICAL	대통령령	제23조①	1.0	모집 범위의 법적 근거|대통령령에 의한 위임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+겸영여신업자	근거함	STRUCTURE	제3조제1항 단서	제23조①	0.95	신용카드업 등록 자격|제3조제1항 단서에 따른 등록	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	권한을가짐	ACTION	신용카드업자	제23조②	1.0	신용카드가맹점 공동 이용 명령|신용카드 이용 편의 및 업무 효율화	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+신용카드가맹점 공동 이용 명령	구성함	LOGICAL	매출전표 상호 매입 또는 접수 및 대금지급 대행	제23조②	0.95	이용방식|방법예시	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+제23조②	제외함	LOGICAL	제23조①에 따른 겸영여신업자	제23조②	1.0	명령 대상 제외	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+신용카드 이용의 편의와 신용카드업자의 업무 효율화	조건임	LOGICAL	금융위원회의 신용카드가맹점 공동 이용 명령	제23조②	0.9	명령의 목적|행위의 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융위원회	보장함	ACTION	신용카드업자 간의 공정한 경쟁	제23조③	1.0	신용카드가맹점 공동 이용 명령|공정 경쟁 유지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	준수함	ACTION	가맹점수수료율의 자율적 결정	제23조③	0.95	신용카드가맹점 공동 이용 명령|수수료율 자율성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	보장함	ACTION	신용카드업자 간 지급되는 대가의 적정한 수준 결정	제23조③	0.95	신용카드가맹점 공동 이용 명령|적정 대가 지급	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드가맹점 공동 이용 명령	조건임	LOGICAL	가맹점수수료율의 자율적 결정 및 적정한 대가 지급	제23조③	0.9	공동 이용 명령의 요건|자율적 결정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	근거함	STRUCTURE	제23조②	제23조③	1.0	신용카드가맹점 공동 이용 명령의 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	권한을가짐	ACTION	신용카드업자가 지켜야 할 사항에 대한 기준 정함	제24조	1.0	신용질서 유지|소비자 보호|이용한도 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	정함	LOGICAL	신용카드에 의한 현금융통의 최고한도	제24조	1.0	현금융통 한도|기준 설정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	정함	LOGICAL	직불카드의 1회 또는 1일 이용한도	제24조	1.0	직불카드 이용한도|기준 설정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	정함	LOGICAL	선불카드의 총발행한도와 발행권면금액의 최고한도	제24조	1.0	선불카드 발행한도|기준 설정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	정함	LOGICAL	제14조제2항제2호에 따른 신용한도 산정 기준에 관한 사항	제24조	1.0	신용한도 산정 기준|제14조제2항제2호 참조	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	정함	LOGICAL	신용카드 이용한도를 정할 때 지켜야 할 사항	제24조	1.0	이용한도 설정 준수사항|기준 설정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	정함	LOGICAL	신용카드업자가 정하는 약관의 내용에 관한 사항	제24조	1.0	약관 내용 규제|기준 설정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	정함	LOGICAL	가맹점 관리에 관한 사항	제24조	1.0	가맹점 관리|기준 설정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	정함	LOGICAL	채권을 추심할 때 지켜야 할 사항	제24조	1.0	채권추심 준수사항|기준 설정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	정함	LOGICAL	수수료율 적용을 위한 회원 분류 시 지켜야 할 사항	제24조	1.0	회원 분류 기준|수수료율 적용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	정함	LOGICAL	대통령령으로 정하는 사항	제24조	1.0	대통령령 위임 사항|기준 설정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제24조의2제1항	정의함	LOGICAL	금지행위	제24조의2①	1.0	금지행위의 정의|소비자 보호 및 건전한 영업질서 유지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드업자	금지함	ACTION	금지행위	제24조의2①	1.0	신용카드업자의 금지행위 준수 의무|소비자 보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드업자	금지함	ACTION	경영상태를 부실하게 할 수 있는 모집행위 또는 서비스 제공 등으로 신용카드등의 건전한 영업질서를 해치는 행위	제24조의2①제2호	1.0	경영상태 부실화 방지|건전한 영업질서 유지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제24조의2제1항제1호	제외함	LOGICAL	금지행위	제24조의2①제1호	0.9	삭제된 조항|법령 개정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	신용카드업자 등의 금지행위의 세부적인 유형과 기준	제24조의2②	1.0	금지행위의 세부 유형|금지행위의 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자	금지함	ACTION	대형신용카드가맹점 및 특수관계인에게 부당하게 보상금등을 제공하는 행위	제24조의2③	1.0	신용카드업자|금지행위|부당한 보상금 제공	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+부가통신업자	금지함	ACTION	대형신용카드가맹점 및 특수관계인에게 부당하게 보상금등을 제공하는 행위	제24조의2③	1.0	부가통신업자|금지행위|부당한 보상금 제공	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신용카드업자 및 부가통신업자의 금지행위	조건임	LOGICAL	대형신용카드가맹점이 자기와 거래하도록 하는 행위	제24조의2③	0.9	금지행위의 목적|부당한 보상금 제공	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	권한을가짐	ACTION	선불카드 발행총액의 100분의 10의 범위에서 대통령령으로 정하는 금액의 공탁	제25조①	0.95	공탁 명령 범위|대통령령에 따른 금액	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불카드 발행 공탁 명령	조건임	LOGICAL	선불카드를 발행한 신용카드업자	제25조①	0.9	공탁 명령의 대상 조건|선불카드 발행	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제25조제1항에 따른 공탁	절차를따름	ACTION	선불카드를 발행한 신용카드업자의 본점 또는 주된 사무소의 소재지	제25조②	1.0	공탁 장소|공탁 절차	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불카드를 발행한 신용카드업자	준수함	ACTION	제25조제1항에 따른 공탁 장소 규정	제25조②	0.95	공탁 의무|소재지 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제1항에 따른 공탁명령을 받은 자	절차를따름	ACTION	공탁이행 사실의 금융위원회 신고	제25조③	1.0	공탁이행 신고|지체 없는 신고 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제1항에 따른 공탁명령을 받은 자	보고함	REPORT	금융위원회	제25조③	0.95	공탁이행 사실|신고 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제25조③	근거함	STRUCTURE	제25조①	제25조③	1.0	공탁명령|상위 조항 참조	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자	허용함	ACTION	공탁물 반환	제25조④	1.0	공탁물 반환|금융위원회 승인	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공탁물 반환	조건임	LOGICAL	금융위원회의 승인	제25조④	0.95	금융위원회 승인|반환 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공탁물 반환	근거함	STRUCTURE	제25조①	제25조④	1.0	제1항에 따른 공탁|공탁 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+총리령	정함	LOGICAL	제25조제1항에 따른 공탁물의 종류, 공탁의 시기, 그 밖에 공탁에 관하여 필요한 사항	제25조⑤	1.0	공탁물의 종류|공탁의 시기|공탁에 관한 사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제25조제1항에 따른 공탁	참조함	STRUCTURE	제25조①	제25조⑤	0.95	공탁|공탁물	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	권리실행자가 될 수 있는 자	제26조②	1.0	권리실행자의 범위|배당 절차의 권리자 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+미상환채권자	허용함	ACTION	배당을 받을 권리	제26조③	0.95	상환받지 못한 금액의 배당|배당 신청	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+미상환채권자의 신고	조건임	LOGICAL	상환받지 못한 금액의 배당	제26조③	0.9	배당의 전제 조건|신고 절차	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+권리실행자	절차를따름	ACTION	총리령	제26조④	1.0	공고 절차|총리령 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제26조④의 공고	근거함	STRUCTURE	제26조③	제26조④	0.95	신고의 기간·방법 및 장소|참조 관계	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+권리실행자	허용함	ACTION	공탁물 출급	제26조⑤	1.0	공탁물 출급|권리실행자의 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공탁물 출급	조건임	LOGICAL	금융위원회의 승인	제26조⑤	0.95	금융위원회 승인|출급 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공탁물 출급	조건임	LOGICAL	제26조③에 따라 신고된 금액의 합계액과 소요비용을 합산한 총액	제26조⑤	0.95	출급 한도액|신고 금액 및 소요비용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공탁물 출급	우선함	LOGICAL	다른 채권	제26조⑤	0.9	채권 우선순위|배당 우선권	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공탁물 출급	참조함	STRUCTURE	제26조③	제26조⑤	1.0	신고 금액 기준|절차적 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+권리실행자	절차를따름	ACTION	금융위원회가 정하는 방법 및 절차	제26조⑥	1.0	배당 절차 준수|금융위원회 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+출급한 공탁물	조건임	LOGICAL	권리실행자의 미상환채권자에 대한 배당	제26조⑥	0.9	배당 대상물|공탁물 출급	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+신용카드업자	제한함	ACTION	공탁물 반환	제26조⑦	1.0	공탁물 반환 제한|배당절차 완료 전 반환 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공탁물 반환	조건임	LOGICAL	제26조제1항부터 제6항까지의 배당절차 완료	제26조⑦	0.95	배당절차 완료|반환 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공탁	근거함	STRUCTURE	제25조	제26조⑦	1.0	제25조에 따른 공탁	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자가 아닌 자	금지함	ACTION	신용카드 또는 이와 비슷한 명칭의 상호 사용	제27조	1.0	유사명칭의 사용금지|상호 사용 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자가 아닌 자	위반함	SANCTION	제27조(유사명칭의 사용금지)	제27조	0.9	유사명칭 사용 금지 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드 또는 이와 비슷한 명칭	적용대상임	SCOPE	신용카드업자가 아닌 자의 상호 사용	제27조	0.95	유사명칭|사용 금지 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드등부가통신업을 하려는 자	준수함	ACTION	대통령령으로 정하는 시설ㆍ장비 및 기술능력	제27조의2①	1.0	등록 기준|시설·장비 및 기술능력	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드등부가통신업을 하려는 자	절차를따름	ACTION	금융위원회 등록	제27조의2①	1.0	신용카드등부가통신업의 등록|등록 절차	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드등부가통신업의 등록	조건임	LOGICAL	대통령령으로 정하는 시설ㆍ장비 및 기술능력	제27조의2①	0.9	등록 요건|시설·장비 및 기술능력	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드등부가통신업의 등록을 할 수 있는 자	충족함	ACTION	법인으로서 자본금이 20억원 이상인 요건	제27조의2②	1.0	신용카드등부가통신업 등록 요건|자본금 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령으로 정하는 규모 이하의 소규모 가맹점을 대상으로 서비스를 제공하는 자	예외로함	LOGICAL	자본금 20억원 이상 요건	제27조의2②	0.95	소규모 가맹점 대상 서비스 제공자|자본금 완화	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령으로 정하는 규모 이하의 소규모 가맹점을 대상으로 서비스를 제공하는 자	충족함	ACTION	법인으로서 자본금이 10억원 이상인 요건	제27조의2②	1.0	신용카드등부가통신업 등록 요건|자본금 완화 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+법인 및 출자자	제한함	ACTION	신용카드등부가통신업 등록	제27조의2③	1.0	신용카드등부가통신업 등록 결격사유|등록 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제5항에 따라 등록이 말소되거나 제27조의3에 따라 등록이 취소된 날부터 3년이 지나지 아니한 법인 및 그 말소 또는 취소 당시 그 법인의 대통령령으로 정하는 출자자	제한함	ACTION	신용카드등부가통신업 등록	제27조의2③제1호	1.0	등록 말소 및 취소 후 경과기간 미달|결격사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+「채무자 회생 및 파산에 관한 법률」에 따른 회생절차 중에 있는 회사 및 그 회사의 출자자 중 대통령령으로 정하는 출자자	제한함	ACTION	신용카드등부가통신업 등록	제27조의2③제2호	1.0	회생절차 진행 중|결격사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융거래 등 상거래에서 약정한 날까지 채무를 변제하지 아니한 자로서 대통령령으로 정하는 자	제한함	ACTION	신용카드등부가통신업 등록	제27조의2③제3호	1.0	채무불이행|결격사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+등록신청일을 기준으로 최근 3년 동안 금융관계법령을 위반하여 벌금형 이상의 처벌을 받은 사실이 있는 자	제한함	ACTION	신용카드등부가통신업 등록	제27조의2③제4호	1.0	금융관계법령 위반|벌금형 이상 처벌|결격사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제1호부터 제4호까지의 어느 하나에 해당하는 자가 출자자인 법인으로서 대통령령으로 정하는 법인	제한함	ACTION	신용카드등부가통신업 등록	제27조의2③제5호	1.0	결격사유 출자자 보유 법인|결격사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드등부가통신업 변경등록	조건임	LOGICAL	제27조의2제1항에 따라 등록한 사항의 변경	제27조의2④	0.95	변경등록 조건|등록사항 변경	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드등부가통신업 변경등록	절차를따름	ACTION	대통령령	제27조의2④	0.98	변경등록 절차|대통령령 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드등부가통신업 등록자	요구함	ACTION	신용카드등부가통신업 등록 말소	제27조의2⑤	1.0	등록 말소 신청|대통령령 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	시정함	ACTION	신용카드등부가통신업 등록	제27조의2⑤	0.95	등록 말소|지체 없는 처리	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신용카드등부가통신업 등록 말소 신청	조건임	LOGICAL	대통령령	제27조의2⑤	0.9	절차적 요건|대통령령 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+「금융회사의 지배구조에 관한 법률」 제5조제1항 각 호의 어느 하나에 해당하는 사람	금지함	ACTION	부가통신업자의 임원	제27조의2⑥	1.0	임원 임용 금지|결격사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+「금융회사의 지배구조에 관한 법률」 제5조제1항제7호에 해당하는 사람으로서 대통령령으로 정하는 경우	예외로함	LOGICAL	임원이 된 후에 결격사유에 해당하게 된 경우의 직 상실	제27조의2⑥	0.95	예외 규정|결격사유 적용 제외	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+임원이 된 후에 「금융회사의 지배구조에 관한 법률」 제5조제1항 각 호의 어느 하나에 해당하게 된 사람	제한함	ACTION	부가통신업자의 직(職)	제27조의2⑥	0.9	자격 상실|당연 퇴직	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+부가통신업자	보고함	REPORT	금융위원회	제27조의2⑦	1.0	임원 선임·해임 보고|보고 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+부가통신업자	준수함	ACTION	대통령령으로 정하는 바	제27조의2⑦	0.9	보고 절차|대통령령 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+임원의 선임 또는 해임 사실	조건임	LOGICAL	금융위원회에 대한 보고	제27조의2⑦	0.95	보고 사유|임원 변동	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	권한을가짐	ACTION	신용카드등부가통신업 등록의 취소	제27조의3①	1.0	재량적 권한|등록 취소권	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드등부가통신업 등록의 취소	조건임	LOGICAL	거짓이나 그 밖의 부정한 방법으로 제27조의2에 따른 등록을 한 경우	제27조의3①제1호	1.0	부정한 등록|취소 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드등부가통신업 등록의 취소	조건임	LOGICAL	제27조의2제3항에 해당하는 경우	제27조의3①제2호	1.0	등록 자격 제한|취소 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드등부가통신업 등록의 취소	조건임	LOGICAL	제53조제4항에 따른 금융위원회의 조치를 정당한 사유 없이 이행하지 아니한 경우	제27조의3①제3호	1.0	조치 미이행|취소 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드등부가통신업 등록의 취소	조건임	LOGICAL	정당한 사유 없이 1년 이상 계속하여 영업을 하지 아니한 경우	제27조의3①제4호	1.0	영업 중단|취소 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드등부가통신업 등록의 취소	조건임	LOGICAL	법인의 합병ㆍ파산ㆍ폐업 등으로 사실상 영업을 끝낸 경우	제27조의3①제5호	1.0	사실상 폐업|취소 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	절차를따름	ACTION	청문	제27조의3②	1.0	신용카드등부가통신업 등록 취소 시 청문 절차	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	조건임	LOGICAL	제27조의3①에 따른 등록 취소	제27조의3②	0.95	등록 취소 시 청문 실시 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+부가통신업자	허용함	ACTION	제27조의3제1항에 따라 등록이 취소된 경우에도 처분 전 행하여진 신용카드등에 따른 대금의 결제를 위한 업무를 계속하는 것	제27조의3③	1.0	등록 취소 후 결제 업무의 계속 수행|대금의 결제 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제27조의3제1항에 따른 등록 취소	조건임	LOGICAL	부가통신업자의 대금 결제 업무 계속 수행	제27조의3③	0.9	등록 취소|업무 계속 수행	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+등록하려는 신용카드 단말기	준수함	ACTION	금융위원회가 정하는 기술기준	제27조의4②	1.0	신용카드 단말기의 기술기준 적합성|정보보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	정함	LOGICAL	신용카드 단말기에 적용되는 기술기준	제27조의4②	0.95	기술기준의 제정권한|신용카드회원의 정보보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	신용카드 단말기의 등록요건 및 등록절차 등	제27조의4③	1.0	신용카드 단말기 등록사항 위임|등록요건|등록절차	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	위임함	STRUCTURE	여신전문금융업협회 장	제27조의4④	1.0	신용카드 단말기 등록 업무 위탁|업무 위임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융업협회 장	절차를따름	ACTION	신용카드 단말기의 등록 및 기술기준에 관한 업무	제27조의4④	0.9	위탁받은 업무 수행|신용카드 단말기 등록|기술기준 관리	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드 단말기의 등록 및 기술기준에 관한 업무	근거함	STRUCTURE	제27조의4①	제27조의4④	0.95	업무 범위의 근거|제27조의4제1항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드 단말기의 등록 및 기술기준에 관한 업무	근거함	STRUCTURE	제27조의4②	제27조의4④	0.95	업무 범위의 근거|제27조의4제2항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	권한을가짐	ACTION	영세한 중소신용카드가맹점을 대상으로 전기통신서비스를 제공하는 부가통신업자 지정	제27조의5①	1.0	부가통신업자 지정|영세한 중소신용카드가맹점 대상 전기통신서비스 제공	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제27조의5제1항에 따른 부가통신업자	준수함	ACTION	제27조의5제2항	제27조의5②	0.9	부가통신업자 지정|지정 대상 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제27조의5제1항에 따른 부가통신업자	정함	LOGICAL	「민법」 제32조 또는 다른 법률에 따라 설립된 비영리법인	제27조의5②	1.0	부가통신업자 지정|비영리법인	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제27조의5제1항에 따른 부가통신업자	정함	LOGICAL	영세한 중소신용카드가맹점 자문ㆍ교육 등 대통령령으로 정하는 업무를 수행하는 것이 적합하다고 인정되는 법인	제27조의5②	1.0	부가통신업자 지정|적합한 법인	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제1항에 따라 지정된 부가통신업자	허용함	ACTION	영세한 중소신용카드가맹점을 위한 자문ㆍ교육 등 대통령령으로 정한 업무	제27조의5③	1.0	부가통신업자의 업무 범위|자문 및 교육 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제1항에 따라 지정된 부가통신업자	준수함	ACTION	제27조의5제1항	제27조의5③	0.9	부가통신업자 지정 근거|지정된 부가통신업자	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+영세한 중소신용카드가맹점을 위한 자문ㆍ교육 등 대통령령으로 정한 업무	구성함	LOGICAL	신용카드등부가통신업	제27조의5③	0.85	신용카드등부가통신업의 업무 범위|대통령령으로 정한 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	요구함	ACTION	제1항에 따라 지정된 부가통신업자	제27조의5④	1.0	자료의 제출 요청|의견의 진술 요청|건전한 거래질서 확립|영세한 중소신용카드가맹점 보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제1항에 따라 지정된 부가통신업자	준수함	ACTION	금융위원회의 자료 제출 및 의견 진술 요청	제27조의5④	0.95	특별한 사유가 없는 경우|요청에 따른 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회의 자료 제출 및 의견 진술 요청	조건임	LOGICAL	건전한 거래질서 확립 및 영세한 중소신용카드가맹점 보호를 위하여 필요한 경우	제27조의5④	0.9	행위의 목적|필요성 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	영세한 중소신용카드가맹점을 대상으로 전기통신서비스를 제공하는 부가통신업자의 지정기준 및 절차 등에 필요한 사항	제27조의5⑤	1.0	부가통신업자 지정기준|지정절차	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	위임함	STRUCTURE	여신전문금융업협회장	제27조의5⑥	1.0	업무 위탁|영세한 중소신용카드가맹점 대상 부가통신업자 지정 관련 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이 절	적용대상임	SCOPE	시설대여업자가 하는 시설대여업과 연불판매업무	제28조	1.0	적용 범위|시설대여업|연불판매업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대여시설이용자	조건임	LOGICAL	기업의 설비투자를 지원하기 위하여 운용되는 자금의 융자대상자	제29조	1.0	대여시설이용자|융자대상자 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시설대여업자	허용함	ACTION	대여시설이용자를 위하여 자금을 융자받아 특정물건을 취득하거나 대여받는 행위	제29조	0.95	시설대여업자|자금 융자|물건 취득 및 대여	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시설대여업자	허용함	ACTION	시설대여등	제29조	0.95	시설대여업자|시설대여|연불판매	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시설대여등	정의함	LOGICAL	시설대여 또는 연불판매	제29조	1.0	시설대여등|용어 정의	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시설대여업자가 시설대여등을 한 특정물건이 외화획득용 시설기재인 경우	조건임	LOGICAL	대여시설이용자의 외화획득 의무	제30조	1.0	외화획득용 시설기재|시설대여등	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대여시설이용자	준수함	ACTION	「대외무역법」 제16조제3항 본문에 따른 그 수입에 대응하는 외화획득	제30조	1.0	외화획득 의무|수입에 대응하는 외화획득	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시설대여업자	허용함	ACTION	의료기기 수입	제31조①	1.0	시설대여등의 목적|의료기기 수입 특례	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+의료기기 수입	조건임	LOGICAL	보건복지부장관이 지정하는 자의 시설과 기구를 이용한 시험검사	제31조①	0.95	시험검사 조건|의료기기 수입 특례	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+의료기기 수입	우선함	LOGICAL	「의료기기법」 제15조제4항	제31조①	0.9	법률 적용의 특례|의료기기법 우선 적용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시설대여업자	허용함	ACTION	의료기기 양도	제31조②	1.0	의료기기 양도 특례|신고 의무 면제	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+의료기기 양도	예외로함	LOGICAL	「의료기기법」 제17조제1항	제31조②	0.95	의료기기법상 신고 의무|특례 적용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+의료기기 양도	조건임	LOGICAL	제31조①에 따라 수입한 특정물건인 의료기기	제31조②	0.9	수입 물건의 요건|특정물건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시설대여업자	간주함	LOGICAL	행정처분에 필요한 요건	제32조	1.0	행정처분상의 특례|요건 간주	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대여시설이용자	충족함	ACTION	행정처분에 필요한 요건	제32조	0.95	요건 충족|행정처분 특례	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+행정처분에 필요한 요건	참조함	STRUCTURE	제30조	제32조	0.9	외화획득용 시설기재의 외화획득 의무|행정처분 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+행정처분에 필요한 요건	참조함	STRUCTURE	제31조	제32조	0.9	의료기기 수입 특례|의료기기 양도 특례	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시설대여업자	권한을가짐	ACTION	대여시설이용자 명의로 등록	제33조①	1.0	시설대여등 시 등록 명의 특례|건설기계나 차량의 시설대여	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시설대여등 시 등록 명의 특례	우선함	LOGICAL	「건설기계관리법」 및 「자동차관리법」	제33조①	0.95	타 법령의 우선 적용|등록 명의의 특례	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대여시설이용자	제외함	LOGICAL	연불판매의 경우 특정물건의 소유권을 취득한 자	제33조①	1.0	등록 명의 대상의 예외	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시설대여업자	간주함	LOGICAL	선박 또는 항공기의 등기·등록 요건 충족 상태	제33조제2항	1.0	시설대여등의 목적|소유의 선박 또는 항공기|법정의제	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대여시설이용자	충족함	ACTION	「선박법」 제2조 또는 「항공안전법」 제10조에 따른 등기·등록 요건	제33조제2항	1.0	등기·등록 요건|선박법|항공안전법	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+시설대여등의 목적으로 소유한 선박 또는 항공기의 등기·등록	조건임	LOGICAL	대여시설이용자의 「선박법」 제2조 또는 「항공안전법」 제10조에 따른 요건 충족	제33조제2항	0.95	등기·등록상의 특례|성립 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대여시설이용자	준수함	ACTION	특정물건의 유지ㆍ관리 의무	제34조①	1.0	의무이행상의 특례|유지ㆍ관리 의무 이행	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대여시설이용자	충족함	ACTION	다른 법령에 따른 특정물건 소유자의 검사 등 각종 의무	제34조①	0.95	의무이행상의 특례|소유자 의무의 대위 이행	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+의무이행상의 특례	정함	LOGICAL	대여시설이용자의 유지ㆍ관리 의무 이행	제34조①	0.9	의무이행상의 특례|법적 의무의 주체 전환	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시설대여업자	통보함	REPORT	대여시설이용자	제34조②	1.0	의무이행상의 특례|지체 없는 통보 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제34조①에 따른 의무	조건임	LOGICAL	시설대여업자의 통보 의무	제34조②	0.9	의무 발생 조건|제34조①의 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시설대여업자	제외함	LOGICAL	자동차를 운행하는 자	제35조	1.0	자동차 운행자 지위 배제|손해배상책임 면제	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자동차를 운행하는 자의 지위 배제	조건임	LOGICAL	대여시설이용자의 건설기계나 차량의 시설대여등 운행 중 위법행위로 인한 손해 발생	제35조	0.95	손해배상책임 발생 조건|위법행위로 인한 손해	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자동차를 운행하는 자의 지위 배제	참조함	STRUCTURE	「자동차손해배상보장법」 제3조	제35조	1.0	자동차손해배상보장법 적용 기준|운행자 책임 적용 범위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시설대여업자	준수함	ACTION	시설대여등의 표시 의무	제36조①	1.0	시설대여업자|시설대여등의 표시 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시설대여업자	절차를따름	ACTION	총리령으로 정하는 바	제36조①	0.95	시설대여업자|표지 부착 방식	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시설대여등	제외함	LOGICAL	연불판매에서 특정물건의 소유권을 이전한 경우	제36조①	1.0	시설대여등|적용 예외	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시설대여업자 외의 자	금지함	ACTION	제36조제1항에 따른 표지의 손괴·제거·변경	제36조②	1.0	시설대여등의 표시 보호|표지 손괴 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시설대여업자 외의 자	금지함	ACTION	제36조제1항에 따른 표지의 내용 변경	제36조②	1.0	시설대여등의 표시 보호|표지 내용 변경 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시설대여업자 외의 자	금지함	ACTION	제36조제1항에 따른 표지의 부착 위치 변경	제36조②	1.0	시설대여등의 표시 보호|표지 위치 변경 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제36조제1항의 표지	참조함	STRUCTURE	제36조①	제36조②	0.95	시설대여등의 표시|표지의 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	권한을가짐	ACTION	시설대여업자에 대한 중소기업 지원 명령	제37조①	1.0	중소기업에 대한 지원 명령|시설대여등의 연간 실행액 일정 비율 이상 운용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+중소기업에 대한 지원 명령	조건임	LOGICAL	시설대여등의 연간 실행액의 일정 비율 이상을 중소기업에 대하여 운용	제37조①	0.9	운용 비율|중소기업 대상 운용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+중소기업	정의함	LOGICAL	「중소기업기본법」 제2조에 따른 중소기업	제37조①	1.0	중소기업의 정의	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제37조제1항에 따른 일정 비율	제한함	ACTION	100분의 50	제37조②	1.0	중소기업 지원 비율 제한|상한선 설정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제37조제1항에 따른 일정 비율	참조함	STRUCTURE	제37조①	제37조②	1.0	조항 간 참조|비율의 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이 절	적용대상임	SCOPE	할부금융업자가 하는 할부금융업	제38조	1.0	할부금융업 적용 범위|적용 범위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+할부금융업자	제한함	ACTION	할부금융자금 대출 한도	제40조①	1.0	할부금융자금 대출 한도|구매액 이상의 대출 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+할부금융자금 대출 한도	조건임	LOGICAL	할부금융이용자의 재화 및 용역 구매액	제40조①	0.95	대출 한도 설정|구매액 및 부대비용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+할부금융업자	준수함	ACTION	제40조①의 할부금융자금 대출 한도 규정	제40조①	0.9	준수사항|대출 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+할부금융업자	준수함	ACTION	할부금융자금의 매도인 직접 지급	제40조②	1.0	할부금융자금의 지급 방식|직접 지급 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+할부금융업자	절차를따름	ACTION	할부금융자금을 재화 및 용역의 매도인에게 직접 지급하는 방식	제40조②	0.95	할부금융자금|매도인 직접 지급	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이 절	적용대상임	SCOPE	신기술사업금융업자의 업무	제41조①	1.0	신기술사업금융업 적용 범위|적용 범위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이 절	적용대상임	SCOPE	신기술사업자에 대한 투자	제41조①제1호	1.0	신기술사업금융업 적용 범위|투자 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이 절	적용대상임	SCOPE	신기술사업자에 대한 융자	제41조①제2호	1.0	신기술사업금융업 적용 범위|융자 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이 절	적용대상임	SCOPE	신기술사업자에 대한 경영 및 기술의 지도	제41조①제3호	1.0	신기술사업금융업 적용 범위|경영 및 기술 지도	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이 절	적용대상임	SCOPE	신기술사업투자조합의 설립	제41조①제4호	1.0	신기술사업금융업 적용 범위|조합 설립	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이 절	적용대상임	SCOPE	신기술사업투자조합 자금의 관리ㆍ운용	제41조①제5호	1.0	신기술사업금융업 적용 범위|자금 관리 및 운용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융업법 제41조 제3항	제외함	LOGICAL	여신전문금융업법 제41조 제3항의 규정	제41조③	1.0	조항 삭제|법령의 효력 상실	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신기술사업금융업자	허용함	ACTION	자금의 차입	제42조	1.0	자금의 차입|신기술사업금융업자	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+자금의 차입	조건임	LOGICAL	신기술사업자에 대한 투자ㆍ융자에 필요한 자금	제42조	0.95	자금의 차입|투자 및 융자 자금	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+자금의 차입	우선함	LOGICAL	제47조제1항	제42조	0.9	제42조의 우선 적용|제47조제1항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+자금의 차입	근거함	STRUCTURE	정부 또는 대통령령으로 정하는 기금	제42조	0.95	차입 재원|정부 기금	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+정부	허용함	ACTION	신기술사업금융업자, 신기술사업금융업자에게 투자한 자, 신기술사업투자조합 및 그 조합원에 대한 세제상의 지원	제43조	1.0	세제상의 지원|신기술사업금융업 발전	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+세제상의 지원	조건임	LOGICAL	「조세특례제한법」	제43조	0.95	조세특례제한법 준수|지원 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신기술사업금융업의 발전	근거함	STRUCTURE	세제상의 지원	제43조	0.9	지원 목적|신기술사업금융업 발전	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신기술사업금융업자, 신기술사업금융업자에게 투자한 자, 신기술사업투자조합 및 그 조합원	적용대상임	SCOPE	세제상의 지원	제43조	1.0	세제 지원 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신기술사업투자조합의 규약	구성함	LOGICAL	신기술사업금융업자의 조합 자금 관리ㆍ운용	제44조①제1호	1.0	규약 기재 사항|자금 관리 및 운용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신기술사업금융업자	허용함	ACTION	조합자금 운용업무의 위탁	제44조①제1호	0.95	업무 위탁|자금 운용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신기술사업투자조합의 규약	구성함	LOGICAL	신기술사업자에 대한 자금 투자	제44조①제2호	1.0	규약 기재 사항|투자 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신기술사업투자조합	준수함	ACTION	신기술사업투자조합 규약의 기재 사항	제44조①	0.9	규약 작성 의무|기재 사항 포함	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+신기술사업투자조합	허용함	ACTION	신기술사업금융업자에게 투자수익의 일부를 배분함	제44조②	1.0	투자수익 배분|업무집행 대가	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신기술사업금융업자에게 투자수익의 일부를 배분함	조건임	LOGICAL	투자수익의 100분의 20을 넘지 아니하는 범위	제44조②	0.95	배분 한도|투자수익	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신기술사업금융업자에게 투자수익의 일부를 배분함	조건임	LOGICAL	신기술사업투자조합 규약	제44조②	0.95	규약 준수|배분 방식	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신기술사업금융업자에게 투자수익의 일부를 배분함	근거함	STRUCTURE	신기술사업금융업자의 업무집행에 대한 대가	제44조②	0.9	업무집행 대가|수익 배분 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+조합	권한을가짐	ACTION	손실의 분배비율	제44조제3항	1.0	투자손실 분배비율 결정|자금 관리 및 운용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+손실의 분배비율	조건임	LOGICAL	투자손실이 생긴 경우	제44조제3항	0.95	투자손실 발생|분배비율 결정 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+손실의 분배비율	조건임	LOGICAL	규약으로 정하는 바	제44조제3항	0.95	규약 준수|분배비율 결정 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+손실의 분배비율	정함	LOGICAL	신기술사업금융업자 외의 자에게 유리하도록	제44조제3항	0.9	유리한 분배비율|수익자 보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신기술사업금융업자	준수함	ACTION	융자한도	제45조	1.0	융자업무|융자한도 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신기술사업금융업자	금지함	ACTION	융자한도를 넘는 행위	제45조	0.95	융자한도 초과 금지|제41조제1항제2호에 따른 융자업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+융자한도	정함	LOGICAL	총리령	제45조	0.9	융자한도 결정 권한|총리령에 의한 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+융자업무	근거함	STRUCTURE	제41조제1항제2호	제45조	1.0	융자업무의 법적 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사	제한함	ACTION	제46조제1항 각 호의 업무	제46조①	1.0	업무 범위 제한|여신전문금융회사의 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사	준수함	ACTION	제3조에 따라 허가를 받거나 등록을 한 여신전문금융업(시설대여업의 등록을 한 경우에는 연불판매업무를 포함한다)	제46조①제1호	1.0	허가 및 등록 업무|연불판매업무 포함	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사	준수함	ACTION	기업이 물품과 용역을 제공함으로써 취득한 매출채권(어음을 포함한다)의 양수ㆍ관리ㆍ회수(回收)업무	제46조①제2호	1.0	매출채권 양수관리회수|어음 포함	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사	준수함	ACTION	대출(어음할인을 포함한다)업무	제46조①제3호	1.0	대출업무|어음할인 포함	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사	준수함	ACTION	제13조제1항제2호 및 제3호에 따른 신용카드업자의 부대업무(신용카드업의 허가를 받은 경우만 해당한다)	제46조①제4호	1.0	신용카드업 부대업무|신용카드업 허가 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사	준수함	ACTION	제1호부터 제4호까지의 규정과 관련된 업무로서 대통령령으로 정하는 업무	제46조①제5호	1.0	대통령령 정함 업무|관련 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사	준수함	ACTION	제1호부터 제4호까지의 규정에 따른 업무와 관련된 신용조사 및 그에 따르는 업무	제46조①제6호	1.0	신용조사 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사	준수함	ACTION	그 업무를 함께 하여도 금융이용자 보호 및 건전한 거래질서를 해할 우려가 없는 업무로서 대통령령으로 정하는 금융업무	제46조①제6의2호	1.0	금융이용자 보호|대통령령 정함 금융업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사	준수함	ACTION	여신전문금융업에 부수하는 업무로서 소유하고 있는 인력ㆍ자산 또는 설비를 활용하는 업무	제46조①제7호	1.0	부수 업무|인력·자산·설비 활용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	채권의 범위 및 산정 방식	제46조③	1.0	채권액 산정 방식|채권의 범위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+채권의 범위 및 산정 방식	조건임	LOGICAL	제46조②에 따른 채권액 산정	제46조③	0.9	채권액 산정|산정 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제46조②에 따른 채권액	참조함	STRUCTURE	제46조②	제46조③	1.0	채권액|한도 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	절차를따름	ACTION	부수업무 신고	제46조의2①	1.0	부수업무 수행 시 신고 의무|7일 전까지 신고	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+부수업무 신고	조건임	LOGICAL	제46조제1항제7호에 따른 부수업무를 하려는 날의 7일 전까지 금융위원회에 신고	제46조의2①	0.95	신고 기한|신고 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융이용자 보호 및 건전한 거래질서를 해할 우려가 없는 업무로서 금융위원회가 정하는 업무	예외로함	LOGICAL	부수업무 신고	제46조의2①	1.0	신고 면제 대상|금융위원회 결정 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제4항에 따라 공고된 다른 여신전문금융회사와 같은 부수업무	예외로함	LOGICAL	부수업무 신고	제46조의2①	0.95	신고 면제 대상|공고된 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제2항에 따라 제한명령 또는 시정명령을 받은 부수업무	제외함	LOGICAL	제4항에 따라 공고된 다른 여신전문금융회사와 같은 부수업무	제46조의2①	1.0	신고 면제 예외|제한/시정명령 대상 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	제한함	ACTION	부수업무	제46조의2②	1.0	부수업무의 제한|경영건전성 저해|금융이용자 보호 지장|금융시장 안정성 저해	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	시정함	ACTION	부수업무	제46조의2②	1.0	부수업무의 시정명령|경영건전성 저해|금융이용자 보호 지장|금융시장 안정성 저해	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+부수업무	조건임	LOGICAL	여신전문금융회사의 경영건전성을 저해하는 경우	제46조의2②	0.95	제한 및 시정명령의 요건|경영건전성 저해	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+부수업무	조건임	LOGICAL	금융이용자 보호에 지장을 초래하는 경우	제46조의2②	0.95	제한 및 시정명령의 요건|금융이용자 보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+부수업무	조건임	LOGICAL	금융시장의 안정성을 저해하는 경우	제46조의2②	0.95	제한 및 시정명령의 요건|금융시장 안정성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+부수업무	조건임	LOGICAL	대통령령으로 정하는 금융이용자 보호 및 건전한 거래질서 유지 필요 경우	제46조의2②	0.95	제한 및 시정명령의 요건|거래질서 유지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제46조의2제2항에 따른 제한명령 또는 시정명령	구성함	LOGICAL	내용 및 사유가 구체적으로 적힌 문서	제46조의2③	1.0	제한명령의 문서화|시정명령의 문서화	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제46조의2제2항에 따른 제한명령 또는 시정명령	참조함	STRUCTURE	제46조의2제2항	제46조의2③	0.95	제한명령|시정명령	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	절차를따름	ACTION	대통령령으로 정하는 방법 및 절차	제46조의2④	1.0	부수업무 공고 절차|공고 방법	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+부수업무 공고	구성함	LOGICAL	제1항에 따라 신고받은 부수업무 및 제2항에 따라 제한명령 또는 시정명령을 한 부수업무	제46조의2④	0.9	공고 대상의 유형|부수업무의 범위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+신용카드업자	준수함	ACTION	겸영업무 및 부수업무의 회계처리	제46조의3	1.0	회계처리 의무|구분 회계	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+겸영업무 및 부수업무의 회계처리	조건임	LOGICAL	대통령령으로 정하는 바	제46조의3	0.95	회계처리 방식|대통령령 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자	준수함	ACTION	제46조제1항제6호의2 또는 제7호에 따른 다른 금융업무 또는 부수업무	제46조의3	0.9	업무 수행|금융업무 및 부수업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	허용함	ACTION	자금조달방법	제47조①	1.0	자금조달|허용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+자금조달방법	구성함	LOGICAL	금융기관으로부터의 차입	제47조①제1호	1.0	차입|자금조달방법	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+자금조달방법	구성함	LOGICAL	사채나 어음의 발행	제47조①제2호	1.0	사채발행|어음발행|자금조달방법	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+자금조달방법	구성함	LOGICAL	보유하고 있는 유가증권의 매출	제47조①제3호	1.0	유가증권매출|자금조달방법	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+자금조달방법	구성함	LOGICAL	보유하고 있는 대출채권의 양도	제47조①제4호	1.0	대출채권양도|자금조달방법	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+자금조달방법	구성함	LOGICAL	대통령령으로 정하는 방법	제47조①제5호	1.0	대통령령|자금조달방법	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융기관으로부터의 차입	조건임	LOGICAL	다른 법률에 따른 설립 또는 금융위원회 인가·허가·등록	제47조①제1호	0.9	금융기관|차입조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	제한함	ACTION	제47조제1항제2호에 따른 사채나 어음의 발행	제47조②	1.0	자금조달방법의 제한|사채 및 어음 발행 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	제한함	ACTION	제47조제1항제3호에 따른 유가증권의 매출	제47조②	1.0	자금조달방법의 제한|유가증권 매출 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제47조제1항제2호에 따른 사채나 어음의 발행 및 제47조제1항제3호에 따른 유가증권의 매출	조건임	LOGICAL	대통령령으로 정하는 바	제47조②	0.95	자금조달방법의 제한|대통령령에 따른 방법 및 대상 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	준수함	ACTION	자기자본 대비 총자산 한도	제48조①	1.0	외형확대 위주의 경영제한|총자산 한도 준수 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+여신전문금융회사	제한함	ACTION	총자산	제48조①	0.95	총자산의 초과 금지|경영제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자기자본 대비 총자산 한도	정의함	LOGICAL	자기자본의 10배의 범위에서 금융위원회가 정하는 배수에 해당하는 금액	제48조①	1.0	한도 정의|금융위원회 정함	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	정함	LOGICAL	자기자본의 10배의 범위 내 배수	제48조①	0.9	배수 결정 권한|금융위원회	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	정함	LOGICAL	자기자본 대비 총자산 한도	제48조②	1.0	자기자본 대비 총자산 한도 설정|경영제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	허용함	ACTION	신용카드업 영위 여신전문금융회사별 차등 한도 적용	제48조②	0.95	업종별 차등 적용|자산의 성격 및 건전성 고려	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+자기자본 대비 총자산 한도	조건임	LOGICAL	여신전문금융업별 자산의 성격 및 건전성	제48조②	0.9	한도 설정 기준|건전성 감안	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업을 영위하는 여신전문금융회사	적용대상임	SCOPE	자기자본 대비 총자산 한도	제48조②	1.0	차등 적용 대상|신용카드업 영위 회사	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업을 영위하지 아니하는 여신전문금융회사	적용대상임	SCOPE	자기자본 대비 총자산 한도	제48조②	1.0	차등 적용 대상|비신용카드업 영위 회사	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	자기자본 대비 총자산 한도의 시행에 관하여 필요한 사항	제48조③	1.0	자기자본 대비 총자산 한도|시행에 필요한 사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자기자본 대비 총자산 한도의 시행에 관하여 필요한 사항	참조함	STRUCTURE	제48조①	제48조③	0.95	제48조제1항|자기자본 대비 총자산 한도	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+자기자본 대비 총자산 한도의 시행에 관하여 필요한 사항	참조함	STRUCTURE	제48조②	제48조③	0.95	제48조제2항|자기자본 대비 총자산 한도	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+여신전문금융회사	제한함	ACTION	업무용 부동산 취득	제49조①	1.0	업무용 부동산 취득 제한|취득 가능 범위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+업무용 부동산 취득	조건임	LOGICAL	본점ㆍ지점, 그 밖의 사무소	제49조①제1호	0.95	취득 가능 부동산|사무소	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+업무용 부동산 취득	조건임	LOGICAL	임직원용 사택, 합숙소 및 직원 연수원	제49조①제2호	0.95	취득 가능 부동산|복리후생용 부동산	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+업무용 부동산 취득	조건임	LOGICAL	업무에 직접 필요한 부동산으로서 총리령으로 정하는 것	제49조①제3호	0.95	취득 가능 부동산|총리령 위임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	권한을가짐	ACTION	여신전문금융회사의 업무용 부동산 취득 총액 제한	제49조②	1.0	부동산 취득 한도 제한|금융위원회의 재량권	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+금융위원회	조건임	LOGICAL	여신전문금융회사가 너무 많은 부동산을 보유하는 것을 제한할 필요가 있다고 인정하는 경우	제49조②	0.95	제한의 필요성 인정|조건부 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+여신전문금융회사가 제49조①에 따라 취득할 수 있는 업무용 부동산의 총액	제한함	ACTION	자기자본의 100분의 100 이상 일정 비율 이내	제49조②	0.98	업무용 부동산 취득 한도|자기자본 대비 비율	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+제49조제2항에 따른 업무용 부동산의 총액	정함	LOGICAL	장부가액	제49조③	1.0	업무용 부동산 총액 산출 기준|장부가액 기준 산출	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+여신전문금융회사	허용함	ACTION	업무용 부동산 외의 부동산의 취득	제49조④	1.0	부동산 취득 제한|조건부 취득 허용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+업무용 부동산 외의 부동산의 취득	조건임	LOGICAL	시설대여나 연불판매의 목적물인 경우	제49조④제1호	1.0	취득 요건|시설대여 목적물	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+업무용 부동산 외의 부동산의 취득	조건임	LOGICAL	담보권을 실행하여 부동산을 취득하는 경우	제49조④제2호	1.0	취득 요건|담보권 실행	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사	제한함	ACTION	대주주에 대한 신용공여 합계액	제49조의2①	1.0	신용공여한도|자기자본의 100분의 50	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대주주에 대한 신용공여 합계액	조건임	LOGICAL	여신전문금융회사 자기자본의 100분의 50	제49조의2①	0.95	신용공여한도|자기자본 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대주주	금지함	ACTION	여신전문금융회사의 신용공여 한도 초과 수령	제49조의2①	1.0	한도 초과 신용공여 금지|대주주	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대주주	위반함	SANCTION	여신전문금융회사의 신용공여 한도	제49조의2①	0.9	한도 초과 수령|신용공여한도 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+여신전문금융회사	절차를따름	ACTION	이사회의 결의	제49조의2②	1.0	대주주 신용공여|이사회 결의 선행	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+이사회의 결의	조건임	LOGICAL	재적이사 전원의 찬성	제49조의2②	1.0	의결방식|재적이사 전원 찬성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+신용공여	구성함	LOGICAL	대통령령으로 정하는 거래	제49조의2②	0.95	신용공여의 범위|대통령령 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+여신전문금융회사	준수함	ACTION	제49조의2제1항의 범위	제49조의2②	0.9	신용공여 한도|제1항 범위 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대주주에 대한 신용공여	정함	LOGICAL	대통령령으로 정하는 금액 이상	제49조의2②	0.95	신용공여 기준 금액|대통령령 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+여신전문금융회사	준수함	ACTION	제49조의2제1항에 따른 신용공여한도	제49조의2⑤	1.0	신용공여한도 준수|한도 적합성 유지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+자기자본의 변동 또는 대주주의 변경	조건임	LOGICAL	제49조의2제1항에 따른 신용공여한도 초과	제49조의2⑤	0.95	한도 초과 사유|사후적 한도 조정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+여신전문금융회사	절차를따름	ACTION	대통령령으로 정하는 기간 내 한도 적합 조치	제49조의2⑤	0.98	조정 기간 준수|사후 조치 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+여신전문금융회사	허용함	ACTION	신용공여 기간 연장	제49조의2⑥	1.0	부득이한 사유 발생 시|금융위원회의 승인 필요	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용공여 기간 연장	조건임	LOGICAL	제49조의2⑤	제49조의2⑥	0.95	제5항에도 불구하고|예외적 허용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사	절차를따름	ACTION	금융위원회의 승인	제49조의2⑥	1.0	승인 절차|기간 연장 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용공여 기간 연장	조건임	LOGICAL	부득이한 사유	제49조의2⑥	0.98	신용공여의 기한 및 규모 등에 따른 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사	금지함	ACTION	대주주의 다른 회사에 대한 출자 지원을 위한 신용공여	제49조의2⑧	1.0	대주주에 대한 신용공여 제한|출자 지원 목적의 신용공여 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사	금지함	ACTION	대주주가 발행한 주식의 초과 소유	제50조①	1.0	대주주 발행 주식 소유한도|초과 소유 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대주주가 발행한 주식의 초과 소유	조건임	LOGICAL	자기자본의 100분의 150의 범위에서 대통령령으로 정하는 비율에 해당하는 금액	제50조①	1.0	소유한도 기준|자기자본 대비 비율	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대주주	구성함	LOGICAL	대통령령으로 정하는 대주주의 특수관계인	제50조①	0.95	대주주의 범위|특수관계인 포함	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+여신전문금융회사	준수함	ACTION	제50조①의 범위	제50조②	0.95	주식 소유한도|제50조제1항 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+이사회의 결의	조건임	LOGICAL	대주주 발행 주식의 취득	제50조②	0.9	사전 결의|취득 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+이사회의 결의	정함	LOGICAL	재적이사 전원의 찬성	제50조②	1.0	의결 정족수|전원 찬성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+여신전문금융회사	준수함	ACTION	제50조제1항에 따른 주식 소유한도	제50조⑤	1.0	주식 소유한도|한도 준수 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사	시정함	ACTION	한도를 초과한 주식	제50조⑤	1.0	초과 주식 처분|대주주 변경에 따른 한도 초과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한도를 초과한 주식의 처분	조건임	LOGICAL	대주주가 아닌 자가 새로 대주주가 됨	제50조⑤	0.9	대주주 변경|처분 의무 발생 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+주식의 처분 기간	정함	LOGICAL	대통령령	제50조⑤	1.0	처분 기한|대통령령 위임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조⑥	예외로함	LOGICAL	제50조⑤	제50조⑥	1.0	제5항의 규정|예외 적용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+여신전문금융회사	허용함	ACTION	대주주 주식 소유 기간 연장	제50조⑥	0.95	기간 연장 권한|부득이한 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대주주 주식 소유 기간 연장	조건임	LOGICAL	부득이한 사유	제50조⑥	0.9	연장 요건|부득이한 사유	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대주주 주식 소유 기간 연장	조건임	LOGICAL	금융위원회의 승인	제50조⑥	0.9	연장 요건|금융위원회 승인	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+여신전문금융회사	절차를따름	ACTION	제50조제6항에 따른 승인	제50조⑦	1.0	승인 절차|여신전문금융회사	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	조건임	LOGICAL	제5항에 따른 기간이 만료되기 3개월 전까지	제50조⑦	0.95	제출 기한|기간 만료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	통보함	REPORT	세부계획서에 대한 승인 여부	제50조⑦	1.0	승인 결과 통보|금융위원회	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	조건임	LOGICAL	세부계획서를 제출받은 날부터 1개월 내	제50조⑦	0.95	결정 및 통보 기한|처리 기간	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	금지함	ACTION	다른 금융기관 또는 다른 회사와의 자금지원 관련 금지행위	제50조의2①	1.0	자금지원 관련 금지행위|금지행위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	금지함	ACTION	제49조의2제1항에 따른 신용공여한도의 제한을 피하기 위하여 의결권 있는 주식을 서로 교차하여 보유하거나 신용공여를 하는 행위	제50조의2①1호	1.0	신용공여한도 제한 회피|주식 교차보유|신용공여	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	금지함	ACTION	상법 제341조 또는 자본시장과 금융투자업에 관한 법률 제165조의3에 따른 자기주식 취득의 제한을 피하기 위하여 주식을 서로 교차하여 취득하는 행위	제50조의2①2호	1.0	자기주식 취득 제한 회피|주식 교차취득	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+자금지원 관련 금지행위	구성함	LOGICAL	거래자의 이익을 크게 해칠 우려가 있는 행위로서 대통령령으로 정하는 행위	제50조의2①3호	0.9	거래자 이익 침해|대통령령 정함	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제50조의2제1항을 위반하여 취득한 주식	제한함	ACTION	의결권 행사	제50조의2②	1.0	주식 의결권 행사 제한|위반 주식의 의결권 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제50조의2제1항 위반	조건임	LOGICAL	의결권 행사 불가	제50조의2②	0.95	자금지원 관련 금지행위 위반|의결권 제한 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+여신전문금융회사	금지함	ACTION	해당 여신전문금융회사의 주식을 매입하도록 하기 위한 여신	제50조의2③	1.0	자금지원 관련 금지행위|주식 매입 목적 여신 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사	금지함	ACTION	제49조의2제1항에 따른 신용공여한도의 제한을 피하기 위한 자금중개 등	제50조의2③	1.0	자금지원 관련 금지행위|신용공여한도 제한 회피 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	권한을가짐	ACTION	주식의 처분 또는 신용공여액의 회수 명령	제50조의2④	1.0	금융위원회의 조치 권한|자금지원 관련 금지행위 위반 시 조치	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	요구함	ACTION	여신전문금융회사	제50조의2④	0.9	주식 처분 명령|신용공여액 회수 명령	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사	위반함	SANCTION	제50조의2①	제50조의2④	0.95	자금지원 관련 금지행위 위반|주식 취득 또는 신용공여 금지 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사	위반함	SANCTION	제50조의2③	제50조의2④	0.95	자금지원 관련 금지행위 위반|주식 취득 또는 신용공여 금지 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사의 임직원	금지함	ACTION	직무와 관련된 횡령, 배임, 증여, 뇌물의 수수, 요구 또는 약속	제50조의3①	1.0	수뢰 등의 금지|금지행위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+여신전문금융회사의 임직원	위반함	SANCTION	직무와 관련된 횡령, 배임, 증여, 뇌물의 수수, 요구 또는 약속	제50조의3①	0.9	수뢰 등의 금지|위반행위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+수뢰 등의 금지	정함	LOGICAL	여신전문금융회사의 임직원의 직무 관련 횡령, 배임, 증여, 뇌물 수수 금지	제50조의3①	0.95	수뢰 등의 금지|의무사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+여신전문금융업협회의 임직원	준용함	STRUCTURE	제50조의3제1항	제50조의3제2항	1.0	수뢰 등의 금지 준용|임직원의 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조의3제2항	구성함	LOGICAL	기부금관리재단의 관리 및 운영 등에 관한 업무	제50조의3제2항제1호	0.95	준용 범위|기부금관리재단 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조의3제2항	구성함	LOGICAL	「보조금 관리에 관한 법률」 제2조제3호의 보조사업자로서 수행하는 업무	제50조의3제2항제2호	0.95	준용 범위|보조사업자 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+기부금관리재단의 관리 및 운영 등에 관한 업무	조건임	LOGICAL	제50조의3제1항의 준용	제50조의3제2항제1호	0.9	준용 대상 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+「보조금 관리에 관한 법률」 제2조제3호의 보조사업자로서 수행하는 업무	조건임	LOGICAL	제50조의3제1항의 준용	제50조의3제2항제2호	0.9	준용 대상 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	요구함	ACTION	여신전문금융회사 또는 그의 대주주	제50조의8①	1.0	자료제출 요구|자료 제출	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	요구함	ACTION	필요한 자료	제50조의8①	1.0	자료제출 요구|자료 제출	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	조건임	LOGICAL	여신전문금융회사 또는 그의 대주주의 제49조의2제1항부터 제5항까지, 제50조제1항부터 제5항까지 및 제50조의2제1항부터 제3항까지와 제5항 위반 혐의	제50조의8①	0.95	자료제출 요구의 요건|법령 위반 혐의	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	권한을가짐	ACTION	여신전문금융회사에 대한 조치	제50조의8②	1.0	금융위원회의 조치 권한|여신전문금융회사에 대한 조치	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+여신전문금융회사의 경영 건전성을 해칠 우려가 있는 재무구조 부실	조건임	LOGICAL	금융위원회의 조치 권한	제50조의8②	0.95	조치 발동 요건|재무구조 부실	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	금지함	ACTION	대주주에 대한 신규 신용공여	제50조의8②제1호	1.0	신규 신용공여 금지|대주주 대상 조치	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	금지함	ACTION	대주주 발행 유가증권의 신규 취득	제50조의8②제2호	1.0	유가증권 취득 금지|대주주 대상 조치	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	제한함	ACTION	대주주에 대한 자금지원 성격의 거래	제50조의8②제3호	1.0	자금지원 거래제한|대통령령으로 정하는 조치	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+여신전문금융회사등	준수함	ACTION	광고의 자율심의	제50조의10①	1.0	광고의 자율심의|금융상품 광고	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+여신전문금융회사등	절차를따름	ACTION	광고계획신고서와 광고안을 협회에 제출하여 심의를 받는 절차	제50조의10①	0.95	광고계획신고서|광고안|협회 제출|심의	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+광고의 자율심의	조건임	LOGICAL	제13조제1항제1호, 제46조제1항제1호·제3호 및 대통령령으로 정하는 업무 관련 금융상품 광고	제50조의10①	0.9	적용 범위|대상 업무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+협회	요구함	ACTION	여신전문금융회사등	제50조의10②	1.0	광고의 시정 요구|광고의 사용중단 요구	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+광고의 내용이 사실과 다름	조건임	LOGICAL	협회의 시정 또는 사용중단 요구	제50조의10②	0.9	심의 결과 요건|시정 요구의 전제조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+광고의 내용이 「금융소비자 보호에 관한 법률」 제22조를 위반함	조건임	LOGICAL	협회의 시정 또는 사용중단 요구	제50조의10②	0.9	심의 결과 요건|시정 요구의 전제조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사등	준수함	ACTION	협회의 시정 또는 사용중단 요구	제50조의10②	1.0	협회 요구에 대한 성실 응답 의무|정당한 사유 없는 거부 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회의 시정 또는 사용중단 요구	근거함	STRUCTURE	제50조의10①	제50조의10②	1.0	자율심의 결과에 따른 후속 조치|심의 결과 참조	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회	보고함	REPORT	금융위원회	제50조의10③	1.0	광고 심의 결과 보고|분기별 보고 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+협회	보고함	REPORT	매분기별 광고 심의 결과	제50조의10③	1.0	광고 심의 결과|보고 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+매분기별 광고 심의 결과 보고	조건임	LOGICAL	해당 분기의 말일부터 1개월 이내	제50조의10③	0.95	보고 기한|절차적 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사	준수함	ACTION	고객응대직원에 대한 보호 조치 의무	제50조의12①	1.0	고객응대직원 보호|법적 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+고객응대직원에 대한 보호 조치 의무	구성함	LOGICAL	해당 고객으로부터의 분리 및 업무담당자 교체	제50조의12①1	0.95	분리 조치|업무담당자 교체	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+고객응대직원에 대한 보호 조치 의무	구성함	LOGICAL	직원에 대한 치료 및 상담 지원	제50조의12①2	0.95	치료 지원|상담 지원	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+고객응대직원에 대한 보호 조치 의무	구성함	LOGICAL	상시적 고충처리 기구 마련	제50조의12①3	0.95	고충처리 기구|상시적 운영	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+고객응대직원에 대한 보호 조치 의무	구성함	LOGICAL	대통령령으로 정하는 조치	제50조의12①4	0.9	법적 조치|대통령령 위임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+고객응대직원에 대한 보호 조치 의무	조건임	LOGICAL	고충처리위원의 선임 또는 위촉	제50조의12①3	0.9	근로자참여 및 협력증진에 관한 법률 제26조|고충처리위원	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+직원	요구함	ACTION	여신전문금융회사	제50조의12②	1.0	고객응대직원 보호 조치 요구권|조치 요구	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+직원	요구함	ACTION	제50조의12제1항 각 호의 조치	제50조의12②	1.0	고객응대직원 보호 조치 요구권|보호 조치	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	금지함	ACTION	직원에 대한 불이익	제50조의12③	1.0	고객응대직원 보호|불이익 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사의 불이익 금지 행위	조건임	LOGICAL	제50조의12②에 따른 직원의 요구	제50조의12③	0.95	직원의 요구권|불이익 금지 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조의12③	참조함	STRUCTURE	제50조의12②	제50조의12③	1.0	직원의 요구권 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용공여 계약 체결자	요구함	ACTION	여신전문금융회사	제50조의13①	1.0	금리인하 요구권|신용상태 개선	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금리인하 요구	조건임	LOGICAL	재산 증가나 신용등급 또는 개인신용 평점 상승 등 신용상태 개선	제50조의13①	0.95	금리인하 요구권|신용상태 개선 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	통보함	REPORT	신용공여 계약을 체결하려는 자	제50조의13②	1.0	금리인하 요구권 고지 의무|통보 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+여신전문금융회사	통보함	REPORT	제50조의13①에 따른 금리인하 요구 가능성	제50조의13②	1.0	금리인하 요구권 고지 의무|고지 내용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	금리인하 요구의 요건 및 절차에 관한 구체적 사항	제50조의13③	1.0	금리인하 요구의 요건|금리인하 요구의 절차	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사가 아닌 자	금지함	ACTION	여신·신용카드·시설대여·리스·할부금융 또는 신기술금융과 같거나 비슷한 표시	제51조	1.0	유사상호 사용 금지|상호 표시 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	제외함	LOGICAL	「한국은행법」	제52조①	1.0	타 법률 적용 배제|적용 제외	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	제외함	LOGICAL	「은행법」	제52조①	1.0	타 법률 적용 배제|적용 제외	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제3조제3항제2호에 따른 겸영여신업자	제외함	LOGICAL	「한국은행법」	제52조①	1.0	타 법률 적용 배제|적용 제외	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제3조제3항제2호에 따른 겸영여신업자	제외함	LOGICAL	「은행법」	제52조①	1.0	타 법률 적용 배제|적용 제외	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사	준수함	ACTION	「금융산업의 구조개선에 관한 법률」 제3조부터 제10조, 제11조제1항·제4항 및 제5항, 제13조의2, 제14조, 제14조의2부터 제14조의4까지, 제14조의7, 제15조부터 제19조까지, 제24조, 제24조의2, 제24조의3 및 제26조부터 제28조까지의 규정	제52조②	1.0	금융산업의 구조개선에 관한 법률 적용 범위|한정적 적용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신기술사업금융업자가 신기술사업자에게 투자하는 경우	예외로함	LOGICAL	「금융산업의 구조개선에 관한 법률」 제24조	제52조②	1.0	투자 시 적용 예외|제24조 적용 배제	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	권한을가짐	ACTION	여신전문금융회사등 및 부가통신업자에 대한 업무 및 재무상태 보고 요구	제53조②	1.0	업무 및 재무상태 보고|감독권	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	참조함	STRUCTURE	제53조①에 따른 감독	제53조②	0.95	감독|제53조①	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사등 및 부가통신업자	준수함	ACTION	금융위원회의 업무 및 재무상태 보고 요구	제53조②	0.9	업무 및 재무상태 보고|보고 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사등과 부가통신업자(그 소속 임직원 포함)	적용대상임	SCOPE	별표 각 호의 어느 하나	제53조④	1.0	별표 각 호 해당 조건|감독 대상 범위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	권한을가짐	ACTION	여신전문금융회사등과 부가통신업자에 대한 주의ㆍ경고 또는 그 임직원에 대한 주의ㆍ경고ㆍ문책의 요구	제53조④제1호	0.95	금융감독원장의 건의에 따른 조치|주의·경고 및 문책 요구권	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	권한을가짐	ACTION	해당 위반행위에 대한 시정명령	제53조④제2호	0.95	금융감독원장의 건의에 따른 조치|시정명령권	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	권한을가짐	ACTION	임원의 해임권고 또는 직무정지	제53조④제3호	0.95	금융감독원장의 건의에 따른 조치|임원 인사 조치권	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융감독원장	요구함	ACTION	금융위원회에 대한 조치 건의	제53조④	0.9	감독 조치 건의 절차	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+임원(「금융회사의 지배구조에 관한 법률」 제2조제5호에 따른 업무집행책임자 제외)	제외함	LOGICAL	제53조④제3호의 해임권고 및 직무정지 대상	제53조④제3호	1.0	업무집행책임자 제외 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	통보함	REPORT	조치의 내용	제53조⑤	1.0	퇴임 임원 및 퇴직 직원에 대한 조치 통보|금융감독원장 포함	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	권한을가짐	ACTION	조치의 내용을 여신전문금융회사등과 부가통신업자의 장에게 통보할 권한	제53조⑤	0.95	통보 권한|재임/재직 중 조치 대상자	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+퇴임한 임원 또는 퇴직한 직원	조건임	LOGICAL	제4항제1호 또는 제3호에 해당하는 조치를 받았을 것으로 인정되는 경우	제53조⑤	0.9	통보 요건|업무집행책임자 포함	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제53조④	근거함	STRUCTURE	금융위원회의 조치 권한	제53조⑤	0.95	조치 주체 및 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제5항에 따른 통보를 받은 여신전문금융회사등과 부가통신업자의 장	통보함	REPORT	퇴임ㆍ퇴직한 해당 임직원	제53조⑥	1.0	통보 의무|퇴직 임직원 통보	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제5항에 따른 통보를 받은 여신전문금융회사등과 부가통신업자의 장	준수함	ACTION	통보 내용을 인사기록부에 기록ㆍ유지하는 것	제53조⑥	1.0	기록 및 유지 의무|인사기록부 관리	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융감독원장	권한을가짐	ACTION	여신전문금융회사등과 부가통신사업자의 업무 및 재산상황 검사	제53조의2①	1.0	금융감독원장의 검사 권한|업무 및 재산상황 검사	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장	절차를따름	ACTION	소속 직원을 통한 검사 수행	제53조의2①	0.9	검사 수행 방식|소속 직원 활용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사등과 부가통신사업자	적용대상임	SCOPE	금융감독원장의 업무 및 재산상황 검사	제53조의2①	1.0	검사 대상 기관	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제53조의2제1항에 따라 검사를 하는 자	준수함	ACTION	증표를 지니고 관계자에게 내보여야 하는 의무	제53조의2②	1.0	검사 시 증표 제시 의무|검사 권한 표시	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제53조의2제1항에 따라 검사를 하는 자	권한을가짐	ACTION	권한을 표시하는 증표	제53조의2②	0.95	검사 권한|증표 소지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제53조의2제1항에 따라 검사를 하는 자	참조함	STRUCTURE	제53조의2제1항	제53조의2②	1.0	검사 근거 조항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장	요구함	ACTION	여신전문금융회사등과 부가통신업자(위탁받은 자 포함)에 대한 장부·기록문서와 그 밖의 자료의 제출	제53조의2③	1.0	검사 자료 제출 요구|검사권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장	요구함	ACTION	여신전문금융회사등과 부가통신업자(위탁받은 자 포함)에 대한 관계인의 출석 및 의견의 진술	제53조의2③	1.0	관계인 출석 요구|의견 진술 요구	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장	요구함	ACTION	외부 감사인	제53조의2④	1.0	경영 건전성 정보 제출 요구|외부 감사인에 대한 자료 요구	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+경영의 건전성과 관련되는 정보 및 자료	조건임	LOGICAL	여신전문금융회사등을 감사한 결과	제53조의2④	0.85	정보의 범위|감사 결과물	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+외부 감사인	근거함	STRUCTURE	「주식회사 등의 외부감사에 관한 법률」	제53조의2④	0.95	외부 감사인 선임 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	정함	LOGICAL	경영지도의 기준	제53조의3①	1.0	경영지도 기준 설정|건전경영의 지도	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+경영지도의 기준	조건임	LOGICAL	대통령령	제53조의3①	0.9	대통령령으로 정하는 바에 따름	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+경영지도의 기준	구성함	LOGICAL	자본의 적정성에 관한 사항	제53조의3①	1.0	자본의 적정성|경영지도 기준의 내용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+경영지도의 기준	구성함	LOGICAL	자산의 건전성에 관한 사항	제53조의3①	1.0	자산의 건전성|경영지도 기준의 내용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+경영지도의 기준	구성함	LOGICAL	유동성에 관한 사항	제53조의3①	1.0	유동성|경영지도 기준의 내용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+경영지도의 기준	구성함	LOGICAL	경영의 건전성 확보를 위하여 필요한 사항	제53조의3①	1.0	경영 건전성 확보|경영지도 기준의 내용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	요구함	ACTION	경영 개선 조치	제53조의3②	1.0	건전경영 지도|경영 개선 조치 요구	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+경영 개선 조치	조건임	LOGICAL	여신전문금융회사가 제53조의3제1항에 따른 경영지도의 기준에 미치지 못하는 경우	제53조의3②	0.9	경영지도의 기준 미달|경영 건전성 저해 우려	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+경영 개선 조치	구성함	LOGICAL	자본금의 증액	제53조의3②	0.95	경영 개선 조치의 내용|자본금 증액	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+경영 개선 조치	구성함	LOGICAL	이익배당의 제한	제53조의3②	0.95	경영 개선 조치의 내용|이익배당 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사등과 부가통신업자	절차를따름	ACTION	금융위원회가 정하는 바	제54조①	1.0	보고서 작성 및 제출 기준|금융위원회 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사등과 부가통신업자	준수함	ACTION	업무 및 경영 실적에 관한 보고서 작성 및 제출 의무	제54조①	1.0	업무보고서 제출|경영 실적 보고	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사등과 부가통신업자	보고함	REPORT	금융위원회	제54조①	1.0	업무 및 경영 실적 보고서 제출|보고 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사와 부가통신업자	보고함	REPORT	금융위원회	제54조②	1.0	업무보고서 등의 제출|보고 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사와 부가통신업자	절차를따름	ACTION	대통령령	제54조②	0.95	보고 절차|대통령령 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+상호 또는 명칭의 변경	조건임	LOGICAL	업무보고서 등의 제출	제54조②제1호	0.9	보고 사유|상호 변경	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+최대주주의 변경	조건임	LOGICAL	업무보고서 등의 제출	제54조②제3호	0.9	보고 사유|최대주주 변경	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대주주 또는 특수관계인의 소유주식 100분의 1 이상 변동	조건임	LOGICAL	업무보고서 등의 제출	제54조②제4호	0.9	보고 사유|지분 변동	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+부가통신업자	제외함	LOGICAL	대주주 또는 특수관계인의 소유주식 100분의 1 이상 변동에 따른 보고 의무	제54조②제4호	0.95	보고 의무 제외|지분 변동 보고	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	허용함	ACTION	여신전문금융회사의 경영상황에 관한 주요 정보와 자료 공시	제54조의2①	1.0	경영상황 공시|공시 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	권한을가짐	ACTION	여신전문금융회사에 대한 경영상황 공시 요구	제54조의2①	0.95	금융위원회|공시 명령 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사	적용대상임	SCOPE	경영상황에 관한 주요 정보와 자료의 공시	제54조의2①	0.9	여신전문금융회사|공시 의무 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	정함	LOGICAL	제54조의2제1항에 따른 공시의 종류ㆍ범위 및 방법	제54조의2②	1.0	경영 공시 사항의 결정|공시의 세부 사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제54조의2제2항	참조함	STRUCTURE	제54조의2제1항	제54조의2②	1.0	조항 간 참조	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사등	보장함	ACTION	금융이용자의 권익	제54조의3①	1.0	금융이용자 권익 보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+여신전문금융회사등	보고함	REPORT	금융위원회	제54조의3①	1.0	금융약관 제정 또는 개정 보고|10일 이내 보고	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융약관의 제정 또는 개정	조건임	LOGICAL	10일 이내 금융위원회 보고	제54조의3①	0.95	보고 기한|사후 보고	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융이용자의 권리나 의무에 중대한 영향을 미칠 우려가 있는 경우로서 대통령령으로 정하는 경우	조건임	LOGICAL	금융약관의 제정 또는 개정 전 미리 금융위원회에 신고	제54조의3①	1.0	사전 신고 조건|대통령령 위임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융약관	정의함	LOGICAL	금융거래와 관련된 약관	제54조의3①	1.0	용어의 정의	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+여신전문금융회사등	준수함	ACTION	금융약관 공시 의무	제54조의3②	1.0	금융약관|공시	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사등	절차를따름	ACTION	금융약관의 제정 또는 개정 시 인터넷 홈페이지 등을 이용한 공시	제54조의3②	0.95	금융약관|제정|개정|인터넷 홈페이지 공시	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+표준약관	정의함	LOGICAL	여신전문금융업 금융거래와 관련하여 표준이 되는 약관	제54조의3③	1.0	표준약관의 정의	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융업협회	절차를따름	ACTION	표준약관 제정 또는 개정 시 금융위원회에 사전 신고	제54조의3④	1.0	표준약관 제·개정 신고|사전 신고 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융업협회	보고함	REPORT	금융위원회	제54조의3④	0.95	표준약관 제·개정 신고|신고 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+표준약관의 제정 또는 개정	조건임	LOGICAL	금융위원회에 대한 사전 신고	제54조의3④	0.9	표준약관 제·개정 절차|사전 신고 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	통보함	REPORT	공정거래위원회	제54조의3⑤	1.0	금융약관의 내용 통보|표준약관의 내용 통보	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	준수함	ACTION	제54조의3①에 따른 금융약관의 신고 또는 보고	제54조의3⑤	0.9	신고 및 보고 수령|절차적 전제조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	준수함	ACTION	제54조의3④에 따른 표준약관의 신고	제54조의3⑤	0.9	신고 수령|절차적 전제조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	정함	LOGICAL	제54조의3제1항부터 제4항까지의 규정에 따른 금융약관 및 표준약관의 제정 또는 개정에 대한 신고 및 보고의 시기ㆍ절차 및 필요한 사항	제54조의3⑧	1.0	금융약관 및 표준약관|제정·개정 신고 및 보고 사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제54조의3제1항부터 제4항까지의 규정	근거함	STRUCTURE	금융약관 및 표준약관의 제정 또는 개정에 대한 신고 및 보고의 시기ㆍ절차 및 필요한 사항	제54조의3⑧	0.95	신고 및 보고 절차|상위 규정 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사등과 부가통신업자	준수함	ACTION	안전성확보의무	제54조의4①	1.0	안전성확보의무|선량한 관리자로서의 주의의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+여신전문금융회사등과 부가통신업자	충족함	ACTION	금융거래의 안전한 처리	제54조의4①	0.95	금융거래|안전성확보	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+여신전문금융회사등과 부가통신업자	정함	LOGICAL	선량한 관리자로서의 주의의무	제54조의4①	0.9	주의의무|선량한 관리자	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+여신전문금융회사등과 부가통신업자	준수함	ACTION	금융위원회가 정하는 정보기술부문 및 전자금융업무 기준	제54조의4②	1.0	정보기술부문 및 전자금융업무 기준 준수 의무|안전성확보의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	정함	LOGICAL	정보기술부문 및 전자금융업무에 관한 기준	제54조의4②	0.95	기준의 제정권한|전자적 전송이나 처리를 위한 인력, 시설, 전자적 장치, 소요경비 등	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정보기술부문 및 전자금융업무 기준	조건임	LOGICAL	금융거래의 안전성과 신뢰성 확보	제54조의4②	0.9	안전성확보의 목적|금융거래의 안전성과 신뢰성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사등과 부가통신업자	절차를따름	ACTION	대통령령	제54조의4③	0.95	정보기술부문 계획 수립 및 제출 절차|대통령령에 따른 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사등과 부가통신업자	준수함	ACTION	정보기술부문에 대한 계획 수립 및 제출 의무	제54조의4③	1.0	정보기술부문 계획|매년 수립 및 제출	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정보기술부문에 대한 계획	조건임	LOGICAL	대표자의 확인ㆍ서명	제54조의4③	0.9	계획의 유효성 요건|대표자 확인 및 서명	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사등과 부가통신업자	준수함	ACTION	신용정보의 보호 및 관리에 관한 조치	제54조의5①	1.0	신용정보 보호|관리 조치 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용정보의 보호 및 관리에 관한 조치	조건임	LOGICAL	신용정보의 분실ㆍ도난ㆍ유출ㆍ변조 방지	제54조의5①	0.9	신용정보 보호 목적|정보 보안	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사등과 부가통신업자	요구함	ACTION	신용정보 주체의 별도 동의	제54조의5②	1.0	신용정보 제공 및 이용 시 동의 의무|별도의 동의	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사등과 부가통신업자	준수함	ACTION	신용정보를 제3자에 제공하거나 이용하는 경우의 동의 절차	제54조의5②	0.95	신용정보 제공|신용정보 이용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용정보를 제3자에 제공하거나 이용하는 경우	조건임	LOGICAL	신용정보 주체로부터의 별도 동의	제54조의5②	0.9	동의 의무 발생 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사등과 부가통신업자	금지함	ACTION	이 법에서 정한 업무 외의 목적으로 신용정보를 수집 또는 사용하는 행위	제54조의5③	1.0	신용정보의 목적 외 사용 금지|수집 및 사용 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융회사등과 부가통신업자	준수함	ACTION	여신전문금융업법에서 정한 업무 목적	제54조의5③	0.9	업무 목적 범위 내 신용정보 활용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용정보	제한함	ACTION	이 법에서 정한 업무 외의 목적	제54조의5③	0.85	신용정보 이용 목적 제한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	제54조의5제1항부터 제3항까지에 관한 방법과 절차 등 세부사항	제54조의5④	1.0	신용정보보호|방법과 절차|세부사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사등	준수함	ACTION	업종별 구분 회계처리	제55조	1.0	회계처리 의무|업종별 구분	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+업종별 구분 회계처리	조건임	LOGICAL	자금운용과 업무성과 분석	제55조	0.95	회계처리의 목적|자금운용|업무성과 분석	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	권한을가짐	ACTION	감사인 지정	제56조	1.0	감사인 지정 권한|금융위원회	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+금융위원회	절차를따름	ACTION	증권선물위원회의 심의	제56조	0.95	심의 절차|증권선물위원회	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+감사인 지정	조건임	LOGICAL	여신전문금융회사의 여신전문금융업법등 위반	제56조	0.9	지정 사유|법령 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+감사인 지정	조건임	LOGICAL	대통령령으로 정하는 사유	제56조	0.9	지정 사유|대통령령	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+제46조 위반	조건임	LOGICAL	3억원 이하의 과징금 부과	제46조	1.0	제46조 위반|과징금 부과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대통령령	정함	LOGICAL	3억원 이하의 과징금 부과	제46조	0.9	대통령령|과징금 부과 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융위원회	권한을가짐	ACTION	1억원 이하의 과징금 부과	제46조②	1.0	금융위원회|과징금 부과 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+1억원 이하의 과징금 부과	예외로함	LOGICAL	업무정지처분	제46조②	0.95	업무정지처분 대체|과징금 부과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+신용카드업자가 제57조제1항 각 호의 어느 하나에 해당하는 경우	조건임	LOGICAL	1억원 이하의 과징금 부과	제46조②	1.0	제57조제1항 위반|과징금 부과 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제46조 위반	위반함	SANCTION	제46조	제46조	0.95	제46조 위반|과징금 부과 대상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	제46조 위반 시 과징금 부과 기준	제46조	0.9	대통령령|과징금 부과 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시설대여업자	위반함	SANCTION	제37조에 따른 금융위원회의 명령	제46조③제1호	0.95	시설대여업자|명령 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+할부금융업자	위반함	SANCTION	제39조 또는 제40조	제46조③제2호	0.95	할부금융업자|법규 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신기술사업금융업자	위반함	SANCTION	제45조	제46조③제3호	0.95	신기술사업금융업자|법규 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+여신전문금융회사등(신용카드업 제외) 및 부가통신업자	위반함	SANCTION	제16조의3, 제27조의4, 제54조의4 또는 제54조의5	제46조③제4호	0.95	여신전문금융회사등|부가통신업자|법규 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제46조 위반	조건임	LOGICAL	과징금 부과	제46조	1.0	법령 위반|과징금 부과 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+과징금 부과	절차를따름	ACTION	대통령령	제46조	1.0	부과 절차|대통령령 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융위원회	과태료대상임	SANCTION	과징금	제46조 ④	0.95	과징금 부과 권한|금융위원회	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+여신전문금융회사	위반함	SANCTION	제47조, 제48조, 제49조제1항ㆍ제4항, 제49조의2제1항ㆍ제8항, 제50조제1항	제46조 ④	1.0	법령 위반 행위|여신전문금융회사	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+여신전문금융회사	위반함	SANCTION	제49조제2항에 따른 금융위원회의 명령	제46조 ④	1.0	명령 위반|여신전문금융회사	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제47조 위반 자금 조달	정함	LOGICAL	조달한 자금의 100분의 30 이하 과징금	제46조 ④ 1호	1.0	과징금 산정 기준|자금 조달 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제48조 위반 자기자본 대비 총자산 한도 초과	정함	LOGICAL	초과액의 100분의 30 이하 과징금	제46조 ④ 2호	1.0	과징금 산정 기준|자산 한도 초과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제49조제1항ㆍ제4항 위반 부동산 취득	정함	LOGICAL	취득한 부동산 취득가액의 100분의 30 이하 과징금	제46조 ④ 3호	1.0	과징금 산정 기준|부동산 취득 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제49조제2항 금융위원회 명령 위반	정함	LOGICAL	초과 취득한 부동산 취득가액의 100분의 30 이하 과징금	제46조 ④ 4호	1.0	과징금 산정 기준|명령 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제49조의2제1항 신용공여한도 초과	정함	LOGICAL	초과한 신용공여액 이하 과징금	제46조 ④ 5호	1.0	과징금 산정 기준|신용공여한도 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제49조의2제8항 위반 신용공여	정함	LOGICAL	신용공여액 이하 과징금	제46조 ④ 6호	1.0	과징금 산정 기준|신용공여 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제50조제1항 주식 소유한도 초과	정함	LOGICAL	초과 소유한 주식 장부가액 합계액 이하 과징금	제46조 ④ 7호	1.0	과징금 산정 기준|주식 소유한도 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제46조 위반	과태료대상임	SANCTION	3억원 이하의 과징금	제46조	1.0	과징금 부과|위반 행위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제46조	제한함	ACTION	제57조제1항 각 호 외의 부분에서 정하는 업무에 관한 규정	제46조	0.95	적용 범위 한정|업무 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융위원회	허용함	ACTION	과징금의 징수 및 체납처분에 관한 업무 위탁	제46조⑦	1.0	과징금 위탁|업무 위탁 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+과징금의 징수 및 체납처분에 관한 업무	조건임	LOGICAL	대통령령으로 정하는 바	제46조⑦	0.9	위탁 근거|대통령령 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+불복하는 자	요구함	ACTION	금융위원회	제58조의2①	1.0	과징금 부과처분에 대한 이의신청|이의신청권	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이의신청	조건임	LOGICAL	제58조에 따른 과징금 부과처분	제58조의2①	0.95	과징금 부과처분|이의신청 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이의신청	조건임	LOGICAL	처분의 고지를 받은 날부터 30일 이내	제58조의2①	0.95	이의신청 기간|제척기간	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이의신청	조건임	LOGICAL	사유를 갖추는 것	제58조의2①	0.9	이의신청 사유|신청 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	절차를따름	ACTION	제58조의2제1항에 따른 이의신청	제58조의2②	1.0	이의신청 결정 절차|결정 기간 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	정함	LOGICAL	이의신청에 대한 결정 기간	제58조의2②	0.95	60일 이내 결정|결정 기한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	허용함	ACTION	부득이한 사정으로 인한 결정 기간 연장	제58조의2②	0.9	기간 연장|30일 범위 내 연장	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	통보함	REPORT	제58조의2제1항에 따라 이의를 신청한 자	제58조의2③	1.0	결정기간 연장 통보|이의신청	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	절차를따름	ACTION	제58조의2제2항 단서에 따른 결정기간 연장	제58조의2③	0.95	결정기간 연장|연장 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+환급가산금	조건임	LOGICAL	과징금을 납부한 날부터 환급한 날까지의 기간	제58조의4	0.95	가산금 적용 기간|시간적 범위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+환급가산금	정함	LOGICAL	대통령령으로 정하는 가산금 이율	제58조의4	1.0	가산금 이율|법적 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제58조의4	근거함	STRUCTURE	제58조의3	제58조의4	1.0	과징금 환급 절차|상위 근거 조항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제57조제2항에 따른 허가 또는 등록 취소	조건임	LOGICAL	신용카드업자의 결제 업무 계속 수행	제60조	1.0	허가 또는 등록 취소|업무 계속 수행 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+신용카드업자	허용함	ACTION	처분 전 행하여진 신용카드에 의한 거래대금의 결제를 위한 업무	제60조	0.95	신용카드업자|결제 업무 계속 수행	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+허가 또는 등록의 취소	조건임	LOGICAL	청문	제61조	0.95	취소 전 선행 조건|청문 실시 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	근거함	STRUCTURE	제57조제2항 또는 제3항	제61조	1.0	취소 근거 조항|법적 근거	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사등	허용함	ACTION	여신전문금융업협회	제62조①	1.0	여신전문금융업협회의 설립|여신전문금융업의 건전한 발전 도모	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융업협회	정의함	LOGICAL	협회	제62조①	1.0	약칭 정의|여신전문금융업협회	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+여신전문금융업협회	정의함	LOGICAL	법인	제62조②	1.0	협회의 법적 성격|법인격 부여	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+여신전문금융회사등	절차를따름	ACTION	협회 설립을 위한 금융위원회의 허가	제62조③	1.0	협회 설립 절차|금융위원회 허가	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사등	준수함	ACTION	창립총회에서의 정관 작성	제62조③	0.95	정관 작성|창립총회	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회 설립	조건임	LOGICAL	금융위원회의 허가	제62조③	0.9	설립 요건|금융위원회 허가	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회	구성함	LOGICAL	회장ㆍ이사ㆍ감사, 그 밖의 임원	제62조④	1.0	임원 선임|협회 조직 구성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회	절차를따름	ACTION	정관	제62조④	0.95	임원 선임 절차|정관 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제62조제5항	제외함	LOGICAL	제62조(설립)	제62조⑤	1.0	조항 삭제|법령 개정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+여신전문금융업법에 특별한 규정이 없는 협회	준용함	STRUCTURE	민법 중 사단법인에 관한 규정	제62조⑥	1.0	사단법인 규정 준용|민법 적용 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+협회	금지함	ACTION	여신전문금융회사등의 협회 가입 거부	제63조	1.0	가입 거부 금지|정당한 이유 없는 거부 금지	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회	금지함	ACTION	여신전문금융회사등에 대한 가입 시 부당한 조건 부과	제63조	1.0	부당한 조건 부과 금지|가입 조건의 정당성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+여신전문금융회사등의 협회 가입	조건임	LOGICAL	정당한 이유	제63조	0.9	가입 거부의 정당성 요건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회	준수함	ACTION	제65조에 따른 정관 기재 사항	제65조	1.0	협회 정관|기재 사항 준수 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제65조에 따른 정관 기재 사항	구성함	LOGICAL	협회 정관	제65조	0.95	목적|명칭|사무소 소재지|회원 자격|임원 선출|업무 범위|회비 및 예산|회의 운영	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회 정관	정함	LOGICAL	목적, 명칭 및 사무소의 소재지	제65조	1.0	정관 기재 사항|기본 사항	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회 정관	정함	LOGICAL	회원의 자격	제65조	1.0	정관 기재 사항|회원 관리	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회 정관	정함	LOGICAL	임원의 선출에 관한 사항	제65조	1.0	정관 기재 사항|임원 선출	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회 정관	정함	LOGICAL	업무 범위	제65조	1.0	정관 기재 사항|업무 범위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회 정관	정함	LOGICAL	회비의 분담과 예산 및 회계에 관한 사항	제65조	1.0	정관 기재 사항|재무 관리	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회 정관	정함	LOGICAL	회의에 관한 사항과 그 밖에 협회의 운영에 필요한 사항	제65조	1.0	정관 기재 사항|운영 규정	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회와 그 소속 임직원	준용함	STRUCTURE	제53조	제66조	1.0	감독 및 검사|준용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회와 그 소속 임직원	준용함	STRUCTURE	제53조의2	제66조	1.0	감독 및 검사|준용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제66조의 준용 규정	정함	LOGICAL	여신전문금융회사등과 부가통신업자를 협회로 간주함	제66조	0.95	의제|적용 범위 변경	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+협회	허용함	ACTION	기부금관리재단	제67조①	1.0	기부금관리재단 설립|사회 공헌 사업의 효율적 관리 및 운용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기부금관리재단	정의함	LOGICAL	재단	제67조①	1.0	약칭 정의|기부금관리재단	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기부금관리재단 설립	조건임	LOGICAL	선불카드 미사용잔액 및 신용카드포인트 등 기부금	제67조①	0.9	사회 공헌 사업의 재원|기부금의 목적	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+기부금관리재단	정의함	LOGICAL	법인	제67조②	1.0	재단의 법적 성격|법인격 부여	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업자	허용함	ACTION	선불카드 미사용잔액의 재단 기부	제68조①	1.0	신용카드업자|선불카드 미사용잔액|기부	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드업자	허용함	ACTION	신용카드포인트의 재산상 이익에 상당하는 금액의 재단 기부	제68조②	1.0	신용카드포인트의 기부|기부 가능성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드포인트의 재산상 이익에 상당하는 금액의 재단 기부	조건임	LOGICAL	신용카드회원의 기부 요청	제68조②	0.95	기부 조건|회원의 요청	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드포인트의 재산상 이익에 상당하는 금액의 재단 기부	조건임	LOGICAL	신용카드포인트의 유효기한 내 미사용	제68조②	0.95	기부 조건|포인트 미사용	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드포인트의 재산상 이익에 상당하는 금액	정함	LOGICAL	신용카드업자의 부담으로 적립된 금액	제68조②	1.0	기부 대상 금액의 범위|적립 주체	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용카드업자	절차를따름	ACTION	선불카드 미사용잔액등의 기부 절차	제68조③	1.0	기부 결정 시 통지 및 동의 획득|대통령령 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드업자	통보함	REPORT	원권리자	제68조③	1.0	기부하기 1개월 전 통지|대통령령으로 정하는 금액 이상	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+신용카드업자	요구함	ACTION	원권리자	제68조③	0.95	기부에 관한 동의 획득|기부하기 1개월 전	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불카드 미사용잔액등의 기부 절차	조건임	LOGICAL	대통령령으로 정하는 금액 이상	제68조③	1.0	기부 대상 금액 기준	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불카드 미사용잔액등의 기부 절차	조건임	LOGICAL	기부하기 1개월 전	제68조③	1.0	통지 및 동의 시점	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+통지 및 동의의 방법과 그 밖에 필요한 사항	위임함	STRUCTURE	대통령령	제68조③	1.0	세부 사항 위임	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+재단	구성함	LOGICAL	재단의 운영 재원	제68조의2	1.0	재단 운영|재원 구성	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+재단의 운영 재원	구성함	LOGICAL	제68조에 따라 기부받은 선불카드 미사용잔액등의 재산상 이익에 상당하는 금액	제68조의2제1호	1.0	선불카드 미사용잔액|재산상 이익	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+재단의 운영 재원	구성함	LOGICAL	기부금	제68조의2제2호	1.0	기부금	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+재단의 운영 재원	구성함	LOGICAL	그 밖의 수익금	제68조의2제3호	1.0	수익금	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제68조에 따라 기부받은 선불카드 미사용잔액등의 재산상 이익에 상당하는 금액	근거함	STRUCTURE	제68조	제68조의2제1호	0.95	기부금의 근거|선불카드 미사용잔액	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	위임함	STRUCTURE	제69조의2제1항에 따른 권한 외의 권한의 일부	제69조의2②	1.0	권한의 위탁|금융위원회 권한 위탁	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	허용함	ACTION	협회 회장	제69조의2②	0.9	권한의 위탁|협회 회장 대상 위탁	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+권한의 위탁	조건임	LOGICAL	거래자를 보호하기 위하여 필요하다고 인정하는 경우	제69조의2②	0.95	위탁 요건|거래자 보호	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+권한의 위탁	절차를따름	ACTION	대통령령	제69조의2②	1.0	위탁 절차|대통령령 준수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용카드등을 위조하거나 변조한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제70조제1항제1호	1.0	신용카드 위조·변조|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+위조되거나 변조된 신용카드등을 판매하거나 사용한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제70조제1항제2호	1.0	위조 신용카드 유통|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+분실하거나 도난당한 신용카드나 직불카드를 판매하거나 사용한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제70조제1항제3호	1.0	분실·도난 카드 유통|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+강취·횡령·기망·공갈하여 취득한 신용카드나 직불카드를 판매하거나 사용한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제70조제1항제4호	1.0	부정한 취득 카드 유통|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+행사할 목적으로 위조되거나 변조된 신용카드등을 취득한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제70조제1항제5호	1.0	위조 신용카드 취득|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+거짓이나 그 밖의 부정한 방법으로 알아낸 타인의 신용카드 정보를 보유하거나 이를 이용하여 신용카드로 거래한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제70조제1항제6호	1.0	부정 신용카드 정보 이용|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제3조제1항에 따른 허가를 받지 아니하거나 등록을 하지 아니하고 신용카드업을 한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제70조제1항제7호	1.0	무허가·무등록 신용카드업|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+거짓이나 그 밖의 부정한 방법으로 제3조제1항에 따른 허가를 받거나 등록을 한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제70조제1항제8호	1.0	부정한 허가·등록|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제49조의2제1항 또는 제8항을 위반하여 대주주에게 신용공여를 한 여신전문금융회사와 그로부터 신용공여를 받은 대주주 또는 대주주의 특수관계인	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제70조제1항제9호	1.0	대주주 신용공여 위반|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조제1항을 위반하여 대주주가 발행한 주식을 소유한 여신전문금융회사	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제70조제1항제9의2호	1.0	대주주 발행 주식 소유 위반|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조의2제5항을 위반하여 같은 항 각 호의 어느 하나에 해당하는 행위를 한 대주주 또는 대주주의 특수관계인	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제70조제1항제10호	1.0	제50조의2제5항 위반|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제18조의3제4항제2호, 제19조제6항 또는 제24조의2제3항을 위반한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 3천만원 이하의 벌금	제70조②	1.0	위반 행위|형사 처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제70조②	근거함	STRUCTURE	제18조의3제4항제2호, 제19조제6항 또는 제24조의2제3항 위반 행위	제70조②	0.9	벌칙 규정|위반 행위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제70조제3항 각 호의 어느 하나에 해당하는 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제70조제3항	1.0	여신전문금융업법 위반에 따른 벌칙|형사처벌	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+거짓이나 그 밖의 부정한 방법으로 제3조제2항에 따른 등록을 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제70조제3항제1호	1.0	부정한 등록|업종별 등록 의무 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+자금을 융통하여 준 자 또는 이를 중개ㆍ알선한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제70조제3항제2호	1.0	불법 자금 융통|신용카드 부정거래	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제19조제5항제3호를 위반하여 다른 신용카드가맹점의 명의를 사용하여 신용카드로 거래한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제70조제3항제3호	1.0	가맹점 명의 도용|신용카드 거래 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제19조제5항제5호를 위반하여 신용카드에 의한 거래를 대행한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제70조제3항제4호	1.0	신용카드 거래 대행 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제20조제1항을 위반하여 매출채권을 양도한 자 및 양수한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제70조제3항제5호	1.0	매출채권 양도 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제20조제2항을 위반하여 신용카드가맹점의 명의로 신용카드등에 의한 거래를 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제70조제3항제6호	1.0	가맹점 명의 거래 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제27조의2제1항에 따른 등록을 하지 아니하고 신용카드등부가통신업을 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제70조제3항제7호	1.0	무등록 신용카드등부가통신업|등록 의무 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+거짓이나 그 밖의 부정한 방법으로 제27조의2제1항에 따른 등록을 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제70조제3항제8호	1.0	부정한 등록|신용카드등부가통신업 등록 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제70조제4항제2의2호에 해당하는 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제70조제4항제2의2호	1.0	신용카드회원 모집 위반|벌칙	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제70조제4항제3호에 해당하는 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제70조제4항제3호	1.0	신용카드 양도·양수 위반|벌칙	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제70조제4항제3의2호에 해당하는 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제70조제4항제3의2호	1.0	제18조의3제4항제1호 위반|벌칙	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제70조제4항제4호에 해당하는 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제70조제4항제4호	1.0	신용카드 거래 거절 및 불리한 대우|벌칙	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제70조제4항제5호에 해당하는 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제70조제4항제5호	1.0	가맹점수수료 전가|벌칙	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제70조제4항제6호에 해당하는 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제70조제4항제6호	1.0	신용카드가맹점 명의 대여|벌칙	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제70조제4항제7호에 해당하는 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제70조제4항제7호	1.0	제27조, 제50조의2제1항·제3항 또는 제51조 위반|벌칙	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제70조제5항	정함	LOGICAL	제36조제2항을 위반한 자에 대한 벌금	제70조⑤	1.0	벌칙 규정|벌금형	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제36조제2항을 위반한 자	처벌대상임	SANCTION	500만원 이하의 벌금	제70조⑤	1.0	위반자|벌금	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제36조제2항을 위반한 자	위반함	SANCTION	제36조제2항	제70조⑤	0.95	법규 위반|의무 불이행	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제70조제1항제1호 및 제2호의 미수범	처벌대상임	SANCTION	여신전문금융업법 벌칙	제70조⑥	1.0	미수범 처벌|제70조제1항제1호 및 제2호 위반 미수	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+제1항제1호의 죄를 범할 목적으로 예비하거나 음모한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제70조⑦	1.0	예비·음모죄|징역 또는 벌금	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+목적한 죄를 실행하기 전에 자수한 자	예외로함	LOGICAL	3년 이하의 징역 또는 2천만원 이하의 벌금	제70조⑦	0.95	자수|형의 감경 또는 면제	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+자수한 자	조건임	LOGICAL	형의 감경 또는 면제	제70조⑦	0.9	자수|형의 감경|형의 면제	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제70조제1항부터제4항까지의규정에따른징역형과벌금형	정함	LOGICAL	징역형과벌금형의병과	제70조⑧	0.95	징역형|벌금형|병과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제70조제1항부터제4항까지의규정에따른징역형과벌금형	허용함	ACTION	징역형과벌금형의병과	제70조⑧	0.9	병과 가능성|형벌의 병과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+법인의 대표자나 법인 또는 개인의 대리인, 사용인, 그 밖의 종업원	위반함	SANCTION	제70조	제71조	1.0	업무에 관한 위반행위|제70조 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+법인 또는 개인	책임이있음	SANCTION	제70조의 벌금형	제71조	1.0	양벌규정|벌금형 부과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+법인 또는 개인	예외로함	LOGICAL	위반행위 방지를 위한 상당한 주의와 감독	제71조	0.95	주의와 감독 의무|면책 조건	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제72조제1항 각 호의 위반자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①	1.0	과태료 부과|위반 행위	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제14조의5제1항부터 제3항까지의 규정을 위반한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제1호	1.0	규정 위반|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제14조의5제4항에 따른 조사를 거부한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제2호	1.0	조사 거부|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제14조의5제5항을 위반하여 모집인의 불법행위 신고를 하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제3호	1.0	신고 의무 위반|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제16조의2제3항에 따른 조사를 거부한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제4호	1.0	조사 거부|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제16조의5를 위반하여 연회비를 반환하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제4의2호	1.0	연회비 반환 의무 위반|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제19조제3항ㆍ제7항 또는 제19조의2를 위반한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제5호	1.0	규정 위반|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제27조의2제4항을 위반하여 변경등록을 하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제5의2호	1.0	변경등록 의무 위반|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제46조의2제1항을 위반하여 부수업무의 신고를 하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제5의3호	1.0	부수업무 신고 의무 위반|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제49조의2제2항 또는 제50조제2항을 위반하여 이사회의 결의를 거치지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제6호	1.0	이사회 결의 미준수|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제49조의2제3항ㆍ제4항 또는 제50조제3항ㆍ제4항을 위반하여 보고 또는 공시를 하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제7호	1.0	보고 및 공시 의무 위반|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조의8제1항에 따른 자료제출 요구에 따르지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제10호	1.0	자료제출 요구 불응|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제53조의2제3항에 따른 자료제출 또는 관계인의 출석 및 의견진술 요구에 따르지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제10의3호	1.0	자료제출 및 출석 요구 불응|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제54조를 위반하여 보고서를 제출하지 아니하거나 보고를 하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제10의4호	1.0	보고 의무 위반|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제54조의2에 따른 공시를 하지 아니하거나 거짓으로 공시한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제11호	1.0	공시 의무 위반|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제54조의3을 위반하여 금융위원회에 신고하거나 보고하지 아니하고 금융약관 또는 표준약관을 제정하거나 개정한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제12호	1.0	약관 제·개정 신고 의무 위반|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제55조를 위반하여 다른 업무와 구분하여 회계처리를 하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제72조①제13호	1.0	회계처리 의무 위반|과태료	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제50조의12를 위반하여 직원의 보호를 위한 조치를 하지 아니하거나 직원에게 불이익을 준 자	과태료대상임	SANCTION	3천만원 이하의 과태료	제72조②	1.0	직원 보호 조치 위반|불이익 제공	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제50조의12를 위반하여 직원의 보호를 위한 조치를 하지 아니하거나 직원에게 불이익을 준 자	위반함	SANCTION	제50조의12	제72조②	0.95	직원 보호 조치 의무 위반	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+신용공여 계약을 체결하려는 자에게 금리인하 요구권을 고지하지 아니한 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제72조③	1.0	금리인하 요구권 고지 의무 위반|과태료 부과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+신용공여 계약을 체결하려는 자에게 금리인하 요구권을 고지하지 아니한 자	위반함	SANCTION	제50조의13제2항	제72조③	0.95	제50조의13제2항 위반|금리인하 요구권 고지 의무	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제14조의5제6항을 위반하여 모집인에 대한 교육을 하지 아니한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제72조④제1호	1.0	모집인 교육 미실시|과태료 부과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제72조제1항부터 제4항까지의 규정에 따른 과태료	절차를따름	ACTION	대통령령	제72조⑤	1.0	과태료 부과 절차|대통령령에 따른 부과	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융위원회	권한을가짐	ACTION	제72조제1항부터 제4항까지의 규정에 따른 과태료	제72조⑤	1.0	과태료 부과 및 징수 권한|금융위원회의 집행 권한	2026-07-01	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2

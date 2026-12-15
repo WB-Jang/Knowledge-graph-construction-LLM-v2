@@ -176,6 +176,22 @@ python process_pdf.py
 > ⚠️ 전수 평가(no sampling) 구조라 조항 수만큼 평가 모델 호출이 발생합니다.
 > 조항이 많은 문서는 시간·비용이 늘어날 수 있습니다.
 
+#### (C) 법제처 Open API로 처리 (PDF 없이)
+
+```bash
+# .env 에 LAW_OC=발급받은OC값 을 넣은 뒤 (src 디렉터리 안에서)
+cd src
+python process_law_api.py "보험업법" --dump-only   # LLM 없이 본문·분할 결과만 확인
+python process_law_api.py "보험업법" "보험업법 시행령" "보험업감독규정"
+python process_law_api.py --mst <법령일련번호> --efyd <시행일자>   # 특정 연혁·시행일 지정
+```
+
+본문의 출처만 다르고 변환은 (B)와 같습니다. `doc_id`도 PDF 파일명과 같은 형식
+(`법령명(법종)(제NNNNN호)(시행일자)`)으로 만들어집니다. 받은 원본 XML과 조립한 평문은
+출력 폴더에 `source_api.xml`, `source_text.txt`로 함께 저장됩니다. 부칙은 기본으로
+제외되며 `--include-addenda`로 포함할 수 있습니다. 법령명으로 받으면 현재 시행 중인 본문만
+받습니다(공포됐지만 아직 시행 전인 조문은 제외).
+
 ### 4. 결과 확인
 
 ```

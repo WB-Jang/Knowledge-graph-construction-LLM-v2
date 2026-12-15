@@ -1,0 +1,448 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+농지법	정의함	LOGICAL	농지	제2조 제1호 가목		전ㆍ답, 과수원|법적 지목 불문|실제로 농작물 경작지 또는 대통령령으로 정하는 다년생식물 재배지로 이용되는 토지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+「초지법」에 따라 조성된 초지 등 대통령령으로 정하는 토지	제외함	LOGICAL	농지	제2조 제1호 가목		단서 조항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+농지법	정의함	LOGICAL	농지의 개량시설 및 농축산물 생산시설 부지	제2조 제1호 나목		가목의 토지의 개량시설|가목의 토지에 설치하는 농축산물 생산시설로서 대통령령으로 정하는 시설의 부지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+농지법	정의함	LOGICAL	농작업 편의 시설 부지	제2조 제1호 다목		가목의 토지에 설치하는 농작업에 필요한 편의 시설|화장실, 주차장 등 대통령령으로 정하는 시설의 부지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+농업인	정의함	LOGICAL	농업에 종사하는 개인으로서 대통령령으로 정하는 자	제2조 제2호		농업에 종사하는 개인|대통령령으로 정하는 자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농업경영	정의함	LOGICAL	농업인이나 농업법인이 자기의 계산과 책임으로 농업을 영위하는 것	제2조 제4호		자기의 계산과 책임	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농업인	준수함	ACTION	농업경영	제2조 제4호		자기의 계산과 책임으로 농업을 영위함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농업법인	준수함	ACTION	농업경영	제2조 제4호		자기의 계산과 책임으로 농업을 영위함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+자경(自耕)	정의함	LOGICAL	농업인이 그 소유 농지에서 농작물 경작 또는 다년생식물 재배에 상시 종사하거나 농작업의 2분의 1 이상을 자기의 노동력으로 경작 또는 재배하는 것	제2조 제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+자경(自耕)	정의함	LOGICAL	농업법인이 그 소유 농지에서 농작물을 경작하거나 다년생식물을 재배하는 것	제2조 제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지법	정의함	LOGICAL	위탁경영	제2조 제6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+위탁경영	구성함	LOGICAL	농지 소유자	제2조 제6호		농업경영의 일종	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지 소유자	위탁함	ACTION	농작업의 전부 또는 일부	제2조 제6호		타인에게 농작업을 위탁하여 행하는 농업경영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지법	정의함	LOGICAL	농지개량	제2조 제6의2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지개량	조건임	LOGICAL	농지의 생산성을 높이기 위하여 농지의 형질을 변경하는 행위	제2조 제6의2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지개량	구성함	LOGICAL	농지의 구획 정리 또는 개량시설 설치	제2조 제6의2호 가목		농지의 이용가치를 높이기 위한 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지개량	구성함	LOGICAL	객토ㆍ성토 또는 절토하거나 암석을 채굴하는 행위	제2조 제6의2호 나목		농지의 토양개량이나 관개, 배수, 농업기계 이용의 개선을 위한 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지의 전용	정의함	LOGICAL	농지를 농작물의 경작이나 다년생식물의 재배 등 농업생산 또는 농지개량 외의 용도로 사용하는 것	제2조 제7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지의 전용	제외함	LOGICAL	제2조 제1호 나목 또는 다목에서 정한 용도로 사용하는 경우	제2조 제7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+주말ㆍ체험영농	정의함	LOGICAL	농업인이 아닌 개인이 주말 등을 이용하여 취미생활이나 여가활동으로 농작물을 경작하거나 다년생식물을 재배하는 것	제2조 제8호		주말 등 이용|취미생활이나 여가활동 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지	충족함	ACTION	농업 생산성을 높이는 방향의 소유	제3조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지	충족함	ACTION	농업 생산성을 높이는 방향의 이용	제3조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지	금지함	ACTION	투기 대상	제3조②		투기의 대상이 되어서는 아니된다	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국가와 지방자치단체	요구함	ACTION	농지에 관한 시책 수립 및 시행	제4조 ①		농지에 관한 기본 이념이 구현되도록	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농지에 관한 시책 수립 및 시행	조건임	LOGICAL	농지에 관한 기본 이념 구현	제4조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국가와 지방자치단체	준수함	ACTION	농지 보전 및 합리적 이용을 통한 농업 육성 및 국민경제의 균형 있는 발전 이바지 의무	제4조②		농지에 관한 시책 수립 시 필요한 규제와 조정을 통하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국가와 지방자치단체	요구함	ACTION	농지의 보전 및 합리적 이용	제4조②		농지에 관한 시책 수립 시 필요한 규제와 조정을 통하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+모든 국민	준수함	ACTION	농지에 관한 기본 이념	제5조		농지에 관한 기본 이념 존중	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+모든 국민	협조함	REPORT	국가와 지방자치단체가 시행하는 농지에 관한 시책	제5조		농지에 관한 시책 협력	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농업경영에 이용하거나 이용할 자가 아닌 자	금지함	ACTION	농지	제6조 ①		농지 소유 제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지 소유에 관한 특례	제한함	ACTION	농지 소유에 관한 특례를 정하는 행위	제6조④		농지법에서 허용된 경우 외에는 정할 수 없음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+농지법	정함	LOGICAL	농지 소유에 관한 특례의 허용 여부	제6조④		농지법에서 허용된 경우에 한하여 특례를 정할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+주말ㆍ체험영농을 하려는 사람	허용함	ACTION	농지	제7조제3항		총 1천제곱미터 미만	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농지 소유 면적 계산	정함	LOGICAL	세대원 전부가 소유하는 총 면적	제7조제3항		면적 계산 방식	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제23조제1항제7호에 따른 농지 임대 또는 무상사용	우선함	LOGICAL	제7조제1항 또는 제7조제2항의 농지 소유 상한 규정	제7조④		농지를 임대하거나 무상사용하게 하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제23조제1항제7호에 따라 농지를 임대하거나 무상사용하게 하는 자	허용함	ACTION	소유 상한을 초과하는 농지	제7조④		임대하거나 무상사용하게 하는 기간 동안	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+누구든지	금지함	ACTION	제6조에 따른 농지 소유 제한이나 제7조에 따른 농지 소유 상한에 대한 위반 사실을 알고도 농지를 소유하도록 권유하거나 중개하는 행위	제7조의2		제6조에 따른 농지 소유 제한 위반 사실 인지|제7조에 따른 농지 소유 상한 위반 사실 인지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+누구든지	금지함	ACTION	제9조에 따른 농지의 위탁경영 제한에 대한 위반 사실을 알고 농지를 위탁경영하도록 권유하거나 중개하는 행위	제7조의2제2호		제9조 위반 사실을 알고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+누구든지	금지함	ACTION	농지 임대차 또는 사용대차를 권유하거나 중개하는 행위	제7조의2 제3호		제23조에 따른 농지의 임대차 또는 사용대차 제한 위반 사실을 알고 있는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+누구든지	금지함	ACTION	제1호부터 제3호까지의 행위 및 해당 업소에 대한 광고 행위	제7조의2		제1호부터 제3호까지의 행위|해당 행위가 행하여지는 업소에 대한 광고 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지를 취득하려는 자	요구함	ACTION	시ㆍ구ㆍ읍ㆍ면의 장	제8조제1항		농지취득자격증명 발급 요구|시ㆍ구ㆍ읍ㆍ면의 장: 농지 소재지를 관할하는 시장(구를 두지 아니한 시의 시장을 포함), 구청장, 읍장 또는 면장	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지취득자격증명	제외함	LOGICAL	제8조제1항제1호에 따른 농지 취득	제8조제1항		제6조제2항제1호·제4호·제6호·제8호 또는 제10호(같은 호 바목 제외)에 따라 농지를 취득하는 경우 발급 면제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지취득자격증명	제외함	LOGICAL	농업법인의 합병으로 인한 농지 취득	제8조제1항		농업법인의 합병으로 농지를 취득하는 경우 발급 면제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지취득자격증명	제외함	LOGICAL	공유 농지의 분할 또는 대통령령으로 정하는 원인에 의한 농지 취득	제8조제1항		공유 농지의 분할이나 그 밖에 대통령령으로 정하는 원인으로 농지를 취득하는 경우 발급 면제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지취득자격증명을 발급받으려는 자	제출함	ACTION	농지 소재지를 관할하는 시ㆍ구ㆍ읍ㆍ면의 장	제8조 ②		농업경영계획서 또는 주말ㆍ체험영농계획서 작성 및 첨부|농림축산식품부령으로 정하는 서류 첨부|발급신청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농업경영계획서 또는 주말ㆍ체험영농계획서	구성함	LOGICAL	취득 대상 농지의 면적(공유 지분 비율 및 위치도 포함)	제8조 ②		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농업경영계획서 또는 주말ㆍ체험영농계획서	구성함	LOGICAL	농업경영에 필요한 노동력 및 농업 기계ㆍ장비ㆍ시설의 확보 방안	제8조 ②		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농업경영계획서 또는 주말ㆍ체험영농계획서	구성함	LOGICAL	소유 농지의 이용 실태	제8조 ②		제3호|농지 소유자에게만 해당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농업경영계획서 또는 주말ㆍ체험영농계획서	구성함	LOGICAL	발급받으려는 자의 직업ㆍ영농경력ㆍ영농거리	제8조 ②		제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제6조제2항제2호ㆍ제7호ㆍ제9호ㆍ제9호의2 또는 제10호바목에 따른 농지 취득자	예외로함	LOGICAL	농업경영계획서 또는 주말ㆍ체험영농계획서 작성 및 서류 첨부 의무	제8조 ②		계획서 미작성 및 서류 미첨부 상태로 발급신청 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	농지취득자격증명의 신청 및 발급 절차 등에 필요한 사항	제8조⑤		제8조제1항 본문 및 제8조제2항에 따른 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지취득자	제출함	ACTION	농지취득자격증명	제8조⑥		소유권에 관한 등기를 신청할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지취득자격증명의 발급에 관한 민원 처리	절차를따름	ACTION	「민원 처리에 관한 법률」	제8조제7항		이 조(농지취득자격증명의 발급)에서 규정한 사항을 제외하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+시ㆍ구ㆍ읍ㆍ면의 장	준수함	ACTION	농업경영계획서 또는 주말ㆍ체험영농계획서	제8조의2①		10년간 보존|제8조제2항에 따라 제출되는 계획서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농업경영계획서 또는 주말ㆍ체험영농계획서	보존함	ACTION	시ㆍ구ㆍ읍ㆍ면의 장	제8조의2①		10년간 보존	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농업경영계획서 또는 주말ㆍ체험영농계획서 외의 농지취득자격증명 신청서류의 보존기간	위임함	STRUCTURE	대통령령	제8조의2②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ구ㆍ읍ㆍ면의 장	제한함	ACTION	농지취득자격증명	제8조의3 ①		농업경영계획서 또는 주말ㆍ체험영농계획서의 필수사항 미기재 시|첨부서류 미제출 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지취득자격증명을 발급받으려는 자	위반함	SANCTION	제8조제2항에 따른 농업경영계획서 또는 주말ㆍ체험영농계획서의 기재 및 서류 제출 의무	제8조의3 ①		사항을 기재하지 아니한 경우|첨부하여야 할 서류를 제출하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지 소유자	금지함	ACTION	소유 농지의 위탁경영	제9조		다음 각 호의 어느 하나에 해당하는 경우 외에는 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지 소유자의 소유 농지 위탁경영	조건임	LOGICAL	「병역법」에 따른 징집 또는 소집	제9조		위탁경영이 허용되는 예외 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지 소유자의 소유 농지 위탁경영	조건임	LOGICAL	3개월 이상 국외 여행 중인 경우	제9조		위탁경영이 허용되는 예외 사유|3개월 이상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지 소유자	금지함	ACTION	농지의 위탁경영	제9조		다음 각 호의 어느 하나에 해당하는 경우 외에는 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농업법인이 청산 중인 경우	예외로함	LOGICAL	농지 소유자의 농지 위탁경영 금지	제9조		제9조 제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+질병, 취학, 선거에 따른 공직 취임, 그 밖에 대통령령으로 정하는 사유로 자경할 수 없는 경우	예외로함	LOGICAL	농지 소유자의 소유 농지 위탁경영 금지	제9조		제4호에 해당하는 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제17조에 따른 농지이용증진사업 시행계획에 따른 위탁경영	예외로함	LOGICAL	농지 소유자의 소유 농지 위탁경영 금지	제9조		제17조에 따른 농지이용증진사업 시행계획에 따라 위탁경영하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농업인이 자기 노동력이 부족하여 농작업의 일부를 위탁하는 경우	허용함	ACTION	농지 소유자의 소유 농지 위탁경영	제9조		제9조 제6호에 따른 예외 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시장·군수 또는 구청장	요구함	ACTION	농지소유자	제11조 ①		6개월 이내|농지 처분 명령	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+거짓이나 그 밖의 부정한 방법으로 제8조제1항에 따른 농지취득자격증명을 발급받아 농지를 소유한 경우	조건임	LOGICAL	농지 처분 명령	제11조 ① 1호		시장·군수 또는 구청장이 인정한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제10조에 따른 처분의무 기간에 처분 대상 농지를 처분하지 아니한 경우	조건임	LOGICAL	농지 처분 명령	제11조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농업법인이 「농어업경영체 육성 및 지원에 관한 법률」 제19조의5를 위반하여 부동산업을 영위한 경우	조건임	LOGICAL	농지 처분 명령	제11조 ① 3호		시장·군수 또는 구청장이 인정한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+토지거래허가구역내농지를 소유한 자가 제10조제1항 각 호의 어느 하나에 해당하는 경우	조건임	LOGICAL	농지 처분 명령	제11조 ① 4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장ㆍ군수 또는 구청장	조사함	ACTION	농지 소유자의 제12조제1항 각 호의 어느 하나에 해당하는지 여부	제12조④		매년	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장ㆍ군수 또는 구청장	보고함	REPORT	농지 소유자의 제12조제1항 각 호의 어느 하나에 해당하는지 여부 조사 결과	제12조④		매년|다음 연도 3월 31일까지|시ㆍ도지사를 거쳐|농림축산식품부장관에게 보고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사, 시장ㆍ군수ㆍ자치구구청장, 한국농어촌공사, 그 밖에 대통령령으로 정하는 자	권한을가짐	ACTION	농지이용증진사업	제15조		농지 이용을 증진하기 위하여|사업시행자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	정함	LOGICAL	농지이용증진사업	제15조		시ㆍ도지사, 시장ㆍ군수ㆍ자치구구청장, 한국농어촌공사, 그 밖에 대통령령으로 정하는 자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지이용증진사업	구성함	LOGICAL	농지의 매매ㆍ교환ㆍ분합 등에 의한 농지 소유권 이전을 촉진하는 사업	제15조		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사업시행자	허용함	ACTION	농지이용증진사업	제15조		시·도지사, 시장·군수·자치구청장, 한국농어촌공사, 그 밖에 대통령령으로 정하는 자를 포함함|농지 이용을 증진하기 위한 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지이용증진사업	구성함	LOGICAL	농지의 장기 임대차, 장기 사용대차에 따른 농지 임차권 설정을 촉진하는 사업	제15조		제2호에 해당하는 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시ㆍ도지사, 시장ㆍ군수ㆍ자치구구청장, 한국농어촌공사, 대통령령으로 정하는 자	허용함	ACTION	농지이용증진사업	제15조		농지 이용을 증진하기 위하여|다음 각 호의 어느 하나에 해당하는 사업|사업시행자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지이용증진사업	구성함	LOGICAL	위탁경영을 촉진하는 사업	제15조		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+사업시행자	정의함	LOGICAL	시ㆍ도지사, 시장ㆍ군수ㆍ자치구구청장, 한국농어촌공사, 그 밖에 대통령령으로 정하는 자	제15조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지이용증진사업	충족함	ACTION	농업경영을 목적으로 농지를 이용할 것	제16조		제1호 요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지이용증진사업	충족함	ACTION	농지이용증진사업의 요건	제16조		모든 요건을 갖추어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지이용증진사업의 요건	구성함	LOGICAL	농지 임차권 설정, 농지 소유권 이전, 농업경영의 수탁ㆍ위탁	제16조		제2호 요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지 임차권 설정, 농지 소유권 이전, 농업경영의 수탁ㆍ위탁	조건임	LOGICAL	농업인 또는 농업법인의 경영규모 확대 또는 농지이용의 집단화 기여	제16조		경영규모 확대 기여|농지이용 집단화 기여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시ㆍ도지사 또는 시장ㆍ군수ㆍ자치구구청장	절차를따름	ACTION	시ㆍ도 농업ㆍ농촌및식품산업정책심의회 또는 시ㆍ군ㆍ구 농업ㆍ농촌및식품산업정책심의회	제17조 ①		심의를 거쳐 확정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ도지사 또는 시장ㆍ군수ㆍ자치구구청장	요구함	ACTION	농지이용증진사업 시행계획	제17조 ①		농림축산식품부령으로 정하는 바에 따라 수립|변경 시에도 동일 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시장ㆍ군수 또는 자치구구청장	요구함	ACTION	사업시행자	제17조 ③		농지이용증진사업 시행계획 보완|보완 사유와 기간을 구체적으로 밝힘|제2항에 따라 제출받은 계획	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시장ㆍ군수 또는 자치구구청장	권한을가짐	ACTION	농지이용증진사업 시행계획 보완 요구	제17조 ③		보완될 필요가 있다고 인정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지이용증진사업 시행계획	구성함	LOGICAL	농지이용증진사업의 시행 구역	제17조④1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지이용증진사업 시행계획	구성함	LOGICAL	농지 소유권이나 임차권을 가진 자, 임차권을 설정받을 자, 소유권을 이전받을 자 또는 농업경영을 위탁하거나 수탁할 자에 관한 사항	제17조④2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지이용증진사업 시행계획	구성함	LOGICAL	임차권이 설정되는 농지, 소유권이 이전되는 농지 또는 농업경영을 위탁하거나 수탁하는 농지에 관한 사항	제17조④3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지이용증진사업 시행계획	구성함	LOGICAL	설정하는 임차권의 내용, 농업경영 수탁ㆍ위탁의 내용 등에 관한 사항	제17조④4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지이용증진사업 시행계획	구성함	LOGICAL	소유권 이전 시기, 이전 대가, 이전 대가 지급 방법, 그 밖에 농림축산식품부령으로 정하는 사항	제17조④5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시ㆍ도지사 또는 시장ㆍ군수ㆍ자치구구청장	공고함	ACTION	농지이용증진사업 시행계획	제18조제1항		제17조제1항에 따라 확정하거나 제17조제2항에 따라 제출받은 경우|제17조제3항에 따른 보완 요구 시 보완이 끝난 때|농림축산식품부령으로 정하는 바에 따라|지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+시ㆍ도지사 또는 시장ㆍ군수ㆍ자치구구청장	허용함	ACTION	관계인의 농지이용증진사업 시행계획 열람	제18조제1항		제17조제1항에 따라 확정하거나 제17조제2항에 따라 제출받은 경우|제17조제3항에 따른 보완 요구 시 보완이 끝난 때|농림축산식품부령으로 정하는 바에 따라|지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+농지이용증진사업 시행계획을 확정한 문서	간주함	LOGICAL	「부동산등기법」에 따른 등기원인을 증명하는 서면	제18조제3항		사업시행자가 제2항에 따라 등기를 촉탁하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지이용증진사업 시행계획이 고시된 문서	간주함	LOGICAL	「부동산등기법」에 따른 등기원인을 증명하는 서면	제18조제3항		사업시행자가 제2항에 따라 등기를 촉탁하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제2항에 따른 동의서	간주함	LOGICAL	「부동산등기법」에 따른 등기원인을 증명하는 서면	제18조제3항		사업시행자가 제2항에 따라 등기를 촉탁하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+「부동산등기 특별조치법」 제3조	제외함	LOGICAL	농지이용증진사업 시행계획에 따른 등기의 촉탁	제18조④			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가와 지방자치단체	요구함	ACTION	농지이용증진사업	제19조		원활한 실시를 위한 지도|원활한 실시를 위한 주선	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가와 지방자치단체	허용함	ACTION	농지이용증진사업 자금 지원	제19조		예산의 범위 내|자금의 일부 지원 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대리경작 기간	정함	LOGICAL	3년	제20조 제3항		따로 정하지 아니하면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+대리경작 농지의 소유권자 또는 임차권자	제출함	ACTION	시장ㆍ군수 또는 구청장	제20조 제5항		대리경작자 지정 중지 신청|스스로 경작하려는 경우|대리경작 기간이 끝나기 3개월 전까지 또는 대리경작 기간이 끝난 후|농림축산식품부령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+시장ㆍ군수 또는 구청장	통보함	REPORT	대리경작자 및 농지의 소유권자 또는 임차권자	제20조 제5항		대리경작자 지정 중지 통보|신청을 받은 날부터 1개월 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+대리경작자 지정	조건임	LOGICAL	대리경작 농지의 소유권자나 임차권자가 정당한 사유를 밝히고 지정 해지신청을 하는 경우	제20조⑥1호		소유권자 또는 임차권자의 정당한 사유에 의한 해지신청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대리경작자 지정	조건임	LOGICAL	대리경작자가 경작을 게을리하는 경우	제20조⑥2호		대리경작자의 경작 태만	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대리경작자 지정	조건임	LOGICAL	대통령령으로 정하는 사유가 있는 경우	제20조⑥3호		대통령령이 정하는 기타 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+국가와 지방자치단체	요구함	ACTION	토양의 개량ㆍ보전에 관한 사업	제21조 ①		농업인이나 농업법인이 환경보전적인 농업경영을 지속적으로 할 수 있도록	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가와 지방자치단체	요구함	ACTION	토양의 개량ㆍ보전에 관한 시험ㆍ연구ㆍ조사 등에 관한 시책	제21조 ①		농업인이나 농업법인이 환경보전적인 농업경영을 지속적으로 할 수 있도록	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가	허용함	ACTION	지방자치단체, 농림축산식품부령으로 정하는 농업생산자단체, 농업인 또는 농업법인	제21조제2항		토양을 개량ㆍ보전하는 사업 등을 시행하는 경우|예산의 범위에서|필요한 자금의 일부를 지원할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국가와 지방자치단체	허용함	ACTION	농업인 또는 농업법인의 농지 일괄 상속·증여 또는 양도 지원	제22조 ①		농업인이나 농업법인의 농지 소유 세분화 방지 목적|어느 한 농업인 또는 하나의 농업법인이 일괄적으로 상속·증여 또는 양도받도록 지원	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농업인 또는 농업법인의 농지 일괄 상속·증여 또는 양도 지원	조건임	LOGICAL	농업인이나 농업법인의 농지 소유 세분화 방지	제22조 ①		농지 소유의 세분화 방지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농업생산기반정비사업이 시행된 농지	제한함	ACTION	농지 분할	제22조②		「농어촌정비법」에 따른 농업생산기반정비사업이 시행된 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+도시지역의 주거지역ㆍ상업지역ㆍ공업지역 또는 도시ㆍ군계획시설부지에 포함되어 있는 농지 분할	예외로함	LOGICAL	농업생산기반정비사업이 시행된 농지의 분할 제한	제22조②제1호		「국토의 계획 및 이용에 관한 법률」 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지전용허가 또는 농지전용신고를 하고 전용한 농지의 분할	예외로함	LOGICAL	농업생산기반정비사업이 시행된 농지의 분할 제한	제22조②제2호		제34조제1항에 따른 농지전용허가|제35조 또는 제43조에 따른 농지전용신고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+분할 후의 각 필지의 면적이 2천제곱미터를 넘는 분할	예외로함	LOGICAL	농업생산기반정비사업이 시행된 농지의 분할 제한	제22조②제3호		분할 후 각 필지 면적 2천제곱미터 초과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지의 개량, 농지의 교환ㆍ분합 등 대통령령으로 정하는 사유로 인한 분할	예외로함	LOGICAL	농업생산기반정비사업이 시행된 농지의 분할 제한	제22조②제4호		대통령령으로 정하는 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지의 임대차 또는 무상사용	금지함	ACTION	농지	제23조 ①		다음 각 호의 어느 하나에 해당하는 경우 외에는 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제6조제2항제1호ㆍ제4호부터 제9호까지ㆍ제9호의2 및 제10호의 규정	조건임	LOGICAL	농지의 임대차 또는 무상사용	제23조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제17조에 따른 농지이용증진사업 시행계획	조건임	LOGICAL	농지의 임대차 또는 무상사용	제23조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+질병, 징집, 취학, 선거에 따른 공직취임, 그 밖에 대통령령으로 정하는 부득이한 사유	조건임	LOGICAL	농지의 임대차 또는 무상사용	제23조 ① 3호		일시적으로 농업경영에 종사하지 아니하게 된 자가 소유한 농지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+60세 이상인 사람으로서 대통령령으로 정하는 사람	조건임	LOGICAL	농지의 임대차 또는 무상사용	제23조 ① 4호		자기의 농업경영에 이용한 기간이 5년이 넘은 농지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제6조제1항에 따라 개인이 소유하고 있는 농지 중 3년 이상 소유한 농지	조건임	LOGICAL	농지의 임대차 또는 무상사용	제23조 ① 5호		주말ㆍ체험영농을 하려는 자에게 임대|주말ㆍ체험영농을 하려는 자에게 임대하는 것을 업(業)으로 하는 자에게 임대	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제6조제1항에 따라 농업법인이 소유하고 있는 농지	조건임	LOGICAL	농지의 임대차 또는 무상사용	제23조 ① 5의2호		주말ㆍ체험영농을 하려는 자에게 임대	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+상속으로 농지를 취득한 사람으로서 농업경영을 하지 아니하는 사람이 제7조제1항에서 규정한 소유 상한을 초과하여 소유하고 있는 농지	조건임	LOGICAL	농지의 임대차 또는 무상사용	제23조 ① 7호 가목		한국농어촌공사나 그 밖에 대통령령으로 정하는 자에게 위탁	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령으로 정하는 기간 이상 농업경영을 한 후 이농한 사람이 제7조제2항에서 규정한 소유 상한을 초과하여 소유하고 있는 농지	조건임	LOGICAL	농지의 임대차 또는 무상사용	제23조 ① 7호 나목		한국농어촌공사나 그 밖에 대통령령으로 정하는 자에게 위탁	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+자경 농지	조건임	LOGICAL	농지의 임대차 또는 무상사용	제23조 ① 8호		농림축산식품부장관이 정하는 이모작을 위하여|8개월 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령으로 정하는 농지 규모화, 농작물 수급 안정 등을 목적으로 한 사업	조건임	LOGICAL	농지의 임대차 또는 무상사용	제23조 ① 9호		필요한 자경 농지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장ㆍ군수ㆍ구청장	권한을가짐	ACTION	임대차 또는 사용대차의 종료	제23조 ②		정당한 사유 없이 농업경영에 사용하지 아니할 때|농림축산식품부령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+임대차 또는 사용대차의 종료	조건임	LOGICAL	임차인 또는 사용대차인이 그 농지를 정당한 사유 없이 농업경영에 사용하지 아니할 때	제23조 ②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+임대차계약(농업경영을 하려는 자에게 임대하는 경우)	준수함	ACTION	서면계약 원칙	제24조 ①		서면계약 원칙	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+사용대차계약(농업경영을 하려는 자에게 무상사용하게 하는 경우)	준수함	ACTION	서면계약 원칙	제24조 ①		서면계약 원칙	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+임차인	절차를따름	ACTION	시ㆍ구ㆍ읍ㆍ면의 장의 확인	제24조제2항		제1항에 따른 임대차계약|등기가 없는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+임차인	절차를따름	ACTION	농지 인도	제24조제2항		제1항에 따른 임대차계약|등기가 없는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제24조제2항에 따른 임대차계약의 대항력	조건임	LOGICAL	임차인이 시ㆍ구ㆍ읍ㆍ면의 장의 확인을 받고 농지를 인도받음	제24조제2항		등기가 없는 경우|효력 발생 시점: 확인 및 인도받은 다음 날부터	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제24조제2항에 따른 임차인의 대항력	구성함	LOGICAL	제삼자에 대한 효력	제24조제2항		확인 및 인도받은 다음 날부터 효력 발생	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제23조제1항 각 호(제8호 제외)의 임대차	정함	LOGICAL	3년 이상의 임대차 기간	제24조의2①		3년 이상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+다년생식물 재배지 등 대통령령으로 정하는 농지의 임대차	정함	LOGICAL	5년 이상의 임대차 기간	제24조의2①		5년 이상|대통령령으로 정하는 농지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+임대차 기간을 정하지 아니하거나 제24조의2제1항에 따른 기간 미만으로 정한 경우	간주함	LOGICAL	제24조의2제1항에 따른 기간	제24조의2제2항		약정된 것으로 봄	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+임차인	권한을가짐	ACTION	제24조의2제1항에 따른 기간 미만으로 정한 임대차 기간의 유효함	제24조의2제2항		유효함을 주장할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+임대차계약의 당사자	요구함	ACTION	농지소재지를 관할하는 시장ㆍ군수 또는 자치구구청장	제24조의3 ①		임대차 기간 및 임차료 등 임대차계약에 관한 협의 불성립 시|조정 신청 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시장ㆍ군수 또는 자치구구청장	구성함	ACTION	농지임대차조정위원회	제24조의3 ②		제1항에 따른 조정의 신청이 있는 경우|지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시장ㆍ군수 또는 자치구구청장	절차를따름	ACTION	농지임대차조정위원회 조정절차	제24조의3 ②		제1항에 따른 조정의 신청이 있는 경우|지체 없이|조정절차를 개시하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지임대차조정위원회에서 작성한 조정안	조건임	LOGICAL	임대차계약 당사자	제24조의3제3항		임대차계약 당사자가 수락한 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+임대차계약 당사자가 수락한 조정안	간주함	LOGICAL	해당 임대차의 당사자 간에 체결된 계약의 내용	제24조의3제3항		제2항에 따른 농지임대차조정위원회에서 작성한 조정안	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+농지임대차조정위원회에서 작성한 조정안	참조함	STRUCTURE	제24조의3제2항	제24조의3제3항		농지임대차조정위원회	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+농지임대차조정위원회	구성함	LOGICAL	위원장 1명을 포함한 3명의 위원	제24조의3④		제2항에 따른 구성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+위원장	정함	LOGICAL	부시장ㆍ부군수 또는 자치구의 부구청장	제24조의3④			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+시장ㆍ군수 또는 자치구구청장	위촉함	ACTION	시ㆍ군ㆍ구 농업ㆍ농촌및식품산업정책심의회의 위원 중 조정의 이해당사자와 관련이 없는 사람	제24조의3④		위원은 시ㆍ군ㆍ구 농업ㆍ농촌및식품산업정책심의회의 위원이어야 함|조정의 이해당사자와 관련이 없는 사람이어야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령	정함	LOGICAL	농지임대차조정위원회의 구성ㆍ운영 등에 필요한 사항	제24조의3⑤		제2항에 따른 농지임대차조정위원회 구성ㆍ운영 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+임대 농지의 양수인	간주함	LOGICAL	농지법에 따른 임대인의 지위	제26조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국유재산 및 공유재산인 농지	제외함	LOGICAL	제24조, 제24조의2, 제24조의3, 제25조, 제26조 및 제26조의2	제27조		「국유재산법」과 「공유재산 및 물품 관리법」에 따른 국유재산과 공유재산인 농지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+농업진흥지역의 지정	대상임	SCOPE	녹지지역ㆍ관리지역ㆍ농림지역 및 자연환경보전지역	제29조		「국토의 계획 및 이용에 관한 법률」에 따른 지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농업진흥지역의 지정	제외함	LOGICAL	특별시의 녹지지역	제29조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농업진흥지역의 지정	참조함	STRUCTURE	제28조	제29조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ도지사	공시함	ACTION	농업진흥지역 지정 사실	제30조②		지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시ㆍ도지사	통보함	REPORT	관계 기관	제30조②		지체 없이|농업진흥지역 지정 사실	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시ㆍ도지사	요구함	ACTION	시장ㆍ군수 또는 자치구구청장	제30조②		일반인에게 열람하게 할 것	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시장ㆍ군수 또는 자치구구청장	허용함	ACTION	일반인	제30조②		농업진흥지역 지정 사실 열람	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대통령령	정함	LOGICAL	농업진흥지역의 지정 절차 및 그 밖에 지정에 필요한 사항	제30조 ④			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사	허용함	ACTION	농업진흥지역 또는 용도구역의 변경 및 해제	제31조 ①		대통령령으로 정하는 사유가 있는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령으로 정하는 사유	조건임	LOGICAL	농업진흥지역 또는 용도구역의 변경 및 해제	제31조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+시ㆍ도지사	준수함	ACTION	원래의 농업진흥지역 또는 용도구역으로의 환원	제31조 ①		변경 또는 해제 사유가 없어진 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+변경 또는 해제 사유의 소멸	조건임	LOGICAL	원래의 농업진흥지역 또는 용도구역으로의 환원	제31조 ①		그 사유가 없어진 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+농업진흥지역 또는 용도구역의 변경·해제·환원 절차	준용함	STRUCTURE	제30조	제31조 제2항		제1항에 따른 변경·해제·환원 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+원래의 농업진흥지역 또는 용도구역으로의 환원	조건임	LOGICAL	제31조 제1항 단서	제31조 제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+원래의 농업진흥지역 또는 용도구역으로의 환원	조건임	LOGICAL	농업보호구역을 농업진흥구역으로 변경	제31조 제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+원래의 농업진흥지역 또는 용도구역으로의 환원	조건임	LOGICAL	대통령령으로 정하는 사항의 변경	제31조 제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대통령령으로 정하는 사항의 변경	제외함	LOGICAL	시ㆍ도 농업ㆍ농촌및식품산업정책심의회의 심의	제31조 제2항		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대통령령으로 정하는 사항의 변경	제외함	LOGICAL	농림축산식품부장관의 승인	제31조 제2항		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시ㆍ도지사	절차를따름	ACTION	제30조 및 제31조에 따른 농업진흥지역의 지정ㆍ변경 및 해제	제31조의2		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도지사	통보함	REPORT	해당 토지의 소유자	제31조의2		개별통지|농업진흥지역을 지정ㆍ변경 및 해제하려는 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도지사	요구함	ACTION	해당 지역주민	제31조의2		의견 청취|농업진흥지역을 지정ㆍ변경 및 해제하려는 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제31조의2 제1항 단서	제외함	LOGICAL	시ㆍ도지사의 개별통지 및 의견청취 의무	제31조의2		다른 법률에 따라 토지소유자에게 개별 통지한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도지사	보고함	REPORT	토지 소유자	제31조의2		농업진흥지역 지정·변경 및 해제 내용|개별통지|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ도지사	요구함	ACTION	지역주민	제31조의2		의견 청취|농업진흥지역 지정·변경 및 해제 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제31조의2	참조함	STRUCTURE	제30조	제31조의2			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제31조의2	참조함	STRUCTURE	제31조	제31조의2			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+통지를 받을 자를 알 수 없거나 그 주소ㆍ거소, 그 밖에 통지할 장소를 알 수 없는 경우	예외로함	LOGICAL	시ㆍ도지사의 개별통지 및 의견 청취 의무	제31조의2		제31조의2 제1호(단서 조항)	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농림축산식품부장관	점검함	ACTION	농지	제31조의3 ①		매년|효율적인 농지 관리를 위하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	점검함	ACTION	제20조제1항에 따른 유휴농지	제31조의3 ① 1호		매년	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	점검함	ACTION	제28조에 따른 농업진흥지역	제31조의3 ① 2호		매년	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	점검함	ACTION	제54조의2제3항에 따른 정보시스템에 등록된 농지의 현황	제31조의3 ① 3호		매년	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	점검함	ACTION	농림축산식품부령으로 정하는 사항	제31조의3 ① 4호		매년	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	조건임	LOGICAL	제31조의3제1항제2호에 따른 농업진흥지역 실태조사 결과 제31조제1항에 따른 농업진흥지역 등의 변경 및 해제 사유가 발생했다고 인정하는 경우	제31조의3②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시ㆍ도지사	권한을가짐	ACTION	농업진흥지역 또는 용도구역의 변경 및 해제	제31조의3②		농림축산식품부장관의 실태조사 결과에 따른 변경 및 해제 사유 인정 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	제31조의3 제1항에 따른 실태조사의 범위와 방법 등에 필요한 사항	제31조의3 제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농업진흥구역에서의 토지이용행위	제한함	ACTION	농업 생산 또는 농지 개량과 직접적으로 관련된 행위로서 대통령령으로 정하는 행위 외의 토지이용행위	제32조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령으로 정하는 행위	조건임	LOGICAL	농업진흥구역에서의 토지이용행위	제32조 ①		농업 생산 또는 농지 개량과 직접적으로 관련된 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령	예외로함	LOGICAL	농업진흥구역에서의 토지이용행위 제한	제32조 ①		다음 각 호의 토지이용행위는 허용됨	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농수산물 가공·처리 시설 및 농수산업 관련 시험·연구 시설의 설치	예외로함	LOGICAL	농업진흥구역에서의 토지이용행위 제한	제32조 ①		대통령령으로 정하는 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+어린이놀이터, 마을회관 등 농업인 공동생활 편의 시설 및 이용 시설의 설치	예외로함	LOGICAL	농업진흥구역에서의 토지이용행위 제한	제32조 ①		대통령령으로 정하는 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농업인 주택, 어업인 주택, 농업용·축산업용·어업용 시설의 설치	예외로함	LOGICAL	농업진흥구역에서의 토지이용행위 제한	제32조 ①		대통령령으로 정하는 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국방·군사 시설의 설치	예외로함	LOGICAL	농업진흥구역에서의 토지이용행위 제한	제32조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+하천, 제방 등 국토 보존 시설의 설치	예외로함	LOGICAL	농업진흥구역에서의 토지이용행위 제한	제32조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+국가유산의 보수·복원·이전, 매장유산의 발굴, 비석·기념탑 등 공작물의 설치	예외로함	LOGICAL	농업진흥구역에서의 토지이용행위 제한	제32조 ①		「국가유산기본법」 제3조에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+도로, 철도 등 공공시설의 설치	예외로함	LOGICAL	농업진흥구역에서의 토지이용행위 제한	제32조 ①		대통령령으로 정하는 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+지하자원 개발을 위한 탐사, 지하광물 채광, 광석의 선별 및 적치 장소 사용	예외로함	LOGICAL	농업진흥구역에서의 토지이용행위 제한	제32조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농어촌 소득원 개발 등 농어촌 발전에 필요한 시설의 설치	예외로함	LOGICAL	농업진흥구역에서의 토지이용행위 제한	제32조 ①		대통령령으로 정하는 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제32조제1항 및 제32조제2항의 행위 제한 규정	제외함	LOGICAL	농업진흥지역 지정 당시 관계 법령에 따라 인가ㆍ허가 또는 승인 등을 받거나 신고하고 설치한 기존의 건축물ㆍ공작물과 그 밖의 시설	제32조제3항		농업진흥지역 지정 당시|관계 법령에 따른 인가ㆍ허가 또는 승인 또는 신고 완료	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제32조 제1항 및 제2항의 행위 제한 규정	예외로함	LOGICAL	농업진흥지역 지정 당시 관계 법령에 따라 인가ㆍ허가ㆍ승인 등을 받거나 신고하고 공사 또는 사업을 시행 중인 자	제32조 ④		농업진흥지역 지정 당시|관계 법령에 따른 인가·허가·승인·신고 완료	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+제32조 제1항 및 제2항의 행위 제한 규정	예외로함	LOGICAL	관계 법령에 따라 인가ㆍ허가ㆍ승인 등을 받거나 신고할 필요가 없는 경우 시행 중인 공사 또는 사업에 착수한 자	제32조 ④		농업진흥지역 지정 당시|관계 법령에 따른 인가·허가·승인·신고 불필요	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+농업진흥지역 지정 당시 관계 법령에 따라 인가ㆍ허가ㆍ승인 등을 받거나 신고하고 공사 또는 사업을 시행 중인 자	제한함	ACTION	건축물의 건축, 공작물이나 그 밖의 시설의 설치, 토지의 형질변경 및 이에 준하는 행위	제32조 ④		해당 공사 또는 사업에 대해서만 적용 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+관계 법령에 따라 인가ㆍ허가ㆍ승인 등을 받거나 신고할 필요가 없는 경우 시행 중인 공사 또는 사업에 착수한 자	제한함	ACTION	건축물의 건축, 공작물이나 그 밖의 시설의 설치, 토지의 형질변경 및 이에 준하는 행위	제32조 ④		해당 공사 또는 사업에 대해서만 적용 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+국가와 지방자치단체	요구함	ACTION	농업인 또는 농업법인에 대한 자금 지원 및 조세 경감	제33조 제2항		농업진흥지역의 농지에서 농작물 경작 또는 다년생식물 재배|우선 실시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국가와 지방자치단체	요구함	ACTION	「조세특례제한법」에 따른 조세 경감	제33조 제2항		농업진흥지역의 농지에서 농작물 경작 또는 다년생식물 재배|우선 실시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+주무부장관 또는 지방자치단체의 장	협조함	REPORT	농림축산식품부장관	제34조제2항		농지전용에 관한 사전 협의|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농지전용 협의	조건임	LOGICAL	도시지역 내 주거·상업·공업지역 지정 또는 도시·군계획시설 결정(농지 포함 시)	제34조제2항제1호		이미 지정된 주거·상업·공업지역의 변경 또는 시설 결정은 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농지전용 협의	조건임	LOGICAL	계획관리지역 내 지구단위계획구역 지정(농지 포함 시)	제34조제2항제1의2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농지전용 협의	조건임	LOGICAL	도시지역 녹지지역 및 개발제한구역 농지의 개발행위허가 또는 토지의 형질변경허가	제34조제2항제2호		「국토의 계획 및 이용에 관한 법률」 제56조에 따른 개발행위허가|「개발제한구역의 지정 및 관리에 관한 특별조치법」 제12조제1항 단서에 따른 토지의 형질변경허가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+주거지역·상업지역·공업지역의 변경 또는 도시·군계획시설의 결정	제외함	LOGICAL	제34조제2항제1호에 따른 농지전용 협의	제34조제2항제1호		이미 지정된 지역의 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+시장ㆍ군수 또는 자치구구청장	수리함	ACTION	제35조 제1항에 따른 농지전용신고	제35조 ②		신고 내용을 검토하여 이 법에 적합한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제35조 제1항에 따른 신고 대상 시설의 범위와 규모, 농업진흥지역에서의 설치 제한, 설치자의 범위 등에 관한 사항	제35조 ③		농지전용신고 세부사항 위임	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	제36조 제3항 및 제4항에 따른 복구비용의 산출 기준, 납부 시기, 납부 절차, 그 밖에 필요한 사항	제36조 제5항		복구비용의 산출 기준|납부 시기|납부 절차|그 밖에 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시장ㆍ군수 또는 자치구구청장	통보함	REPORT	신고인	제36조의2 제5항		제4항에서 정한 기간 내|신고수리 여부 또는 민원 처리 관련 법령에 따른 처리기간의 연장	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+신고수리 간주	조건임	LOGICAL	시장ㆍ군수 또는 자치구구청장의 통지 미이행	제36조의2 제5항		제4항에서 정한 기간 내에 신고수리 여부 또는 처리기간 연장을 통지하지 아니한 경우|해당 기간이 끝난 날의 다음 날	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+신고	간주함	LOGICAL	신고수리	제36조의2 제5항		시장ㆍ군수 또는 자치구구청장이 정해진 기간 내에 통지하지 아니한 경우|기간(또는 연장된 처리기간)이 끝난 날의 다음 날	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지의 타용도 일시사용신고 등	위임함	STRUCTURE	대통령령	제36조의2 제6항		신고 대상 농지의 범위와 규모|일시사용 기간|제3항에 따른 복구비용의 산출 기준|복구비용 납부 시기와 절차|그 밖에 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	제한함	ACTION	농지전용허가	제37조 ①		제34조제1항에 따른 농지전용허가 결정 시|다음 각 호의 시설 부지로 사용하려는 농지는 전용 허가 불가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대기오염물질배출시설	조건임	LOGICAL	농지전용허가 제한	제37조 ① 1호		「대기환경보전법」 제2조제11호에 따른 시설|대통령령으로 정하는 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+폐수배출시설	조건임	LOGICAL	농지전용허가 제한	제37조 ① 2호		「물환경보전법」 제2조제10호에 따른 시설|대통령령으로 정하는 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농업의 진흥이나 농지의 보전을 해칠 우려가 있는 시설	조건임	LOGICAL	농지전용허가 제한	제37조 ① 3호		대통령령으로 정하는 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+도시지역ㆍ계획관리지역 및 개발진흥지구에 있는 농지	예외로함	LOGICAL	농지전용허가 제한	제37조 ① 단서		「국토의 계획 및 이용에 관한 법률」에 따른 지역|각 호의 시설의 부지로 사용하더라도 전용 허가 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+둘 이상의 용도지역ㆍ용도지구에 걸치는 농지의 전용허가 적용기준	조건임	LOGICAL	가장 작은 비율의 용도지역 또는 용도지구가 대통령령으로 정하는 면적 이하인 경우	제37조의2		가장 작은 비율의 용도지역 또는 용도지구|대통령령으로 정하는 면적 이하	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+둘 이상의 용도지역ㆍ용도지구에 걸치는 농지의 전용허가 적용기준	준용함	STRUCTURE	농지법 제37조제1항	제37조의2		가장 큰 비율의 용도지역 또는 용도지구를 기준으로 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지관리위원회	구성함	LOGICAL	위원장 1명을 포함한 20명 이내의 위원	제37조의3②		위원장 1명 포함|20명 이내의 위원	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+농지관리위원회 위원장 및 위원	정함	LOGICAL	임기	제37조의3④		임기 2년	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지관리위원회의 구성ㆍ운영에 관한 사항	정함	LOGICAL	대통령령	제37조의3제5항		위원회의 구성ㆍ운영에 관하여 필요한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지전용허가를 받는 자	요구함	ACTION	농지보전부담금	제38조 ① 1호		제34조제1항에 따른 농지전용허가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지전용협의를 거친 지역 예정지 또는 시설 예정지에 있는 농지를 전용하려는 자	요구함	ACTION	농지보전부담금	제38조 ① 2호		제34조제2항제1호에 따른 농지전용협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지전용에 관한 협의를 거친 구역 예정지에 있는 농지를 전용하려는 자	요구함	ACTION	농지보전부담금	제38조 ① 2의2호		제34조제2항제1호의2에 따른 농지전용협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지전용협의를 거친 농지를 전용하려는 자	요구함	ACTION	농지보전부담금	제38조 ① 3호		제34조제2항제2호에 따른 농지전용협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지전용신고를 하고 농지를 전용하려는 자	요구함	ACTION	농지보전부담금	제38조 ① 5호		제35조 또는 제43조에 따른 농지전용신고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지전용허가·협의·신고를 받는 자	제출함	ACTION	농지관리기금을 운용ㆍ관리하는 자	제38조 ①		농지보전부담금 납부	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농림축산식품부장관	허용함	ACTION	농지보전부담금 분할 납부	제38조 ②		농지보전부담금을 한꺼번에 내기 어렵다고 인정되는 경우|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지보전부담금 분할 납부	조건임	LOGICAL	공공기관과 지방공기업이 산업단지의 시설용지로 농지를 전용하는 경우 등 대통령령으로 정하는 농지의 전용	제38조 ② 제1호		「공공기관의 운영에 관한 법률」에 따른 공공기관|「지방공기업법」에 따른 지방공기업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지보전부담금 분할 납부	조건임	LOGICAL	농지보전부담금이 농림축산식품부령으로 정하는 금액 이상인 경우	제38조 ② 제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	요구함	ACTION	농지보전부담금을 나누어 내려는 자	제38조 ③		제2항에 따라 농지보전부담금을 나누어 내는 경우|대통령령으로 정하는 바에 따라|납입보증보험증서 등을 미리 예치할 것	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+납입보증보험증서 등	조건임	LOGICAL	농지보전부담금 분할 납부	제38조 ③		농림축산식품부장관이 예치를 요구함|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+납입보증보험증서 등의 예치 의무	제외함	LOGICAL	국가나 지방자치단체, 그 밖에 대통령령으로 정하는 자	제38조 ③		농지보전부담금을 나누어 내려는 자가 해당되는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지보전부담금 환급	조건임	LOGICAL	농지보전부담금을 낸 자의 허가가 제39조에 따라 취소된 경우	제38조⑤1			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+농지보전부담금 환급	조건임	LOGICAL	농지보전부담금을 낸 자의 사업계획이 변경된 경우	제38조⑤2			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+농지보전부담금 환급	조건임	LOGICAL	제38조④에 따라 농지보전부담금을 납부하고 허가를 받지 못한 경우	제38조⑤2의2			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+농지보전부담금 환급	조건임	LOGICAL	그 밖에 이에 준하는 사유로 전용하려는 농지의 면적이 당초보다 줄어든 경우	제38조⑤3			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+농림축산식품부장관	허용함	ACTION	농지보전부담금 감면	제38조⑥		대통령령으로 정하는 바에 따라|감면할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지보전부담금 감면	조건임	LOGICAL	국가나 지방자치단체가 공용 목적이나 공공용 목적으로 농지를 전용하는 경우	제38조⑥제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지보전부담금 감면	조건임	LOGICAL	대통령령으로 정하는 중요 산업 시설을 설치하기 위하여 농지를 전용하는 경우	제38조⑥제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지보전부담금 감면	조건임	LOGICAL	제35조제1항 각 호에 따른 시설이나 그 밖에 대통령령으로 정하는 시설을 설치하기 위하여 농지를 전용하는 경우	제38조⑥제3호		제35조제1항 각 호에 따른 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지보전부담금	정함	LOGICAL	개별공시지가의 범위에서 대통령령으로 정하는 부과기준을 적용하여 산정한 금액	제38조제7항		「부동산 가격공시에 관한 법률」에 따른 개별공시지가 범위 내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지보전부담금	조건임	LOGICAL	농업진흥지역과 농업진흥지역 밖의 농지	제38조제7항		차등하여 부과기준을 적용할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지보전부담금 부과기준일	구성함	LOGICAL	제34조제1항에 따른 농지전용허가를 받는 경우	제38조제7항제1호		허가를 신청한 날	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지보전부담금 부과기준일	구성함	LOGICAL	제34조제2항에 따라 농지를 전용하려는 경우	제38조제7항제2호		대통령령으로 정하는 날	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지보전부담금 부과기준일	구성함	LOGICAL	다른 법률에 따라 농지전용허가가 의제되는 협의를 거친 농지를 전용하려는 경우	제38조제7항제3호		대통령령으로 정하는 날	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지보전부담금 부과기준일	구성함	LOGICAL	제35조나 제43조에 따라 농지전용신고를 하고 농지를 전용하려는 경우	제38조제7항제4호		신고를 접수한 날	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제38조 제1항	제외함	LOGICAL	농지보전부담금	제38조 ①		조항상태: 삭제|삭제일자: 2015.1.20	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+농림축산식품부장관	부과함	ACTION	중가산금	제38조⑩		농지보전부담금 체납 시|납부기한이 지난 날부터 1개월이 지날 때마다|체납된 농지보전부담금의 1천분의 12에 상당하는 금액|제9항에 따른 가산금에 더하여 부과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+중가산금	예외로함	LOGICAL	체납된 농지보전부담금 100만원 미만	제38조⑩		체납된 농지보전부담금의 금액이 100만원 미만인 경우 부과하지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+중가산금	제한함	ACTION	중가산금을 가산하여 징수하는 기간	제38조⑩		60개월을 초과하지 못함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+농림축산식품부장관	권한을가짐	ACTION	농지보전부담금 결손처분	제38조 제12항		다음 각 호의 어느 하나에 해당하는 사유가 있는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지보전부담금 결손처분	조건임	LOGICAL	체납처분이 종결되고 체납액에 충당된 배분금액이 그 체납액에 미치지 못한 경우	제38조 제12항 제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지보전부담금 결손처분	조건임	LOGICAL	농지보전부담금을 받을 권리에 대한 소멸시효가 완성된 경우	제38조 제12항 제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지보전부담금 결손처분	조건임	LOGICAL	체납처분의 목적물인 총재산의 추산가액이 체납처분비에 충당하고 남을 여지가 없는 경우	제38조 제12항 제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지보전부담금 결손처분	조건임	LOGICAL	체납자가 사망하거나 행방불명되는 등 대통령령으로 정하는 사유로 인하여 징수할 가능성이 없다고 인정되는 경우	제38조 제12항 제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농림축산식품부장관	시정함	ACTION	농지보전부담금 결손처분 취소 및 체납처분	제38조 제12항 단서		제1호, 제3호, 제4호의 경우|압류할 수 있는 재산을 발견하면|지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대통령령	정함	LOGICAL	농지보전부담금의 납부기한, 납부 절차, 그 밖에 필요한 사항	제38조 제15항		농지보전부담금 납부 관련 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장	권한을가짐	ACTION	농지전용허가 또는 농지의 타용도 일시사용허가 등을 받은 자 또는 신고를 한 자	제39조 ①		허가 취소|관계 공사의 중지|조업의 정지|사업규모의 축소|사업계획의 변경|그 밖에 필요한 조치 명령|농림축산식품부령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장	제한함	ACTION	농지전용허가 또는 농지의 타용도 일시사용허가 등을 받은 자 또는 신고를 한 자	제39조 ①		거짓이나 그 밖의 부정한 방법으로 허가를 받거나 신고한 경우|허가 목적이나 허가 조건을 위반하는 경우|허가를 받지 아니하거나 신고하지 아니하고 사업계획 또는 사업 규모를 변경하는 경우|최초 허가/신고일로부터 2년 이상 목적사업에 착수하지 아니한 경우|목적사업 착수 후 1년 이상 공사를 중단한 경우|농지보전부담금을 내지 아니한 경우|허가취소를 신청하거나 신고를 철회하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농림축산식품부령	정함	LOGICAL	허가 취소 및 조치명령의 구체적 방법	제39조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농지전용허가 취소	조건임	LOGICAL	제39조 제1항 제7호 위반	제39조 ①		허가를 받은 자가 관계 공사의 중지 등 조치명령을 위반한 경우|의무적 취소(하여야 한다)	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농지전용 목적사업에 사용되고 있거나 사용된 토지를 다른 목적으로 사용하려는 자	제출함	ACTION	시장ㆍ군수 또는 자치구구청장	제40조제1항		대통령령으로 정하는 기간 이내|농림축산식품부령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지전용 목적사업 토지의 용도변경 승인	조건임	LOGICAL	제34조제1항에 따른 농지전용허가	제40조제1항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지전용 목적사업 토지의 용도변경 승인	조건임	LOGICAL	제34조제2항제2호에 따른 농지전용협의	제40조제1항제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지전용 목적사업 토지의 용도변경 승인	조건임	LOGICAL	제35조 또는 제43조에 따른 농지전용신고	제40조제1항제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지의 지목 변경	제한함	ACTION	농지를 전ㆍ답ㆍ과수원 외의 지목으로 변경하는 행위	제41조제1항		전ㆍ답ㆍ과수원 외의 지목으로의 변경 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제34조제1항에 따른 농지전용허가 또는 제34조제2항에 따른 농지전용	허용함	ACTION	농지의 지목 변경	제41조제1항제1호		농지전용허가 또는 농지전용 시 예외 허용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제34조제1항제4호에 규정된 목적으로 농지를 전용하는 경우	허용함	ACTION	농지의 지목 변경	제41조제1항제2호		특정 목적의 농지전용 시 예외 허용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제35조 또는 제43조에 따른 농지전용신고 및 농지전용	허용함	ACTION	농지의 지목 변경	제41조제1항제3호		농지전용신고 및 농지전용 시 예외 허용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농어촌용수의 개발사업이나 농업생산기반 개량사업의 시행으로 인한 토지의 개량 시설 부지 변경	허용함	ACTION	농지의 지목 변경	제41조제1항제4호		「농어촌정비법」 제2조제5호가목 또는 나목에 따른 사업 시행 시 예외 허용|농지(제2조제1호나목)의 개량 시설 부지 변경	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장ㆍ군수 또는 자치구구청장이 천재지변이나 그 밖의 불가항력의 사유로 농지의 형질이 현저히 달라져 원상회복이 거의 불가능하다고 인정하는 경우	허용함	ACTION	농지의 지목 변경	제41조제1항제5호		천재지변 또는 불가항력으로 인한 원상회복 불가능 시 예외 허용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지를 개량하려는 자	준수함	ACTION	농지개량 기준	제41조의2		농지의 생산성 향상 등 농지개량의 목적 달성|농지개량행위로 인하여 주변 농업환경(인근 농지의 관개ㆍ배수ㆍ통풍 및 농작업 포함)에 부정적인 영향을 미치지 아니할 것	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농림축산식품부령	정함	LOGICAL	농지개량 기준에 관한 구체적인 사항	제41조의2②		농지개량 기준의 결정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+농지개량 기준에 관한 구체적인 사항	구성함	LOGICAL	농지개량에 적합한 토양의 범위	제41조의2②		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+농지개량 기준에 관한 구체적인 사항	구성함	LOGICAL	농지개량 시 인근 농지 또는 시설 등의 피해 발생 방지 조치	제41조의2②		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+농지개량 기준에 관한 구체적인 사항	구성함	LOGICAL	농지의 객토, 성토, 절토와 관련된 세부 기준	제41조의2②		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+농지를 개량하려는 자 중 성토 또는 절토를 하려는 자	제출함	ACTION	시장ㆍ군수 또는 자치구구청장	제41조의3①		농림축산식품부령으로 정하는 바에 따라|농지개량행위의 신고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+개발행위의 허가(「국토의 계획 및 이용에 관한 법률」 제56조에 따른)	제외함	LOGICAL	농지를 개량하려는 자 중 성토 또는 절토를 하려는 자의 신고 의무	제41조의3①		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국가 또는 지방자치단체가 공익상의 필요에 따라 직접 시행하는 사업을 위한 성토 또는 절토	제외함	LOGICAL	농지를 개량하려는 자 중 성토 또는 절토를 하려는 자의 신고 의무	제41조의3①		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+재해복구나 재난수습에 필요한 응급조치	제외함	LOGICAL	농지를 개량하려는 자 중 성토 또는 절토를 하려는 자의 신고 의무	제41조의3①		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령으로 정하는 경미한 행위	제외함	LOGICAL	농지를 개량하려는 자 중 성토 또는 절토를 하려는 자의 신고 의무	제41조의3①		제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+시장ㆍ군수 또는 자치구구청장	수리함	ACTION	농지개량행위 신고 내용	제41조의3②		제41조의3제1항에 따른 신고를 받은 경우|내용을 검토하여 이 법에 적합한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장	요구함	ACTION	행위를 한 자, 해당 농지의 소유자ㆍ점유자 또는 관리자	제42조제1항		기간을 정하여|원상회복 명령	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제42조제1항제1호	조건임	LOGICAL	농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장의 원상회복 명령	제42조제1항제1호		제34조제1항에 따른 농지전용허가 미취득|제36조에 따른 농지의 타용도 일시사용허가 미취득|농지를 전용하거나 다른 용도로 사용함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제42조제1항제2호	조건임	LOGICAL	농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장의 원상회복 명령	제42조제1항제2호		제35조 또는 제43조에 따른 농지전용신고 미이행|제36조의2에 따른 농지의 타용도 일시사용신고 미이행|농지를 전용하거나 다른 용도로 사용함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제42조제1항제3호	조건임	LOGICAL	농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장의 원상회복 명령	제42조제1항제3호		제39조에 따라 허가가 취소된 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제42조제1항제4호	조건임	LOGICAL	농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장의 원상회복 명령	제42조제1항제4호		농지전용신고를 한 자가 제39조에 따른 조치명령을 위반함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제42조제1항제5호	조건임	LOGICAL	농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장의 원상회복 명령	제42조제1항제5호		제41조의2에 따른 농지개량 기준을 준수하지 아니함|농지를 개량함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제42조제1항제6호	조건임	LOGICAL	농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장의 원상회복 명령	제42조제1항제6호		제41조의3제1항에 따른 신고 또는 변경신고 미이행|농지를 성토 또는 절토함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장	권한을가짐	ACTION	대집행을 통한 원상회복	제42조②		제42조제1항에 따른 원상회복명령 위반 시|원상회복을 하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대집행을 통한 원상회복	조건임	LOGICAL	제42조제1항에 따른 원상회복명령 위반	제42조②		원상회복을 하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제42조 제2항에 따른 대집행의 절차	준용함	STRUCTURE	「행정대집행법」	제42조 제3항		대집행 절차 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+시장ㆍ군수 또는 자치구구청장	요구함	ACTION	제32조제1항 또는 제2항을 위반한 자, 해당 토지의 소유자ㆍ점유자 또는 관리자	제42조의2①		기간을 정하여 시정을 명함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제32조제1항 또는 제2항을 위반한 자, 해당 토지의 소유자ㆍ점유자 또는 관리자	위반함	SANCTION	제32조제1항 또는 제2항	제42조의2①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제42조의2 제1항에 따른 시정명령의 종류ㆍ절차 및 그 이행 등에 필요한 사항	제42조의2		제42조의2 제1항에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제43조의2제1항에 따른 협의의 범위, 기준 및 절차 등에 필요한 사항	제43조의2제2항		제43조의2제1항에 따른 협의 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가 또는 지방자치단체	금지함	ACTION	농지를 농지의 보전과 관련되는 지역ㆍ지구ㆍ구역 등으로 중복하여 지정하거나 행위를 제한하는 행위	제43조의2제3항		불가피한 사유가 있는 경우가 아니면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지위원회	구성함	ACTION	농지위원회 위원	제45조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+농지위원회 위원	조건임	LOGICAL	해당 지역에서 농업경영을 하고 있는 사람	제45조제2항제1호		자격 요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+농지위원회 위원	조건임	LOGICAL	해당 지역에 소재하는 농업 관련 기관 또는 단체의 추천을 받은 사람	제45조제2항제2호		자격 요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+농지위원회 위원	조건임	LOGICAL	「비영리민간단체 지원법」 제2조에 따른 비영리민간단체의 추천을 받은 사람	제45조제2항제3호		자격 요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+농지위원회 위원	조건임	LOGICAL	농업 및 농지정책에 대하여 학식과 경험이 풍부한 사람	제45조제2항제4호		자격 요건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+농지위원회	허용함	ACTION	분과위원회	제45조 제3항		효율적 운영을 위하여 필요한 경우|각 10명 이내의 위원으로 구성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+분과위원회의 심의	간주함	LOGICAL	농지위원회의 심의	제45조 ④		분과위원회의 심의를 농지위원회의 심의로 간주함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	농지위원회 및 분과위원회의 운영에 필요한 사항	제45조제5항		위원의 임기|위원의 선임|위원의 해임	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지위원회	심의·의결함	ACTION	제8조제3항에 따른 농지취득자격증명 심사에 관한 사항	제46조		농지위원회의 기능 수행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농지위원회	점검함	ACTION	제34조제1항에 따른 농지전용허가를 받은 농지의 목적사업 추진상황	제46조		농지전용허가를 받은 농지의 목적사업 추진상황 확인	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지 관리 기본방침	구성함	LOGICAL	농지 관리에 관한 시책의 방향	제47조제2항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본방침	구성함	LOGICAL	농지 면적의 현황 및 장래예측	제47조제2항제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본방침	구성함	LOGICAL	관리하여야 하는 농지의 목표 면적	제47조제2항제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본방침	구성함	LOGICAL	특별시ㆍ광역시ㆍ특별자치시ㆍ도 또는 특별자치도에서 관리하여야 하는 농지의 목표 면적 설정 기준	제47조제2항제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본방침	구성함	LOGICAL	농업진흥지역의 지정 기준	제47조제2항제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본방침	구성함	LOGICAL	농지의 전용 등으로 인한 농지 면적 감소의 방지에 관한 사항	제47조제2항제6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본방침	구성함	LOGICAL	그 밖에 농지의 관리를 위하여 필요한 사항으로서 대통령령으로 정하는 사항	제47조제2항제7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농림축산식품부장관	절차를따름	ACTION	지방자치단체의 장의 의견 수렴	제47조제3항		기본방침 수립 또는 변경 시|미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	절차를따름	ACTION	관계 중앙행정기관의 장과의 협의	제47조제3항		기본방침 수립 또는 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	절차를따름	ACTION	위원회의 심의	제47조제3항		기본방침 수립 또는 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방자치단체의 장의 의견 수렴, 관계 중앙행정기관의 장과의 협의, 위원회의 심의	예외로함	LOGICAL	농림축산식품부장관의 기본방침 수립 및 변경 절차	제47조제3항		대통령령으로 정하는 경미한 사항을 변경하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	농지 관리 기본방침의 수립·시행에 필요한 사항	제47조 제5항		제1항부터 제4항까지에서 규정한 사항 외의 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시장ㆍ군수 또는 자치구구청장	준수함	ACTION	농지 관리 기본계획	제48조②		기본계획에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+시장ㆍ군수 또는 자치구구청장	제출함	ACTION	시ㆍ도지사	제48조②		5년마다|관할구역의 농지의 관리에 관한 세부 실천계획(실천계획) 수립|시ㆍ도지사의 승인을 받아 시행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+자치구구청장	예외로함	LOGICAL	시장ㆍ군수 또는 자치구구청장	제48조②		관할구역에 농지가 없는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+실천계획 중 대통령령으로 정하는 중요한 사항의 변경	절차를따름	ACTION	시ㆍ도지사	제48조②		5년마다 수립 및 승인 절차 준용|변경 시에도 동일한 승인 절차 적용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+농지 관리 기본계획 및 실천계획	구성함	LOGICAL	관할구역의 농지 관리에 관한 시책의 방향	제48조제3항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본계획 및 실천계획	구성함	LOGICAL	관할구역의 농지 면적 현황 및 장래예측	제48조제3항제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본계획 및 실천계획	구성함	LOGICAL	관할구역별로 관리하여야 하는 농지의 목표 면적	제48조제3항제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본계획 및 실천계획	구성함	LOGICAL	관할구역 내 농업진흥지역 지정 및 관리	제48조제3항제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본계획 및 실천계획	구성함	LOGICAL	관할구역 내 농업진흥지역으로 지정하는 것이 타당한 지역의 위치 및 규모	제48조제3항제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본계획 및 실천계획	구성함	LOGICAL	관할구역의 농지의 전용 등으로 인한 농지 면적 감소의 방지에 관한 사항	제48조제3항제6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지 관리 기본계획 및 실천계획	구성함	LOGICAL	그 밖에 관할구역의 농지 관리를 위하여 필요한 사항으로서 대통령령으로 정하는 사항	제48조제3항제7호		대통령령으로 정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시ㆍ도지사	요구함	ACTION	전문가 등	제48조④		미리|농지 관리 기본계획의 수립 또는 변경 시|의견 수렴	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사	요구함	ACTION	지방의회	제48조④		미리|농지 관리 기본계획의 수립 또는 변경 시|의견 청취	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 경미한 사항의 변경	예외로함	LOGICAL	시ㆍ도지사의 의견 수렴 및 청취 의무	제48조④		의견 수렴 및 청취 절차 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장ㆍ군수 또는 자치구구청장	준수함	ACTION	시ㆍ도지사의 자료 제출 요청	제48조 제5항		특별한 사유가 없으면 자료 제출 요청에 따라야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시장ㆍ군수 또는 자치구구청장	절차를따름	ACTION	주민 및 관계 전문가 등의 의견 수렴	제48조 제6항		실천계획 수립 또는 변경 시|제4항에 따른 기본계획 의견 제시 시|대통령령으로 정하는 바에 따라 미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시장ㆍ군수 또는 자치구구청장	절차를따름	ACTION	해당 지방의회의 의견 청취	제48조 제6항		실천계획 수립 또는 변경 시|제4항에 따른 기본계획 의견 제시 시|대통령령으로 정하는 바에 따라 미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령으로 정하는 경미한 사항의 변경	제외함	LOGICAL	주민 및 관계 전문가 등의 의견 수렴	제48조 제6항		의견 수렴 절차 적용 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령으로 정하는 경미한 사항의 변경	제외함	LOGICAL	해당 지방의회의 의견 청취	제48조 제6항		지방의회 의견 청취 절차 적용 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+시ㆍ도지사, 시장ㆍ군수 또는 자치구구청장	공고함	ACTION	농지 관리 기본계획 또는 실천계획의 내용	제48조 제7항		제1항 또는 제2항에 따른 기본계획 또는 실천계획의 수립 또는 변경 승인을 받은 후|대통령령으로 정하는 바에 따라|공고한 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사, 시장ㆍ군수 또는 자치구구청장	허용함	ACTION	일반인의 농지 관리 기본계획 또는 실천계획 내용 열람	제48조 제7항		제1항 또는 제2항에 따른 기본계획 또는 실천계획의 수립 또는 변경에 대한 승인을 받은 후|대통령령으로 정하는 바에 따라|내용을 공고한 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	농지 관리 기본계획 또는 실천계획의 수립ㆍ시행에 필요한 사항	제48조 제8항		제1항부터 제7항까지에서 규정한 사항 외의 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지대장	구성함	LOGICAL	농지의 소재지ㆍ지번ㆍ지목ㆍ면적ㆍ소유자ㆍ임대차 정보ㆍ농업진흥지역 여부 등	제49조 제2항		제1항에 따른 농지대장	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시ㆍ구ㆍ읍ㆍ면의 장	요구함	ACTION	농지 소유자	제49조제3항		농지대장 작성 및 정리|농지 이용 실태 파악을 위해 필요한 사항 보고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ구ㆍ읍ㆍ면의 장	요구함	ACTION	관계 공무원	제49조제3항		농지대장 작성 및 정리|농지 이용 실태 파악을 위해 필요한 사항 조사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부령	정함	LOGICAL	농지대장의 서식ㆍ작성ㆍ관리와 전산정보처리조직 등에 필요한 사항	제49조 제6항		농지대장 관리 사항의 위임	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지소유자 또는 임차인	제출함	ACTION	시ㆍ구ㆍ읍ㆍ면의 장	제49조의2		농지대장의 변경신청|변경사유가 발생한 날부터 60일 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+농지대장의 변경신청	조건임	LOGICAL	농림축산식품부령으로 정하는 사유	제49조의2		제4호 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+시ㆍ구ㆍ읍ㆍ면의 장	허용함	ACTION	농지대장 열람	제50조 ①		농지대장 열람신청을 받은 경우|농림축산식품부령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+시ㆍ구ㆍ읍ㆍ면의 장	제출함	ACTION	농지대장 등본	제50조 ①		농지대장 등본 교부신청을 받은 경우|농림축산식품부령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농림축산식품부장관	허용함	ACTION	농지보전부담금 수납 업무 대행	제51조제3항		대통령령으로 정하는 바에 따라|제38조제1항 및 제40조제2항에 따른 업무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농지보전부담금 수납 업무 대행	조건임	LOGICAL	대통령령으로 정하는 바에 따라	제51조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농지보전부담금 수납 업무 대행	대상임	SCOPE	「한국농어촌공사 및 농지관리기금법」 제35조에 따라 농지관리기금의 운용ㆍ관리업무를 위탁받은 자	제51조제3항		수탁자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농림축산식품부장관	권한을가짐	ACTION	포상금	제52조		대통령령으로 정하는 바에 따라|재량적 지급	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+포상금	조건임	LOGICAL	주무관청이나 수사기관에 신고하거나 고발한 자	제52조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+포상금	조건임	LOGICAL	제6조 농지 소유 제한 위반 및 제7조 농지 소유 상한 위반을 통해 제8조제1항 농지취득자격증명을 부정한 방법으로 발급받은 자	제52조		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+포상금	조건임	LOGICAL	제23조제1항을 위반하여 소유 농지를 임대하거나 무상사용하게 한 자	제52조		제1의2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+포상금 지급 대상자	충족함	ACTION	신고 또는 고발 행위	제52조		주무관청이나 수사기관에 신고하거나 고발한 자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+포상금 지급 대상자	조건임	LOGICAL	제32조제1항 또는 제2항 위반자 신고·고발	제52조		제32조제1항 또는 제2항을 위반한 자를 신고하거나 고발한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+포상금	조건임	LOGICAL	제34조제1항에 따른 농지전용허가를 받지 아니하고 농지를 전용한 자 또는 거짓이나 그 밖의 부정한 방법으로 제34조제1항에 따른 농지전용허가를 받은 자를 주무관청이나 수사기관에 신고하거나 고발한 자	제52조		제3호 위반 행위 신고/고발	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+포상금	조건임	LOGICAL	제35조 또는 제43조에 따른 신고를 하지 아니하고 농지를 전용한 자를 신고하거나 고발한 자	제52조		제4호 해당 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+주무관청이나 수사기관에 신고하거나 고발한 자	조건임	LOGICAL	제36조의2제1항에 따른 농지의 타용도 일시사용신고를 하지 아니하고 농지를 다른 용도로 사용한 자	제52조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지의 타용도 일시사용신고를 하지 아니하고 농지를 다른 용도로 사용한 자	위반함	SANCTION	제36조의2제1항	제52조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농림축산식품부장관	요구함	ACTION	농지조사원	제54조 ①		정기적으로|농지의 소유ㆍ거래ㆍ이용 또는 전용 실태 조사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시장ㆍ군수 또는 자치구구청장	요구함	ACTION	농지조사원	제54조 ①		정기적으로|농지의 소유ㆍ거래ㆍ이용 또는 전용 실태 조사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지조사원	준수함	ACTION	농지의 소유ㆍ거래ㆍ이용 또는 전용 실태 조사	제54조 ①		정기적으로	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지조사원	근거함	STRUCTURE	제54조의5	제54조 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장	요구함	ACTION	농지 소유자, 임차인 또는 사용대차인	제54조 제2항		농지의 소유ㆍ거래ㆍ이용 또는 전용 등에 관한 사실 확인 목적|필요한 자료의 제출 요청|의견의 진술 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지 소유자, 임차인 또는 사용대차인	준수함	ACTION	농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장의 자료 제출 또는 의견 진술 요청	제54조 제2항		특별한 사유가 없으면 협조하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	공시함	ACTION	제54조 제1항에 따른 조사 결과 및 제54조 제4항에 따라 보고받은 조사 결과	제54조 제5항		농림축산식품부령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+공무원 또는 농지조사원	준수함	ACTION	증표를 지니고 관계인에게 내보여야 하는 의무	제54조 제6항		권한을 표시하는 증표|관계인에게 내보여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+공무원 또는 농지조사원	절차를따름	ACTION	제54조 제1항에 따른 검사 또는 조사	제54조 제6항		제54조 제1항에 근거함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+농림축산식품부령	정함	LOGICAL	제54조 제1항 및 제3항에 따른 검사ㆍ조사 및 증표에 관한 사항	제54조 제7항		검사 및 조사에 관한 사항|증표에 관한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	허용함	ACTION	시장ㆍ군수 또는 자치구구청장의 제54조 제1항에 따른 조사를 실시하는 데 필요한 경비	제54조 제8항		예산의 범위에서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	요구함	ACTION	시ㆍ구ㆍ읍ㆍ면의 장	제54조제9항		제1항에 따른 조사 결과|제49조에 따른 농지대장에 반영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시장ㆍ군수 또는 자치구구청장	요구함	ACTION	시ㆍ구ㆍ읍ㆍ면의 장	제54조제9항		제1항에 따른 조사 결과|제49조에 따른 농지대장에 반영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ구ㆍ읍ㆍ면의 장	준수함	ACTION	농지대장 반영 의무	제54조제9항		제1항에 따른 조사 결과 반영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	요구함	ACTION	해당 자료를 관리하는 기관의 장	제54조의2 ①		농지 관련 정책 수립 및 농지대장 작성 활용 목적|주민등록전산자료|부동산등기전산자료|대통령령으로 정하는 자료	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시장ㆍ군수ㆍ구청장 등	요구함	ACTION	해당 자료를 관리하는 기관의 장	제54조의2 ①		농지 관련 정책 수립 및 농지대장 작성 활용 목적|주민등록전산자료|부동산등기전산자료|대통령령으로 정하는 자료	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+해당 자료를 관리하는 기관의 장	준수함	ACTION	농림축산식품부장관 및 시장ㆍ군수ㆍ구청장 등의 자료 제공 요청	제54조의2 ①		특별한 사정이 없으면 이에 따라야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	허용함	ACTION	농업경영체의 농업경영정보 및 농지 관련 자료의 통합적 관리	제54조의2제2항		「농어업경영체 육성 및 지원에 관한 법률」 제4조에 따라 등록된 농업경영체	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+농림축산식품부장관	권한을가짐	ACTION	정보시스템	제54조의2제3항		농지업무에 필요한 각종 정보의 효율적 처리|기록ㆍ관리 업무의 전자화	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+시장ㆍ군수 또는 자치구구청장	허용함	ACTION	은행 또는 대통령령으로 정하는 금융기관	제54조의3		농지 처분 관련 정보 제공|제10조제2항에 따른 농지 처분통지 정보|제11조제1항에 따른 농지 처분명령 정보|제63조에 따른 이행강제금 부과 정보|금융기관의 요청이 있는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지 처분 관련 정보	구성함	LOGICAL	제10조제2항에 따른 농지 처분통지	제54조의3			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지 처분 관련 정보	구성함	LOGICAL	제11조제1항에 따른 농지 처분명령	제54조의3			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지 처분 관련 정보	구성함	LOGICAL	제63조에 따른 이행강제금 부과	제54조의3			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관, 시장ㆍ군수ㆍ자치구구청장 또는 시ㆍ구ㆍ읍ㆍ면의 장	권한을가짐	ACTION	토지등(다른 사람의 토지 또는 건물 등)	제54조의4 ①		소속 공무원 또는 농지조사원을 통한 출입|제31조의3제1항에 따른 실태조사 목적|제49조제3항에 따른 농지대장 작성ㆍ정리 또는 농지 이용 실태 파악을 위한 조사 목적|제54조제1항에 따른 농지의 소유ㆍ거래ㆍ이용 또는 전용 등에 관한 사실 확인을 위한 조사 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관	위임함	STRUCTURE	한국농어촌공사, 농업 관련 기관 또는 농업 관련 단체	제54조의4 ①		제51조제2항에 따른 업무 위탁|위탁 시 해당 기관 등의 임직원이 출입 주체에 포함됨	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지조사원	조건임	LOGICAL	제3호의 조사를 위하여 필요한 경우	제54조의4 ①		제54조제1항에 따른 농지의 소유ㆍ거래ㆍ이용 또는 전용 등에 관한 사실 확인을 위한 조사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+소속 공무원	요구함	ACTION	농지조사원의 토지 외 장소 출입 시 동행	제54조의4 ①		농지조사원을 다른 사람의 토지 외의 장소에 출입하게 할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제54조의4제1항에 따라 다른 사람의 토지등에 출입하려는 사람	통보함	REPORT	이해관계인(해당 토지등의 소유자ㆍ점유자 또는 관리인)	제54조의4②		출입의 일시와 장소|우편|전화|전자메일|문자전송 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이해관계인을 알 수 없는 경우	예외로함	LOGICAL	제54조의4제2항의 통지 의무	제54조의4②		이해관계인을 알 수 없는 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이해관계인	금지함	ACTION	제54조의4제1항에 따른 토지등에의 출입을 거부하거나 방해하는 행위	제54조의4제4항		정당한 사유 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+농림축산식품부령	정함	LOGICAL	제54조의4 제5항에 따른 증표에 관한 필요한 사항	제54조의4 제6항		증표에 관한 사항의 위임	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장	허용함	ACTION	농지조사원의 보수 및 여비	제54조의5②		제1항에 따른 농지조사원|예산의 범위에서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농지법 제54조에 따른 업무에 종사하거나 종사하였던 자	금지함	ACTION	직무상 알게 된 비밀의 누설 및 직무 외 목적 이용	제54조의6		다른 사람에게 누설 금지|직무 외의 목적으로 이용 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장	절차를따름	ACTION	청문	제55조		제10조제2항에 따른 농업경영에 이용하지 아니하는 농지 등의 처분의무 발생의 통지 행위 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부장관, 시장ㆍ군수 또는 자치구구청장	요구함	ACTION	제10조제2항에 따른 농업경영에 이용하지 아니하는 농지 등의 처분의무 발생의 통지	제55조		청문을 실시하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지전용허가의 취소	조건임	LOGICAL	청문	제55조		제39조에 따른 농지전용허가의 취소 시 청문 실시 의무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농지취득자격증명 발급 신청자	제출함	ACTION	수수료	제56조		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제56조	근거함	STRUCTURE	제8조에 따른 농지취득자격증명 발급 신청	제56조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제34조 또는 제36조에 따른 허가 신청자	제출함	ACTION	수수료	제56조		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+수수료	정함	LOGICAL	대통령령	제56조		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+용도변경의 승인을 신청하는 자	제출함	ACTION	수수료	제56조		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농지취득자격증명을 거짓이나 그 밖의 부정한 방법으로 발급받은 자	위반함	SANCTION	제6조에 따른 농지 소유 제한	제57조		농지를 소유할 목적|거짓이나 그 밖의 부정한 방법	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지취득자격증명을 거짓이나 그 밖의 부정한 방법으로 발급받은 자	위반함	SANCTION	제7조에 따른 농지 소유 상한	제57조		농지를 소유할 목적|거짓이나 그 밖의 부정한 방법	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지취득자격증명을 거짓이나 그 밖의 부정한 방법으로 발급받은 자	처벌대상임	SANCTION	5년 이하의 징역 또는 해당 토지의 개별공시지가에 따른 토지가액에 해당하는 금액 이하의 벌금	제57조		제8조제1항에 따른 농지취득자격증명 발급|농지를 소유할 목적|거짓이나 그 밖의 부정한 방법	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농업진흥지역의 농지를 제34조제1항에 따른 농지전용허가를 받지 아니하고 전용한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 해당 토지의 개별공시지가에 따른 토지가액에 해당하는 금액 이하의 벌금	제58조 ①		농지전용허가 미취득 전용 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+거짓이나 그 밖의 부정한 방법으로 농지전용허가를 받은 자	처벌대상임	SANCTION	5년 이하의 징역 또는 해당 토지의 개별공시지가에 따른 토지가액에 해당하는 금액 이하의 벌금	제58조 ①		부정한 방법의 농지전용허가 취득 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농업진흥지역 밖의 농지를 제34조제1항에 따른 농지전용허가를 받지 아니하고 전용하거나 거짓이나 그 밖의 부정한 방법으로 농지전용허가를 받은 자	처벌대상임	SANCTION	3년 이하의 징역 또는 해당 토지가액의 100분의 50에 해당하는 금액 이하의 벌금	제58조 ②		농업진흥지역 밖의 농지|제34조제1항에 따른 농지전용허가 미취득 전용|거짓이나 그 밖의 부정한 방법으로 농지전용허가 취득	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농지법 제58조 제1항 및 제2항의 징역형과 벌금형	구성함	LOGICAL	징역형과 벌금형의 병과	제58조 ③		병과할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제32조제1항 또는 제2항을 위반한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제59조		농지법 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제36조제1항에 따른 농지의 타용도 일시사용허가를 받지 아니하고 농지를 다른 용도로 사용한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제59조		농지의 타용도 일시사용허가 미취득|농지를 다른 용도로 사용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제40조제1항을 위반하여 전용된 토지를 승인 없이 다른 목적으로 사용한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제59조		제40조제1항 위반|전용된 토지를 승인 없이 다른 목적으로 사용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제7조의2에 따른 금지 행위를 위반한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제60조		3년 이하의 징역|3천만원 이하의 벌금	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제36조의2제1항에 따른 농지의 타용도 일시사용신고를 하지 아니하고 농지를 다른 용도로 사용한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제60조 제3호		농지의 타용도 일시사용신고 미이행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제41조의2에 따른 농지개량 기준을 준수하지 아니하고 농지를 개량한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제60조		농지개량 기준 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제41조의3제1항에 따른 신고 또는 변경신고를 하지 아니하고 농지를 성토 또는 절토한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제60조		농지 성토 또는 절토|신고 또는 변경신고 미이행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제54조의6을 위반하여 비밀을 누설하거나 이용한 자	위반함	SANCTION	제54조의6	제60조의2			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제54조의6을 위반하여 비밀을 누설하거나 이용한 자	처벌대상임	SANCTION	2년 이하의 징역 또는 2천만원 이하의 벌금	제60조의2		2년 이하의 징역|2천만원 이하의 벌금	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제9조를 위반하여 소유 농지를 위탁경영한 자	처벌대상임	SANCTION	2천만원 이하의 벌금	제61조 제1호		2천만원 이하의 벌금	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제23조제1항을 위반하여 소유 농지를 임대하거나 무상사용하게 한 자	처벌대상임	SANCTION	2천만원 이하의 벌금	제61조제2호		제23조제1항 위반|소유 농지 임대|소유 농지 무상사용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제23조제2항에 따른 임대차 또는 사용대차의 종료 명령을 따르지 아니한 자	처벌대상임	SANCTION	2천만원 이하의 벌금	제61조		제23조제2항에 따른 임대차 또는 사용대차의 종료 명령 불이행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+법인의 대표자나 법인 또는 개인의 대리인, 사용인, 그 밖의 종업원	위반함	SANCTION	농지법 제57조부터 제60조, 제60조의2, 제61조	제62조		업무에 관하여 위반행위 수행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+법인 또는 개인	처벌대상임	SANCTION	해당 조문의 벌금형	제62조		법인의 대표자나 법인 또는 개인의 대리인, 사용인, 그 밖의 종업원이 업무에 관하여 제57조부터 제60조, 제60조의2, 제61조를 위반한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+상당한 주의와 감독을 게을리하지 아니한 경우	예외로함	LOGICAL	법인 또는 개인에 대한 벌금형 부과	제62조		위반행위를 방지하기 위하여 해당 업무에 관하여 상당한 주의와 감독을 다한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농지법 제63조 제3항	제외함	LOGICAL	이행강제금	제63조 ③		삭제됨|2026.9.15 삭제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제63조 제4항	제외함	LOGICAL	이행강제금	제63조 ④		삭제됨|삭제일자: 2026.9.15	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농지법 제63조 제6항	제외함	LOGICAL	이행강제금	제63조 제6항		2026.9.15 삭제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+이행강제금의 부과ㆍ징수	절차를따름	ACTION	「행정기본법」 제31조제2항부터 제5항까지	제63조제10항		제1항부터 제9항까지에서 규정한 사항 외에	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제8조제2항에 따른 증명 서류 제출을 거짓 또는 부정으로 한 자	과태료대상임	SANCTION	500만원 이하의 과태료	제64조제1항제1호		증명 서류 제출을 거짓 또는 부정으로 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제49조의2에 따른 신청을 거짓으로 한 자	과태료대상임	SANCTION	500만원 이하의 과태료	제64조제1항제2호		신청을 거짓으로 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제41조제2항을 위반하여 지목변경을 신청하지 아니한 자	과태료대상임	SANCTION	300만원 이하의 과태료	제64조제2항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제49조의2에 따른 신청을 하지 아니한 자	과태료대상임	SANCTION	300만원 이하의 과태료	제64조제2항제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제54조제1항에 따른 조사를 거부, 기피 또는 방해한 자	과태료대상임	SANCTION	300만원 이하의 과태료	제64조제2항제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제54조제2항 후단을 위반하여 특별한 사유 없이 자료의 제출 또는 의견의 진술을 거부하거나 거짓으로 제출 또는 진술한 자	과태료대상임	SANCTION	300만원 이하의 과태료	제64조제2항제4호		특별한 사유 없이 자료의 제출 또는 의견의 진술을 거부하거나 거짓으로 제출 또는 진술한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제54조의4제4항을 위반하여 정당한 사유 없이 출입을 방해하거나 거부한 자	과태료대상임	SANCTION	300만원 이하의 과태료	제64조제2항제5호		정당한 사유 없이 출입을 방해하거나 거부한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+행정관청	부과함	ACTION	제64조제1항 및 제2항에 따른 과태료	제64조제3항		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+행정관청	징수함	ACTION	제64조제1항 및 제2항에 따른 과태료	제64조제3항		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3

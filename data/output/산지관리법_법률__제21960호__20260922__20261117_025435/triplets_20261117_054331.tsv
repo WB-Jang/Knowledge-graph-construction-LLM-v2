@@ -1,0 +1,543 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+산지관리법	정의함	LOGICAL	산지일시사용	제2조 제3호		산지일시사용의 정의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+산지일시사용 가목	조건임	LOGICAL	산지로 복구할 것	제2조 제3호 가목		산지 복구 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+산지일시사용 가목	조건임	LOGICAL	제2호 가목부터 다목까지의 용도 외의 용도	제2조 제3호 가목		용도 제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+산지일시사용 가목	구성함	LOGICAL	일정 기간 동안의 산지 사용	제2조 제3호 가목		일정 기간	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+산지일시사용 가목	구성함	LOGICAL	산지의 형질 변경	제2조 제3호 가목		형질 변경 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+산지일시사용 나목	구성함	LOGICAL	산지의 형질 변경	제2조 제3호 나목		형질 변경을 통한 용도 확보	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+산지일시사용 나목	정함	LOGICAL	임도, 작업로, 임산물 운반로, 등산로·탐방로 등 숲길, 그 밖에 이와 유사한 산길	제2조 제3호 나목		사용 용도: 임도, 작업로, 임산물 운반로, 숲길 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	3
+석재	정의함	LOGICAL	산지의 토석 중 건축용, 공예용, 조경용, 쇄골재용 및 토목용으로 사용하기 위한 암석	제2조 제4호		산지의 토석	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토사	정의함	LOGICAL	산지의 토석 중 제2조 제4호에 따른 석재를 제외한 것	제2조		산지의 토석 중|제2조 제4호에 따른 석재 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지경관	구성함	LOGICAL	산세 및 산줄기 등의 지형적 특징	제2조 제6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지경관	구성함	LOGICAL	산지에 부속된 자연 및 인공 요소	제2조 제6호		자연 및 인공 요소의 어우러짐	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지경관	정의함	LOGICAL	심미적ㆍ생태적 가치	제2조 제6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지경관	구성함	LOGICAL	자연과 인공의 조화를 통하여 형성되는 경치	제2조 제6호		자연과 인공의 조화	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지	준수함	ACTION	산림의 공익 기능 증진	제3조		임업의 생산성 제고|재해 방지|수원 보호|자연생태계 보전|산지경관 보전|국민보건휴양 증진	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+산지전용	준수함	ACTION	자연친화적인 방법	제3조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+산림청장	요구함	ACTION	연도별 시행계획(산지관리기본계획에 따른 시행계획)	제3조의2④		수립 및 시행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산림청장	요구함	ACTION	시행계획에 필요한 재원	제3조의2④		확보를 위하여 노력함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산림청장	제출함	ACTION	국회 소관 상임위원회	제3조의2제5항		지체 없이|산지관리기본계획 및 시행계획을 수립하거나 변경한 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장	요구함	ACTION	관계 중앙행정기관의 장 및 지방자치단체의 장	제3조의2 제6항		산지관리기본계획의 수립 및 시행에 필요한 자료의 제출 또는 협조 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+관계 중앙행정기관의 장 및 지방자치단체의 장	준수함	ACTION	산림청장의 자료 제출 또는 협조 요청	제3조의2 제6항		특별한 사유가 없는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+특별한 사유	예외로함	LOGICAL	관계 중앙행정기관의 장 및 지방자치단체의 장의 요청 준수 의무	제3조의2 제6항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+산림청장	공시함	ACTION	산지관리기본계획	제3조의2 제7항		대통령령으로 정하는 바에 따라|수립 또는 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+산림청장	통보함	REPORT	관계 중앙행정기관의 장, 시ㆍ도지사 및 지방산림청장	제3조의2 제7항		대통령령으로 정하는 바에 따라|수립 또는 변경 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시장ㆍ군수ㆍ구청장 또는 국유림관리소장	공시함	ACTION	산지관리기본계획	제3조의2 제7항		일반에게 공람하게 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장	준수함	ACTION	제3조의2 제8항에 따른 산지관리지역계획	제3조의2 제9항		환경ㆍ도시계획 등을 수립하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+환경ㆍ도시계획 등	조건임	LOGICAL	제3조의2 제8항에 따른 산지관리지역계획	제3조의2 제9항		수립 시 부합하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지역계획의 수립기간 및 수립절차	준용함	STRUCTURE	제3조의2제1항, 제3조의2제3항, 제3조의2제6항, 제3조의2제7항	제3조의2제10항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+"제3조의2제10항의 ""시ㆍ도지사 및 지방산림청장"""	정함	LOGICAL	"제3조의2제10항의 ""시장ㆍ군수ㆍ구청장 및 국유림관리소장"""	제3조의2제10항		용어 치환	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+"제3조의2제10항의 ""중앙산지관리위원회"""	정함	LOGICAL	제22조제2항에 따른 지방산지관리위원회	제3조의2제10항		용어 치환	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+산림청장	공시함	ACTION	기본계획 및 지역계획의 수립ㆍ시행 등에 필요한 사항	제3조의2 제11항		제1항부터 제10항까지에서 규정한 사항 외의 사항|정하여 고시함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지관리기본계획	구성함	LOGICAL	산지관리의 목표와 기본방향	제3조의3 ①		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지관리기본계획	구성함	LOGICAL	산지의 보전 및 이용에 관한 사항	제3조의3 ①		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지관리기본계획	구성함	LOGICAL	산지경관 관리에 관한 사항	제3조의3 ①		제2의2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지관리기본계획	구성함	LOGICAL	제3조의4제1항제2호에 따른 산지 구분의 타당성에 대한 조사에 관한 사항	제3조의3 ①		제3호|기본계획에만 해당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지관리기본계획	구성함	LOGICAL	환경보전, 국토개발 등에 관한 다른 법률에 따른 산지이용계획에 관한 사항	제3조의3 ①		제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지관리기본계획	구성함	LOGICAL	제3조의5에 따른 산지관리정보체계의 구축 및 운영에 관한 사항	제3조의3 ①		제5호|기본계획에만 해당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지관리기본계획	구성함	LOGICAL	그 밖에 합리적인 산지의 보전 및 이용을 위하여 대통령령으로 정하는 사항	제3조의3 ①		제6호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지역계획	구성함	LOGICAL	산지관리의 목표와 기본방향	제3조의3 ①		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지역계획	구성함	LOGICAL	산지의 보전 및 이용에 관한 사항	제3조의3 ①		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지역계획	구성함	LOGICAL	산지경관 관리에 관한 사항	제3조의3 ①		제2의2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지역계획	구성함	LOGICAL	환경보전, 국토개발 등에 관한 다른 법률에 따른 산지이용계획에 관한 사항	제3조의3 ①		제4호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지역계획	구성함	LOGICAL	그 밖에 합리적인 산지의 보전 및 이용을 위하여 대통령령으로 정하는 사항	제3조의3 ①		제6호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ도지사 또는 지방산림청장	요구함	ACTION	산지지역조사	제3조의4②		지역계획을 수립하거나 변경하려는 경우|관할지역 산지의 현황과 이용실태 등에 대한 조사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+시ㆍ도지사 또는 지방산림청장	요구함	ACTION	지역계획	제3조의4②		산지지역조사 결과를 지역계획에 반영	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령으로 정하는 경우	예외로함	LOGICAL	산지지역조사	제3조의4②		산지지역조사를 하지 아니할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장	위탁함	ACTION	한국산지보전협회	제3조의4 ③		효율적인 조사를 위하여 필요하면|제46조에 따른|산지기본조사 또는 산지지역조사 위탁	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+산림청장	위탁함	ACTION	대통령령으로 정하는 기관	제3조의4 ③		효율적인 조사를 위하여 필요하면|산지기본조사 또는 산지지역조사 위탁	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+시ㆍ도지사 또는 지방산림청장	위탁함	ACTION	한국산지보전협회	제3조의4 ③		효율적인 조사를 위하여 필요하면|제46조에 따른|산지기본조사 또는 산지지역조사 위탁	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+시ㆍ도지사 또는 지방산림청장	위탁함	ACTION	대통령령으로 정하는 기관	제3조의4 ③		효율적인 조사를 위하여 필요하면|산지기본조사 또는 산지지역조사 위탁	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+산지기본조사 및 산지지역조사의 방법, 기준, 절차	정함	LOGICAL	농림축산식품부령	제3조의4④		방법|기준|절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장	허용함	ACTION	산지전용통합정보시스템을 이용한 신청·신고 등의 행위	제3조의5③		산지전용통합정보시스템 이용|농림축산식품부령으로 정하는 바에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장	허용함	ACTION	산지전용통합정보시스템을 이용한 신청·신고 등의 승인·허가·수리 등에 대한 교부 및 통지 업무	제3조의5③		산지전용통합정보시스템 이용|농림축산식품부령으로 정하는 바에 따름|교부 및 통지 업무 처리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지	구성함	LOGICAL	보전산지	제4조 ①		산지의 구분	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산지	구성함	LOGICAL	준보전산지	제4조 ①		보전산지 외의 산지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+보전산지	구성함	LOGICAL	임업용산지	제4조 ① 1. 가.			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+보전산지	구성함	LOGICAL	공익용산지	제4조 ① 1. 나.			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장	권한을가짐	ACTION	임업용산지	제4조 ① 1. 가.		지정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장	권한을가짐	ACTION	공익용산지	제4조 ① 1. 나.		지정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+임업용산지	조건임	LOGICAL	채종림 및 시험림의 산지	제4조 ① 1. 가. 1)		「산림자원의 조성 및 관리에 관한 법률」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+임업용산지	조건임	LOGICAL	보전국유림의 산지	제4조 ① 1. 가. 2)		「국유림의 경영 및 관리에 관한 법률」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+임업용산지	조건임	LOGICAL	임업진흥권역의 산지	제4조 ① 1. 가. 3)		「임업 및 산촌 진흥촉진에 관한 법률」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	자연휴양림의 산지	제4조 ① 1. 나. 1)		「산림문화ㆍ휴양에 관한 법률」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	사찰림의 산지	제4조 ① 1. 나. 2)			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	산지전용ㆍ일시사용제한지역	제4조 ① 1. 나. 3)		제9조에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	야생생물 특별보호구역 및 보호구역의 산지	제4조 ① 1. 나. 4)		「야생생물 보호 및 관리에 관한 법률」 제27조 및 제33조에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	공원구역의 산지	제4조 ① 1. 나. 5)		「자연공원법」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	문화유산보호구역 또는 자연유산보호구역의 산지	제4조 ① 1. 나. 6)		「문화유산의 보존 및 활용에 관한 법률」 또는 「자연유산의 보존 및 활용에 관한 법률」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	상수원보호구역의 산지	제4조 ① 1. 나. 7)		「수도법」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	개발제한구역의 산지	제4조 ① 1. 나. 8)		「개발제한구역의 지정 및 관리에 관한 특별조치법」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	녹지지역 중 대통령령으로 정하는 녹지지역의 산지	제4조 ① 1. 나. 9)		「국토의 계획 및 이용에 관한 법률」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	생태ㆍ경관보전지역의 산지	제4조 ① 1. 나. 10)		「자연환경보전법」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	습지보호지역의 산지	제4조 ① 1. 나. 11)		「습지보전법」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	특정도서의 산지	제4조 ① 1. 나. 12)		「독도 등 도서지역의 생태계보전에 관한 특별법」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	백두대간보호지역의 산지	제4조 ① 1. 나. 13)		「백두대간 보호에 관한 법률」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+공익용산지	조건임	LOGICAL	산림보호구역의 산지	제4조 ① 1. 나. 14)		「산림보호법」에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장	작성함	ACTION	산지구분도	제4조②		제1항에 따른 산지의 구분에 따름|전국의 산지에 대하여|지형도면에 그 구분을 명시한 도면	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+산지구분도	정의함	LOGICAL	지형도면에 그 구분을 명시한 도면	제4조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+산지구분도	근거함	STRUCTURE	제4조①에 따른 산지의 구분	제4조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+산지구분도의 작성방법 및 절차	정함	LOGICAL	농림축산식품부령	제4조제3항		작성방법 및 절차 등에 관한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장	공시함	ACTION	보전산지 지정사실	제5조②		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장	통보함	REPORT	관계 행정기관의 장	제5조②		보전산지 지정사실	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장	공시함	ACTION	보전산지 지정에 관한 관계 서류	제5조②		일반에게 공람	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장	허용함	ACTION	시장ㆍ군수ㆍ구청장의 보전산지 지정 관계 서류 일반 공람	제5조③		제2항에도 불구하고|관계 서류|일반에게 공람	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+시장ㆍ군수ㆍ구청장	공시함	ACTION	보전산지의 지정에 관한 관계 서류	제5조③		제2항에도 불구하고|일반에게 공람	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+산림청장	권한을가짐	ACTION	보전산지의 지정 해제	제6조제3항		다음 각 호의 어느 하나에 해당하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보전산지의 지정 해제	조건임	LOGICAL	보전산지가 임업용산지 또는 공익용산지의 지정요건에 해당하지 아니하게 되는 경우	제6조제3항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보전산지의 지정 해제	조건임	LOGICAL	제8조에 따른 협의를 한 경우로서 보전산지의 지정을 해제할 필요가 있는 경우	제6조제3항제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보전산지의 지정 해제	조건임	LOGICAL	제14조에 따른 산지전용허가 또는 제15조에 따른 산지전용신고에 의하여 산지를 다른 용지로 변경하려는 경우로서 해당 산지전용의 목적사업을 완료한 후 제39조제3항에 따라 복구의무를 면제받거나 제42조에 따라 복구준공검사를 받은 경우	제6조제3항제3호		다른 법률에 따라 산지전용허가 또는 산지전용신고가 의제되거나 배제되는 행정처분 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보전산지의 지정 해제	조건임	LOGICAL	그 밖에 보전산지의 지정이 적합하지 아니하다고 인정되는 경우	제6조제3항제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장	권한을가짐	ACTION	산지특성평가	제6조제3항		제1호·제2호 또는 제4호에 해당하는지를 판단하기 위하여 필요하면 실시|평가대상: 해당 산지의 입지여건, 산지경관 및 산림생태계 등 산지의 특성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농림축산식품부령	정함	LOGICAL	보전산지의 지정해제 대상에 관한 세부사항 및 산지특성평가의 방법ㆍ절차	제6조⑤		제3항에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장등	절차를따름	ACTION	중앙산지관리위원회 또는 지방산지관리위원회	제8조②		제1항에 따라 협의하는 경우|미리 대통령령으로 정하는 바에 따라|심의를 거쳐야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	제8조제1항에 따른 협의의 범위, 기준 및 절차 등	제8조③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가 또는 지방자치단체	금지함	ACTION	산지의 보전과 관련되는 지역ㆍ지구ㆍ구역 등의 중복 지정	제8조④		불가피한 사유가 있는 경우 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가 또는 지방자치단체	금지함	ACTION	산지에 대한 행위 제한	제8조④		불가피한 사유가 있는 경우 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장	권한을가짐	ACTION	산지전용ㆍ일시사용제한지역	제9조 ①		공공의 이익증진을 위하여 보전이 특히 필요하다고 인정되는 산지|지정할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지전용ㆍ일시사용제한지역	구성함	LOGICAL	대통령령으로 정하는 주요 산줄기의 능선부로서 산지경관 및 산림생태계의 보전을 위하여 필요하다고 인정되는 산지	제9조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지전용ㆍ일시사용제한지역	구성함	LOGICAL	명승지, 유적지, 그 밖에 역사적ㆍ문화적으로 보전할 가치가 있다고 인정되는 산지로서 대통령령으로 정하는 산지	제9조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지전용ㆍ일시사용제한지역	구성함	LOGICAL	산사태 등 재해 발생이 특히 우려되는 산지로서 대통령령으로 정하는 산지	제9조 ① 3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장	절차를따름	ACTION	산지전용ㆍ일시사용제한지역 지정 절차	제9조②		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장	요구함	ACTION	산지소유자, 지역주민 및 지방자치단체의 장의 의견	제9조②		의견을 듣고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장	협조함	REPORT	관계 행정기관의 장	제9조②		협의한 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장	심의·의결함	ACTION	중앙산지관리위원회	제9조②		심의를 거쳐야 한다	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장	공고함	ACTION	산지전용ㆍ일시사용제한지역 지정사실	제9조③		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+산림청장	공시함	ACTION	산지전용ㆍ일시사용제한지역 지정에 관한 관계 서류	제9조③		일반에게 공람	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+산지전용ㆍ일시사용제한지역에서의 산지전용 또는 산지일시사용	제한함	ACTION	산지전용 또는 산지일시사용	제10조		다음 각 호의 어느 하나에 해당하는 행위를 하기 위한 경우를 제외함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국방ㆍ군사시설의 설치	예외로함	LOGICAL	산지전용ㆍ일시사용제한지역에서의 산지전용 또는 산지일시사용	제10조		제10조 제1호에 따른 예외 사유	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지전용ㆍ일시사용제한지역	제한함	ACTION	산지전용 또는 산지일시사용	제10조		다음 각 호의 어느 하나에 해당하는 행위를 하기 위하여 산지전용 또는 산지일시사용을 하는 경우를 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+산림보호, 산림자원의 보전 및 증식을 위한 시설로서 대통령령으로 정하는 시설의 설치	예외로함	LOGICAL	산지전용ㆍ일시사용제한지역에서의 산지전용 또는 산지일시사용 제한	제10조		제4호에 해당하는 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+산지전용ㆍ일시사용제한지역에서의 행위제한	제한함	ACTION	산지전용 또는 산지일시사용	제10조		다음 각 호의 어느 하나에 해당하는 행위를 하기 위한 경우를 제외함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+광해방지시설의 설치	예외로함	LOGICAL	산지전용ㆍ일시사용제한지역에서의 행위제한	제10조		「광산피해의 방지 및 복구에 관한 법률」에 따른 광해방지시설의 설치를 위한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+공공의 안전을 방해하는 위험시설이나 물건의 제거	예외로함	LOGICAL	산지전용ㆍ일시사용제한지역에서의 행위제한	제10조		공공의 안전을 방해하는 위험시설이나 물건의 제거를 위한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전사자의 유해 등 대통령령으로 정하는 유해의 조사ㆍ발굴	예외로함	LOGICAL	산지전용ㆍ일시사용제한지역에서의 행위제한	제10조		「6ㆍ25 전사자유해의 발굴 등에 관한 법률」에 따른 전사자의 유해 등 대통령령으로 정하는 유해의 조사ㆍ발굴을 위한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장	허용함	ACTION	산지전용ㆍ일시사용제한지역의 지정 해제	제11조 제1항		산지전용ㆍ일시사용제한지역의 지정목적이 상실된 경우|산지전용ㆍ일시사용제한지역으로 계속 둘 필요가 없는 경우|조건부 허용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용ㆍ일시사용제한지역의 지정 해제	조건임	LOGICAL	산지전용ㆍ일시사용제한지역의 지정목적 상실 또는 계속 둘 필요 없음	제11조 제1항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용ㆍ일시사용제한지역의 지정 해제	조건임	LOGICAL	제10조 각 호에 해당하는 행위를 하기 위하여 산지전용허가를 받아 산지를 전용한 경우	제11조 제1항 제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용ㆍ일시사용제한지역의 지정 해제	조건임	LOGICAL	천재지변 등으로 인하여 산지전용ㆍ일시사용제한지역으로서의 가치를 상실한 경우	제11조 제1항 제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용ㆍ일시사용제한지역의 지정 해제	조건임	LOGICAL	재해방지시설을 설치하여 산사태 발생 위험이 없어지는 등 지정목적이 상실된 경우	제11조 제1항 제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용ㆍ일시사용제한지역의 지정 해제	조건임	LOGICAL	자연적ㆍ사회적ㆍ경제적ㆍ지역적 여건변화나 지역발전을 위한 사유 등 대통령령으로 정하는 경우	제11조 제1항 제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용 또는 산지일시사용	금지함	ACTION	임업용산지	제12조 ①		임업용산지에서의 행위제한	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+임업용산지에서의 산지전용 또는 산지일시사용	허용함	ACTION	제12조 ① 각 호의 시설 및 행위	제12조 ①		각 호의 시설 및 행위를 하기 위하여 하는 경우에 한함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제12조 ① 제1호의 시설	참조함	STRUCTURE	제10조 제1호부터 제9호까지 및 제9호의2, 제9호의3	제12조 ①		시설의 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+임도, 산림경영관리사, 산촌산업개발시설	조건임	LOGICAL	대통령령으로 정하는 시설	제12조 ① 제2호		산림경영 및 산촌개발 관련 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+수목원, 산림생태원, 자연휴양림, 수목장림, 국가정원, 지방정원	조건임	LOGICAL	대통령령으로 정하는 산림공익시설	제12조 ① 제3호		산림공익시설의 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농림어업인의 주택 및 부대시설	조건임	LOGICAL	대통령령으로 정하는 주택 및 시설	제12조 ① 제4호		주택 및 시설의 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농림어업용 생산·이용·가공시설 및 농어촌휴양시설	조건임	LOGICAL	대통령령으로 정하는 시설	제12조 ① 제5호		시설의 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+광물, 지하수, 지하자원 또는 석재	조건임	LOGICAL	대통령령으로 정하는 탐사·시추·개발 및 시설	제12조 ① 제6호		탐사, 시추 및 개발	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산사태 예방을 위한 지질·토양 조사 및 시설	허용함	ACTION	임업용산지	제12조 ① 제7호		지질·토양의 조사와 이에 따른 시설의 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+석유비축 및 저장시설, 방송통신설비, 공용·공공용 시설	조건임	LOGICAL	대통령령으로 정하는 시설	제12조 ① 제8호		시설의 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국립묘지시설 및 묘지·화장시설·봉안시설·자연장지 시설	허용함	ACTION	임업용산지	제12조 ① 제9호		「국립묘지의 설치 및 운영에 관한 법률」 제2조제12호에 따른 시설|「장사 등에 관한 법률」에 따라 허가를 받거나 신고를 한 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+종교시설	조건임	LOGICAL	대통령령으로 정하는 종교시설	제12조 ① 제10호		시설의 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+병원, 사회복지시설, 청소년수련시설, 근로자복지시설, 공공직업훈련시설	조건임	LOGICAL	대통령령으로 정하는 공익시설	제12조 ① 제11호		공익시설의 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+교육·연구 및 기술개발 관련 시설	조건임	LOGICAL	대통령령으로 정하는 시설	제12조 ① 제12호		시설의 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+지역사회개발 및 산업발전에 필요한 시설	조건임	LOGICAL	대통령령으로 정하는 시설	제12조 ① 제13호		제1호부터 제12호까지의 시설을 제외한 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+진입로, 현장사무소, 지질·토양 조사·탐사시설, 주차장 등	조건임	LOGICAL	대통령령으로 정하는 기간 동안의 임시 부대시설	제12조 ① 제14호		제1호부터 제13호까지의 시설을 설치하기 위한 목적|주차장 등은 농림축산식품부령으로 정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제1호부터 제13호까지의 시설과 건축물·도로를 연결하는 진입로	조건임	LOGICAL	대통령령으로 정하는 규모 이하의 진입로	제12조 ① 제15호		「건축법」에 따른 건축물과 도로를 연결	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+가축의 방목, 산나물·야생화·관상수의 재배, 물건의 적치, 농도의 설치	조건임	LOGICAL	대통령령으로 정하는 행위	제12조 ① 제16호		임업용산지의 목적 달성에 지장을 주지 아니하는 범위|재배의 경우 성토 또는 절토를 통해 지표면으로부터 높이 또는 깊이 50센티미터 이상 형질변경을 수반하는 경우에 한정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+공익용산지	제외함	LOGICAL	산지전용ㆍ일시사용제한지역	제12조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지전용 또는 산지일시사용	제한함	ACTION	공익용산지	제12조②		각 호의 어느 하나에 해당하는 행위를 하기 위한 경우를 제외하고는 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제10조제1호부터 제9호까지, 제9호의2 및 제9호의3에 따른 시설의 설치	허용함	ACTION	공익용산지에서의 산지전용 또는 산지일시사용	제12조②제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제1항제2호, 제3호, 제6호 및 제7호의 시설의 설치	허용함	ACTION	공익용산지에서의 산지전용 또는 산지일시사용	제12조②제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제1항제12호의 시설 중 대통령령으로 정하는 시설의 설치	허용함	ACTION	공익용산지에서의 산지전용 또는 산지일시사용	제12조②제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 규모 미만으로서 농림어업인 주택의 신축, 증축 또는 개축	허용함	ACTION	공익용산지에서의 산지전용 또는 산지일시사용	제12조②제4호가목		신축의 경우 대통령령으로 정하는 주택 및 시설에 한정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 규모 미만으로서 종교시설의 증축 또는 개축	허용함	ACTION	공익용산지에서의 산지전용 또는 산지일시사용	제12조②제4호나목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제4조제1항제1호나목2)에 해당하는 사유로 지정된 사찰림에서의 사찰 신축, 제1항제9호의 시설 중 봉안시설 설치, 제1항제11호의 시설 중 병원·사회복지시설·청소년수련시설의 설치	허용함	ACTION	공익용산지에서의 산지전용 또는 산지일시사용	제12조②제4호다목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 공용ㆍ공공용 사업을 위하여 필요한 시설의 설치	허용함	ACTION	공익용산지에서의 산지전용 또는 산지일시사용	제12조②제5호		제1호부터 제4호까지의 시설을 제외한 시설	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제1호부터 제5호까지의 시설을 설치하기 위한 부대시설(진입로, 현장사무소, 지질·토양 조사·탐사시설, 농림축산식품부령으로 정하는 부대시설)	허용함	ACTION	공익용산지에서의 산지전용 또는 산지일시사용	제12조②제6호		대통령령으로 정하는 기간 동안 임시로 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제1호부터 제5호까지의 시설 중 「건축법」에 따른 건축물과 도로(「건축법」 제2조제1항제11호의 도로)를 연결하기 위한 진입로의 설치	허용함	ACTION	공익용산지에서의 산지전용 또는 산지일시사용	제12조②제7호		대통령령으로 정하는 규모 이하	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산나물ㆍ야생화ㆍ관상수의 재배 및 농도의 설치	허용함	ACTION	공익용산지에서의 산지전용 또는 산지일시사용	제12조②제8호		성토 또는 절토 등을 통하여 지표면으로부터 높이 또는 깊이 50센티미터 이상 형질변경을 수반하는 경우에 한정|공익용산지의 목적 달성에 지장을 주지 아니하는 범위에서 대통령령으로 정하는 행위	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국가 또는 지방자치단체	허용함	ACTION	산지전용ㆍ일시사용제한지역의 산지 매수	제13조 ①		산지전용ㆍ일시사용제한지역의 지정목적 달성을 위하여 필요한 경우|산지소유자와 협의하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+산지전용ㆍ일시사용제한지역의 산지 매수	조건임	LOGICAL	산지전용ㆍ일시사용제한지역의 지정목적 달성	제13조 ①		필요한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+산지전용ㆍ일시사용제한지역의 산지매수 절차	준용함	STRUCTURE	「국유재산법」 제9조	제13조제3항		제1항에 따른 산지매수 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지전용ㆍ일시사용제한지역의 산지매수 절차	준용함	STRUCTURE	「공유재산 및 물품 관리법」 제10조	제13조제3항		제1항에 따른 산지매수 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	매수대상 산지의 범위, 매수가격의 산정시기 및 방법 등	제13조④		제1항과 제2항에 따른 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지 매수	준용함	STRUCTURE	산지관리법 제13조제2항 및 제3항	제13조의2제3항		제13조의2제2항에 따른 산지 매수 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+매수절차 등에 관한 사항	위임함	STRUCTURE	대통령령	제13조의2제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장등	통보함	REPORT	신고인	제14조제3항		제2항에서 정한 기간 내|신고수리 여부 통지|민원 처리 관련 법령에 따른 처리기간의 연장 통지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+신고수리 여부 또는 처리기간 연장 통지의 미이행	간주함	LOGICAL	신고수리	제14조제3항		제2항에서 정한 기간 내 통지하지 아니한 경우|민원 처리 관련 법령에 따라 처리기간이 연장 또는 재연장된 경우 해당 처리기간이 끝난 날의 다음 날	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+관계 행정기관의 장	제출함	ACTION	산림청장등	제14조④		다른 법률에 따라 산지전용허가가 의제되는 행정처분을 하기 위하여 협의를 요청하는 경우|대통령령으로 정하는 바에 따라|제18조에 따른 산지전용허가기준에 맞는지를 검토하는 데에 필요한 서류	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+관계 행정기관의 장	통보함	REPORT	산림청장등	제14조제5항		제14조제4항에 따른 협의를 한 후|산지전용허가가 의제되는 행정처분을 하였을 때|지체 없이	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령	정함	LOGICAL	제15조제1항에 따른 산지전용신고의 절차, 신고대상 시설 및 행위의 범위, 설치지역, 설치조건 등	제15조②		산지전용신고의 세부 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지전용신고 의제 시 협의 및 통보 절차	준용함	STRUCTURE	제14조제4항 및 제5항	제15조⑤		다른 법률에 따라 산지전용신고가 의제되는 행정처분을 하기 위한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관계 행정기관의 장	협조함	REPORT	산림청장 또는 시장ㆍ군수ㆍ구청장	제15조⑤		산지전용신고가 의제되는 행정처분을 하기 위한 협의|처분의 통보|제14조제4항 및 제5항의 절차를 준용함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장등의 통지 미이행	간주함	LOGICAL	산지일시사용신고 수리	제15조의2③		제2항에서 정한 기간 내 통지하지 아니한 경우|기간이 끝난 날의 다음 날|민원 처리 관련 법령에 따라 처리기간이 연장 또는 재연장된 경우에는 해당 처리기간	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대통령령	정함	LOGICAL	산지일시사용허가·신고의 절차, 기준, 조건, 기간·기간연장, 대상시설, 행위의 범위, 설치지역 및 설치조건 등에 필요한 사항	제15조의2⑤		제1항에 따른 산지일시사용허가 및 신고 관련 사항|제4항에 따른 산지일시사용신고 관련 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+관계 행정기관의 장	준용함	STRUCTURE	제14조제4항 및 제5항	제15조의2제8항		다른 법률에 따라 산지일시사용허가·신고가 의제되는 행정처분을 하기 위한 산림청장등과의 협의|그 처분의 통보	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지전용허가, 산지전용신고의 수리, 산지일시사용허가 및 산지일시사용신고의 수리	조건임	LOGICAL	제16조제1항 각 호의 요건 충족	제16조제1항		요건을 모두 충족할 때까지 효력이 발생하지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지전용허가, 산지전용신고의 수리, 산지일시사용허가 및 산지일시사용신고의 수리	조건임	LOGICAL	다른 법률에 따른 인가ㆍ허가ㆍ승인 등의 행정처분	제16조제1항제1호		목적사업 시행을 위해 필요한 경우 해당 행정처분을 받을 것	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지전용허가, 산지전용신고의 수리, 산지일시사용허가 및 산지일시사용신고의 수리	조건임	LOGICAL	대체산림자원조성비 납부	제16조제1항제2호		제19조에 따라 대체산림자원조성비를 미리 내야 하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지전용허가, 산지전용신고의 수리, 산지일시사용허가 및 산지일시사용신고의 수리	조건임	LOGICAL	복구비 예치	제16조제1항제3호		제38조에 따라 복구비를 예치하여야 하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+목적사업의 시행에 필요한 행정처분에 대한 거부처분이나 그 행정처분의 취소처분 확정	조건임	LOGICAL	산지전용허가	제16조제2항		제1항에 따른 목적사업의 시행에 필요한 행정처분|거부처분 또는 취소처분의 확정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+목적사업의 시행에 필요한 행정처분에 대한 거부처분이나 그 행정처분의 취소처분 확정	조건임	LOGICAL	산지일시사용허가	제16조제2항		제14조제1항에 따른 산지전용허가|제15조의2제1항에 따른 산지일시사용허가|거부처분 또는 취소처분의 확정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+목적사업의 시행에 필요한 행정처분에 대한 거부처분이나 그 행정처분의 취소처분 확정	조건임	LOGICAL	산지전용신고	제16조제2항		제15조제1항에 따른 산지전용신고|거부처분 또는 취소처분의 확정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+목적사업의 시행에 필요한 행정처분에 대한 거부처분이나 그 행정처분의 취소처분 확정	조건임	LOGICAL	산지일시사용신고	제16조제2항		제15조의2제4항에 따른 산지일시사용신고|거부처분 또는 취소처분의 확정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지전용허가	간주함	LOGICAL	취소된 것	제16조제2항		제14조제1항에 따른 산지전용허가|행정처분의 거부 또는 취소 확정 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지일시사용허가	간주함	LOGICAL	취소된 것	제16조제2항		제15조의2제1항에 따른 산지일시사용허가|행정처분의 거부 또는 취소 확정 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지전용신고	간주함	LOGICAL	수리되지 아니한 것	제16조제2항		제15조제1항에 따른 산지전용신고|행정처분의 거부 또는 취소 확정 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지일시사용신고	간주함	LOGICAL	수리되지 아니한 것	제16조제2항		제15조의2제4항에 따른 산지일시사용신고|행정처분의 거부 또는 취소 확정 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장등	요구함	ACTION	산지전용허가	제18조 ①		제14조에 따른 산지전용허가 신청을 받은 경우|다음 각 호의 기준에 맞는 경우에만 허가 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용허가	조건임	LOGICAL	제10조 및 제12조에 따른 행위제한사항에 해당하지 아니할 것	제18조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용허가	조건임	LOGICAL	인근 산림의 경영ㆍ관리에 큰 지장을 주지 아니할 것	제18조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용허가	조건임	LOGICAL	집단적인 조림 성공지 등 우량한 산림이 많이 포함되지 아니할 것	제18조 ① 3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용허가	조건임	LOGICAL	희귀 야생 동ㆍ식물의 보전 등 산림의 자연생태적 기능유지에 현저한 장애가 발생하지 아니할 것	제18조 ① 4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용허가	조건임	LOGICAL	토사의 유출ㆍ붕괴 등 재해가 발생할 우려가 없을 것	제18조 ① 5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용허가	조건임	LOGICAL	산림의 수원 함양 및 수질보전 기능을 크게 해치지 아니할 것	제18조 ① 6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용허가	조건임	LOGICAL	산지의 형태 및 임목의 구성 등의 특성으로 인하여 보호할 가치가 있는 산림에 해당되지 아니할 것	제18조 ① 7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산지전용허가	조건임	LOGICAL	사업계획 및 산지전용면적의 적정성, 산지전용방법의 산지경관 및 산림 훼손 최소화, 산지전용 후의 복구 지장 우려 없음	제18조 ① 8호		사업계획 및 산지전용면적이 적정할 것|산지전용방법이 산지경관 및 산림 훼손을 최소화할 것|산지전용 후의 복구에 지장을 줄 우려가 없을 것	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+산림청장등	허용함	ACTION	산지전용허가 시 조건 부과	제18조③		제1항에 따른 산지전용허가 시|산림기능의 유지|재해 방지|산지경관 보전 등을 위하여 필요할 때|재해방지시설의 설치 등 필요한 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장등	심의·의결함	ACTION	중앙산지관리위원회 또는 지방산지관리위원회	제18조④		제1항에 따른 산지전용허가|대통령령으로 정하는 면적 이상의 산지|보전산지가 대통령령으로 정하는 면적 이상으로 포함되는 경우로 한정|산지전용타당성에 관하여|미리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+중앙산지관리위원회 또는 지방산지관리위원회	심의·의결함	ACTION	산지전용타당성	제18조④		제1항에 따른 산지전용허가|대통령령으로 정하는 면적 이상의 산지|보전산지가 대통령령으로 정하는 면적 이상으로 포함되는 경우로 한정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제18조④의 심의	제외함	LOGICAL	제8조제2항에 따라 중앙산지관리위원회 또는 지방산지관리위원회의 심의를 거친 경우	제18조④		단서 조항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+산지전문기관	통보함	REPORT	산림청장등	제18조의2 ③		산지전용타당성조사 실시 후|산지전용타당성조사 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지전문기관	통보함	REPORT	산지전용타당성조사를 신청한 자	제18조의2 ③		산지전용타당성조사 실시 후|산지전용타당성조사 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	산지전용타당성조사의 절차ㆍ기준ㆍ방법 등과 수수료의 산정 및 산지전문기관의 감독 등에 관한 사항	제18조의2⑤		제1항부터 제4항까지에 따른 산지전용타당성조사 관련 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지전용타당성조사의 절차ㆍ기준ㆍ방법 등과 수수료의 산정 및 산지전문기관의 감독 등에 관한 사항	위임함	STRUCTURE	대통령령	제18조의2⑤		제1항부터 제4항까지에 따른 산지전용타당성조사 관련 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지전용타당성조사의 결과 및 검토의견	적용대상임	SCOPE	「공공기관의 정보공개에 관한 법률」에 따른 정보공개	제18조의3 ①		정보공개의 대상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지전용타당성조사 결과 등의 공개 시기 및 방법 등	정함	LOGICAL	대통령령	제18조의3②		제1항에 따른 산지전용타당성조사 결과 등의 공개 시기 및 방법	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장등	요구함	ACTION	관계 전문기관 또는 관계 전문가 등으로 구성된 조사협의체	제18조의4 ①		대통령령으로 정하는 면적 이상의 산지|산지전용허가기준 등의 충족 여부 확인 필요 시|이해관계인 등의 이의신청이 있을 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+관계 전문기관 또는 관계 전문가 등으로 구성된 조사협의체	준수함	ACTION	산지전용허가기준 등의 충족 여부 확인을 위한 조사·검토	제18조의4 ①		조사·검토 수행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장등	절차를따름	ACTION	조사·검토 결과의 반영	제18조의4 ①		조사·검토 결과를 반영하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제18조의4 ①	예외로함	LOGICAL	제18조의2에 따른 산지전용타당성조사	제18조의4 ①		산지전용타당성조사를 거친 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장등	점검함	ACTION	제8조에 따른 산지에서의 구역 등의 지정 협의 시 제8조 제3항에 따른 협의기준의 충족 여부	제18조의4 ①		조사·검토를 통한 확인	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장등	점검함	ACTION	제14조에 따른 산지전용허가 또는 협의 시 제18조제1항 또는 제2항에 따른 산지전용허가기준의 충족 여부	제18조의4 ①		조사·검토를 통한 확인	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+농림축산식품부령	정함	LOGICAL	제1항에 따른 조사협의체의 구성ㆍ운영에 필요한 사항 및 관계 전문기관의 지정에 관한 사항	제18조의4②		조사협의체의 구성ㆍ운영|관계 전문기관의 지정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장등 또는 관계 행정기관의 장	공고함	ACTION	제18조의4제1항에 해당하는 산지의 허가·협의 내용	제18조의5 ①		해당 기관의 게시판 또는 전자매체 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장등 또는 관계 행정기관의 장	허용함	ACTION	이해관계인 등이 관계 서류를 열람하는 것	제18조의5 ①		14일 이상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제18조의4제1항에 해당하는 산지의 허가·협의 내용	조건임	LOGICAL	제8조에 따른 구역 등의 지정협의, 제14조 또는 제15조의2에 따른 산지전용허가·산지전용협의 또는 산지일시사용허가·산지일시사용협의	제18조의5 ①			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+이해관계인 등	정의함	LOGICAL	제18조의4제1항에 따라 이의신청을 할 수 있는 자	제18조의5제2항		허가·협의의 대상인 사업구역의 경계로부터 반지름 500미터 안에 소재하는 자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+이해관계인 등	구성함	LOGICAL	가옥의 소유자	제18조의5제2항제1호		사업구역 경계로부터 반지름 500미터 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+이해관계인 등	구성함	LOGICAL	주민	제18조의5제2항제2호		사업구역 경계로부터 반지름 500미터 이내|실제로 거주하고 있는 「주민등록법」에 따른 세대주	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+이해관계인 등	구성함	LOGICAL	공장의 소유자 또는 대표자	제18조의5제2항제3호		사업구역 경계로부터 반지름 500미터 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+이해관계인 등	구성함	LOGICAL	종교시설의 대표자	제18조의5제2항제4호		사업구역 경계로부터 반지름 500미터 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+농림축산식품부령	정함	LOGICAL	이해관계인 등의 이의신청 요건ㆍ절차 등에 필요한 사항	제18조의5④		그 밖에	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제14조에 따라 산지전용허가를 받으려는 자	제출함	ACTION	대체산림자원조성비	제19조 ① 1호		미리 납부	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제15조의2제1항에 따라 산지일시사용허가를 받으려는 자	제출함	ACTION	대체산림자원조성비	제19조 ① 2호		미리 납부|「광산피해의 방지 및 복구에 관한 법률」에 따른 광해방지사업을 하려는 자는 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+다른 법률에 따라 산지전용허가 또는 산지일시사용허가가 의제되거나 배제되는 행정처분을 받으려는 자	제출함	ACTION	대체산림자원조성비	제19조 ① 3호		미리 납부	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제19조 제4항	삭제함	LOGICAL	대체산림자원조성비	제19조 ④		삭제일자: 2007.1.26	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+산림청장등	허용함	ACTION	대체산림자원조성비 감면	제19조⑤		감면기간을 정하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대체산림자원조성비 감면	조건임	LOGICAL	국가나 지방자치단체가 공용 또는 공공용의 목적으로 산지전용 또는 산지일시사용을 하는 경우	제19조⑤제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대체산림자원조성비 감면	조건임	LOGICAL	대통령령으로 정하는 중요 산업시설을 설치하기 위하여 산지전용 또는 산지일시사용을 하는 경우	제19조⑤제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대체산림자원조성비 감면	조건임	LOGICAL	광물의 채굴 또는 그 밖에 대통령령으로 정하는 시설을 설치하거나 대통령령으로 정하는 용도로 사용하기 위하여 산지전용 또는 산지일시사용을 하는 경우	제19조⑤제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장등	심의·의결함	ACTION	중앙산지관리위원회	제19조⑥		대체산림자원조성비 감면(감면기간 연장 포함)의 타당성 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대체산림자원조성비 감면(감면기간 연장 포함)	절차를따름	ACTION	중앙산지관리위원회 심의	제19조⑥		감면의 타당성 등에 대하여 심의를 거쳐야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장등	조건임	LOGICAL	제19조⑤에 따른 대체산림자원조성비 감면	제19조⑥		감면하려는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	제19조 제5항에 따른 대체산림자원조성비의 감면 대상ㆍ비율 및 감면기간 등	제19조⑦		대체산림자원조성비 감면 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대체산림자원조성비	구성함	LOGICAL	산지전용 또는 산지일시사용되는 산지의 면적	제19조⑧		계산식: 면적 × 단위면적당 금액	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대체산림자원조성비	구성함	LOGICAL	부과시점의 단위면적당 금액	제19조⑧		계산식: 면적 × 단위면적당 금액	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장	정함	LOGICAL	단위면적당 금액	제19조⑧		결정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장	공시함	ACTION	단위면적당 금액	제19조⑧		고시함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장	권한을가짐	ACTION	산지별 또는 지역별로 단위면적당 금액을 달리 정함	제19조⑧		제4조에 따라 구분된 산지별 또는 지역별 기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	대체산림자원조성비의 납부 기한	제19조 제10항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	대체산림자원조성비의 단위면적당 금액의 세부 산정기준	제19조 제10항		「부동산 가격공시에 관한 법률」에 따른 해당 산지의 개별공시지가를 일부 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	대체산림자원조성비 납부대행기관의 지정 및 납부대행 수수료 등 필요한 사항	제19조제12항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장등	요구함	ACTION	대체산림자원조성비를 낸 자	제19조의2제1항		대체산림자원조성비의 전부 또는 일부를 되돌려줌|대통령령으로 정하는 바에 따름	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대체산림자원조성비를 낸 자	대상임	SCOPE	대체산림자원조성비의 환급	제19조의2제1항		다음 각 호의 어느 하나에 해당하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대체산림자원조성비의 환급	조건임	LOGICAL	제14조에 따른 산지전용허가를 받지 못한 경우	제19조의2제1항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대체산림자원조성비의 환급	조건임	LOGICAL	제15조의2제1항에 따른 산지일시사용허가를 받지 못한 경우	제19조의2제1항제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대체산림자원조성비의 환급	조건임	LOGICAL	제16조제2항에 따라 산지전용허가 또는 산지일시사용허가가 취소된 것으로 보게 되는 경우	제19조의2제1항제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대체산림자원조성비의 환급	조건임	LOGICAL	제15조의2제5항에 따른 산지일시사용기간 또는 제17조제1항 및 제2항에 따른 산지전용기간 이내에 목적사업을 완료하지 못하고 그 기간이 만료된 경우	제19조의2제1항제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대체산림자원조성비의 환급	조건임	LOGICAL	제20조제1항에 따라 산지전용허가 또는 산지일시사용허가가 취소된 경우	제19조의2제1항제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대체산림자원조성비의 환급	조건임	LOGICAL	다른 법률에 따라 제14조에 따른 산지전용허가, 제15조의2제1항에 따른 산지일시사용허가를 받지 아니한 것으로 보게 되는 경우	제19조의2제1항제6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대체산림자원조성비의 환급	조건임	LOGICAL	사업계획의 변경이나 그 밖에 대통령령으로 정하는 사유로 대체산림자원조성비의 부과 대상 산지의 면적이 감소된 경우	제19조의2제1항제7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대체산림자원조성비의 환급	조건임	LOGICAL	대체산림자원조성비를 낸 후 그 부과의 정정 등 대통령령으로 정하는 사유가 발생한 경우	제19조의2제1항제8호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+산림청장등	제한함	ACTION	대체산림자원조성비 환급액	제19조의2제1항 단서		형질이 변경된 면적의 비율에 따라 차감하여 환급 가능|제38조제1항에 따른 복구비를 예치하지 아니한 자의 경우 산지 복구 비용을 상계한 후 환급 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+산림청장등	취소함	ACTION	산지전용허가 또는 산지일시사용허가 등	제20조 ①		농림축산식품부령으로 정하는 바에 따라|제1호(거짓이나 그 밖의 부정한 방법으로 허가를 받거나 신고를 한 경우)의 경우 의무적 취소|제2호(허가의 목적 또는 조건 위반 또는 무단 사업계획/규모 변경)의 경우|제3호(대체산림자원조성비 미납 또는 복구비 미예치)의 경우|제4호(재해 방지 또는 복구 명령 불이행)의 경우|제5호(조치명령 위반)의 경우|제6호(허가자 요청 또는 신고자 철회)의 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산림청장등	요구함	ACTION	목적사업의 중지, 시설물의 철거, 산지로의 복구, 그 밖에 필요한 조치	제20조 ①		농림축산식품부령으로 정하는 바에 따라|제1호(거짓이나 그 밖의 부정한 방법으로 허가를 받거나 신고를 한 경우)의 경우 의무적 명령|제2호(허가의 목적 또는 조건 위반 또는 무단 사업계획/규모 변경)의 경우|제3호(대체산림자원조성비 미납 또는 복구비 미예치)의 경우|제4호(재해 방지 또는 복구 명령 불이행)의 경우|제5호(조치명령 위반)의 경우|제6호(허가자 요청 또는 신고자 철회)의 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+거짓이나 그 밖의 부정한 방법으로 허가를 받거나 신고를 한 경우	조건임	LOGICAL	산림청장등의 허가 취소 및 조치 명령	제20조 ① 제1호		의무적 취소 또는 중지 명령 대상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+허가의 목적 또는 조건을 위반하거나 허가 또는 신고 없이 사업계획이나 사업규모를 변경하는 경우	조건임	LOGICAL	산림청장등의 허가 취소 및 조치 명령	제20조 ① 제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대체산림자원조성비를 내지 아니하였거나 제38조에 따른 복구비를 예치하지 아니한 경우	조건임	LOGICAL	산림청장등의 허가 취소 및 조치 명령	제20조 ① 제3호		제37조제9항에 따른 줄어든 복구비 예치금을 다시 예치하지 아니한 경우 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+필요한 조치 명령에 따른 재해 방지 또는 복구를 위한 명령을 이행하지 아니한 경우	조건임	LOGICAL	산림청장등의 허가 취소 및 조치 명령	제20조 ① 제4호		제37조제7항 각 호의 어느 하나에 해당하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+허가를 받은 자가 목적사업의 중지 등의 조치명령을 위반한 경우	조건임	LOGICAL	산림청장등의 허가 취소 및 조치 명령	제20조 ① 제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+허가를 받은 자가 허가취소를 요청하거나 신고를 한 자가 신고를 철회하는 경우	조건임	LOGICAL	산림청장등의 허가 취소 및 조치 명령	제20조 ① 제6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제1항에 따라 승인을 받으려는 자 중 감면 시설 부지에서 비감면 또는 저감면 시설 부지로 용도를 변경하려는 자	제출함	ACTION	대체산림자원조성비	제21조제2항		감면 시설 부지에서 비감면 또는 저감면 시설 부지로 변경하는 경우|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대체산림자원조성비 납부 방법 및 절차	위임함	STRUCTURE	대통령령	제21조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령	정함	LOGICAL	제21조제1항에 따른 승인기준 등에 관한 사항	제21조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	우선함	LOGICAL	「국토의 계획 및 이용에 관한 법률」 제76조	제21조의2		불구하고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	건축물이나 그 밖의 시설의 용도ㆍ종류 및 규모 등의 제한 기준	제21조의2		대통령령으로 정하는 기간 동안|기준을 달리 정할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+건축물이나 그 밖의 시설의 용도ㆍ종류 및 규모 등의 제한 기준	조건임	LOGICAL	산지전용 또는 산지일시사용 목적사업에 사용되고 있거나 사용된 토지	제21조의2		제14조에 따른 산지전용허가|제15조의2제1항에 따른 산지일시사용허가|제15조에 따른 산지전용신고|제15조의2제4항에 따른 산지일시사용신고|다른 법률에 따라 해당 허가 또는 신고가 의제되는 행정처분 포함|대통령령으로 정하는 기간 동안	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산지	금지함	ACTION	임야 외의 지목으로의 변경	제21조의3			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령으로 정하는 경우	예외로함	LOGICAL	산지의 임야 외 지목변경 금지	제21조의3		「공간정보의 구축 및 관리 등에 관한 법률」 제86조에 따른 도시개발사업 등의 원활한 추진을 위하여 사업시행자가 토지의 합병을 신청하는 경우 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산지전용허가(제14조) 또는 산지전용신고(제15조)	조건임	LOGICAL	대통령령으로 정하는 경우의 지목변경 허용	제21조의3		다른 법률에 따라 산지전용허가나 산지전용신고가 의제되는 행정처분을 받은 경우를 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청	구성함	LOGICAL	중앙산지관리위원회	제22조 제1항		중앙산지관리위원회 설치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중앙산지관리위원회	심의·의결함	ACTION	산림청의 심의대상 사항	제22조 제1항 제1호		산지관리법 또는 다른 법률의 규정에 따라 중앙산지관리위원회의 심의대상에 해당하는 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중앙산지관리위원회	심의·의결함	ACTION	산림청장의 권한에 속하는 사항 중 그 소속기관의 장에게 위임된 사항이 중앙산지관리위원회의 심의대상에 해당하는 사항	제22조 제1항 제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+중앙산지관리위원회	심의·의결함	ACTION	산지의 보전 및 이용에 관한 사항 중 대통령령으로 정하는 사항	제22조 제1항 제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도	권한을가짐	ACTION	지방산지관리위원회	제22조②		지방산지관리위원회 설치 가능(임의적 권한)|산지의 이용 및 보전에 관련된 사항 심의 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+지방산지관리위원회	심의·의결함	ACTION	산지관리 관련 사항	제22조②		제1호: 산지관리법 또는 다른 법률의 규정에 따라 지방산지관리위원회의 심의대상에 해당하는 사항|제2호: 산지의 보전 및 이용과 관련된 사항 중 대통령령으로 정하는 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+중앙산지관리위원회	허용함	ACTION	분과위원회	제22조제3항		심의사항의 효율적 처리|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지방산지관리위원회	허용함	ACTION	분과위원회	제22조제3항		심의사항의 효율적 처리|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+분과위원회에서 심의하는 사항 중 중앙산지관리위원회 또는 지방산지관리위원회가 지정하는 사항	간주함	LOGICAL	해당 산지관리위원회의 심의	제22조제3항		분과위원회의 심의를 해당 산지관리위원회의 심의로 간주	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	산지관리위원회의 구성, 위원의 임면, 그 밖에 위원회의 운영에 필요한 사항	제22조④		"제1항에 따른 중앙산지관리위원회 및 제2항에 따른 지방산지관리회(이하 ""산지관리위원회""라 한다)의 구성, 위원의 임면, 그 밖에 위원회의 운영에 필요한 사항"	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산지관리위원회	허용함	ACTION	위원, 관계인 및 의견을 제출한 전문가에 대한 수당, 여비, 그 밖에 필요한 경비	제23조		예산의 범위에서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+공무원인 위원 또는 공무원인 관계인	예외로함	LOGICAL	산지관리위원회 출석 위원 등에 대한 수당, 여비, 그 밖에 필요한 경비 지급	제23조		그 소관 업무와 직접적으로 관련되어 출석한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+토석채취하려는 자	요구함	ACTION	시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장	제25조 ①		국유림이 아닌 산림의 산지|토석 채취(가공하거나 산지 이외로 반출하는 경우 포함)|대통령령으로 정하는 바에 따라 토석채취허가를 받아야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농림축산식품부령으로 정하는 경미한 사항의 변경	제외함	LOGICAL	토석채취허가	제25조 ①		시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장에게 신고하는 것으로 갈음할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+토석채취 면적이 10만제곱미터 이상인 경우	조건임	LOGICAL	시ㆍ도지사의 허가	제25조 ① 1호		토석채취 면적 10만제곱미터 이상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+토석채취 면적이 10만제곱미터 미만인 경우	조건임	LOGICAL	시장ㆍ군수ㆍ구청장의 허가	제25조 ① 2호		토석채취 면적 10만제곱미터 미만	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+토석채취허가를 받은 자 또는 토사채취신고를 한 자	요구함	ACTION	시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장	제25조④		제3항에 따른 채취기간 이내에 허가받은 토석이나 신고한 토사를 모두 채취하지 못하여 기간연장이 필요한 경우|농림축산식품부령으로 정하는 바에 따라|토석채취기간의 연장허가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+토석채취허가를 받은 자 또는 토사채취신고를 한 자	요구함	ACTION	시장ㆍ군수ㆍ구청장	제25조④		제3항에 따른 채취기간 이내에 허가받은 토석이나 신고한 토사를 모두 채취하지 못하여 기간연장이 필요한 경우|농림축산식품부령으로 정하는 바에 따라|토사채취기간의 변경신고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장	통보함	REPORT	신고인	제25조⑥		제5항에서 정한 기간 내|신고수리 여부|민원 처리 관련 법령에 따른 처리기간의 연장	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+신고수리 여부 또는 처리기간 연장 통지 미이행	간주함	LOGICAL	신고수리	제25조⑥		제5항에서 정한 기간 내에 통지하지 아니한 경우|해당 기간이 끝난 날의 다음 날	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+신고수리	조건임	LOGICAL	시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장의 통지 미이행	제25조⑥		제5항에서 정한 기간 내 통지 미이행 시|민원 처리 관련 법령에 따라 처리기간이 연장 또는 재연장된 경우에는 해당 처리기간을 말함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제25조의2에 따른 토석	허용함	ACTION	제25조제1항의 토석채취허가 및 제25조제2항의 토사채취신고	제25조의2		허가·신고 없이 채취 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 경우	조건임	LOGICAL	제25조의2에 따른 토석채취	제25조의2		허가를 받거나 신고하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제25조의2제1호가목에 따른 석재	제한함	ACTION	토목용 사용 또는 판매, 산지전용·일시사용지역 외 지역에서의 쇄골재용 가공	제25조의2		사용·판매·가공 목적을 한정함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제25조의2제1호가목의 토석	정의함	LOGICAL	산지전용허가·일시사용허가 또는 산지전용신고·일시사용신고를 한 자가 산지전용 또는 산지일시사용 과정에서 부수적으로 발생시킨 토석	제25조의2		산지전용 및 산지일시사용 부수 산물	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제25조의2제1호나목의 토석	정의함	LOGICAL	도로·철도·궤도·운하 또는 수로 설치를 위한 터널 또는 갱도 굴착 과정에서 부수적으로 발생시킨 토석	제25조의2		터널·갱도 굴착 부수 산물	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+토석채취제한지역의 지정절차	준용함	STRUCTURE	제9조제2항 및 제3항	제25조의3제2항		제1항제5호에 따른 토석채취제한지역 지정절차에 관한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토석채취제한지역	금지함	ACTION	토석채취	제25조의4			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+천재지변이나 그 밖에 이에 준하는 재해를 복구하기 위하여 토석채취가 필요한 경우	예외로함	LOGICAL	토석채취제한지역에서의 토석채취 금지	제25조의4		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+도로의 설치 등 대통령령으로 정하는 사업을 위하여 터널이나 갱도를 파 들어가는 과정에서 부수적으로 토석을 채취하여 그 사업에 사용하는 경우	허용함	ACTION	토석채취	제25조의4		대통령령으로 정하는 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+토석채취제한지역에서의 행위	금지함	ACTION	토석채취	제25조의4			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공용ㆍ공공용 사업을 위하여 필요한 경우 등 대통령령으로 정하는 경우	예외로함	LOGICAL	토석채취제한지역에서의 행위 금지	제25조의4		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공용ㆍ공공용 사업을 위하여 필요한 경우 등 대통령령으로 정하는 경우	허용함	ACTION	토석채취	제25조의4		제3호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공공시설 등의 관리자 또는 소유자의 동의를 받은 경우 등 대통령령으로 정하는 경우	허용함	ACTION	토석채취	제25조의4		대통령령으로 정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+공공시설 등의 관리자 또는 소유자의 동의를 받은 경우 등 대통령령으로 정하는 경우	예외로함	LOGICAL	토석채취제한지역에서의 토석채취 금지	제25조의4			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+제25조제2항에 따른 토사 채취	예외로함	LOGICAL	토석채취제한지역에서의 토석채취 금지	제25조의4		제25조제2항에 따라 토사를 채취하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장	권한을가짐	ACTION	토석채취제한지역	제25조의5 ①		지정의 해제|제25조의3제1항제5호에 따라 고시한 지역	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+지정사유의 소멸	조건임	LOGICAL	토석채취제한지역 지정의 해제	제25조의5 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제8조제1항에 따라 지역ㆍ지구 및 구역 등이 지정된 경우로서 해당 목적사업수행을 위하여 불가피한 경우	조건임	LOGICAL	토석채취제한지역 지정의 해제	제25조의5 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토석채취제한지역의 지정해제 절차	준용함	STRUCTURE	제9조제2항 및 제3항	제25조의5②		제1항에 따른 지정해제 절차	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토석채취허가를 받으려는 자	제출함	ACTION	시·도지사 또는 시장·군수·구청장	제26조 ①		채석 경제성에 관한 평가 결과|대통령령으로 정하는 전문조사기관으로부터 평가를 받을 것|석재만 해당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+토목용 석재를 채취하려는 경우 등 대통령령으로 정하는 경우	예외로함	LOGICAL	토석채취허가를 받으려는 자의 채석 경제성 평가 결과 제출 의무	제26조 ①		대통령령으로 정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령	정함	LOGICAL	제26조제1항에 따른 전문조사기관의 채석 경제성에 관한 평가의 방법, 기준 등	제26조②		전문조사기관의 채석 경제성 평가 방법 및 기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제25조제1항에 따른 토석채취허가를 받으려는 자 또는 제30조제1항에 따른 채석단지에서 채석신고를 하려는 자	요구함	ACTION	광업권자 또는 조광권자의 동의	제27조①		「광업법」 제3조제3호의2·제3호의3 및 제4호의 광구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전문조사기관의 조사결과 다음 각 호의 어느 하나에 해당하는 경우	제외함	LOGICAL	제25조제1항에 따른 토석채취허가를 받으려는 자 또는 제30조제1항에 따른 채석단지에서 채석신고를 하려는 자의 광업권자·조광권자 동의 의무	제27조①		대통령령으로 정하는 전문조사기관의 조사결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+토석을 채취하려는 구역의 광물이 광물로서의 품위기준을 충족하지 못하는 경우	조건임	LOGICAL	광업권자 또는 조광권자의 동의 제외	제27조①		제1호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+채굴작업과 토석채취 작업이 작업상 서로 지장이 없다고 인정되는 경우	조건임	LOGICAL	광업권자 또는 조광권자의 동의 제외	제27조①		제2호	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+채굴계획의 인가를 받은 채굴권자 또는 조광권자	절차를따름	ACTION	매매계약을 체결하거나 토석채취허가를 받는 절차	제27조②		광물을 채굴하기 위하여 채굴계획의 인가를 받은 경우|인가를 받은 광구에서 광물이 포함되어 있는 토석을 광업 외의 용도로 사용하거나 판매하기 위하여 채취하려는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+채굴계획의 인가를 받은 채굴권자 또는 조광권자	체결함	ACTION	산림청장	제27조②제1호		국유림의 산지인 경우|토석 매매계약을 체결해야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+채굴계획의 인가를 받은 채굴권자 또는 조광권자	제출함	ACTION	토석채취허가	제27조②제2호		제1호 외의 산지인 경우|제25조제1항에 따른 토석채취허가를 받아야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대리석용 석회석을 건축용 또는 공예용으로 채취하는 경우	예외로함	LOGICAL	제27조②에 따른 매매계약 체결 및 토석채취허가 의무	제27조②		광물 중 대리석용 석회석에 한함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장	요구함	ACTION	토석채취허가	제28조①		제25조제1항에 따른 토석채취허가 시|신청내용이 다음 각 호의 기준에 맞는 경우에만 허가	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토석채취허가	조건임	LOGICAL	제25조의4에 따른 토석채취제한지역에서의 행위제한 사항	제28조①		토사채취의 경우 제1호, 제2호, 제6호 및 제7호만 해당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토석채취허가	조건임	LOGICAL	산지의 형태, 임목의 구성, 토석채취면적 및 토석채취방법 등에 관한 대통령령 기준	제28조①		토사채취의 경우 제1호, 제2호, 제6호 및 제7호만 해당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토석채취허가	조건임	LOGICAL	제26조제1항에 따른 전문조사기관의 평가결과(채석의 경제성 인정)	제28조①		토사채취의 경우 제1호, 제2호, 제6호 및 제7호만 해당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토석채취허가	조건임	LOGICAL	재해 방지 시설 설치 등 대통령령으로 정하는 기준	제28조①		생활환경 등에 영향을 받을 수 있는 지역으로서 대통령령으로 정하는 지역인 경우|토사채취의 경우 제1호, 제2호, 제6호 및 제7호만 해당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토석채취허가	조건임	LOGICAL	토석채취에 필요한 장비 등에 관한 대통령령 기준	제28조①		제3항제1호 또는 제2호에 따라 자연석을 채취하려는 자는 제외|토사채취의 경우 제1호, 제2호, 제6호 및 제7호만 해당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토석채취허가	조건임	LOGICAL	토석채취허가를 받으려는 구역 외의 토석 반입 금지	제28조①		토석채취완료지 복구를 위한 토석 또는 제25조의2제1호에 해당하는 토석을 대통령령으로 정하는 거리 이내 및 규모 이하로 반입하는 경우는 예외|토사채취의 경우 제1호, 제2호, 제6호 및 제7호만 해당	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장	제외함	LOGICAL	제28조제1항 각 호의 기준	제28조제2항		대통령령으로 정하는 바에 따라|재량적 적용 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+천재지변이나 그 밖에 이에 준하는 재해를 복구하기 위하여 토석채취가 필요한 경우	제외함	LOGICAL	제28조제1항 각 호의 기준	제28조제2항제1호		재해 복구 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+도로 등 대통령령으로 정하는 사업을 위하여 터널이나 갱도를 파 들어가는 과정에서 부수적으로 토석을 채취하여 그 사업에 사용하는 경우	제외함	LOGICAL	제28조제1항 각 호의 기준	제28조제2항제2호		부수적 토석 채취	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+공용ㆍ공공용 사업을 위하여 필요한 경우 등 대통령령으로 정하는 경우	제외함	LOGICAL	제28조제1항 각 호의 기준	제28조제2항제3호		공용·공공용 사업 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장	권한을가짐	ACTION	토석채취허가ㆍ변경허가에 대한 조건 부과	제28조④		재해방지|산지경관 보전|재해방지시설의 설치 등 필요한 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장	요구함	ACTION	재해방지시설의 설치 등 필요한 조건	제28조④		재해방지|산지경관 보전|토석채취허가 또는 변경허가 시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+채석단지의 지정(대통령령으로 정하는 면적 이상에 대한 변경지정을 포함한다)을 신청하려는 자	제출함	ACTION	산림청장 또는 시ㆍ도지사	제29조 ②		제26조에 따른 채석 경제성에 관한 평가 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령	정함	LOGICAL	제29조제1항에 따른 채석단지의 세부지정기준	제29조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장 또는 시ㆍ도지사	요구함	ACTION	재해방지시설의 설치 등 필요한 조건	제29조④		채석단지를 지정하거나 변경지정하는 경우|제1항에 따른 신청에 의하여|재해방지 목적|산지경관 보전 목적	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산림청장 또는 시ㆍ도지사	제한함	ACTION	채석단지의 지정	제29조⑤		채석단지의 전부 또는 일부에 대하여 그 지정을 해제할 수 있음|제2호(채석 완료 또는 석재 품질·매장량 부족), 제4호(채석신고자의 조건 미이행)의 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장 또는 시ㆍ도지사	시정함	ACTION	채석단지의 지정	제29조⑤		제1호(거짓이나 부정한 방법으로 지정) 및 제3호(주변산림과 주민생활 보호를 위해 해제가 불가피한 경우)의 경우 반드시 해제하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+거짓이나 그 밖의 부정한 방법으로 지정을 받은 경우	조건임	LOGICAL	채석단지 지정 해제	제29조⑤		반드시 해제하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+주변산림과 주민생활을 보호하기 위하여 해제가 불가피하다고 인정되는 경우	조건임	LOGICAL	채석단지 지정 해제	제29조⑤		반드시 해제하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+채석이 완료되었거나 석재의 품질ㆍ매장량으로 보아 채석단지로 계속 둘 필요가 없다고 인정되는 경우	조건임	LOGICAL	채석단지 지정 해제	제29조⑤		해제할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제30조제1항에 따라 채석신고를 한 자가 제29조제4항에 따른 조건을 이행하지 아니한 경우	조건임	LOGICAL	채석단지 지정 해제	제29조⑤		해제할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장 또는 시ㆍ도지사	공고함	ACTION	채석단지의 지정 또는 해제 사항	제29조제6항		농림축산식품부령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+채석신고를 하려는 자	준수함	ACTION	석재의 채취에 필요한 장비 등	제30조⑤		대통령령으로 정하는 기준에 맞게	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+석재의 채취에 필요한 장비 등	제외함	LOGICAL	제28조제3항제4호에 따라 자연석을 채취하려는 자	제30조⑤		장비 구비 의무 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장 또는 시장ㆍ군수ㆍ구청장	통보함	REPORT	신고인	제30조 제7항		제6항에서 정한 기간 내|신고수리 여부 또는 민원 처리 관련 법령에 따른 처리기간의 연장	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+신고수리 간주	조건임	LOGICAL	산림청장 또는 시장ㆍ군수ㆍ구청장이 제6항에서 정한 기간 내에 신고수리 여부 또는 처리기간의 연장을 신고인에게 통지하지 아니함	제30조 제7항		통지하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+신고수리 간주	정함	LOGICAL	채석신고	제30조 제7항		해당 기간(또는 연장된 처리기간)이 끝난 날의 다음 날에 신고를 수리한 것으로 봄	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+대통령령	정함	LOGICAL	제31조제1항에 따른 허가의 취소, 토석채취 또는 채석의 중지, 그 밖에 필요한 조치의 세부기준	제31조②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장	허용함	ACTION	국유림의 산지에 있는 토석의 매각	제35조 ①		직권으로|신청을 받아	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장	허용함	ACTION	국유림의 산지에 있는 토석의 무상양여	제35조 ①		신청을 받아|다음 각 호의 어느 하나에 해당하는 경우로 한정	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국유림의 산지에 있는 토석의 무상양여	조건임	LOGICAL	천재지변이나 그 밖의 재해가 있는 경우에 그 재해를 복구하기 위하여 필요한 경우	제35조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국유림의 산지에 있는 토석의 무상양여	조건임	LOGICAL	관계 행정기관의 장의 요청이 있고 그 요청이 타당하다고 산림청장이 인정하는 경우	제35조 ① 2호		관계 행정기관의 장의 요청 필요|산림청장의 타당성 인정 필요	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국유림의 산지에 있는 토석의 무상양여	조건임	LOGICAL	「도로법」, 「철도의 건설 및 철도시설 유지관리에 관한 법률」 또는 「전원개발촉진법」에 따른 도로 또는 철도 설치·개량 또는 전원개발사업 과정에서 부수적으로 채취한 토석을 공사용으로 사용하려는 경우	제35조 ① 2호 가목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국유림의 산지에 있는 토석의 무상양여	조건임	LOGICAL	광산개발에 따른 광해를 예방하거나 복구하기 위하여 광물의 생산과정에서 채취한 토석을 직접 사용하려는 경우	제35조 ① 2호 나목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국유림의 산지에 있는 토석의 무상양여	조건임	LOGICAL	국가, 지방자치단체 또는 정부투자기관 등이 공용·공공용 사업을 시행하는 과정에서 채취한 토석을 그 사업용으로 사용하려는 경우	제35조 ① 2호 다목			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국유림의 산지에 있는 토석의 매입을 신청하거나 무상양여를 받으려는 자	제출함	ACTION	산림청장	제35조 ③		제26조에 따른 채석 경제성에 관한 평가 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+국유림의 산지에 있는 토석의 매입을 신청하거나 무상양여를 받으려는 자	절차를따름	ACTION	제26조에 따른 채석 경제성에 관한 평가	제35조 ③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+채굴계획의 인가를 받은 자	허용함	ACTION	토석의 사용 및 판매	제35조 ④		「광업법」에 따른 채굴계획의 인가|국유림의 산지에서 채굴한 광물의 분쇄·제련과정에서 부수적으로 발생한 토석|산림청장으로부터 토석을 매입하거나 무상양여를 받지 아니함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+채굴계획의 인가를 받은 자	제외함	LOGICAL	산림청장의 토석 매입 또는 무상양여 절차	제35조 ④		「광업법」에 따른 채굴계획의 인가|국유림의 산지에서 채굴한 광물의 분쇄·제련과정에서 부수적으로 발생한 토석	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국유림의 산지 내 토석 매각	준용함	STRUCTURE	제28조제1항 및 제2항	제35조제5항		매각기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국유림의 산지 내 자연석 채취	준용함	STRUCTURE	제28조제3항	제35조제5항		자연석 채취 기준	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부령	정함	LOGICAL	토석의 매각 또는 무상양여의 기간, 매입하거나 무상양여받은 토석의 반출, 매각계약의 방법, 매각대금의 결정, 매각대금의 납부기간	제35조 제6항		제1항에 따른 토석의 매각 또는 무상양여 관련 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장	취소함	ACTION	무상양여	제36조제1항		다음 각 호의 어느 하나에 해당하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장	요구함	ACTION	토석채취의 중지, 시설물의 철거, 산지로의 복구, 그 밖에 필요한 조치	제36조제1항		명할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+매각계약 해제 또는 무상양여 취소	조건임	LOGICAL	토석을 매입한 자의 장비 등이 제35조제5항에 따라 준용되는 제28조제1항제5호 본문에 따른 기준을 충족하지 못하게 된 경우	제36조제1항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+매각계약 해제 또는 무상양여 취소	조건임	LOGICAL	토석을 매입하거나 무상양여를 받은 자(사용인과 고용인 포함)가 그 토석 외의 토석을 채취한 경우	제36조제1항제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+매각계약 해제 또는 무상양여 취소	조건임	LOGICAL	토석을 매입한 자가 지정된 기간 이내에 그 대금을 내지 아니한 경우	제36조제1항제3호		지정된 기간 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+매각계약 해제 또는 무상양여 취소	조건임	LOGICAL	제37조제7항 각 호의 어느 하나에 해당하는 필요한 조치 명령을 이행하지 아니한 경우	제36조제1항제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+매각계약 해제 또는 무상양여 취소	조건임	LOGICAL	제38조에 따른 복구비를 예치하지 아니한 경우(제37조제9항에 따른 줄어든 복구비 예치금을 다시 예치하지 아니한 경우 포함)	제36조제1항제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+매각계약 해제 또는 무상양여 취소	조건임	LOGICAL	거짓이나 그 밖의 부정한 방법으로 토석을 매입하거나 무상양여를 받은 경우	제36조제1항제6호		반드시 해제 또는 취소하여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+매각계약 해제 또는 무상양여 취소	조건임	LOGICAL	정당한 사유 없이 토석을 매입하거나 무상양여를 받은 날부터 6개월 이내에 토석채취를 시작하지 아니하거나 1년 이상 중단한 경우	제36조제1항제7호		매입/양여 받은 날부터 6개월 이내 미시작|1년 이상 중단	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+매각계약 해제 또는 무상양여 취소	조건임	LOGICAL	그 밖에 매각조건 또는 무상양여조건을 위반한 경우	제36조제1항제8호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+한국산림토석협회	정의함	LOGICAL	법인	제36조의2②			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한국산림토석협회	구성함	LOGICAL	토석채취ㆍ복구에 관한 정책ㆍ제도ㆍ법령ㆍ기술 등의 조사ㆍ연구, 교육ㆍ홍보 및 국제협력	제36조의2③		제1호 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+한국산림토석협회	구성함	LOGICAL	토석채취지ㆍ복구지에 대한 평가 및 사후관리 지원	제36조의2③		제2호 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+한국산림토석협회	구성함	LOGICAL	회원의 이익을 위하여 실시하는 토석 구매ㆍ판매 등 공동사업과 경영지도	제36조의2③		제3호 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+한국산림토석협회	수행함	ACTION	산림청장 또는 지방자치단체의 장이 위탁한 사업	제36조의2③		제4호 사업|위탁 사업	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+한국산림토석협회	구성함	LOGICAL	협회의 설립목적을 달성하기 위하여 정관으로 정하는 사업	제36조의2③		제5호 사업|정관에 근거	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+한국산림토석협회 사업 경비	구성함	LOGICAL	출자금, 사업수입금 등	제36조의2제4항		충당함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+국가 또는 지방자치단체	허용함	ACTION	한국산림토석협회 소요경비 지원	제36조의2제4항		일부|예산의 범위에서|지원할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대통령령	위임함	STRUCTURE	한국산림토석협회의 조직ㆍ운영 등에 필요한 사항	제36조의2제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+한국산림토석협회	준용함	STRUCTURE	「민법」 중 사단법인에 관한 규정	제36조의2제6항		산지관리법에 규정되지 아니한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제1항제1호 및 제3호에 해당하는 허가를 받은 자	제출함	REPORT	산림청장등	제37조제2항		재생에너지 설비, 수소에너지 설비 또는 연료전지등 설치 목적|대통령령으로 정하는 점검기관에 의뢰하여 조사·점검·검사 등을 정기적으로 실시|대통령령으로 정하는 조사절차 및 방법에 따름|조사·점검·검사 결과	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+제1항제1호 및 제3호에 해당하는 허가를 받은 자	준수함	ACTION	대통령령으로 정하는 조사절차 및 방법	제37조제2항		재생에너지 설비, 수소에너지 설비 또는 연료전지등 설치 목적|대통령령으로 정하는 점검기관에 의뢰하여 조사·점검·검사 등을 정기적으로 실시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+산림청장등	요구함	ACTION	관계 행정기관의 장	제37조제2항		재생에너지 설비, 수소에너지 설비 또는 연료전지등의 설치를 위하여|조사·점검·검사 등에 필요한 자료의 제출 또는 협조 요청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+관계 행정기관의 장	준수함	ACTION	산림청장등의 자료 제출 또는 협조 요청	제37조제2항		특별한 사유가 없으면 요청에 따라야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대통령령	정함	LOGICAL	제37조제3항에 따른 산지태양광발전설비 관리계획의 수립 및 시행에 필요한 사항	제37조④		제37조제3항 참조	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+산림청장	보고함	REPORT	국회 소관 상임위원회	제37조⑤		제3항에 따라 수립된 산지태양광발전설비 관리계획의 내용 및 시행결과|매년	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장등	허용함	ACTION	산지전문기관	제37조제6항		제1항에 따른 조사ㆍ점검ㆍ검사 등에 관한 업무의 일부|대통령령으로 정하는	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산림청장등	권한을가짐	ACTION	대행자 지정 및 복구비 충당	제37조제8항제1호		제7항에 따른 조치 명령을 받은 자가 이를 이행하지 아니한 경우|토사유출 방지, 산사태 또는 인근 지역의 피해 등 재해의 방지나 산지경관 유지 또는 복구에 필요한 조치|제38조제1항 본문에 따라 복구비를 예치한 자	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+산림청장등	권한을가짐	ACTION	행정대집행	제37조제8항제2호		제7항에 따른 조치 명령을 받은 자가 이를 이행하지 아니한 경우|토사유출 방지, 산사태 또는 인근 지역의 피해 등 재해의 방지나 산지경관 유지 또는 복구에 필요한 조치|제38조제1항 단서에 해당하는 자|「행정대집행법」에 따른 대집행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+산림청장등	허용함	ACTION	복구비의 분할 예치	제38조④		산지전용 기간 및 면적 등을 고려|대통령령으로 정하는 바에 따라|분할하여 예치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복구비의 분할 예치	조건임	LOGICAL	산지전용, 산지일시사용 또는 토석채취의 기간 및 면적 등	제38조④		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농림축산식품부령	정함	LOGICAL	복구비의 산정기준, 산정방법, 예치 시기 및 절차	제38조제5항		산지관리법 제38조에 따른 복구비 관련 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장등	허용함	ACTION	복구의무의 전부 또는 일부 면제	제39조제3항		제1항 또는 제2항에 따라 복구하여야 하는 산지(복구대상산지)가 다음 각 호의 어느 하나에 해당하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복구의무의 전부 또는 일부 면제	대상임	SCOPE	제37조제1항 각 호의 어느 하나에 해당하는 허가 등의 처분을 받거나 신고 등을 한 자	제39조제3항		복구대상산지에 대하여 새로 제37조제1항 각 호의 어느 하나에 해당하는 허가 등의 처분을 받거나 신고 등을 한 자가 있는 경우에는 종전에 허가 등의 처분을 받거나 신고 등을 한 자를 말함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복구의무의 전부 또는 일부 면제	조건임	LOGICAL	복구대상산지에 대하여 제42조제1항에 따른 복구준공검사 전에 새로 제37조제1항 각 호의 어느 하나에 해당하는 허가 등의 처분을 받거나 신고 등을 하려는 자가 복구비를 예치한 경우	제39조제3항제1호		제38조제1항 단서에 따라 복구비를 예치하지 아니하는 경우를 포함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복구의무의 전부 또는 일부 면제	조건임	LOGICAL	그 밖에 복구할 토지가 없는 경우 등 대통령령으로 정하는 경우	제39조제3항제2호		복구할 토지가 없는 경우 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농림축산식품부령	정함	LOGICAL	제39조제1항에 따른 산지복구의 범위	제39조제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농림축산식품부령	정함	LOGICAL	제39조제3항에 따른 복구의무면제의 신청절차	제39조제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지전용허가·산지일시사용허가 신청자 또는 산지전용신고·산지일시사용신고인	제출함	ACTION	산림청장등	제40조②		해당 허가를 신청하거나 신고를 할 때|복구설계서	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산림청장등의 산지전용허가·산지일시사용허가 또는 산지전용신고·산지일시사용신고 수리	간주함	LOGICAL	복구설계서의 승인	제40조②		제1항에 따라 승인을 받은 것으로 봄	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+농림축산식품부령	정함	LOGICAL	복구설계서의 작성기준, 승인신청 절차, 승인기준 등에 관한 사항	제40조제4항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+복구의무자(제41조에 따른 대행자 또는 대집행을 하는 자 포함)	준수함	ACTION	산지복구공사 감리	제40조의2 ①		대통령령으로 정하는 면적 이상의 산지를 복구하는 공사	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산림분야의 기술사사무소(「기술사법」에 따른)	구성함	LOGICAL	산지복구공사 감리 대상자	제40조의2 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산림전문분야 엔지니어링사업자(「엔지니어링산업 진흥법」에 따른)	구성함	LOGICAL	산지복구공사 감리 대상자	제40조의2 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지복구공사의 감리를 할 수 있는 자(「산림조합법」 또는 「건설기술 진흥법」에 따른)	구성함	LOGICAL	산지복구공사 감리 대상자	제40조의2 ① 3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+다른 법률에 따른 산지복구공사 감리	예외로함	LOGICAL	복구의무자의 산지복구공사 감리 의무	제40조의2 ① 단서			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복구의무자	요구함	ACTION	위반사항 시정	제40조의2③		제2항에 따른 시정통지를 받으면|즉시	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복구의무자	절차를따름	ACTION	감리자의 확인	제40조의2③		위반사항을 시정한 후	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복구의무자	요구함	ACTION	공사 중지	제40조의2④		제2항에 따른 감리자의 시정통지에 이의가 있는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+복구의무자	제출함	ACTION	산림청장등	제40조의2④		제2항에 따른 감리자의 시정통지에 이의가 있는 경우|이의신청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+감리자의 시정통지	조건임	LOGICAL	복구의무자의 공사 중지 및 이의신청	제40조의2④		제2항에 따른 시정통지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+농림축산식품부령	정함	LOGICAL	산지복구공사의 감리 기준과 절차, 감리자의 선정기준 및 감리자에 대한 관리ㆍ감독, 그 밖에 필요한 사항	제40조의2제5항		산지복구공사 감리 관련 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+복구의무자	위반함	SANCTION	제40조제1항에 따른 복구설계서 제출 의무	제41조		제40조제1항에 따른 기간까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+복구의무자	위반함	SANCTION	승인받은 복구설계서의 복구기간 내 복구 완료 의무	제41조		제40조제1항 또는 제2항에 따라 승인받은 복구설계서의 복구기간 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장등	요구함	ACTION	복구설계서 제출 및 복구 완료	제41조		복구의무자가 의무를 이행하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장등	권한을가짐	ACTION	복구의 대집행 조치	제41조		복구의무자가 제40조제1항에 따른 기간까지 복구설계서를 제출하지 아니한 경우|복구의무자가 승인받은 복구설계서의 복구기간 이내에 복구를 완료하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장등	권한을가짐	ACTION	제38조제1항 단서에 해당하는 자에 대한 대집행	제41조		「행정대집행법」에 따른 대집행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장등	점검함	ACTION	복구완료	제42조 ①		복구준공검사|복구의무자가 복구를 완료한 경우|제41조에 따른 대행 또는 대집행에 의하여 복구가 완료된 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+농림축산식품부령	정함	LOGICAL	제42조제1항에 따른 복구준공검사의 신청절차 등	제42조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부령	정함	LOGICAL	제42조제2항에 따른 하자보수보증금의 금액, 예치방법, 예치기간 등	제42조제3항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제43조제1항에 따라 예치된 복구비	구성함	LOGICAL	제43조제2항에 따른 반환 대상 복구비	제43조제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+산림청장등	요구함	ACTION	제43조제1항에 따라 예치된 복구비	제43조제2항		공제 후 반환	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+제41조제1호 또는 제44조제2항 후단에 따른 대행 비용이나 대집행 비용	조건임	LOGICAL	산림청장등의 복구비 공제 후 반환 의무	제43조제2항		예치된 복구비에서 충당한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+복구비의 반환에 필요한 사항	정함	LOGICAL	농림축산식품부령	제43조제3항		제1항 및 제2항에 따른 복구비의 반환 관련	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제44조제1항에 따른 복구	준용함	STRUCTURE	제38조	제44조제3항		복구비의 예치	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제44조제1항에 따른 복구	준용함	STRUCTURE	제39조제3항 및 제5항	제44조제3항		복구의무의 면제 및 면제신청	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제44조제1항에 따른 복구	준용함	STRUCTURE	제39조제4항	제44조제3항		복구 방식	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제44조제1항에 따른 복구	준용함	STRUCTURE	제40조	제44조제3항		복구설계서의 승인 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제44조제1항에 따른 복구	준용함	STRUCTURE	제40조의2	제44조제3항		복구공사의 감리	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제44조제1항에 따른 복구	준용함	STRUCTURE	제42조	제44조제3항		복구공사의 준공검사|하자보수보증금의 예치 및 면제	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산림청장등	요구함	ACTION	산지전용허가·산지일시사용허가를 받았거나 산지전용신고·산지일시사용신고를 한 자, 토석채취허가를 받았거나 토석채취신고 또는 채석신고를 한 자	제44조의2①		업무에 관한 사항 보고 요구|관련 자료의 제출 요구|현지조사 요구|조사 목적: 산지가 불법으로 전용되었는지 여부|조사 목적: 제20조제1항 각 호의 어느 하나에 따른 허가취소 등의 사유 해당 여부|조사 목적: 제31조제1항 각 호의 어느 하나에 따른 허가취소 등의 사유 해당 여부	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+관계 공무원	권한을가짐	ACTION	허가를 받았거나 신고를 한 자의 사업장, 해당 산지, 그 밖의 필요한 장소	제44조의2①		출입|장부·서류나 그 밖의 물건을 검사|관계인에게 질문	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+산림청장등	권한을가짐	ACTION	제20조, 제31조 및 제44조 등의 필요한 조치	제44조의2제3항		제1항ㆍ제2항에 따른 조사 결과에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제44조의2 제1항 및 제2항에 따라 출입·점검·조사를 하는 자	준수함	ACTION	권한을 표시하는 증표	제44조의2 ④		증표를 지니고 관계인에게 내보여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제44조의2 제1항 및 제2항에 따라 출입·점검·조사를 하는 자	공시함	ACTION	권한을 표시하는 증표	제44조의2 ④		관계인에게 내보여야 함	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+산림청장	권한을가짐	ACTION	산지복구전문기관 또는 단체	제45조 ①		산지의 효율적인 복구를 위하여|지정하여 육성할 수 있음	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지복구전문기관 또는 단체	구성함	LOGICAL	형질변경된 산지의 복구 설계ㆍ감리 업무 수행자	제45조 ① 1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지복구전문기관 또는 단체	구성함	LOGICAL	형질변경된 산지의 자연생태계 복원 및 자연친화적인 복구 방법의 조사ㆍ연구 및 개발 업무 수행자	제45조 ① 2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지복구전문기관 또는 단체	구성함	LOGICAL	형질변경된 산지의 복구 업무 수행자	제45조 ① 3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지복구전문기관 또는 단체	구성함	LOGICAL	그 밖에 형질변경된 산지의 복구에 관하여 산림청장이 정하는 업무 수행자	제45조 ① 4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+복구전문기관	구성함	LOGICAL	산림조합중앙회	제45조제2항		「산림조합법」에 따른 산림조합중앙회	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+복구전문기관	구성함	LOGICAL	대통령령으로 정하는 요건ㆍ절차에 따라 지정된 법인	제45조제2항		대통령령으로 정하는 요건 및 절차 충족 필요	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+「상법」에 따른 법인	제외함	LOGICAL	복구전문기관	제45조제2항		복구전문기관 지정 대상에서 제외	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+산림청장	허용함	ACTION	복구전문기관의 업무수행을 위한 자금	제45조제3항		자금의 전부 또는 일부 지원 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+한국산지보전협회	정의함	LOGICAL	법인	제46조 제2항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한국산지보전협회	수행함	ACTION	산지의 보전 및 산림자원육성을 위한 정책ㆍ제도의 조사ㆍ연구	제46조제3항제1호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한국산지보전협회	수행함	ACTION	제44조의2제1항에 따른 조사, 산지전용ㆍ토석채취 허가를 받거나 신고한 산지에 대한 사후관리 지원	제46조제3항제2호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한국산지보전협회	수행함	ACTION	산지의 보전 및 산림자원육성에 관한 교육ㆍ홍보	제46조제3항제3호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한국산지보전협회	수행함	ACTION	산지 개발ㆍ복구 등에 관한 자문	제46조제3항제4호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한국산지보전협회	수행함	ACTION	산지의 훼손에 대한 감시활동	제46조제3항제5호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한국산지보전협회	수행함	ACTION	국내외 산지보전 관련 단체와의 교류 및 협력	제46조제3항제6호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한국산지보전협회	수행함	ACTION	산림청장 또는 지방자치단체의 장이 위탁하는 사업	제46조제3항제7호			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한국산지보전협회	수행함	ACTION	정관으로 정하는 사업	제46조제3항제8호		협회의 설립목적 달성	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+농림축산식품부령	정함	LOGICAL	한국산지보전협회의 사업ㆍ조직ㆍ운영 등에 필요한 사항	제46조제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한국산지보전협회	준용함	STRUCTURE	「민법」 중 사단법인에 관한 규정	제46조제6항		산지관리법에 규정되지 아니한 사항	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+현장관리업무담당자	금지함	ACTION	둘 이상의 토석채취사업장의 업무	제46조의3②		겸직 금지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령으로 정하는 경우	예외로함	LOGICAL	현장관리업무담당자의 둘 이상의 토석채취사업장 업무 겸직 금지	제46조의3②		동일한 사업자가 연접하여 토석채취허가를 받는 등	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	현장관리업무담당자의 업무 지정기준	제46조의3④		제1항에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	현장관리업무담당자의 지정 및 변경 신고기한	제46조의3④		제1항에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	현장관리업무담당자의 신고방법	제46조의3④		제1항에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	현장관리업무담당자 교육의 기간·내용·비용	제46조의3④		제3항에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	교육에 필요한 기타 사항	제46조의3④		제3항에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+타인의 토지에 출입하려는 사람 또는 타인의 토지를 일시 사용·장애물을 제거·변경하려는 사람	통보함	REPORT	토지의 소유자·점유자 또는 관리인	제47조②		출입·사용·제거 또는 변경하려는 날의 3일 전까지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제47조제1항에 따라 조사를 하는 사람	준수함	ACTION	증표를 지니고 관계인에게 보여줄 의무	제47조④		권한을 표시하는 증표	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+농림축산식품부령	정함	LOGICAL	제47조제4항에 따른 증표에 관한 사항	제47조제5항			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장등	요구함	ACTION	손실을 입은 자	제48조제2항		제1항에 따른 손실보상에 관한 협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+손실을 입은 자	요구함	ACTION	산림청장등	제48조제2항		제1항에 따른 손실보상에 관한 협의	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+산림청장등	절차를따름	ACTION	청문	제49조		제20조에 따른 산지전용허가 취소|제20조에 따른 산지일시사용허가 취소|제20조에 따른 목적사업의 중지 명령	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+산지전용허가 취소	조건임	LOGICAL	청문	제49조		제20조에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+산지일시사용허가 취소	조건임	LOGICAL	청문	제49조		제20조에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+목적사업의 중지 명령	조건임	LOGICAL	청문	제49조		제20조에 따른	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+산림청장등	절차를따름	ACTION	채석단지의 지정 해제 처분	제49조		제29조제5항에 따라 채석단지의 지정을 해제하려는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+청문	조건임	LOGICAL	토석채취허가 취소 또는 토석채취·채석의 중지 명령	제49조		제31조제1항에 따른 처분	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제14조에 따른 산지전용허가를 신청하는 자	요구함	ACTION	수수료	제50조		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가나 지방자치단체가 공용ㆍ공공용 시설을 설치하는 경우 등 대통령령으로 정하는 경우	제외함	LOGICAL	제14조에 따른 산지전용허가를 신청하는 자의 수수료 납부 의무	제50조		대통령령으로 정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제15조에 따른 산지전용신고를 하는 자	요구함	ACTION	수수료	제50조		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+국가나 지방자치단체가 공용ㆍ공공용 시설을 설치하는 경우 등 대통령령으로 정하는 경우	제외함	LOGICAL	제50조 수수료 납부 의무	제50조		대통령령으로 정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제15조의2에 따른 산지일시사용허가 신청자 또는 산지일시사용신고인	요구함	ACTION	수수료	제50조		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가 또는 지방자치단체가 공용ㆍ공공용 시설을 설치하는 경우 등 대통령령으로 정하는 경우	제외함	LOGICAL	제50조에 따른 수수료 납부 의무	제50조		대통령령으로 정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+토석채취허가 신청자 또는 토사채취신고인	요구함	ACTION	수수료	제50조		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+토석채취허가 신청자 또는 토사채취신고인	준수함	ACTION	제25조제1항에 따른 토석채취허가 신청 또는 제25조제2항에 따른 토사채취신고	제50조			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+국가 또는 지방자치단체가 공용ㆍ공공용 시설을 설치하는 경우 등 대통령령으로 정하는 경우	예외로함	LOGICAL	수수료 납부 의무	제50조		공용ㆍ공공용 시설을 설치하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제29조제2항에 따른 채석단지의 지정을 신청하는 자	요구함	ACTION	수수료	제50조		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제40조에 따른 복구설계서의 승인을 받으려는 자	요구함	ACTION	수수료	제50조		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+국가나 지방자치단체가 공용ㆍ공공용 시설을 설치하는 경우 등 대통령령으로 정하는 경우	제외함	LOGICAL	수수료 납부 의무	제50조		대통령령으로 정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제42조에 따른 복구준공검사를 신청하는 자	제출함	ACTION	수수료	제50조		대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+국가나 지방자치단체가 공용ㆍ공공용 시설을 설치하는 경우 등 대통령령으로 정하는 경우	제외함	LOGICAL	제42조에 따른 복구준공검사를 신청하는 자의 수수료 납부 의무	제50조		대통령령으로 정하는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+제51조 제1항 각 호에 해당하는 자	위반함	SANCTION	변경신고 등	제51조 제2항		사유발생일부터 60일 이내	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+변경신고 미이행	간주함	LOGICAL	허가 등의 취소 또는 철회	제51조 제2항		제51조 제1항 각 호에 해당하는 자가 사유발생일부터 60일 이내에 변경신고 등을 하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산지의 소유자, 정당한 권원에 의하여 산지를 사용ㆍ수익할 수 있는 자 및 산지의 소유자ㆍ점유자의 승계인	준수함	ACTION	제37조제7항에 따른 재해방지 조치 의무	제51조제3항제1호		제1항에 해당하지 아니하는 경우|제2항에 따라 허가 등이 취소 또는 철회된 것으로 보는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지의 소유자, 정당한 권원에 의하여 산지를 사용ㆍ수익할 수 있는 자 및 산지의 소유자ㆍ점유자의 승계인	준수함	ACTION	제39조에 따른 복구의무	제51조제3항제2호		제1항에 해당하지 아니하는 경우|제2항에 따라 허가 등이 취소 또는 철회된 것으로 보는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지의 소유자, 정당한 권원에 의하여 산지를 사용ㆍ수익할 수 있는 자 및 산지의 소유자ㆍ점유자의 승계인	제출함	ACTION	제40조에 따른 복구설계서	제51조제3항제3호		제1항에 해당하지 아니하는 경우|제2항에 따라 허가 등이 취소 또는 철회된 것으로 보는 경우|복구설계서의 제출 의무	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지의 소유자, 정당한 권원에 의하여 산지를 사용ㆍ수익할 수 있는 자 및 산지의 소유자ㆍ점유자의 승계인	준수함	ACTION	제40조의2에 따른 복구공사의 감리 선임	제51조제3항제4호		제1항에 해당하지 아니하는 경우|제2항에 따라 허가 등이 취소 또는 철회된 것으로 보는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산지의 소유자, 정당한 권원에 의하여 산지를 사용ㆍ수익할 수 있는 자 및 산지의 소유자ㆍ점유자의 승계인	준수함	ACTION	제44조에 따른 불법전용산지에 대한 복구의무	제51조제3항제5호		제1항에 해당하지 아니하는 경우|제2항에 따라 허가 등이 취소 또는 철회된 것으로 보는 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+산림청장	허용함	ACTION	산림조합중앙회, 산림조합 또는 협회	제52조②		산림조합법에 따른 산림조합중앙회, 산림조합 또는 협회|대통령령으로 정하는 바에 따라|산림의 사업 대행	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+제3조의4제3항에 따라 산지기본조사를 위탁받아 산지기본조사(제3조의4제1항제2호에 관한 조사에 한정한다)를 수행하는 협회 등 기관의 임직원	간주함	LOGICAL	공무원	제52조의2①제1호		「형법」 제129조부터 제132조까지의 규정에 따른 벌칙을 적용할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제3조의5제4항에 따라 산지관리정보체계의 구축ㆍ운영을 위탁받은 산지전문기관의 임직원	간주함	LOGICAL	공무원	제52조의2①제2호		「형법」 제129조부터 제132조까지의 규정에 따른 벌칙을 적용할 때	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+산지관리위원회 위원 중 공무원이 아닌 위원	간주함	LOGICAL	공무원	제52조의2제2항		「형법」이나 그 밖의 법률에 따른 벌칙을 적용할 때에 한하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제14조제1항 본문을 위반하여 산지전용허가를 받지 아니하고 산지전용을 한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제53조		보전산지 대상|징역형과 벌금형 병과 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+거짓이나 그 밖의 부정한 방법으로 산지전용허가를 받아 산지전용을 한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제53조		보전산지 대상|징역형과 벌금형 병과 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보전산지 외의 산지에 대하여 제14조제1항 본문을 위반하여 산지전용허가를 받지 아니하고 산지전용을 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제53조		보전산지 외의 산지 대상|징역형과 벌금형 병과 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보전산지 외의 산지에 대하여 거짓이나 그 밖의 부정한 방법으로 산지전용허가를 받아 산지전용을 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제53조		보전산지 외의 산지 대상|징역형과 벌금형 병과 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보전산지에 대하여 제15조의2제1항 본문을 위반하여 산지일시사용허가를 받지 아니하고 산지일시사용을 하거나 거짓이나 그 밖의 부정한 방법으로 산지일시사용허가를 받아 산지일시사용을 한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제53조		징역형과 벌금형 병과 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보전산지 외의 산지에 대하여 제15조의2제1항 본문을 위반하여 산지일시사용허가를 받지 아니하고 산지일시사용을 하거나 거짓이나 그 밖의 부정한 방법으로 산지일시사용허가를 받아 산지일시사용을 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제53조		징역형과 벌금형 병과 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보전산지에 대하여 제16조제1항제1호를 위반하여 산지전용 또는 산지일시사용의 목적사업을 시행하기 위하여 다른 법률에 따른 인가ㆍ허가ㆍ승인 등의 행정처분을 받지 아니하고 산지전용 또는 산지일시사용을 한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제53조		징역형과 벌금형 병과 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보전산지 외의 산지에 대하여 제16조제1항제1호를 위반하여 산지전용 또는 산지일시사용의 목적사업을 시행하기 위하여 다른 법률에 따른 인가ㆍ허가ㆍ승인 등의 행정처분을 받지 아니하고 산지전용 또는 산지일시사용을 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제53조		징역형과 벌금형 병과 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제28조제3항을 위반하여 보전산지에서 자연석을 채취한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 5천만원 이하의 벌금	제53조		제28조제3항 위반|보전산지 대상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제28조제3항을 위반하여 보전산지 외의 산지에서 자연석을 채취한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제53조		제28조제3항 위반|보전산지 외의 산지 대상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제53조에 따른 징역 또는 벌금형	조건임	LOGICAL	징역형과 벌금형을 병과할 수 있음	제53조		징역형과 벌금형 병과 가능	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+보전산지에서 제14조제1항 본문을 위반하여 변경허가를 받지 아니하고 산지전용을 하거나 거짓이나 그 밖의 부정한 방법으로 변경허가를 받아 산지전용을 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제54조		보전산지 대상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+보전산지 외의 산지에서 제14조제1항 본문을 위반하여 변경허가를 받지 아니하고 산지전용을 하거나 거짓이나 그 밖의 부정한 방법으로 변경허가를 받아 산지전용을 한 자	처벌대상임	SANCTION	2년 이하의 징역 또는 2천만원 이하의 벌금	제54조		보전산지 외의 산지 대상	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+보전산지 내 대체산림자원조성비 미납 산지전용 또는 산지일시사용 위반자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제54조		제19조제2항제1호 후단 위반|대체산림자원조성비 미납	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+보전산지 외의 산지 내 대체산림자원조성비 미납 산지전용 또는 산지일시사용 위반자	처벌대상임	SANCTION	2년 이하의 징역 또는 2천만원 이하의 벌금	제54조		제19조제2항제1호 후단 위반|대체산림자원조성비 미납	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+보전산지 내 산지전용 또는 산지일시사용 중지명령 위반자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제54조		제20조제2항에 따른 산지전용 또는 산지일시사용 중지명령 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+보전산지 외의 산지 내 산지전용 또는 산지일시사용 중지명령 위반자	처벌대상임	SANCTION	2년 이하의 징역 또는 2천만원 이하의 벌금	제54조		제20조제2항에 따른 산지전용 또는 산지일시사용 중지명령 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+보전산지에서 제31조제1항에 따른 토석채취 또는 채석의 중지명령을 위반한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제54조		제31조제1항에 따른 토석채취 또는 채석의 중지명령 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보전산지 외의 산지에서 제31조제1항에 따른 토석채취 또는 채석의 중지명령을 위반한 자	처벌대상임	SANCTION	2년 이하의 징역 또는 2천만원 이하의 벌금	제54조		제31조제1항에 따른 토석채취 또는 채석의 중지명령 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+보전산지 내 토석채취 또는 채석 중지명령 기간 중 토석을 반입한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 3천만원 이하의 벌금	제54조 제8호		보전산지 대상|제31조제1항에 따른 토석채취 또는 채석의 중지명령 기간 중 토석 반입	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+보전산지 외의 산지 내 토석채취 또는 채석 중지명령 기간 중 토석을 반입한 자	처벌대상임	SANCTION	2년 이하의 징역 또는 2천만원 이하의 벌금	제54조 제8호		보전산지 외의 산지 대상|제31조제1항에 따른 토석채취 또는 채석의 중지명령 기간 중 토석 반입	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산지전용신고를 하지 아니하고 산지전용한 자	처벌대상임	SANCTION	보전산지 위반에 따른 2년 이하의 징역 또는 2천만원 이하의 벌금	제55조		제15조제1항 전단 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+거짓이나 그 밖의 부정한 방법으로 산지전용신고를 하고 산지전용한 자	처벌대상임	SANCTION	보전산지 위반에 따른 2년 이하의 징역 또는 2천만원 이하의 벌금	제55조		제15조제1항 전단 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+산지전용신고를 하지 아니하고 산지전용한 자	처벌대상임	SANCTION	보전산지 외의 산지 위반에 따른 1년 이하의 징역 또는 1천만원 이하의 벌금	제55조		제15조제1항 전단 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+거짓이나 그 밖의 부정한 방법으로 산지전용신고를 하고 산지전용한 자	처벌대상임	SANCTION	보전산지 외의 산지 위반에 따른 1년 이하의 징역 또는 1천만원 이하의 벌금	제55조		제15조제1항 전단 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+보전산지에 대하여 제21조제1항을 위반하여 승인을 받지 아니하고 산지전용된 토지를 다른 용도로 사용한 자	처벌대상임	SANCTION	2년 이하의 징역 또는 2천만원 이하의 벌금	제55조		보전산지 대상|제21조제1항 위반|승인 없이 산지전용된 토지를 다른 용도로 사용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+보전산지 외의 산지에 대하여 제21조제1항을 위반하여 승인을 받지 아니하고 산지전용된 토지를 다른 용도로 사용한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제55조		보전산지 외의 산지 대상|제21조제1항 위반|승인 없이 산지전용된 토지를 다른 용도로 사용	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+보전산지에서 제25조제2항 전단을 위반하여 토사채취신고를 하지 아니하고 토사를 채취하거나 거짓이나 그 밖의 부정한 방법으로 토사채취신고를 하고 토사채취를 한 자	처벌대상임	SANCTION	2년 이하의 징역 또는 2천만원 이하의 벌금	제55조		보전산지|제25조제2항 전단 위반|토사채취신고 미이행|거짓 또는 부정한 방법의 토사채취신고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+보전산지 외의 산지에서 제25조제2항 전단을 위반하여 토사채취신고를 하지 아니하고 토사를 채취하거나 거짓이나 그 밖의 부정한 방법으로 토사채취신고를 하고 토사채취를 한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제55조		보전산지 외의 산지|제25조제2항 전단 위반|토사채취신고 미이행|거짓 또는 부정한 방법의 토사채취신고	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+보전산지에 대하여 제37조제7항 각 호에 따른 조치명령을 위반한 자	처벌대상임	SANCTION	2년 이하의 징역 또는 2천만원 이하의 벌금	제55조		제37조제7항 각 호에 따른 조치명령 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+보전산지 외의 산지에 대하여 제37조제7항 각 호에 따른 조치명령을 위반한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제55조		제37조제7항 각 호에 따른 조치명령 위반	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제39조제4항을 위반하여 폐기물이 포함된 토석 또는 폐기물로 보전산지를 복구한 자	처벌대상임	SANCTION	2년 이하의 징역 또는 2천만원 이하의 벌금	제55조		보전산지|제39조제4항 위반|폐기물이 포함된 토석 또는 폐기물로 산지 복구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제39조제4항을 위반하여 폐기물이 포함된 토석 또는 폐기물로 보전산지 외의 산지를 복구한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제55조		보전산지 외의 산지|제39조제4항 위반|폐기물이 포함된 토석 또는 폐기물로 산지 복구	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제40조의2제1항(제44조제3항에서 준용하는 경우를 포함한다)ㆍ제2항을 위반하여 감리를 받지 아니하거나 거짓으로 감리한 자(보전산지)	처벌대상임	SANCTION	2년 이하의 징역 또는 2천만원 이하의 벌금	제55조		보전산지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제40조의2제1항(제44조제3항에서 준용하는 경우를 포함한다)ㆍ제2항을 위반하여 감리를 받지 아니하거나 거짓으로 감리한 자(보전산지 외의 산지)	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제55조		보전산지 외의 산지	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+감리를 받지 아니하거나 거짓으로 감리한 행위	조건임	LOGICAL	제40조의2제1항(제44조제3항에서 준용하는 경우를 포함한다)ㆍ제2항	제55조		위반 행위의 전제 조건	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+법인의 대표자나 법인 또는 개인의 대리인, 사용인, 그 밖의 종업원	위반함	SANCTION	제53조부터 제55조까지의 어느 하나에 해당하는 위반행위	제56조		법인 또는 개인의 업무에 관하여	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+법인의 대표자나 법인 또는 개인의 대리인, 사용인, 그 밖의 종업원	처벌대상임	SANCTION	행위자	제56조		제53조부터 제55조까지의 어느 하나에 해당하는 위반행위를 한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+법인 또는 개인	처벌대상임	SANCTION	벌금형	제56조		법인의 대표자나 법인 또는 개인의 대리인, 사용인, 그 밖의 종업원이 그 법인 또는 개인의 업무에 관하여 제53조부터 제55조까지의 어느 하나에 해당하는 위반행위를 한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+상당한 주의와 감독을 게을리하지 아니한 경우	예외로함	LOGICAL	법인 또는 개인에 대한 벌금형 부과	제56조		위반행위를 방지하기 위하여 해당 업무에 관하여 상당한 주의와 감독을 게을리하지 아니한 경우	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산지관리법	과태료대상임	SANCTION	제14조제1항 단서, 제15조제1항 각 호 외의 부분 후단, 제15조의2제1항 단서 및 같은 조 제4항 각 호 외의 부분 후단, 제25조제1항 각 호 외의 부분 단서 및 같은 조 제2항 후단 또는 제30조제1항 후단을 위반하여 변경신고를 하지 아니한 자	제57조제2항제1호		500만원 이하의 과태료	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산지관리법	과태료대상임	SANCTION	제18조의5제3항에 따른 연대서명부를 거짓으로 작성하여 이의신청을 한 자	제57조제2항제2호		500만원 이하의 과태료	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산지관리법	과태료대상임	SANCTION	제40조의2제2항(제44조제3항에서 준용하는 경우를 포함)을 위반하여 시정통지의 내용을 보고하지 아니한 자	제57조제2항제3호		500만원 이하의 과태료	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산지관리법	과태료대상임	SANCTION	제44조의2제1항ㆍ제2항을 위반하여 업무보고나 자료제출 및 현지조사를 거부ㆍ방해 또는 기피한 자	제57조제2항제4호		500만원 이하의 과태료	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산지관리법	과태료대상임	SANCTION	제46조의3제1항을 위반한 자	제57조제2항제5호		500만원 이하의 과태료	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산지관리법	과태료대상임	SANCTION	제46조의3제3항을 위반한 자	제57조제2항제6호		500만원 이하의 과태료	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+산림청장등	부과함	ACTION	과태료	제57조 ③		제1항 및 제2항에 따른 과태료|대통령령으로 정하는 바에 따라	2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+과태료 부과·징수	근거함	STRUCTURE	제57조 ① 및 ②	제57조 ③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+과태료 부과·징수	위임함	STRUCTURE	대통령령	제57조 ③			2026-11-17	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3

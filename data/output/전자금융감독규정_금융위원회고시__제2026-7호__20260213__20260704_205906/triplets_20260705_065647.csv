@@ -1,0 +1,525 @@
+﻿subject,relation,relation_category,object,article_number,confidence,concepts,created_at,pipeline_version,generator_model,evaluator_model,eval_score,retry_count
+전자금융감독규정,정의함,LOGICAL,금융위원회에 위임한 사항 및 그 시행에 필요한 사항,제1조,1.0,전자금융거래법 및 동법 시행령에 따른 위임 사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+전자금융감독규정,정의함,LOGICAL,금융감독원의 검사를 받는 기관의 정보기술부문 안전성 확보를 위한 사항,제1조,1.0,다른 법령에 따라 금융감독원의 검사를 받는 기관 대상,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+전산실,정의함,LOGICAL,"전산장비, 통신 및 보안장비, 전산자료 보관 및 출력장비가 설치된 장소",제2조 제1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+전산자료,정의함,LOGICAL,전산장비에 의해 입력ㆍ보관ㆍ출력되어 있는 자료,제2조 제2호,1.0,"전산장비에 의한 입력, 보관, 출력",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+전산자료,구성함,LOGICAL,보조기억매체,제2조 제2호,1.0,자기테이프|디스크|디스켓|콤팩트디스크(CD) 등,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+정보처리시스템,정의함,LOGICAL,전자금융업무를 포함하여 정보기술부문에 사용되는 하드웨어(hardware)와 소프트웨어(software) 및 관련 장비,제2조 제3호,1.0,정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+정보기술부문,정의함,LOGICAL,"컴퓨터 등 정보처리능력을 가진 장치를 이용하여 정보를 수집ㆍ가공ㆍ저장ㆍ검색ㆍ송신 또는 수신을 행하는 금융회사 또는 전자금융업자의 업무, 인력, 시설 및 조직",제2조 제4호,1.0,정보수집·가공·저장·검색·송신 또는 수신 행위|금융회사 또는 전자금융업자의 업무·인력·시설·조직,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+정보보호 또는 정보보안,정의함,LOGICAL,컴퓨터 등 정보처리능력을 가진 장치를 이용하여 수집ㆍ가공ㆍ저장ㆍ검색ㆍ송신 또는 수신되는 정보의 유출ㆍ위변조ㆍ훼손 등을 방지하기 위하여 기술적ㆍ물리적ㆍ관리적 수단을 강구하는 일체의 행위 및 사이버안전,제2조 제5호,1.0,사이버안전 포함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+정보보호시스템,정의함,LOGICAL,정보처리시스템내 정보를 유출ㆍ위변조ㆍ훼손하거나 정보처리시스템의 정상적인 서비스를 방해하는 행위로부터 정보 등을 보호하기 위한 장비 및 프로그램,제2조 제6호,1.0,용어의 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+해킹,정의함,LOGICAL,접근을 허가받지 아니하고 전자금융기반시설에 불법적으로 침투하는 행위,제2조 제7호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+해킹,정의함,LOGICAL,허가받지 아니한 권한을 불법적으로 갖는 행위,제2조 제7호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+해킹,정의함,LOGICAL,전자금융기반시설을 공격하거나 해를 끼치는 행위,제2조 제7호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+컴퓨터악성코드,정의함,LOGICAL,"컴퓨터에서 이용자의 허락 없이 스스로를 복사하거나 변형한 뒤 정보유출, 시스템 파괴 등의 작업을 수행하여 이용자에게 피해를 주는 프로그램",제2조 제8호,1.0,이하 '악성코드'라 함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+공개용 웹서버,정의함,LOGICAL,인터넷 이용자들이 웹페이지를 자유롭게 보고 웹서비스(월드 와이드 웹을 이용한 서비스를 말한다)를 이용할 수 있게 해주는 프로그램이 실행되는 장치,제2조 제9호,1.0,용어의 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+정보통신망,정의함,LOGICAL,"유ㆍ무선, 광선 등 정보통신 수단에 의하여 부호ㆍ문자ㆍ음향ㆍ영상 등을 처리ㆍ저장 및 송ㆍ수신할 수 있는 정보통신 조직형태",제2조 제10호,1.0,통신망,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전자금융보조업자의 범위,정의함,LOGICAL,금융위원회가 정하는 자,제3조,1.0,법 제2조제5호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회가 정하는 자,구성함,LOGICAL,정보처리시스템을 통하여 「여신전문금융업법」 상 신용카드업자의 신용카드 승인 및 결제 그 밖의 자금정산에 관한 업무를 지원하는 사업자,제3조 제1호,1.0,정보처리시스템 활용|신용카드업자 업무 지원,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자금융보조업자의 범위,정의함,LOGICAL,금융위원회에 의해 정해지는 자,제3조,1.0,법 제2조제5호에 따른 정의,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융위원회에 의해 정해지는 자,구성함,LOGICAL,"정보처리시스템을 통하여 은행업을 영위하는 자의 자금인출업무, 환업무 및 그 밖의 업무를 지원하는 사업자",제3조 제2호,1.0,제3조 제2호에 해당하는 자,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융위원회가 정하는 자,구성함,LOGICAL,전자금융업무와 관련된 정보처리시스템을 해당 금융회사 또는 전자금융업자를 위하여 운영하는 사업자,제3조,1.0,제3호에 해당,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회가 정하는 자,구성함,LOGICAL,"제1호부터 제3호의 사업자와 제휴, 위탁 또는 외부주문등에 관한 계약을 체결하고 정보처리시스템을 운영하는 사업자",제3조,0.95,제4호에 해당함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+"제1호부터 제3호의 사업자와 제휴, 위탁 또는 외부주문등에 관한 계약을 체결하고 정보처리시스템을 운영하는 사업자",준수함,ACTION,외부주문등에 관한 계약,제3조,0.9,"제휴, 위탁 또는 외부주문(이하 '외부주문등')|정보처리시스템을 운영함",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+금융회사 또는 전자금융업자,준수함,ACTION,제5조제1항 각 호에서 정한 금액 이상의 준비금 보유,제5조②,1.0,전자금융거래 규모 고려|전자금융사고 발생 건수 고려,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,준비금 관리 및 지급에 관한 내부 절차,제5조②,1.0,책임이행이 신속히 이루어질 수 있도록 수립 및 운영,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+준비금,조건임,LOGICAL,제5조제1항 각 호에서 정한 금액,제5조②,0.9,전자금융거래 규모 및 전자금융사고 발생 건수 등을 고려하여 적립,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제5조제1항부터제3항의규정,제외함,LOGICAL,전자금융업무를취급하지않는금융회사,제5조④,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회가 정하여 고시하는 전자문서,구성함,LOGICAL,전자문서,제6조제1항,1.0,시행령 제10조제1호 참조,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자문서(제1호),조건임,LOGICAL,전자서명법 제2조제2호에 따른 전자서명,제6조제1항제1호,1.0,전자서명 요건 구비,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자서명(제1호),조건임,LOGICAL,전자서명생성정보의 유일성,제6조제1항제1호가목,0.95,전자서명생성정보가 본인에게 유일하게 속할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자서명(제1호),조건임,LOGICAL,전자서명생성정보의 지배·관리,제6조제1항제1호나목,0.95,전자서명 당시 본인이 전자서명생성정보를 지배·관리할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자서명(제1호),조건임,LOGICAL,전자서명의 변경여부 확인,제6조제1항제1호다목,0.95,전자서명이 있은 후에 당해 전자서명에 대한 변경여부를 확인할 수 있을 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자문서(제1호),조건임,LOGICAL,전자문서의 변경여부 확인,제6조제1항제1호라목,0.95,전자서명이 있은 후에 당해 전자문서의 변경여부를 확인할 수 있을 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자문서(제2호),조건임,LOGICAL,전자서명법 제2조제2호에 따른 전자서명,제6조제1항제2호,1.0,전자서명 요건 구비,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자문서(제2호),조건임,LOGICAL,서명 전 실명증표를 통한 본인확인,제6조제1항제2호가목,0.95,서명 전 실명증표를 통해 본인확인,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자문서(제2호),조건임,LOGICAL,지급인 본인 확인 가능성,제6조제1항제2호나목,0.95,전자문서가 생성된 이후 서명자가 지급인 본인임을 확인 가능할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자문서(제2호),조건임,LOGICAL,전자서명 및 전자문서의 위변조 여부 확인,제6조제1항제2호다목,0.95,전자서명 및 전자문서에 대한 위변조 여부 확인이 가능할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자문서(제2호),조건임,LOGICAL,고객의 취소권 보장,제6조제1항제2호라목,0.95,전자문서를 고객에게 전송한 이후 고객이 취소할 수 있는 충분한 기간 부여,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회가 정하는 방법,정의함,LOGICAL,추심이체 출금 동의의 방법,제6조제2항,1.0,시행령 제10조제1호 및 제2호에 근거함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+추심이체 출금 동의의 방법,구성함,LOGICAL,전화 녹취,제6조제2항제1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+추심이체 출금 동의의 방법,구성함,LOGICAL,음성응답 시스템(ARS),제6조제2항제2호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+출금의 동의를 해지하는 경우,준용함,STRUCTURE,제6조제1항 및 제6조제2항,제6조제3항,1.0,지급인(출금계좌의 실지명의인을 포함한다)이 출금의 동의를 해지하는 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+지급인(출금계좌의 실지명의인을 포함한다),준수함,ACTION,제6조제1항 및 제6조제2항,제6조제3항,0.9,출금의 동의를 해지하는 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융회사ㆍ전자금융업자 또는 수취인,점검함,ACTION,제6조제1항 각 호의 출금 동의 방법 운용 시의 사실,제6조④,1.0,출금 동의 방법 운용 시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융회사ㆍ전자금융업자 또는 수취인,점검함,ACTION,지급인과 추심이체 출금계좌 실지명의인이 동일인인 사실,제6조④제1호,1.0,출금 동의 방법 운용 시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융회사ㆍ전자금융업자 또는 수취인,점검함,ACTION,지급인이 당해 계좌에서 출금할 수 있는 권한을 보유하고 있는 사실,제6조④제2호,1.0,출금 동의 방법 운용 시|지급인과 추심이체 출금계좌 실지명의인이 동일인이 아닌 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회가 정하여 고시하는 상시 종업원 수의 산정방식,정의함,LOGICAL,「소득세법」에 따른 원천징수의무자가 근로소득세를 원천징수한 자,제6조의2제1항,1.0,시행령 제11조의3제1항 후단 참조,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회가 정하여 고시하는 산정방식,정의함,LOGICAL,「소득세법」에 따른 원천징수의무자가 근로소득세를 원천징수한 자,제6조의2제2항,1.0,시행령 <별표 1>의 제3호 나목 단서 참조,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전자금융거래 종류별 안전성 기준,정의함,LOGICAL,법 제21조제2항의 금융위원회가 정하는 기준,제7조,1.0,제8조부터 제36조에서 정하는 기준을 의미함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+전자금융거래 종류별 안전성 기준,구성함,LOGICAL,"인력, 조직, 교육 및 예산 부문",제7조,1.0,제1호 내용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+전자금융거래 종류별 안전성 기준,근거함,STRUCTURE,제8조부터 제36조,제7조,0.9,해당 조항들에서 정하는 기준에 의거함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+전자금융거래 종류별 안전성 기준,정의함,LOGICAL,금융위원회가 정하는 기준,제7조,1.0,법 제21조제2항에 근거함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+전자금융거래 종류별 안전성 기준,구성함,LOGICAL,"건물, 설비, 전산실 등 시설 부문",제7조,1.0,제2호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+전자금융거래 종류별 안전성 기준,참조함,STRUCTURE,제8조부터 제36조,제7조,1.0,기준을 정하는 근거 조문,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+전자금융거래 종류별 안전성 기준,정의함,LOGICAL,제8조부터 제36조에서 정하는 기준,제7조,1.0,법 제21조제2항의 금융위원회가 정하는 기준,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제8조부터 제36조에서 정하는 기준,구성함,LOGICAL,"정보기술부문(단말기, 전산자료 및 정보처리시스템 등)",제7조,1.0,"단말기, 전산자료 및 정보처리시스템 등 포함",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+전자금융거래 종류별 안전성 기준,구성함,LOGICAL,"해킹, 악성코드 감염 등 정보보호부문",제7조,1.0,제4호 내용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+법 제21조제2항의 금융위원회가 정하는 기준,구성함,LOGICAL,제8조부터 제36조에서 정하는 기준,제7조,1.0,제8조부터 제36조까지의 규정 포함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+법 제21조제2항의 금융위원회가 정하는 기준,구성함,LOGICAL,정보처리시스템 및 전자금융거래 관련 사업 부문,제7조,1.0,2025. 2. 5. 신설,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+전자금융거래 종류별 안전성 기준,근거함,STRUCTURE,전자금융거래법 제21조제2항,제7조,1.0,금융위원회가 정하는 기준,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+전자금융거래 종류별 안전성 기준,구성함,LOGICAL,제8조부터 제36조에서 정하는 기준,제7조,1.0,금융위원회가 정하는 기준의 범위,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+비상대책 등 업무지속성부문,구성함,LOGICAL,전자금융거래 종류별 안전성 기준,제7조,0.9,제6호 신설 내용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,0
+전자금융거래 종류별 안전성 기준,구성함,LOGICAL,"전산원장통제, 프로그램 통제 등 정보기술부문 내부통제",제7조,1.0,제7호 내용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회가 정하는 기준,구성함,LOGICAL,제8조부터 제36조에서 정하는 기준,제7조,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회가 정하는 기준,구성함,LOGICAL,전자금융업무의 안전성 확보를 위하여 필요한 사항,제7조,1.0,종전 제4호에서 이동(2025. 2. 5. 개정),2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융회사 또는 전자금융업자,준수함,ACTION,인력 및 조직의 운용에 관한 사항,제8조 제1항,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사 또는 전자금융업자,준수함,ACTION,정보처리시스템 및 전자금융업무 관련 전담 조직 확보,제8조 제1항 제1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사 또는 전자금융업자,준수함,ACTION,외부주문등에 관한 계약 체결 시 계약내용의 적정성 검토 및 내부 조직·인력 확보,제8조 제1항 제2호,1.0,외부주문등에 관한 계약을 체결하는 때,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+정보보호최고책임자,준수함,ACTION,임직원의 정보보호역량 강화를 위한 매년 교육계획 수립 및 시행,제8조 제1항 제3호,1.0,매년,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+최고경영자,준수함,ACTION,전년도 교육계획 시행 결과 평가,제8조 제1항 제4호,1.0,전년도,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+정보보호최고책임자,준수함,ACTION,전년도 교육계획 평가 결과의 금년도 교육계획 반영,제8조 제1항 제4호,1.0,금년도,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+정보보호최고책임자,점검함,ACTION,임직원의 정보보안 관련법규 준수 여부,제8조 제1항 제5호,1.0,정기적으로,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+정보보호최고책임자,보고함,REPORT,최고경영자,제8조 제1항 제5호,1.0,점검결과 및 보완계획,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+최고경영자,준수함,ACTION,임직원의 정보보안 관련법규 위반 시 제재에 관한 세부기준 및 절차 마련 및 운영,제8조 제1항 제6호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사 또는 전자금융업자,충족함,ACTION,정보기술 및 정보보호 분야별 전문성을 갖춘 인력,제8조제2항,1.0,전문성 확보,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,충족함,ACTION,충분한 예산,제8조제2항,1.0,예산 확보,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+정보보호위원회의 장,정함,LOGICAL,정보보호최고책임자,제8조의2②,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+정보보호위원회,구성함,LOGICAL,"정보보호업무 관련 부서장, 전산운영 및 개발 관련 부서장, 준법업무 관련 부서의 장 등",제8조의2②,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+정보보호위원회,심의·의결함,ACTION,법 제21조제4항에 따른 정보기술부문 계획서,제8조의2제3항제1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+정보보호위원회,심의·의결함,ACTION,법 제21조의2제4항제1호에 관한 사항,제8조의2제3항제2호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+정보보호위원회,심의·의결함,ACTION,법 제21조의3에서 정한 취약점 분석ㆍ평가 결과 및 보완조치의 이행계획,제8조의2제3항제3호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+정보보호위원회,심의·의결함,ACTION,전산보안사고 및 전산보안관련 규정 위반자의 처리,제8조의2제3항제4호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+정보보호위원회,심의·의결함,ACTION,제14조의2제1항의 클라우드컴퓨팅서비스의 이용,제8조의2제3항제5호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+정보보호위원회,심의·의결함,ACTION,기타 정보보호위원회의 장이 정보보안업무 수행에 필요하다고 정한 사항,제8조의2제3항제6호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+정보보호위원회의 장,정함,LOGICAL,정보보안업무 수행에 필요한 사항,제8조의2제3항제6호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+최고경영자,준수함,ACTION,정보보호위원회의 심의·의결사항,제8조의2제5항,1.0,특별한 사정이 없는 한,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사 또는 전자금융업자,준수함,ACTION,직무분리 기준,제8조의3,1.0,정보기술부문의 내부통제를 위한 직무분리 기준 수립 및 운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,직무분리 기준 수립·운용,제8조의3,0.9,정보기술부문의 내부통제를 위한 목적,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,전산실이 위치한 건물에 관한 안전대책 및 출입통제 보안대책,제9조,1.0,안전대책 수립 및 운용|출입통제 보안대책 수립 및 운용|전산실이 위치한 건물 대상,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융회사 또는 전자금융업자,준수함,ACTION,"전산실이 위치한 건물의 전원, 공조 등 설비의 안전성을 위한 기준",제10조,1.0,기준 수립 및 운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,"전산실이 위치한 건물의 전원, 공조 등 설비의 안전성을 위한 기준",제10조,0.9,기준 수립·운용 의무,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,전산실 대책,제11조,1.0,수립ㆍ운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+전산실 대책,구성함,LOGICAL,무선통신망 설치 금지,제11조,1.0,무선통신망을 설치하지 아니할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,금지함,ACTION,무선통신망 설치,제11조,1.0,전산실 내 무선통신망 설치 금지,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,요구함,ACTION,전산실에 관한 대책 수립·운용,제11조,1.0,전산실에 관한 사항을 포함한 대책 수립 및 운용 의무,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,"재해 및 위해방지, 출입·접근통제 등 전산실의 안전 및 보안에 관한 사항",제11조 제3호,0.95,전산실의 안전 및 보안 대책 수립·운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,전산실에 관한 사항을 포함한 대책,제11조,1.0,대책의 수립 및 운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+전산실에 관한 사항을 포함한 대책,구성함,LOGICAL,전산실 대책,제11조,0.9,전산실에 관한 사항 포함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+전산실 대책,구성함,LOGICAL,제11조 각 호의 사항,제11조,0.95,대책의 구성요소,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융회사 또는 전자금융업자,요구함,ACTION,전산실 대책 수립ㆍ운용,제11조,1.0,전산실에 관한 사항 포함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+전산실 대책 수립ㆍ운용,구성함,LOGICAL,제11조 각 호의 사항,제11조,0.9,각 호의 사항을 포함하여 수립,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제11조 제7호,제외함,LOGICAL,제11조 각 호의 사항,제11조,1.0,2025. 2. 5. 삭제,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,요구함,ACTION,전산실에 관하여 다음 각 호의 사항을 포함한 대책,제11조,1.0,대책 수립·운용 의무,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,요구함,ACTION,전산실 대책,제11조,1.0,수립ㆍ운용하여야 한다|전산실에 관하여,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+전산실 대책,구성함,LOGICAL,다음 각 호의 사항,제11조,1.0,포함함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융회사 또는 전자금융업자,준수함,ACTION,제12조 단말기 보호대책,제12조,1.0,단말기 보호를 위한 사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,단말기 인가된 사용자 관리,제12조 제1호,1.0,단말기는 인가된 사용자만 사용할 수 있도록 관리할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,단말기 보호대책,제12조,1.0,단말기 보호를 위하여,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,정당한 사용자인가 여부 확인 기록 유지,제12조,1.0,정보처리시스템에 접속하는 단말기에 대해,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,중요단말기 지정,제12조,1.0,강화된 보호대책 적용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중요단말기,조건임,LOGICAL,외부 반출 금지,제12조,0.9,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중요단말기,조건임,LOGICAL,인터넷 접속 금지,제12조,0.9,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중요단말기,조건임,LOGICAL,그룹웨어 접속 금지,제12조,0.9,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중요단말기,조건임,LOGICAL,정기적인 악성코드 감염여부 확인,제12조,0.9,정기적인,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,단말기에서 보조기억매체 등에 접근하는 것에 대한 통제,제12조 제4호,1.0,정보유출 및 악성코드 감염 방지 목적|단말기에서 보조기억매체 등에 접근하는 것을 통제할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,단말기 보호를 위한 사항,제12조,1.0,단말기 보호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+사용자계정의 공동 사용이 불가피한 경우,정함,LOGICAL,개인별 사용내역의 기록ㆍ관리,제13조 제2항,0.9,사용자계정 공동 사용 시|개인별 사용내역 기록 및 관리 의무,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사 또는 전자금융업자,요구함,ACTION,정보처리시스템 관리자에 대한 통제장치 마련 및 운용,제13조제3항,1.0,단말기와 전산자료의 접근권한이 부여되는 정보처리시스템 관리자 대상,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+책임자,요구함,ACTION,정보처리시스템 관리자의 주요 업무 관련 행위 이중확인 및 모니터링,제13조제3항,1.0,정보처리시스템 관리자의 주요 업무 관련 행위|제28조제2항에 따른 이중확인 및 모니터링,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융회사 또는 전자금융업자,준수함,ACTION,정보처리시스템 보호대책,제14조,1.0,"정보처리시스템의 안전한 운영을 위하여|운영매뉴얼, 유지보수관리대장, 책임자명부 및 장애상황기록부 포함",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,정보처리시스템 보호대책 수립·운용,제14조,0.95,운영매뉴얼 작성·보관|유지보수관리대장 작성·보관|책임자명부 및 장애상황기록부 작성·보관,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+정보처리시스템 보호대책,구성함,LOGICAL,운영매뉴얼,제14조,1.0,주요 정보처리시스템에 대한 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+정보처리시스템 보호대책,구성함,LOGICAL,유지보수관리대장,제14조,1.0,주요 정보처리시스템에 대한 정기적인 유지보수 실시 내용 기록,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+정보처리시스템 보호대책,구성함,LOGICAL,책임자명부 및 장애상황기록부,제14조,1.0,정보처리시스템에 대한 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,모니터링시스템,제14조,1.0,정보처리시스템의 정상작동여부 확인|시스템 자원 상태의 감시|경고|제어,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+정보처리시스템 보호대책,구성함,LOGICAL,모니터링시스템,제14조,0.9,"시스템 자원 상태의 감시, 경고 및 제어 기능 포함",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융회사 또는 전자금융업자,요구함,ACTION,정보처리시스템 보호대책,제14조,1.0,운영매뉴얼|유지보수관리대장|책임자명부|장애상황기록부 포함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,준수함,ACTION,"시스템 통합, 전환 및 재개발 시 장애 방지 통제 절차",제14조 제3호,1.0,"시스템 통합, 전환 및 재개발 시|정보처리시스템 운영 지장 방지",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,요구함,ACTION,정보처리시스템 보호대책 수립ㆍ운용,제14조,1.0,정보처리시스템의 안전한 운영을 위하여,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+정보처리시스템 보호대책,구성함,LOGICAL,책임자명부,제14조,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+정보처리시스템 보호대책,구성함,LOGICAL,장애상황기록부,제14조,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,요구함,ACTION,정보처리시스템의 긴급하고 중요한 보정(patch)사항에 대한 보정 작업,제14조,1.0,즉시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,준수함,ACTION,정보처리시스템 운영체제 계정 로그인 시 이중인증 절차 시행,제14조,1.0,제6호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,요구함,ACTION,"계정에 대한 사용권한, 접근 기록, 작업 내역 등에 대한 상시 모니터링체계 수립",제14조,1.0,제6호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,시정함,ACTION,이상 징후 발생 시 필요한 통제 조치,제14조,1.0,제6호|즉시 시행,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,절차를따름,ACTION,클라우드컴퓨팅서비스 이용절차,제14조의2제1항,1.0,클라우드컴퓨팅서비스 이용 시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,이용업무의 중요도 평가,제14조의2제1항제1호,1.0,"규모, 복잡성 등 업무 특성 고려|서비스 중단 시 미치는 영향 평가|전자적 침해행위 발생 시 고객 영향 평가|서비스 제공자 종속 위험 평가|내부통제 및 법규 준수 역량 평가|금융감독원장이 정하여 고시하는 사항 포함",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,클라우드컴퓨팅서비스 제공자의 건전성 및 안전성 등에 대한 평가,제14조의2제1항제2호,1.0,제1호의 평가를 통해 비중요업무로 분류된 경우 <별표 2의2>의 필수항목만 평가 가능,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,클라우드컴퓨팅서비스 이용과 관련한 업무 연속성 계획 및 안전성 확보조치의 수립ㆍ시행,제14조의2제1항제3호,1.0,제1호의 평가를 통해 비중요업무로 분류된 경우 <별표 2의3> 및 <별표 2의4>의 필수 사항만 수립ㆍ시행 가능,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,절차를따름,ACTION,정보보호위원회,제14조의2 제2항,1.0,"제1항 각 호에 따른 평가결과, 업무연속성 계획 및 안전성 확보조치에 대하여|제8조의2에 따른 정보보호위원회의 심의·의결을 거쳐야 함",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+정보보호위원회,심의·의결함,ACTION,"평가결과, 업무연속성 계획 및 안전성 확보조치",제14조의2 제2항,1.0,제1항 각 호에 따른|제8조의2에 근거함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,허용함,ACTION,제1항제2호의 평가를 직접 수행함,제14조의2제3항,1.0,직접 수행,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융회사 또는 전자금융업자,허용함,ACTION,제37조의6제1항의 침해사고대응기관이 수행한 평가 결과,제14조의2제3항,1.0,평가 결과 활용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융감독원장,정함,LOGICAL,제14조의2제4항의 보고에 관한 양식 및 첨부서류,제14조의2⑤,1.0,보고 양식|첨부서류,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,요구함,ACTION,금융회사 또는 전자금융업자,제14조의2 제6항,1.0,제4항에 따라 제출한 보고 서류의 개선 또는 보완 요구|보고 서류 누락 시|중요도 평가가 불충분하다고 판단 시|업무연속성계획이 불충분하다고 판단 시|안전성 확보조치 등이 불충분하다고 판단 시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제4항에 따라 제출한 보고 서류의 누락,조건임,LOGICAL,금융감독원장의 개선·보완 요구,제14조의2 제6항,0.9,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+중요도 평가 또는 업무연속성계획ㆍ안전성 확보조치 등의 불충분,조건임,LOGICAL,금융감독원장의 개선·보완 요구,제14조의2 제6항,0.9,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+"제11조제1호 및 제2호, 제15조제1항제5호",제외함,LOGICAL,클라우드컴퓨팅서비스 제공자의 정보처리시스템이 위치한 전산실,제14조의2제7항,1.0,제1항의 절차를 거친 클라우드컴퓨팅서비스 제공자,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+제11조제2호,적용대상임,SCOPE,금융회사 또는 전자금융업자가 고유식별정보 또는 개인신용정보를 클라우드컴퓨팅서비스를 통하여 처리하는 경우,제14조의2제7항,1.0,고유식별정보 또는 개인신용정보를 처리하는 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+금융회사 또는 전자금융업자,요구함,ACTION,해당 정보처리시스템을 국내에 설치,제14조의2제7항,1.0,고유식별정보 또는 개인신용정보를 클라우드컴퓨팅서비스를 통하여 처리하는 경우|정보처리시스템을 국내에 설치하여야 함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+외국금융회사의 국내지점,제외함,LOGICAL,금융회사 또는 전자금융업자의 의무,제14조의2제7항,1.0,전자금융거래의 안전성 및 신뢰성에 중대한 영향을 미치지 않는 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+금융회사 또는 전자금융업자,절차를따름,ACTION,금융회사의 정보처리 업무 위탁에 관한 규정,제14조의2제8항,1.0,클라우드컴퓨팅서비스 이용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사 또는 전자금융업자,준수함,ACTION,제15조 제1항 해킹 등 방지대책,제15조 ①,1.0,정보처리시스템 및 정보통신망 보호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융회사 또는 전자금융업자,요구함,ACTION,정보보호시스템 설치 및 운영,제15조 ① 1호,1.0,해킹 등 전자적 침해행위로 인한 사고 방지 목적,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융회사 또는 전자금융업자,요구함,ACTION,시스템프로그램 등의 긴급하고 중요한 보정(patch)사항에 대한 보정작업,제15조 ① 2호,1.0,즉시 실시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+내부 업무용시스템,제한함,ACTION,"외부통신망(인터넷, 무선통신망 포함)",제15조 ① 3호,1.0,내부통신망과 연결된 경우|분리·차단 및 접속 금지,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+연구ㆍ개발 목적(가명정보 제외),예외로함,LOGICAL,제15조 ① 3호(내부 업무용시스템의 외부통신망 분리·차단 및 접속 금지),제15조 ① 3호 가목,0.95,이용자의 고유식별정보 또는 개인신용정보를 처리하지 않는 경우|금융회사 또는 전자금융업자가 자체 위험성 평가 실시|금융감독원장이 정한 망분리 대체 정보보호통제 적용|정보보호위원회 승인,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+업무상 불가피한 경우,예외로함,LOGICAL,제15조 ① 3호(내부 업무용시스템의 외부통신망 분리·차단 및 접속 금지),제15조 ① 3호 나목,0.95,금융감독원장의 확인을 받은 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융회사 또는 전자금융업자,준수함,ACTION,내부통신망 파일 배포기능 통합 및 최소화 운영,제15조 ① 4호,1.0,파일 배포 시 무결성 검증 수행,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+전산실 내 정보처리시스템 및 접속 단말기,제한함,ACTION,외부통신망(인터넷 등),제15조 ① 5호,1.0,물리적 분리,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+연구ㆍ개발 목적(가명정보 제외),예외로함,LOGICAL,제15조 ① 5호(전산실 내 정보처리시스템 등의 외부통신망 물리적 분리),제15조 ① 5호 가목,0.95,이용자의 고유식별정보 또는 개인신용정보를 처리하지 않는 경우|금융회사 또는 전자금융업자가 자체 위험성 평가 실시|금융감독원장이 정한 망분리 대체 정보보호통제 적용|정보보호위원회 승인,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+업무상 불가피한 경우,예외로함,LOGICAL,제15조 ① 5호(전산실 내 정보처리시스템 등의 외부통신망 물리적 분리),제15조 ① 5호 나목,0.95,금융감독원장이 인정하는 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+금융회사 또는 전자금융업자,요구함,ACTION,"해킹 등 전자적 침해의 예방, 피해 최소화 및 신속한 복구를 위한 대책",제15조 ④,1.0,대책의 수립 및 운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+제15조 제5항,정함,LOGICAL,삭제됨,제15조 제5항,1.0,2013. 12. 3. 삭제,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,무선통신망 설치·운용 시 준수사항,제15조⑥,1.0,무선통신망 설치·운용 시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,준수함,ACTION,무선통신망 이용 업무의 최소한 국한 및 정보보호최고책임자 승인,제15조⑥제1호,1.0,무선통신망 이용 업무는 최소한으로 국한|법 제21조의2에 따른 정보보호최고책임자의 승인을 받아 사전에 지정,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,준수함,ACTION,무선통신망 불법 접속 방지를 위한 보안대책 수립·운용,제15조⑥제2호,1.0,사용자인증|암호화 등 보안대책 수립·운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,준수함,ACTION,무선통신망 비인가 접속 차단 및 주기적 점검,제15조⑥제3호,1.0,인가되지 않은 정보처리시스템 및 단말기의 접속 차단|비인가 무선접속장비(AP) 설치·접속여부 점검|중요 정보 노출여부 점검|주기적으로 점검,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,요구함,ACTION,업무와 무관한 프로그램 또는 인터넷 사이트에 대한 접근 통제대책,제15조 제7항,1.0,"단말기에서의 음란, 도박 등 업무와 무관한 프로그램 또는 인터넷 사이트 접근 통제|통제대책 수립 및 운용",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,"악성코드 감염ㆍ확산 방지, 피해 최소화 및 복구를 위한 대책 수립ㆍ운용",제16조,1.0,악성코드 감염ㆍ확산 방지|피해 최소화|복구 대책,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융회사 또는 전자금융업자,요구함,ACTION,공개용 웹서버 관리대책,제17조,1.0,안전한 관리를 위하여|수립ㆍ운용하여야 한다,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+공개용 웹서버 관리대책,구성함,LOGICAL,공개용 웹서버의 내부통신망 분리 설치 및 보호,제17조 제1호,0.95,내부통신망과 분리하여 설치|내부통신망과 외부통신망 사이의 독립된 통신망(DMZ구간)에 설치|네트워크 및 웹 접근제어 수단으로 보호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,요구함,ACTION,공개용 웹서버의 안전한 관리대책 수립·운용,제17조,1.0,홈페이지 등 공개용 웹서버 관리대책,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,제한함,ACTION,공개용 웹서버의 사용자계정 접속,제17조,1.0,업무관련자만 접속할 수 있도록 제한,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,요구함,ACTION,공개용 웹서버의 사용자계정에 대한 이중 인증수단 적용,제17조,1.0,이중 인증수단 적용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+공개용 웹서버 관리대책,구성함,LOGICAL,공개용 웹서버 서비스 및 도구 사용 제한,제17조,0.9,제공 서비스 외 다른 서비스 및 시험·개발 도구 사용 제한,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공개용 웹서버 관리대책,구성함,LOGICAL,DMZ구간 내 주요 정보 저장 및 관리 제한,제17조,0.9,이용자 정보 등 주요 정보의 DMZ구간 내 저장 및 관리 금지,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+거래로그 관리,예외로함,LOGICAL,DMZ구간 내 주요 정보 저장 및 관리 제한,제17조,0.95,거래로그 관리를 위한 경우 예외 허용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+거래로그 관리 시 고유식별정보,준수함,ACTION,암호화,제17조,1.0,반드시 암호화,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+거래로그 관리 시 그 외 이용자 정보,요구함,ACTION,별도의 보안대책 수립,제17조,0.95,별도의 보안대책을 수립하여 저장·관리,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,공개용 웹서버의 안전한 관리를 위한 적절한 대책,제17조,1.0,수립ㆍ운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,공개용 웹서버 자료 게시 절차ㆍ내용에 관한 내부통제 방안,제17조,1.0,수립ㆍ운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,개인정보 유출 및 위ㆍ변조를 방지하기 위한 보안조치 방안,제17조,1.0,수립ㆍ운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,IP주소 관리대책(주소 체계ㆍ할당ㆍ관리 내용 포함),제18조,1.0,IP주소의 안전한 사용을 위하여|수립ㆍ운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,내부 IP주소 및 외부 IP주소의 인터넷 접속내용,제18조,1.0,1년 이상|별도로 기록ㆍ보관,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,"암호프로그램 관리대책(담당자 지정, 담당자 이외의 이용 통제 및 원시프로그램 별도 보관)",제19조 제1항,1.0,담당자 지정|담당자 이외의 이용 통제|원시프로그램(source program) 별도 보관,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,제한함,ACTION,암호프로그램의 유포 및 부당 이용,제19조 제1항,0.95,유포 및 부당 이용이 발생하지 않도록 조치,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,암호 및 인증시스템 등에 적용되는 키(프로그램 진위 및 무결성 확인에 사용되는 암호 또는 인증시스템 등에 적용되는 키를 포함한다)의 주입ㆍ운용ㆍ갱신ㆍ폐기에 대한 절차 및 방법 마련 및 안전한 관리,제19조 ②,1.0,주입|운용|갱신|폐기|절차 및 방법 마련|안전하게 관리,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,요구함,ACTION,사용자 인증수단 관리방안,제19조의2,1.0,"수립 및 운용 의무|비밀번호, 생체정보 등 사용자 인증수단 유출 방지 목적",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+사용자 인증수단 관리방안,구성함,LOGICAL,인증수단의 발급,제19조의2,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+사용자 인증수단 관리방안,구성함,LOGICAL,인증수단의 보관,제19조의2,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+사용자 인증수단 관리방안,구성함,LOGICAL,인증수단의 주기적 변경,제19조의2,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+사용자 인증수단 관리방안,구성함,LOGICAL,인증오류 발생 시 처리 절차,제19조의2,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,요구함,ACTION,정보처리시스템 및 전자금융거래와 관련된 사업 추진에 대한 내부통제 기준,제20조,1.0,수립ㆍ운용하여야 한다,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융회사 또는 전자금융업자,준수함,ACTION,정보처리시스템 구축 및 전자금융거래 관련 내부통제 절차,제21조,1.0,정보처리시스템 구축 및 전자금융거래 관련 계약 체결 시|정보처리시스템의 안전성·신뢰성 및 계약의 공정성 확보|체결·이행·감사 등에 관한 내용을 포함할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+정보처리시스템 구축 및 전자금융거래 관련 내부통제 절차,구성함,LOGICAL,체결·이행·감사 등에 관한 내용,제21조,0.95,정보처리시스템의 안전성·신뢰성 및 계약의 공정성 확보 목적,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,정보처리시스템 감리 지침,제22조,1.0,정보처리시스템의 안전성 및 효율성 확보를 위한 목적|수립·운용 의무,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융회사 또는 전자금융업자,준수함,ACTION,업무지속성 확보방안,제23조 제1항,1.0,장애ㆍ재해ㆍ파업ㆍ테러 등 긴급한 상황 발생 시 업무 중단 방지 목적,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+업무지속성 확보방안,구성함,LOGICAL,상황별 대응절차,제23조 제1항 제1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+업무지속성 확보방안,구성함,LOGICAL,백업 또는 재해복구센터를 활용한 재해복구계획,제23조 제1항 제2호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+업무지속성 확보방안,구성함,LOGICAL,비상대응조직의 구성 및 운용,제23조 제1항 제3호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+업무지속성 확보방안,구성함,LOGICAL,"입력대행, 수작업 등의 조건 및 절차",제23조 제1항 제4호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+업무지속성 확보방안,구성함,LOGICAL,모의훈련의 실시,제23조 제1항 제5호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+업무지속성 확보방안,구성함,LOGICAL,유관기관 및 관련업체와의 비상연락체제 구축,제23조 제1항 제6호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+업무지속성 확보방안,구성함,LOGICAL,보고 및 대외통보의 범위와 절차,제23조 제1항 제7호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+업무지속성 확보방안,구성함,LOGICAL,비상지원인력의 확보 및 운영,제23조 제1항 제8호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제23조 제2항,제외함,LOGICAL,비상대책 등의 수립ㆍ운용,제23조 제2항,1.0,삭제,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사 또는 전자금융업자,점검함,ACTION,제23조제1항에 따른 업무지속성 확보대책,제23조제3항,1.0,매년 1회 이상|실효성 및 적정성 점검,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융회사 또는 전자금융업자,준수함,ACTION,제23조제1항에 따른 업무지속성 확보대책,제23조제3항,0.9,최신상태로 유지 및 관리,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,정함,LOGICAL,금융회사,제23조④,1.0,국가위기관리기본지침에 따라 지정,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융회사,준수함,ACTION,금융전산분야위기대응실무매뉴얼,제23조④,0.9,금융위원회의 매뉴얼에 따라,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융회사,구성함,LOGICAL,위기대응행동매뉴얼,제23조④,1.0,금융전산분야위기대응실무매뉴얼에 따라 수립,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융회사,준수함,ACTION,위기대응행동매뉴얼,제23조④,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융회사,통보함,REPORT,금융위원회,제23조④,1.0,위기대응행동매뉴얼을 알려야 함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회가 별도로 지정하지 아니한 금융회사 또는 전자금융업자,요구함,ACTION,비상대책,제23조 제5항,1.0,"자연 재해, 인적 재해, 기술적 재해, 전자적 침해 등으로 인한 전산시스템의 마비 방지|전산시스템의 신속한 복구",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+비상대책,구성함,LOGICAL,전산시스템의 마비 방지 및 신속한 복구,제23조 제5항,0.9,"자연 재해, 인적 재해, 기술적 재해, 전자적 침해 대응",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+제23조 제4항에 따른 행동매뉴얼,구성함,LOGICAL,제23조 제1항에 따른 업무지속성 확보대책,제23조 제6항,1.0,업무지속성 확보대책이 반영되어야 함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+제23조 제5항에 따른 비상대책,구성함,LOGICAL,제23조 제1항에 따른 업무지속성 확보대책,제23조 제6항,1.0,업무지속성 확보대책이 반영되어야 함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융회사 또는 전자금융업자,요구함,ACTION,"주요 전산장비(중앙처리장치, 데이터저장장치 등)의 이중화 또는 예비장치 확보",제23조 제7항,1.0,중앙처리장치|데이터저장장치,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,제23조제4항에 따른 행동매뉴얼 또는 제23조제5항에 따른 비상대책,제24조제1항,1.0,비상대응훈련 실시의 근거,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,보고함,REPORT,금융위원회,제24조제1항,1.0,비상대응훈련 결과,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+비상대응훈련,구성함,LOGICAL,제23조제10항에 따른 재해복구전환훈련,제24조제1항,0.9,포함하여 실시할 수 있음,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,허용함,ACTION,금융분야 합동비상대응훈련,제24조제2항,1.0,금융분야의 비상대응능력 강화|금융회사 또는 전자금융업자를 선별하여 실시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융분야 합동비상대응훈련,조건임,LOGICAL,금융분야의 비상대응능력 강화,제24조제2항,0.9,훈련의 목적,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융분야 합동비상대응훈련,적용대상임,SCOPE,금융회사 또는 전자금융업자,제24조제2항,1.0,금융위원회가 선별하여 실시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융위원회,요구함,ACTION,국가정보원(국가사이버안전센터),제24조제3항제1호,1.0,제24조제2항에 따른 합동비상대응훈련 실시 시|지원을 요청할 수 있음,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,요구함,ACTION,경찰청(사이버수사국),제24조제3항제2호,1.0,제24조제2항에 따른 합동비상대응훈련 실시 시|지원을 요청할 수 있음,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,요구함,ACTION,침해사고대응기관,제24조제3항제3호,1.0,제24조제2항에 따른 합동비상대응훈련 실시 시|지원을 요청할 수 있음,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,요구함,ACTION,비상대응훈련의 실효성 확보를 위하여 금융위원회가 필요하다고 인정하는 기관,제24조제3항제4호,1.0,제24조제2항에 따른 합동비상대응훈련 실시 시|지원을 요청할 수 있음,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사 또는 전자금융업자,요구함,ACTION,전자금융보조업자,제24조제4항,1.0,제24조제1항 및 제24조제2항에 따른 의무의 이행을 위하여|협조 요청 가능,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,정보처리시스템의 성능관리,제25조,1.0,장애예방 및 성능의 최적화를 위하여|정기적으로,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+금융회사 또는 전자금융업자,요구함,ACTION,정보처리시스템의 사용 현황 및 추이 분석 등,제25조,1.0,장애예방 및 성능의 최적화를 위하여|정기적으로 실시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,3
+금융기관 또는 전자금융업자,요구함,ACTION,전산원장 변경 통제절차 수립ㆍ운용,제27조 ①,1.0,장애 또는 오류 등에 의한 전산원장의 변경을 위하여,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전산원장 통제 절차,구성함,LOGICAL,변경 대상 및 방법,제27조제2항,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+전산원장 통제 절차,구성함,LOGICAL,변경 권한자 지정,제27조제2항,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+전산원장 통제 절차,구성함,LOGICAL,변경 전후내용 자동기록 및 보존,제27조제2항,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+전산원장 통제 절차,구성함,LOGICAL,변경내용의 정당여부에 대한 제3자 확인,제27조제2항,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융회사 또는 전자금융업자,점검함,ACTION,대차대조표 등 중요 자료의 계상액과 각종 보조부ㆍ거래기록ㆍ전산원장파일의 계상액의 상호일치 여부,제27조제3항,1.0,주기적으로|전산시스템을 통하여,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,사고위험도가 높은 거래에 대한 전산시스템에 의한 이중확인 체계,제28조 ①,1.0,책임자 승인거래로 처리|전산시스템에 의한 이중확인 가능하도록 조치,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+사고위험도가 높은 거래,조건임,LOGICAL,전산시스템에 의한 이중확인,제28조 ①,0.9,책임자 승인거래 처리 대상,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,요구함,ACTION,책임자의 이중확인,제28조 ②,1.0,"전산원장, 주요정보 또는 이용자 정보 등이 저장된 정보처리시스템에 대한 중요작업 수행 시",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+책임자,준수함,ACTION,이중확인,제28조 ②,0.9,"전산원장, 주요정보 또는 이용자 정보 등이 저장된 정보처리시스템에 대한 중요작업 수행 시",2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융회사 또는 전자금융업자,준수함,ACTION,프로그램 등록ㆍ변경ㆍ폐기 등에 관한 절차,제29조,1.0,프로그램 등록ㆍ변경ㆍ폐기 등에 관한 절차 수립 및 운용|금융감독원장이 정하는 사항 포함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,정함,LOGICAL,프로그램 등록ㆍ변경ㆍ폐기 등에 관한 절차의 포함 사항,제29조,0.9,프로그램 등록ㆍ변경ㆍ폐기 등에 관한 절차에 포함될 사항을 정함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,일괄작업(batch) 수행 절차,제30조,1.0,안전하고 체계적인 일괄작업 수행을 위한 절차 수립 및 운용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,전자금융거래 시 준수사항,제34조,1.0,전자금융거래와 관련하여,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,암호화 통신,제34조 제1호,1.0,전화 등 거래수단 성격상 암호화가 불가능한 경우 제외|전용선을 사용하며 제36조에 따라 자체 보안성심의를 실시한 경우 제외,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,비대면 전자금융거래 제한 서비스 제공 시스템,제34조 제2호,1.0,전자금융사고 예방 목적|비대면 전자금융거래를 허용하지 않는 계좌 개설|중요거래정보에 대한 문자메시지 및 이메일 통지 등의 서비스 이용자 요청 시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,접근매체 발급 시 실명확인,제34조 제3호,1.0,접근매체 교부 시 반드시 실명확인 수행,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,전자금융거래프로그램의 무결성 검증 방법,제34조 제4호,1.0,이용자에게 제공하거나 거래를 처리하기 위한 프로그램(거래전문 포함)|위·변조 여부 등 무결성 검증 가능할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,인증방법 사용기준,제34조의2,1.0,전자금융거래의 종류ㆍ성격ㆍ위험수준 등을 고려하여|안전한 인증방법 사용,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,조건임,LOGICAL,전자금융거래의 종류ㆍ성격ㆍ위험수준,제34조의2,0.95,인증방법 사용 시 고려사항,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,준수함,ACTION,이용자의 비밀번호 암호화 보관 및 조회 불가 조치,제34조의3 ①,1.0,정보처리시스템 및 전산자료에 보관 중인 이용자 비밀번호 대상,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융회사 또는 전자금융업자,요구함,ACTION,비밀번호 조회사유 및 내용의 기록·관리,제34조의3 ①,0.95,비밀번호 조회가 불가피하다고 인정되는 경우에 한함,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융회사 또는 전자금융업자,준수함,ACTION,이용자 비밀번호 유출 방지 사항,제34조의3②,1.0,정보처리시스템에 반영,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,정함,LOGICAL,제3자가 쉽게 유추할 수 없는 비밀번호 작성규칙 및 등록ㆍ변경 절차,제34조의3②제1호,1.0,수립ㆍ운영,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+비밀번호 입력 오류 발생 시 거래 중지,조건임,LOGICAL,미리 정한 횟수 이상의 비밀번호 입력 오류,제34조의3②제2호,0.95,즉시|해당 비밀번호를 이용하는 거래를 중지|본인 확인절차 수행|비밀번호 재부여 및 거래 재개|입력오류 횟수는 이용되는 모든 전자금융거래에 대하여 통산,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+비밀번호 등록ㆍ사용 방식,준수함,ACTION,"신규 거래, 비밀번호 변경, 이체 신청 시 보안 입력 방식",제34조의3②제3호,1.0,사전에 신청서 등에 기입하지 않음|핀패드 등 보안장치 이용|이용자가 사후에 전자적 장치를 이용하여 직접 입력,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,절차를따름,ACTION,이용자 비밀번호 변경 시 본인확인 절차,제34조의3②제4호,1.0,비밀번호 변경 시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,공시함,ACTION,이용자에게 필요한 사항,제35조,1.0,전자금융거래의 안전한 수행을 위하여,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,준수함,ACTION,금융감독원장이 정하는 보안성심의 기준과 절차,제36조 ①,1.0,보안성심의 실시,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융회사 또는 전자금융업자,요구함,ACTION,보안성심의,제36조 ①,0.95,정보통신망을 이용하여 이용자를 대상으로 신규 전자금융업무를 수행하는 경우|복수의 금융회사 또는 전자금융업자가 공동으로 전자금융거래 관련 표준을 제정하는 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+체신관서,제외함,LOGICAL,제36조제1항제1호에 따른 자체 보안성심의 결과보고서 제출,제36조제4항제1호,1.0,「우체국예금ㆍ보험에 관한 법률」에 의한 기관,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+새마을금고,제외함,LOGICAL,제36조제1항제1호에 따른 자체 보안성심의 결과보고서 제출,제36조제4항제2호,1.0,「새마을금고법」에 의한 기관,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+새마을금고중앙회,제외함,LOGICAL,제36조제1항제1호에 따른 자체 보안성심의 결과보고서 제출,제36조제4항제2호,1.0,「새마을금고법」에 의한 기관,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+공공기관,제외함,LOGICAL,제36조제1항제1호에 따른 자체 보안성심의 결과보고서 제출,제36조제4항제3호,1.0,「공공기관의 운영에 관한 법률」 제4조에 따른 기관,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 및 전자금융업자,허용함,ACTION,평가 대상 시설 및 평가기간,제37조의2제4항,1.0,해당 주기 내에|평가 대상 시설과 평가기간을 나누어 평가 가능,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,요구함,ACTION,취약점 분석ㆍ평가 이행계획,제37조의2 제5항,1.0,이행계획 수립 및 시행,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,준수함,ACTION,취약점 분석ㆍ평가 결과에 따른 취약점의 제거 또는 이에 상응하는 조치의 시행,제37조의2 제5항 제1호,1.0,,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+취약점의 제거 또는 이에 상응하는 조치가 불가한 경우,조건임,LOGICAL,최고경영자 승인,제37조의2 제5항 제2호,0.9,최고경영자 승인을 득할 것,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,보고함,REPORT,최고경영자,제37조의2 제5항 제3호,1.0,이행계획의 시행 결과,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 및 전자금융업자,제출함,ACTION,금융위원장,제37조의3제2항,1.0,시행령 제11조의5제3항에 따른 전자금융기반시설의 취약점 분석ㆍ평가 결과보고서 제출,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,보고함,REPORT,금융위원장,제37조의3제2항,1.0,전자금융기반시설의 취약점 분석ㆍ평가 결과보고서 분석|매분기 1개월 이내,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원장,요구함,ACTION,금융회사 및 전자금융업자,제37조의3제3항,1.0,취약점 분석ㆍ평가 결과보고서에 근거|필요시|개선ㆍ보완 요구,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 및 전자금융업자,준수함,ACTION,정보기술부문 및 전자금융 사고보고 관련 규정,제37조의5 ①,1.0,사고 관련 절차 마련 및 보고 의무,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 및 전자금융업자,정함,LOGICAL,"사고의 유형 분류, 처리단계, 조치방법, 영향도 및 심각도 평가 방법 등이 포함된 절차",제37조의5 ① 1호,1.0,절차의 마련 및 운영,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 및 전자금융업자,보고함,REPORT,금융감독원장,제37조의5 ① 2호,1.0,지체없이|금융감독원장이 정하는 사고가 발생한 경우,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융감독원장,정함,LOGICAL,"제37조의5제1항제2호의 사고보고 대상, 절차 및 방법 등 세부사항",제37조의5④,1.0,제37조의5제1항제2호의 사고보고와 관련됨,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+침해사고대응기관,구성함,LOGICAL,금융보안원,제37조의6 ① 1호,1.0,침해사고에 대응하기 위한 기관,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+침해사고대응기관,구성함,LOGICAL,금융위원장이 지정한 자,제37조의6 ① 3호,1.0,침해사고에 대응하기 위한 기관,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,권한을가짐,ACTION,침해사고대응기관 지정,제37조의6 ①,0.9,침해사고대응기관의 구성 및 지정 권한,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원장,권한을가짐,ACTION,침해사고조사단,제37조의6제3항,1.0,침해사고대응기관을 포함하여 구성 및 운영 가능|전자적 침해행위가 원인이거나 원인으로 의심되는 경우|사고 조사 및 피해확산 방지 목적|제37조의4 및 제37조의5제3항에 따라 보고받은 내용 기준,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+침해사고조사단 구성·운영,조건임,LOGICAL,전자적 침해행위가 원인이거나 원인으로 의심되는 경우,제37조의6제3항,0.95,사고 조사 및 피해확산 방지를 위한 목적,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+침해사고조사단,구성함,ACTION,침해사고대응기관,제37조의6제3항,0.9,침해사고대응기관을 포함하여 구성,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+금융회사 및 전자금융업자,요구함,ACTION,침해사고 대응 및 복구훈련 계획 수립·시행,제37조의6⑤,1.0,연 1회 이상,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융회사 및 전자금융업자,제출함,ACTION,침해사고대응기관의 장,제37조의6⑤,1.0,침해사고 대응 및 복구훈련 계획 및 결과,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+침해사고 대응 및 복구훈련 계획 및 결과,제출함,ACTION,침해사고대응기관의 장,제37조의6⑤,1.0,금융회사 및 전자금융업자에 의한 제출,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+침해사고 대응 및 복구훈련 계획 및 결과,제외함,LOGICAL,신용협동조합(법 제2조제3호가목의 금융회사 중),제37조의6⑤,1.0,제37조의6⑤ 제1호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+침해사고 대응 및 복구훈련 계획 및 결과,제외함,LOGICAL,법 제2조제3호다목ㆍ라목의 금융회사,제37조의6⑤,1.0,제37조의6⑤ 제2호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+침해사고 대응 및 복구훈련 계획 및 결과,제외함,LOGICAL,시행령 제2조제4호부터 제6호까지의 조합,제37조의6⑤,1.0,제37조의6⑤ 제3호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+침해사고 대응 및 복구훈련 계획 및 결과,제외함,LOGICAL,시행령 제5조제2항의 요건을 충족한 금융회사,제37조의6⑤,1.0,제37조의6⑤ 제4호,2026-07-04,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원장,요구함,ACTION,침해사고대응기관의 장,제37조의6 제6항,1.0,침해사고 대응·복구 및 훈련결과에 대한 개선·보완 요구|보완이 필요하다고 판단되는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+침해사고대응기관의 장,점검함,ACTION,침해사고 대응·복구 및 훈련결과,제37조의6 제6항,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원장,권한을가짐,ACTION,침해사고대응기관의 장,제37조의6 제7항,1.0,금융회사 및 전자금융업자가 사용하고 있는 소프트웨어에 대한 조사·분석 실시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+침해사고대응기관의 장,조사함,ACTION,금융회사 및 전자금융업자가 사용하고 있는 소프트웨어,제37조의6 제7항,0.95,시행령 제11조의6제1항제4호에 따른 보안취약점 통보를 위한 목적,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회가 정하여 고시하는 거래기록,정의함,LOGICAL,제4조제1호의 기록,제38조,1.0,시행령 제12조제1항제2호다목에 따른 정의,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,정함,LOGICAL,전자지급수단의 구체적인 이용한도,제39조,1.0,시행령 제13조제2항부터 제4항에 따라,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전자지급수단의 구체적인 이용한도,근거함,STRUCTURE,<별표 3>,제39조,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 및 전자금융업자,요구함,ACTION,전자금융거래와 관련한 약관,제40조 제1항,1.0,별도로 마련하여야 함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,약관의 제정 또는 변경 사유,제41조 제1항,1.0,법 제25조제1항 단서에 따른 금융위원회가 정하는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+약관의 제정 또는 변경 사유,구성함,LOGICAL,이용자의 권익을 확대하거나 의무를 축소하기 위한 약관의 변경,제41조 제1항 제1호,0.95,이용자의 권익 확대|의무 축소,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+약관의 제정 또는 변경 사유,구성함,LOGICAL,금융감독원장에게 보고된 약관의 내용과 동일하거나 유사한 약관의 제정 또는 변경,제41조 제1항 제2호,0.95,금융감독원장에게 보고된 약관과 동일하거나 유사함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+약관의 제정 또는 변경 사유,구성함,LOGICAL,이용자의 권익이나 의무에 불리한 영향이 없는 경우로서 금융감독원장이 정하는 약관의 제정 또는 변경,제41조 제1항 제3호,0.95,이용자의 권익이나 의무에 불리한 영향이 없음|금융감독원장이 정하는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 또는 전자금융업자,제출함,ACTION,금융감독원장(전자금융거래 약관 및 관련서류),제41조 제2항,1.0,전자금융거래 약관을 제정 또는 변경하고자 하는 경우|시행예정일 45일 전까지|전자문서로 제출 가능,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+선불전자지급수단의 발행잔액 및 연간 총발행액,정함,LOGICAL,시행령 제15조제5항,제42조 ①,0.9,시행령 제15조제5항에 따른 산정방법,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+선불전자지급수단의 발행잔액,정함,LOGICAL,등록신청일이 속하는 사업연도의 직전 사업연도 1분기부터 등록신청일 직전 분기까지 각 분기말 미상환 발행잔액의 단순평균,제42조 ① 1호,1.0,"직전 사업연도 1분기부터 등록신청일 직전 분기까지|단, 사업기간이 3월 미만인 경우에는 등록신청일 직전 월말 미상환 발행잔액으로 함",2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+선불전자지급수단의 연간 총발행액,정함,LOGICAL,등록신청일이 속하는 사업연도의 직전 사업연도에 발행된 선불전자지급수단의 총 발행금액,제42조 ① 2호,1.0,등록신청일이 속하는 사업연도에 사업을 개시한 경우에는 당해 사업연도를 기준으로 함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회가 정하는 기준,정의함,LOGICAL,"당해 전자금융업에 대한 분기별 결제대행금액(이용자가 지급한 재화 및 용역의 매출총액), 결제대금예치금액 또는 전자고지결제금액이 30억원 이하에 해당하는 경우",제42조의2 ①,1.0,전자금융업|분기별 기준,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회가 정하는 기준,근거함,STRUCTURE,전자금융거래법 제30조제3항제1호,제42조의2 ①,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회가 정하는 기한,정의함,LOGICAL,신고한 때로부터 6월 이내,제42조의2제2항,1.0,신고한 때로부터 6월 이내,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융감독원장,정함,LOGICAL,등록 자본금 초과시 신고와 관련한 절차 및 방법 등 세부사항,제42조의2제3항,1.0,등록 자본금 초과시 신고,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+허가등 절차의 구분,정의함,LOGICAL,허가등,제43조,1.0,허가 또는 인가를 허가등이라 함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+허가등,구성함,LOGICAL,예비허가등,제43조,1.0,허가등의 이전에 예비적으로 행하는 의사표시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+허가등,구성함,LOGICAL,허가등(본 절차),제43조,1.0,예비허가등과 구분되는 본 절차,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+예비허가등,정의함,LOGICAL,허가등의 이전에 예비적으로 행하는 의사표시,제43조,1.0,사전심사 및 확실한 실행을 위함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+법 제45조에 의한 합병 등의 인가,적용대상임,SCOPE,허가등,제43조,0.9,허가등의 한 종류,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,요구함,ACTION,예비허가등 신청내용의 진위여부 확인,제44조제4항,1.0,진위여부 확인,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융감독원장,요구함,ACTION,"이해관계인, 일반인 및 관계기관 등의 의견 감안",제44조제4항,1.0,제시된 의견 감안,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융감독원장,심의·의결함,ACTION,예비허가등 신청내용의 세부기준 부합 여부,제44조제4항,1.0,관련 법령 부합 여부 심사|이 장 제2절에서 규정하는 허가등 세부기준 부합 여부 심사,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융감독원장,구성함,ACTION,평가위원회,제44조 제5항,1.0,사업계획의 타당성을 평가하기 위하여,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융감독원장,조사함,ACTION,신청내용,제44조 제5항,1.0,실지조사|신청내용의 확인을 위하여,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융감독원장,조사함,ACTION,발기인 및 경영진,제44조 제5항,1.0,실지조사|면담 등을 위하여,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,정함,LOGICAL,예비허가등의 조건,제44조 제7항,1.0,예비허가등 시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,통보함,REPORT,신청인,제44조 제7항,1.0,예비허가등을 거부하는 경우|서면으로 통보,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,허용함,ACTION,예비허가등의 절차 생략,제44조제8항,1.0,"합병, 영업양도 등 구조조정 및 이용자보호 등을 위하여 신속한 처리가 필요한 경우|예비허가등의 신청 시 허가등의 요건을 갖추었다고 판단되는 경우",2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,권한을가짐,ACTION,예비허가등의 내용 및 조건의 이행여부 확인을 위한 실지조사,제45조 ④,1.0,실지조사 실시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+신청인,준수함,ACTION,금융위원회의 실지조사에 대한 협조 의무,제45조 ④,1.0,적극 협조하여야 한다,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+신청인,보고함,REPORT,금융위원회,제45조 제5항,1.0,예비허가등 또는 허가등 시에 부과된 조건의 이행상황|이행기일 경과 후 지체 없이,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,요구함,ACTION,신청인,제46조,1.0,예비허가등 또는 허가등의 심사 시|보완서류 등의 추가자료|기한을 정하여,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,권한을가짐,ACTION,보완서류 등의 추가자료 제출 요구,제46조,0.9,예비허가등 또는 허가등의 심사 시|기한을 정하여,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,공고함,ACTION,허가등의 승인 내용,제47조,1.0,지체 없이|관보,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,통보함,REPORT,일반인,제47조,1.0,지체 없이|인터넷 등을 이용하여|허가등의 승인 내용,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+등록을 신청하고자 하는 자,제출함,ACTION,금융감독원,제48조 ①,1.0,금융감독원장이 정하는 바에 따라|<별지 제5호 서식>에 따른 등록신청서,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융감독원장,통보함,REPORT,등록을 신청하고자 하는 자,제48조 ①,1.0,등록신청일로부터 20일 이내|서면으로|등록여부,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융감독원장,요구함,ACTION,등록을 신청하고자 하는 자,제48조 ①,0.9,등록신청서에 흠결이 있는 때|보완 요청,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융감독원장,금지함,ACTION,등록 거부,제48조 제2항,1.0,제1항의 등록 여부를 결정할 때|다음 각 호의 사유가 없는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+등록 거부,조건임,LOGICAL,법 제31조에 따른 등록 요건 미비,제48조 제2항 제1호,1.0,법 제31조에 따른 등록 요건을 갖추지 아니한 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+등록 거부,조건임,LOGICAL,제1항의 등록신청서 허위 작성,제48조 제2항 제2호,1.0,제1항의 등록신청서를 거짓으로 작성한 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+등록 거부,조건임,LOGICAL,제1항의 보완 요청 미이행,제48조 제2항 제3호,1.0,제1항의 보완 요청을 이행하지 아니한 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융감독원장,권한을가짐,ACTION,실지조사,제48조제3항,1.0,등록의 내용 및 조건의 이행여부 확인,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+실지조사,조건임,LOGICAL,등록의 내용 및 조건의 이행여부 확인,제48조제3항,0.9,금융감독원장의 실지조사 실시 권한,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,공고함,ACTION,등록 내용,제48조④,1.0,지체 없이|관보,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,공시함,ACTION,등록 내용,제48조④,1.0,지체 없이|인터넷 등을 이용하여|일반인에게 알림,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제48조 제1항의 기간 산정,제외함,LOGICAL,제48조 제1항의 등록신청서 보완에 걸린 기간,제48조 제5항 제1호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제48조 제1항의 기간 산정,제외함,LOGICAL,제48조 제3항의 실지조사에 걸린 기간,제48조 제5항 제2호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제48조 제1항의 기간 산정,제외함,LOGICAL,전자금융거래법 제32조의 등록 결격사유 확인을 위해 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간,제48조 제5항 제3호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+소액출자자,정의함,LOGICAL,허가 또는 등록대상 전자금융업자가 되고자 하는 법인의 의결권 있는 발행주식총수의 100분의 1 이하의 주식을 소유하는 자,제49조,1.0,시행령 제20조제1항제3호에 따른 금융위원회가 정하여 고시하는 소액출자자,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소액출자자,충족함,ACTION,의결권 있는 발행주식총수의 100분의 1 이하의 주식 소유,제49조,0.9,허가 또는 등록대상 전자금융업자가 되고자 하는 법인 대상,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+허가를 받거나 등록을 하고자 하는 자,충족함,ACTION,인력과 물적 시설에 대한 요건,제50조 ①,1.0,법 제28조 및 제29조에 따른 허가 또는 등록 시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+허가를 받거나 등록을 하고자 하는 자,충족함,ACTION,전산업무 종사 경력이 2년 이상인 임직원 5명 이상 확보,제50조 ① 1호,1.0,신청 당시 또는 허가·등록 시점에 확보 가능할 것,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+허가를 받거나 등록을 하고자 하는 자,충족함,ACTION,전자금융업 영위에 필요한 전산기기,제50조 ① 2호,1.0,전자금융업을 원활히 영위하는 데 필요할 것,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+허가를 받거나 등록을 하고자 하는 자,충족함,ACTION,전산자료 손실 대비 백업(backup)장치,제50조 ① 3호,1.0,전산장애 발생 시 대비,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+허가를 받거나 등록을 하고자 하는 자,충족함,ACTION,전자금융업 영위를 위한 각종 프로그램,제50조 ① 4호,1.0,전자금융업의 원활한 영위를 위한 것,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+허가를 받거나 등록을 하고자 하는 자,충족함,ACTION,정보처리시스템 관리방안 및 정보보호시스템 등 감시운영체제,제50조 ① 5호,1.0,전산자료 보호 등을 위한 적절한 관리방안 확보|정보보호시스템 등 감시운영체제 구축,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+허가를 받거나 등록을 하고자 하는 자,충족함,ACTION,전산실 등의 구조·내장·설비 안전성 및 보안대책,제50조 ① 6호,1.0,"전산실 등의 구조 및 내장, 설비 등의 안전성 확보|적절한 보안대책 수립",2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+국외 사이버몰,정의함,LOGICAL,컴퓨터 등과 정보통신설비를 이용하여 재화 등을 거래할 수 있도록 설정된 가상의 영업장으로서 운용자의 사무소가 국외에 있는 경우,제50조제2항,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자금융업 등록자,권한을가짐,ACTION,전자금융업 등록,제50조제2항,0.9,국외에서 주로 영업하는 국외 사이버몰에서의 상거래에 수반한 전자지급결제대행업을 영위할 목적,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자금융업 등록자,충족함,ACTION,국외 소재 계열사와의 이용계약 체결 및 계열사의 인력·물적 시설 요건 충족,제50조제2항제1호,1.0,계열사는 「금융회사의 정보처리 업무 위탁에 관한 규정」 제2조제3항에 따름|계열사의 인력 및 물적 시설이 제50조제1항 각 호의 세부요건을 충족할 것,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자금융업 등록자,충족함,ACTION,법령 준수 및 민원처리 담당 임직원 확보,제50조제2항제2호,1.0,신청 당시 또는 등록 시점까지 확보|3명 이상의 임직원 확보|전산업무 종사 경력이 2년 이상인 임직원 1명 포함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+전자금융업 등록자,충족함,ACTION,5개국 이상의 국가에서 전자지급결제대행업무 수행,제50조제2항제3호,1.0,신청 당시|계열사의 인력 또는 물적시설을 통해 수행,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+등록을 하려는 자가 계열사의 인력 또는 물적시설의 이용계약을 체결하는 경우,준용함,STRUCTURE,금융회사의 정보처리 업무 위탁에 관한 규정,제50조제3항,1.0,계열사의 인력 또는 물적시설의 이용계약을 체결하는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사의 정보처리 업무 위탁에 관한 규정 제7조,제외함,LOGICAL,등록을 하려는 자가 계열사의 인력 또는 물적시설의 이용계약을 체결하는 경우,제50조제3항,1.0,계열사의 인력 또는 물적시설의 이용계약을 체결하는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제50조제2항에 따라 등록하고자 하는 자,제출함,ACTION,시행령 제20조제2항제8호에 따른 서류,제50조의2①,1.0,제50조제2항에 따른 등록 시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제50조제2항에 따라 등록하고자 하는 자,제출함,ACTION,「금융회사의 정보처리 업무 위탁에 관한 규정」 제7조제1항 각 호의 서류,제50조의2①제1호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제50조제2항에 따라 등록하고자 하는 자,제출함,ACTION,등록신청자 및 계열사의 수탁업무 수행 과정에서의 법ㆍ시행령 및 이 규정 등 준수에 대한 확약서,제50조의2①제2호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제50조제2항에 따라 등록하고자 하는 자,제출함,ACTION,신청 시점에 전자지급결제대행업무를 수행하고자 하는 국외 사이버몰에 대한 사항을 기재한 서류,제50조의2①제3호,1.0,해당 국가의 법령 등에서 이와 유사한 것으로 인정되는 사항 포함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국외 사이버몰에 대한 사항을 기재한 서류,구성함,LOGICAL,「전자상거래 등에서의 소비자보호에 관한 법률」 제10조제1항 각 호의 서류,제50조의2①제3호가목,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+국외 사이버몰에 대한 사항을 기재한 서류,구성함,LOGICAL,신청일 직전연도에 사이버몰에서 체결된 전자상거래 중 국내에 소재한 소비자와 사업자 간 거래의 비중,제50조의2①제3호나목,1.0,신청일 직전연도 기준,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+등록을 한 자,준수함,ACTION,전자지급결제대행업 영업 범위,제50조의2제2항,1.0,국외에서 주로 영업하는 국외 사이버몰을 통한 상거래에 한함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+전자지급결제대행업 영업 범위,정함,LOGICAL,국외에서 주로 영업하는 국외 사이버몰을 통한 상거래,제50조의2제2항,0.95,영업 범위의 제한적 조건,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+등록을 한 자,제한함,ACTION,전자지급결제대행업,제50조의2제2항,0.9,국외에서 주로 영업하는 국외 사이버몰을 통한 상거래에 대해서만 영위 가능,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융감독원장,정함,LOGICAL,국외 사이버몰의 판단기준 등 필요한 사항,제50조의2제3항,1.0,국외에서 주로 영업하는 국외 사이버몰의 판단기준,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회,정함,LOGICAL,재무건전성 기준,제51조제1항,1.0,시행령 제18조제1항 및 제2항에 따라,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+「금융산업의 구조개선에 관한 법률」 제2조제1호의 금융회사에 해당하는 기관,충족함,ACTION,"경영개선권고, 경영개선요구 또는 경영개선명령 등의 요건이 되는 재무기준에 해당하지 아니함",제51조제1항제1호,0.95,시행령 제18조제1항의 규정에 따른 기관,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+「금융산업의 구조개선에 관한 법률」 제2조제1호의 금융회사에 해당하지 않는 금융회사,충족함,ACTION,자기자본 대비 부채총액의 비율이 100분의 200 이내,제51조제1항제2호가목,0.95,시행령 제18조제1항의 규정에 따른 금융회사,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+기준 금융회사의 재무 비율,충족함,ACTION,"「금융산업의 구조개선에 관한 법률」상의 경영개선권고, 경영개선요구 또는 경영개선명령 등의 요건이 되는 기준에 해당하지 아니함",제51조제1항제2호가목 단서,0.9,금융위원회가 승인하는 경우|부채비율 기준을 적용하지 아니함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+허가대상 전자금융업,충족함,ACTION,자기자본 대비 부채총액의 비율이 100분의 180 이내,제51조제1항제2호나목,0.95,전자금융거래법 제28조제1항에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+등록대상 전자금융업,충족함,ACTION,자기자본ㆍ출자총액 또는 기본재산 대비 부채총액의 비율이 100분의 200 이내,제51조제1항제2호다목,0.95,전자금융거래법 제28조제2항 및 제29조에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+신청인,충족함,ACTION,정부등의 10% 이상 소유 또는 출자,제51조 ③ 제1호,1.0,정부등이 자본금ㆍ출자총액 또는 기본재산의 100분의 10 이상을 소유하거나 출자할 것,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+신청인,충족함,ACTION,정부등의 사업 연속성 보장,제51조 ③ 제2호,1.0,사업 수행 곤란 시 정부등이 해당 사업을 인수할 것을 확약하는 등 사업의 연속성을 보장할 것,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+신청인,제출함,ACTION,재무구조개선계획 및 관련서류,제51조 ③ 제3호,1.0,사업 개시 후 5년 이내|제1항의 재무건전성 기준을 충족하는 내용을 포함할 것|실현가능할 것,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+재무건전성 기준,정함,LOGICAL,자기자본 대비 부채총액의 비율 100분의 1500 이내,제51조 ③,1.0,제1항에도 불구하고 위 3가지 요건을 모두 갖춘 신청인에게 적용,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+신청인의 재무건전성 기준,간주함,LOGICAL,「항공사업법」 제8조제1항제3호에 따른 재무능력,제51조제4항,1.0,제1항에도 불구하고|시행령 제18조제2항제2호의 규정에 따른,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,3
+금융위원회가 정하여 고시하는 재무건전성 기준,정의함,LOGICAL,제51조제1항제2호나목에 따른 부채비율,제51조제5항,1.0,시행령 제22조의2제1항제4호에 근거함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회가 정하여 고시하는 재무건전성 기준,정의함,LOGICAL,제51조제1항제2호다목에 따른 부채비율,제51조제6항,1.0,시행령 제22조의4제1항에 근거함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+허가를 받고자 하는 자,준수함,ACTION,제52조에 따른 사업계획의 요건,제52조,1.0,법 제28조에 따른 허가 신청 시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제52조 제1호의 요건,구성함,LOGICAL,사업계획의 요건,제52조,1.0,영업개시 후 3년간의 추정재무제표 및 수익전망 포함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제52조 제1호의 요건,조건임,LOGICAL,추정재무제표 및 수익전망의 타당성,제52조,0.95,전자화폐 내지 선불전자지급수단 발행업계의 과거 수익상황에 비추어 타당할 것|영업개시 후 3년간,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+제52조 제1호의 요건,조건임,LOGICAL,수익전망의 영업계획 부합성,제52조,0.95,수익전망의 내용이 해당 신청회사의 영업계획에 부합할 것,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+허가를 받고자 하는 자,준수함,ACTION,제52조에 따른 사업계획 요건,제52조,1.0,법 제28조에 근거함|사업계획 요건을 모두 갖추어야 함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+제52조 제2호의 이용자 확보계획,구성함,LOGICAL,사업계획 요건,제52조,0.95,전자화폐 발행업을 원활히 영위하는 데 필요함|구체적이고 타당하며 실현가능성이 있을 것,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+제52조,근거함,STRUCTURE,법 제28조,제52조,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+허가를 받고자 하는 자,준수함,ACTION,사업계획의 요건,제52조,1.0,법 제28조에 따른 허가 신청 시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+사업계획의 요건,구성함,LOGICAL,영업의 내용이 법령에 위반되지 아니할 것,제52조,1.0,제3호,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+사업계획의 요건,구성함,LOGICAL,투자자보호나 건전한 금융질서를 저해할 우려가 없을 것,제52조,1.0,제3호,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+주요출자자,충족함,ACTION,<별표 4>에서 정한 요건,제53조,1.0,시행령 제18조제3항에 따른 주요출자자,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+허가 및 등록신청 결격자,정의함,LOGICAL,종합신용정보집중기관에 다음 각호 중 어느하나의 신용정보가 등록된 자,제54조,1.0,「신용정보의 이용 및 보호에 관한 법률」 제25조 제2항 제1호에 따른 종합신용정보집중기관,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+종합신용정보집중기관에 대출금 등의 용도 외 유용 사실이 등록된 자,정함,LOGICAL,허가 및 등록신청 결격자,제54조,0.95,대출금 등의 용도 외 유용 사실,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+허가 및 등록신청 결격자,정의함,LOGICAL,종합신용정보집중기관에 신용정보가 등록된 자,제54조,1.0,법 제32조제4호의 금융위원회가 정하는 자,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+종합신용정보집중기관에 신용정보가 등록된 자,구성함,LOGICAL,부정한 방법으로 대출을 받는 등 금융거래질서를 문란하게 한 사실,제54조,1.0,「신용정보의 이용 및 보호에 관한 법률」 제25조 제2항 제1호에 따른 신용정보,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+전자금융업자,제출함,ACTION,금융위원회,제55조 제1항,1.0,등록의 말소를 신청하고자 하는 경우|법 제34조에 따라|<별지 제6호 서식>에 따른 등록말소신청서,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+금융위원회,요구함,ACTION,전자금융업자가 제출한 이용자 보호조치 계획의 보완,제55조제3항,1.0,계획이 이용자 보호에 충분하지 않은 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전자화폐 발행업자의 겸업가능 업무,정의함,LOGICAL,금융위원회가 정하여 고시하는 업무,제56조,1.0,시행령 제22조제1항제3호에 따른 정의,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융위원회가 정하여 고시하는 업무,구성함,LOGICAL,전자화폐 발행 및 관리를 위한 가맹점의 모집,제56조,1.0,제1호에 해당하는 업무,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,2
+금융위원회가 정하여 고시하는 업무,구성함,LOGICAL,전자화폐 발행 및 관리를 위한 인터넷 홈페이지의 운영 및 이를 통한 통신판매 중개,제56조,1.0,제56조 제2호,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+"시행령 제13조의6제2항제2호의 ""금융위원회가 정하여 고시하는 방법""",정의함,LOGICAL,시행령 제13조제1항제8호에 따른 방법,제56조의2,1.0,용어의 정의,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+선불업자,제출함,ACTION,금융위원회,제56조의3,1.0,소액후불결제업무 겸영 승인신청서|별지 제8호 서식,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+소액후불결제업무 겸영 승인신청서,준수함,ACTION,별지 제8호 서식,제56조의3,0.9,서식 준수,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제56조의3,근거함,STRUCTURE,전자금융거래법 제35조의2제1항,제56조의3,1.0,승인 신청의 법적 근거,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융위원회가 정하여 고시하는 기간,정의함,LOGICAL,총제공한도가 감소한 분기의 첫 날부터 1년,제56조의5,1.0,시행령 [별표 1의2] 제2호다목 근거,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+소액후불결제업무채권,정의함,LOGICAL,법 제35조의2제1항에 따른 소액후불결제업무의 제공으로 인하여 발생한 채권,제56조의6,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소액후불결제업무미사용약정,정의함,LOGICAL,이용자의 소액후불결제업무 이용한도액에서 변제되지 아니한 이용금액을 차감한 금액으로서 이용자가 미래에 이용할 수 있는 금액,제56조의6,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소액후불결제업무채권 및 소액후불결제업무미사용약정,준용함,STRUCTURE,「여신전문금융업감독규정」 제9조의 카드자산(같은 규정 제2조제1항제3호가목의 신용판매자산),제56조의6,1.0,자산건전성 분류 시 준용,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+소액후불결제업무채권 및 소액후불결제업무미사용약정,준용함,STRUCTURE,「여신전문금융업감독규정」 제11조,제56조의6,1.0,신용판매자산 및 미사용약정에 관한 규정 준용,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+소액후불결제업무채권 및 소액후불결제업무미사용약정,충족함,ACTION,충당금 및 대손준비금,제56조의6,0.95,「여신전문금융업감독규정」 제11조 규정에 따라 적립,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,3
+금융위원회가 정하여 고시하는 연체정보,정의함,LOGICAL,연체정보,제56조의7,1.0,연체정보 제공 요청일 기준,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회가 정하여 고시하는 연체정보,조건임,LOGICAL,미변제금액 10만원 이상,제56조의7,1.0,연체정보 제공 요청일 기준,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회가 정하여 고시하는 연체정보,조건임,LOGICAL,연체기간 5영업일 이상,제56조의7,1.0,연체정보 제공 요청일 기준,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,점검함,ACTION,금융회사의 정보기술부문 건전성 여부,제58조 제1항,1.0,정보기술부문 건전성 감독,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제58조 제2항에 의한 실태평가,구성함,LOGICAL,실태평가 등급,제58조 ③,1.0,1등급(우수)|2등급(양호)|3등급(보통)|4등급(취약)|5등급(위험)|5단계 등급 구분,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+실태평가 등급,정함,LOGICAL,"1등급(우수), 2등급(양호), 3등급(보통), 4등급(취약), 5등급(위험)",제58조 ③,1.0,5단계 구분,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융감독원장,점검함,ACTION,확약서 또는 양해각서의 이행상황,제58조 제6항,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,요구함,ACTION,확약서,제58조 제6항,0.9,확약서의 이행이 미흡하다고 판단되는 경우|다시 제출받을 수 있음,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,요구함,ACTION,양해각서,제58조 제6항,0.9,양해각서의 이행이 미흡하다고 판단되는 경우|다시 체결할 수 있음,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,정함,LOGICAL,정보기술부문의 실태평가를 위한 세부 사항,제58조 제9항,1.0,제2항에 의한 정보기술부문의 실태평가,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,준용함,STRUCTURE,「금융기관 검사 및 제재에 관한 규정」 제3장부터 제4장,제59조,1.0,법 제39조제5항에 따른 결과보고를 하는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융회사 또는 전자금융업자,준수함,ACTION,외부주문등에 의한 정보처리시스템 개발업무 시 업무장소 및 전산설비의 내부 업무용과의 분리 설치·운영,제60조 제1항 제1호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,금융회사와 이용자 간 암호화정보 해독 및 원장 등 중요 데이터 변경 금지,제60조 제1항 제2호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,"계좌번호, 비밀번호 등 이용자 금융정보의 무단보관 및 유출 금지",제60조 제1항 제3호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,"접근매체 위·변조, 해킹, 개인정보유출 등에 대비한 보안대책 수립",제60조 제1항 제4호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,금융회사와 전자금융보조업자 간의 접속 시 전용회선(또는 동등한 보안수준의 가상 전용회선) 사용,제60조 제1항 제5호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,정보처리시스템 장애 등 서비스 중단에 대비한 비상대책 수립,제60조 제1항 제6호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,절차를따름,ACTION,금융감독원장이 정하는 보안관리방안,제60조 제1항 제7호,1.0,외부주문등의 입찰·계약·수행·완료 등 각 단계별,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,업무지속성을 위한 중요 전산자료의 백업자료 보존 및 백업설비 확보 등 백업대책 수립,제60조 제1항 제8호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,정보관리 취약점 최소화 및 보안유지를 위한 내부통제방안 수립·운용,제60조 제1항 제9호,1.0,제8조제1항제2호의 조직에서 통제 수행,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,점검함,ACTION,전자금융보조업자의 재무건전성,제60조 제1항 제10호,1.0,연1회 이상 평가|전자금융보조업자의 주요 경영활동에 대해 상시 모니터링 실시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,점검함,ACTION,전자금융보조업자가 제공하는 서비스의 품질수준,제60조 제1항 제11호,1.0,연1회 이상 평가,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,전자금융보조업자의 계약 체결 및 업체 변경 통제,제60조 제1항 제12호,1.0,사전 동의 없이 계약 체결 또는 업체 변경 금지|사전 동의 시 계약서에 제7호의 사항 기재,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,준수함,ACTION,업무수행인력 관리방안,제60조 제1항 제13호,1.0,사전 신원조회 실시(신원보증보험 증권 징구로 갈음 가능)|대표자의 신원보증서 징구|인력변경 시 인수인계 사항 포함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,점검함,ACTION,외부주문등에 대한 보안성 및 보안점검,제60조 제1항 제14호,1.0,자체 보안성검토 실시|정기 보안점검 실시|금융감독원장이 정하는 중요 점검사항에 대해서는 매일 실시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융회사 또는 전자금융업자,보고함,REPORT,금융감독원장,제60조 ②,1.0,제1항제10호 및 제11호의 평가결과,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회,정의함,LOGICAL,금융위원회가 인정하는 재위탁의 범위,제60조 ④,1.0,법 제40조제6항 단서,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융위원회가 인정하는 재위탁의 범위,조건임,LOGICAL,전자금융거래정보의 보호와 관련된 전산장비ㆍ소프트웨어에 대한 개발ㆍ운영 및 유지관리 업무를 재위탁하는 경우,제60조 ④,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+재수탁업자,준수함,ACTION,금융거래 정보의 변경이 필요한 경우 위탁회사 또는 원수탁업자의 개별적 지시에 따를 의무,제60조 ④ 제1호,0.95,금융거래 정보의 변경이 필요한 경우에 한하여,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+위탁회사 또는 원수탁업자,점검함,ACTION,변경된 정보가 지시 내용에 부합하는지 여부,제60조 ④ 제1호,0.95,금융거래 정보의 변경이 필요한 경우에 한하여,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+이용자의 금융거래정보,정함,LOGICAL,위탁회사의 전산실 내에 두어야 함,제60조 ④ 제2호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+위탁회사 또는 원수탁업자,허용함,ACTION,재수탁업자의 제3의 장소로의 금융거래정보 이전,제60조 ④ 제2호 단서,0.9,재수탁업자가 이용자의 이용자 정보를 어떠한 경우에도 알지 못하도록 금융거래정보를 처리하여 제공한 경우|위탁회사의 관리·통제 하에,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+제60조제5항,근거함,STRUCTURE,제14조의2제1항제2호에 따른 평가,제60조제5항,1.0,외부주문 평가를 위한 목적,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+금융회사 또는 전자금융업자,요구함,ACTION,제37조의6제1항 각 호의 어느 하나에 해당하는 기관,제60조제5항,0.95,지원을 요청할 수 있음|허용적 규정,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+금융감독원장,요구함,ACTION,전자금융보조업자,제61조 ①,1.0,외부주문등과 관련한 계약서|계약서 부속자료|그 밖의 전자금융업무와 관련한 자료 등,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,요구함,ACTION,자료,제61조 ①,0.9,전자금융보조업자에 대하여 직접 요구 가능|외부주문등과 관련한 계약서 및 부속자료 포함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융회사 및 전자금융업자,제출함,ACTION,금융감독원장,제62조 ①,1.0,업무보고서 제출|금융감독원장이 정하는 바에 따라,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+업무보고서,제출함,ACTION,금융감독원장,제62조 ①,1.0,금융회사 및 전자금융업자가 제출,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전자금융업무를 하지 아니하는 금융회사,제외함,LOGICAL,업무보고서의 제출,제62조 ①,1.0,법 제2조제1호에 따른 전자금융업무 미수행 시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제62조제1항에 따른 업무보고서 제출,허용함,ACTION,전자문서의 방법,제62조제2항,1.0,정보통신망 이용,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+제62조제1항에 따른 업무보고서 제출,절차를따름,ACTION,정보통신망,제62조제2항,0.9,전자문서의 방법,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융감독원장,정함,LOGICAL,"제62조제1항의 업무보고서 제출에 관한 세부적인 절차, 양식 등",제62조제3항,1.0,별도로 정함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+전자금융업자,충족함,ACTION,법 제30조 및 시행령 제17조에 따른 허가나 등록요건 상 최소자본금ㆍ출자총액 또는 기본재산 기준,제63조 ① 1.,1.0,항상,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전자금융업자,충족함,ACTION,자기자본(총자산에서 총부채를 감한 금액) 0 초과 기준,제63조 ① 2.,1.0,항상,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전자화폐 및 선불전자지급수단 발행자,충족함,ACTION,미상환잔액 대비 자기자본 비율 100분의 20 이상 기준,제63조 ① 3.,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전자금융업자,충족함,ACTION,총자산 대비 투자위험성이 낮은 자산의 비율 100분의 10 이상 유지 기준,제63조 ① 4.,1.0,투자위험성이 낮은 자산은 <별표 6>와 같음,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+전자금융업자,충족함,ACTION,미정산 잔액 대비 투자위험성이 낮은 자산의 비율 100분의 100 이상 유지 기준,제63조 ① 4.,1.0,투자위험성이 낮은 자산은 <별표 6>와 같음,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제63조 ① 4.의 투자위험성 자산 유지 기준,제외함,LOGICAL,법 제28조제1항에 따라 허가를 받은 전자금융업자 및 법 제28조제2항제3호의 규정에 따라 등록을 한 전자금융업자,제63조 ① 4.,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법 제28조제1항에 따라 허가를 받은 전자금융업자,충족함,ACTION,유동성 비율 100분의 60 이상 유지 기준,제63조 ① 5. 가.,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+법 제28조제2항제3호의 규정에 따라 등록을 한 전자금융업자,충족함,ACTION,유동성 비율 100분의 50 이상 유지 기준,제63조 ① 5. 나.,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+그 밖의 등록대상 전자금융업자,충족함,ACTION,유동성 비율 100분의 40 이상 유지 기준,제63조 ① 5. 다.,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,정함,LOGICAL,제63조 제1항에서 정하는 비율의 구체적 산정기준,제63조 ②,1.0,경영지도기준 산정기준,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융감독원장,요구함,ACTION,전자금융업자,제63조제3항,1.0,경영상 취약부문이 있다고 판단되는 경우|경영지도비율이 악화될 우려가 있는 경우|이의 개선을 위한 계획 또는 약정서 제출,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+금융감독원장,권한을가짐,ACTION,전자금융업자와의 경영개선협약 체결,제63조제3항,1.0,경영상 취약부문이 있다고 판단되는 경우|경영지도비율이 악화될 우려가 있는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+경영개선권고,제외함,LOGICAL,제63조제3항의 금융감독원장 권한,제63조제3항,0.9,제64조부터 제66조까지의 규정에 의한 경영개선권고를 받고 있는 전자금융업자,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+경영개선요구,제외함,LOGICAL,제63조제3항의 금융감독원장 권한,제63조제3항,0.9,제64조부터 제66조까지의 규정에 의한 경영개선요구를 받고 있는 전자금융업자,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+경영개선명령,제외함,LOGICAL,제63조제3항의 금융감독원장 권한,제63조제3항,0.9,제64조부터 제66조까지의 규정에 의한 경영개선명령을 받고 있는 전자금융업자,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,2
+금융위원회,요구함,ACTION,전자금융업자,제64조제1항,1.0,필요한 조치를 이행하도록 권고함|법 제28조제1항에 따라 허가를 받은 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+전자금융업자,조건임,LOGICAL,경영개선권고 대상 조건,제64조제1항,1.0,제64조제1항제1호 또는 제2호에 해당할 것,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+경영개선권고 대상 조건,구성함,LOGICAL,제63조제1항제3호의 미상환잔액 대비 자기자본 비율 100분의 20 미만,제64조제1항제1호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+경영개선권고 대상 조건,구성함,LOGICAL,거액의 금융사고 또는 부실채권의 발생으로 제1호의 기준에 해당될 것이 명백한 경우,제64조제1항제2호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,3
+제64조제1항에서 정하는 필요한 조치,구성함,LOGICAL,인력 및 조직운영의 개선,제64조제2항제1호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제64조제1항에서 정하는 필요한 조치,구성함,LOGICAL,경비절감,제64조제2항제2호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제64조제1항에서 정하는 필요한 조치,구성함,LOGICAL,"고정자산투자, 신규업무영역에의 진출 및 신규출자의 제한",제64조제2항제3호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제64조제1항에서 정하는 필요한 조치,구성함,LOGICAL,부실자산의 처분,제64조제2항제4호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제64조제1항에서 정하는 필요한 조치,구성함,LOGICAL,자본금의 증액 또는 감액,제64조제2항제5호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제64조제1항에서 정하는 필요한 조치,구성함,LOGICAL,이익배당의 제한,제64조제2항제6호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+제64조제1항에서 정하는 필요한 조치,구성함,LOGICAL,특별대손충당금의 설정,제64조제2항제7호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,0
+금융위원회,권한을가짐,ACTION,전자금융업자 및 관련 임원,제64조 제3항,1.0,주의 또는 경고조치 취할 수 있음|제64조 제1항에 의한 권고를 하는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+경영개선요구 조치의 범위,구성함,LOGICAL,조직의 축소,제65조제2항제1호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+경영개선요구 조치의 범위,구성함,LOGICAL,위험자산의 보유제한 및 처분,제65조제2항제2호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+경영개선요구 조치의 범위,구성함,LOGICAL,자회사의 정리,제65조제2항제3호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+경영개선요구 조치의 범위,구성함,LOGICAL,임원진 교체 요구,제65조제2항제4호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+경영개선요구 조치의 범위,구성함,LOGICAL,영업의 일부정지,제65조제2항제5호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+경영개선요구 조치의 범위,구성함,LOGICAL,"합병, 제3자 인수, 영업의 전부 또는 일부 양도계획의 수립",제65조제2항제6호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+경영개선요구 조치의 범위,준용함,STRUCTURE,제64조제2항,제65조제2항제7호,1.0,제64조제2항에서 정하는 사항,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+전자금융업자,조건임,LOGICAL,제66조 ① 제1호,제66조 ①,1.0,제63조제1항제3호의 미상환잔액 대비 자기자본 비율이 100분의 5 미만인 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+전자금융업자,조건임,LOGICAL,제66조 ① 제2호,제66조 ①,1.0,제65조제1항에 의해 경영개선요구를 받은 경우|경영개선계획의 주요사항을 이행하지 않은 경우|제69조제8항에 의해 이행촉구를 받았음에도 이를 이행하지 아니하거나 이행이 곤란하여 정상적인 경영이 어려울 것으로 인정되는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.7,1
+경영개선명령의 필요한 조치,구성함,LOGICAL,주식의 전부 또는 일부 소각,제66조제2항제1호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+경영개선명령의 필요한 조치,구성함,LOGICAL,임원의 직무집행 정지 및 관리인의 선임,제66조제2항제2호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+경영개선명령의 필요한 조치,구성함,LOGICAL,6월 이내의 영업의 정지,제66조제2항제3호,1.0,6월 이내,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+경영개선명령의 필요한 조치,구성함,LOGICAL,계약의 전부 또는 일부의 이전,제66조제2항제4호,1.0,,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+경영개선명령의 필요한 조치,구성함,LOGICAL,제65조제2항에서 정하는 사항,제66조제2항제5호,1.0,제65조제2항 참조,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+"영업의 전부정지, 영업의 전부양도, 계약의 전부이전 또는 주식의 전부소각의 조치",조건임,LOGICAL,제1항제1호의 기준에 미달하고 건전한 전자금융거래질서나 이용자의 권익을 해할 우려가 현저하다고 인정되는 경우,제66조제2항,0.95,단서 조항에 따른 제한적 적용,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제67조,근거함,STRUCTURE,제64조부터 제66조의 조치 시 근거와 이유 제시 의무,제67조,0.9,조치 시 이유제시 의무 규정,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,1
+금융위원회,허용함,ACTION,적기시정조치의 유예,제68조,1.0,"제64조제1항, 제65조제1항 및 제66조제1항 각 호의 어느 하나에 해당하는 전자금융 업자|자본의 확충 또는 자산의 매각 등을 통하여 단기간 내에 그 기준에 해당되지 않을 수 있다고 판단되는 경우|이에 준하는 사유가 있다고 인정되는 경우|일정기간동안",2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+적기시정조치의 유예,조건임,LOGICAL,자본의 확충 또는 자산의 매각 등을 통하여 단기간 내에 그 기준에 해당되지 않을 수 있다고 판단되는 경우 또는 이에 준하는 사유가 있다고 인정되는 경우,제68조,1.0,"제64조제1항, 제65조제1항 및 제66조제1항 각 호의 어느 하나에 해당하는 전자금융 업자 대상",2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융감독원장,심의·의결함,ACTION,경영 평가위원회,제69조제3항,1.0,경영개선계획에 대하여|외부 전문가로 구성된 경영 평가위원회|금융위원회의 승인여부 결정 이전,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+금융감독원장,예외로함,LOGICAL,경영 평가위원회의 심의,제69조제3항,0.95,긴급을 요하는 경우|심의의 실익이 크지 아니하다고 금융감독원장이 인정하는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,2
+경영평가위원회,요구함,ACTION,전자금융업자,제69조④,1.0,출석 요구,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+경영평가위원회,허용함,ACTION,전자금융업자의 의견 청취,제69조④,1.0,제3항에 의한 사전심의 시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,1
+금융위원회,요구함,ACTION,제65조제2항 각 호의 일부 또는 전부를 내용으로 하는 조치,제69조제6항,1.0,경영개선계획 불승인 시,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융위원회,요구함,ACTION,조치내용이 반영된 경영개선계획,제69조제6항,1.0,일정기간 내 제출,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융감독원장,보고함,REPORT,금융위원회,제69조 제9항,1.0,"경영개선권고, 경영개선요구 또는 경영개선명령을 받은 전자금융업자의 경영개선계획 주요사항 수정 요구 시|일정기간 내 경영개선계획 이행 촉구 시|사전 보고",2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+제69조 제10항,준용함,STRUCTURE,제69조 제2항부터 제7항,제69조 제10항,1.0,경영개선계획의 주요사항을 수정하여 제출한 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+전자금융업자,준수함,ACTION,제69조 제2항부터 제7항,제69조 제10항,0.9,경영개선계획의 주요사항을 수정하여 제출한 경우|제69조 제8항의 규정에 따라,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+금융감독원장,정함,LOGICAL,경영평가위원회의 구성·운영과 관련된 세부사항,제69조 제11항,1.0,제69조 제3항의 경영평가위원회,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0
+금융감독원장,요구함,ACTION,경영개선계획의 수정,제70조제3항,1.0,제69조제8항에 의하여,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융감독원장,요구함,ACTION,일정기간 내 이행촉구,제70조제3항,1.0,제69조제8항에 의하여,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+경영개선계획의 수정요구 또는 일정기간 내 이행촉구를 받은 경우,허용함,ACTION,경영개선계획 이행기간의 제1항 및 제2항 기간 초과,제70조제3항,0.95,제69조제8항에 의하여 금융감독원장으로부터 수정요구 또는 이행촉구를 받은 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+경영개선계획 이행기간의 초과기간,조건임,LOGICAL,제1항 또는 제2항에서 정하는 기간,제70조제3항,1.0,초과기간은 제1항 또는 제2항에서 정하는 기간 이내여야 함,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,2
+금융위원회,정함,LOGICAL,경영개선명령을 받은 전자금융업자의 경영개선계획 이행기간,제70조제4항,1.0,제66조에 의한 경영개선명령,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+"전자금융업자가 경영개선권고, 경영개선요구 또는 경영개선명령을 받은 경우로서 자본 확충 또는 부실채권정리 등 경영개선계획의 주요사항을 조기에 달성하여 경영상태가 현저히 개선된 경우",조건임,LOGICAL,금융위원회의 조치 내용 완화 또는 이행 면제,제70조 제5항,1.0,자본 확충 또는 부실채권정리 등 경영개선계획 주요사항 조기 달성|경영상태 현저히 개선,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,허용함,ACTION,"경영개선권고, 경영개선요구 또는 경영개선명령한 조치의 내용 완화",제70조 제5항,0.95,"제64조부터 제66조까지의 규정에 의한 경영개선권고, 요구 또는 명령 대상인 경우|경영개선계획 주요사항 조기 달성 및 경영상태 현저히 개선 시",2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,허용함,ACTION,"경영개선권고, 경영개선요구 또는 경영개선명령한 조치의 이행 면제",제70조 제5항,0.95,"제64조부터 제66조까지의 규정에 의한 경영개선권고, 요구 또는 명령 대상인 경우|경영개선계획 주요사항 조기 달성 및 경영상태 현저히 개선 시",2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,통보함,REPORT,과징금 납부,제72조 제1항,1.0,시행령 제27조제1항의 규정에 의하여,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+금융위원회,절차를따름,ACTION,별지 제2호 서식,제72조 제1항,0.9,과징금의 납부를 통지하는 경우,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+과징금 수납기관,정함,LOGICAL,은행법에 의한 금융회사 및 우체국,제72조 제2항,1.0,시행령 제27조제2항에 따른 수납기관,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.8,0
+시행령 제28조의2에 따른 금융위원회가 정하여 고시하는 이율,정의함,LOGICAL,「국세기본법 시행령」 제43조의3제2항 본문에 따른 기본이자율,제72조의2,1.0,과징금 과오납에 따른 환급가산금 이율,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,1.0,1
+전자금융감독규정 제75조 제2항,제외함,LOGICAL,규제의 존속기한 및 재검토,제75조 ②,1.0,삭제됨,2026-07-05,2.0,google/gemma-4-26b-a4b-it,deepseek/deepseek-v4-flash,0.9,0

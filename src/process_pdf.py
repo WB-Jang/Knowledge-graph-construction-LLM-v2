@@ -73,6 +73,45 @@ def select_pdf_file():
             return None
 
 
+def process_document(document: LegalDocument, out_dir: str = None, memgraph: bool = None):
+    """LegalDocument를 지식 그래프로 변환한다 (PDF·API 공통 경로).
+
+    소스가 무엇이든 여기서부터는 같은 변환을 탄다. (result, out_dir)을 돌려준다.
+    memgraph: None이면 저장 여부를 묻고, True/False면 묻지 않고 그대로 한다(일괄 실행용).
+    """
+    # 출력 디렉토리를 미리 생성 — DLQ·unknown_relations·nodes·triplets가 같은 경로에 저장됨
+    if out_dir is None:
+        out_dir = make_output_dir(document.doc_id)
+    configure_output_dir(out_dir)
+    console.print(f"📁 출력 디렉토리: {out_dir}", style="dim")
+
+    # 워크플로우 실행
+    console.print("\n🚀 법률 지식 그래프 생성 시작...", style="bold green")
+    workflow = LegalKnowledgeGraphWorkflow(output_dir=out_dir)
+
+    # 주의: console.status(Live 스피너)로 감싸면 내부 print 진행 로그가
+    # 스피너에 덮여 보이지 않으므로, 진행 상황이 보이도록 그대로 실행한다.
+    result = workflow.process(document)
+
+    # 결과 출력
+    console.print(f"   처리 완료!", style="bold green")
+    console.print(f"   추출된 조항: {len(result.entities)}개")
+    console.print(f"   추출된 관계: {len(result.triplets)}개")
+
+    # 결과 테이블 표시
+    display_result_tables(result)
+
+    # Memgraph에 저장 여부 확인
+    if memgraph is None:
+        if Confirm.ask("\n💾 결과를 Memgraph에 저장하시겠습니까?", default=True):
+            clear_existing = Confirm.ask("   기존 데이터를 삭제하시겠습니까?", default=False)
+            save_to_memgraph(result, clear_existing=clear_existing)
+    elif memgraph:
+        save_to_memgraph(result, clear_existing=False)
+
+    return result, out_dir
+
+
 def process_pdf_document(pdf_path: str):
     """PDF 문서를 처리하여 지식 그래프를 생성합니다."""
     console.print(f"\n📄 PDF 파일 읽기 중: {Path(pdf_path).name}", style="bold blue")
@@ -99,33 +138,7 @@ def process_pdf_document(pdf_path: str):
             content=content
         )
 
-        # 출력 디렉토리를 미리 생성 — DLQ·unknown_relations·nodes·triplets가 같은 경로에 저장됨
-        out_dir = make_output_dir(doc_id)
-        configure_output_dir(out_dir)
-        console.print(f"📁 출력 디렉토리: {out_dir}", style="dim")
-
-        # 워크플로우 실행
-        console.print("\n🚀 법률 지식 그래프 생성 시작...", style="bold green")
-        workflow = LegalKnowledgeGraphWorkflow(output_dir=out_dir)
-
-        # 주의: console.status(Live 스피너)로 감싸면 내부 print 진행 로그가
-        # 스피너에 덮여 보이지 않으므로, 진행 상황이 보이도록 그대로 실행한다.
-        result = workflow.process(document)
-
-        # 결과 출력
-        console.print(f"   처리 완료!", style="bold green")
-        console.print(f"   추출된 조항: {len(result.entities)}개")
-        console.print(f"   추출된 관계: {len(result.triplets)}개")
-        
-        # 결과 테이블 표시
-        display_result_tables(result)
-        
-        # Memgraph에 저장 여부 확인
-        if Confirm.ask("\n💾 결과를 Memgraph에 저장하시겠습니까?", default=True):
-            clear_existing = Confirm.ask("   기존 데이터를 삭제하시겠습니까?", default=False)
-            save_to_memgraph(result, clear_existing=clear_existing)
-        
-        return result, out_dir
+        return process_document(document)
 
     except FileNotFoundError as e:
         console.print(f"\n❌ {e}", style="bold red")

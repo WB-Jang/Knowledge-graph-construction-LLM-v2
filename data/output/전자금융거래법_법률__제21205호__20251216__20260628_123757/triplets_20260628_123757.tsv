@@ -1,0 +1,875 @@
+﻿subject	relation	relation_category	object	article_number	confidence	concepts	created_at	pipeline_version	generator_model	evaluator_model	eval_score	retry_count
+전자금융거래법	정의함	LOGICAL	전자금융거래의 법률관계	제1조	1.0	법률관계 명확화	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융거래법	보장함	ACTION	전자금융거래의 안전성과 신뢰성	제1조	1.0	안전성 확보|신뢰성 확보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융거래법	구성함	LOGICAL	전자금융업의 건전한 발전 기반	제1조	1.0	기반조성	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융거래법	충족함	ACTION	국민의 금융편의	제1조	1.0	금융편의 도모	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융거래법	충족함	ACTION	국민경제의 발전	제1조	1.0	국민경제 발전 이바지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융거래법 제2조	정의함	LOGICAL	전자금융거래	제2조	1.0	전자금융거래의 구성요소|금융회사 또는 전자금융업자의 업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융거래	구성함	LOGICAL	금융회사 또는 전자금융업자의 전자금융업무	제2조	0.9	전자금융업무|전자적 장치 이용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융거래	조건임	LOGICAL	이용자의 비대면 자동화 방식 이용	제2조	0.9	비대면성|자동화 방식	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자지급거래	정의함	LOGICAL	전자금융거래	제2조	1.0	지급인|수취인|자금 이동	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사	정의함	LOGICAL	금융기관, 단체 또는 사업자	제2조	1.0	금융위원회 설치법 관련 기관|여신전문금융회사|체신관서|새마을금고	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융업자	조건임	LOGICAL	제28조에 따른 허가 또는 등록	제2조	1.0	허가|등록|금융회사 제외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융보조업자	정의함	LOGICAL	전자금융거래 보조 또는 대행 업무 수행자	제2조	1.0	업무 대행|결제중계시스템 운영자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+결제중계시스템	정의함	LOGICAL	금융정보처리운영체계	제2조	1.0	정보 전달|자금정산 및 결제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이용자	정의함	LOGICAL	전자금융거래계약 체결자	제2조	1.0	전자금융거래계약|거래 이용자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자적 장치	정의함	LOGICAL	정보 전송 및 처리 장치	제2조	1.0	현금자동지급기|컴퓨터|전화기	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+접근매체	정의함	LOGICAL	거래지시 및 진실성 확보 수단	제2조	1.0	전자식 카드|전자서명생성정보|이용자번호|생체정보|비밀번호	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자지급수단	구성함	LOGICAL	전자자금이체, 직불전자지급수단, 선불전자지급수단, 전자화폐, 신용카드, 전자채권	제2조	1.0	지급수단 종류	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자자금이체	정의함	LOGICAL	계좌 간 자금 이체	제2조	1.0	지급지시|추심지시	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불전자지급수단	예외로함	LOGICAL	전자화폐	제2조	1.0	제외 대상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자화폐	조건임	LOGICAL	대통령령이 정하는 요건	제2조	0.9	이전 가능성|가맹점 이용|교환 보장	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자채권	조건임	LOGICAL	전자서명 및 전자채권관리기관 등록	제2조	0.9	전자문서|채권자 지정|송신 및 수신	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+거래지시	정의함	LOGICAL	이용자의 처리 지시	제2조	1.0	전자금융거래계약에 따른 지시	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+오류	조건임	LOGICAL	이용자의 고의 또는 과실 없음	제2조	0.9	계약 또는 거래지시 불이행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융기반시설	구성함	LOGICAL	정보처리시스템 및 정보통신망	제2조	1.0	정보통신망법 적용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자적 침해행위	정의함	LOGICAL	전자금융기반시설 공격 행위	제2조	1.0	해킹|바이러스|서비스 거부	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융거래법 제2조	정의함	LOGICAL	전자지급거래	제2조	1.0	전자지급거래의 정의|지급인과 수취인 간 자금 이동	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	금융회사	제2조	1.0	금융회사의 범위|관련 법률에 따른 기관	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	전자금융업자	제2조	1.0	전자금융업자의 정의|제28조에 따른 허가 및 등록	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융업자	조건임	LOGICAL	제28조	제2조	0.9	전자금융업자의 허가 및 등록 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	전자금융보조업자	제2조	1.0	전자금융보조업자의 업무 범위|금융위원회 정함	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	결제중계시스템	제2조	1.0	결제중계시스템의 기능|금융정보처리운영체계	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	이용자	제2조	1.0	이용자의 정의|전자금융거래계약 체결자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	전자적 장치	제2조	1.0	전자적 장치의 종류|정보 전송 및 처리 장치	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	전자문서	제2조	1.0	전자문서의 정의|전자문서 및 전자거래 기본법 참조	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	접근매체	제2조	1.0	접근매체의 종류|거래지시 및 진실성 확보 수단	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	전자지급수단	제2조	1.0	전자지급수단의 종류|전자자금이체 등	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	전자자금이체	제2조	1.0	전자자금이체의 방법|지급지시 및 추심지시	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	직불전자지급수단	제2조	1.0	직불전자지급수단의 정의|재화/용역 대가 지급	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	선불전자지급수단	제2조	1.0	선불전자지급수단의 정의|제3자 결제 사용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	전자화폐	제2조	1.0	전자화폐의 요건|가치 교환 및 보장	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	전자채권	제2조	1.0	전자채권의 요건|전자서명 및 등록	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	거래지시	제2조	1.0	거래지시의 정의|이용자의 처리 지시	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	오류	제2조	1.0	오류의 정의|고의/과실 없는 미이행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	전자지급결제대행	제2조	1.0	전자지급결제대행의 정의|대가 수수 및 정산 대행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	가맹점	제2조	1.0	가맹점의 정의|재화/용역 제공자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	전자금융기반시설	제2조	1.0	전자금융기반시설의 구성|정보처리시스템 및 정보통신망	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법 제2조	정의함	LOGICAL	전자적 침해행위	제2조	1.0	전자적 침해행위의 정의|기반시설 공격 행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융거래법	적용대상임	SCOPE	전자금융거래	제3조①	1.0	전자금융거래법의 적용범위|전자금융거래	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+다른 법률의 특별한 규정	예외로함	LOGICAL	전자금융거래법의 적용	제3조①	0.95	특별규정 우선|적용 예외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 및 전자금융업자간의 계약 중 대통령령으로 정하는 경우	예외로함	LOGICAL	전자금융거래법의 적용	제3조①	0.95	특약에 따른 적용 제외|대통령령에 의한 예외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자금융거래법 제5장의 규정	예외로함	LOGICAL	제2조제3호 다목 및 라목의 금융회사	제3조②	1.0	적용범위 제외|제5장 규정의 적용 배제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+제2조제3호 다목 및 라목의 금융회사	참조함	STRUCTURE	전자금융거래법 제2조제3호 다목 및 라목	제3조②	1.0	용어의 정의 참조|금융회사 정의	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+대통령령으로 정하는 금융회사	예외로함	LOGICAL	제21조제2항	제3조③	1.0	정보기술부문 및 전자금융업무 기준 준수 제외|특정 금융회사 적용 범위 제외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 금융회사	예외로함	LOGICAL	제21조제4항	제3조③	1.0	정보기술부문의 계획수립 및 제출 제외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 금융회사	예외로함	LOGICAL	제21조의2	제3조③	1.0	정보보호최고책임자 지정 제외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 금융회사	예외로함	LOGICAL	제21조의3	제3조③	1.0	전자금융기반시설의 취약점 분석·평가 제외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제3조③	근거함	STRUCTURE	대통령령	제3조③	0.9	금융회사 범위 결정 권한 위임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융거래법	예외로함	LOGICAL	다른 법률에 특별한 규정이 있는 경우	제3조①	0.95	특별법 우선 원칙|적용 제외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+전자금융거래법	예외로함	LOGICAL	금융회사 및 전자금융업자 간의 계약에 따른 대통령령 정함 전자금융거래	제3조①	0.95	계약에 따른 예외|대통령령 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+전자금융거래법	예외로함	LOGICAL	가맹사업거래의 공정화에 관한 법률 등에 따른 부수적 정산 대행 업무	제3조①	0.9	부수적 업무 수행|정산 대행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제5장	예외로함	LOGICAL	제2조제3호 다목 및 라목의 금융회사	제3조②	1.0	제5장 규정의 적용 제외|특정 금융회사 적용 제외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+대통령령으로 정하는 금융회사	예외로함	LOGICAL	제21조제2항의 정보기술부문 및 전자금융업무 기준 준수	제3조③제1호	1.0	전자금융거래 적용범위 제외|기준 준수 의무 면제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령으로 정하는 금융회사	예외로함	LOGICAL	제21조제4항의 정보기술부문 계획수립 및 제출	제3조③제2호	1.0	전자금융거래 적용범위 제외|계획수립 및 제출 의무 면제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령으로 정하는 금융회사	예외로함	LOGICAL	제21조의2의 정보보호최고책임자 지정	제3조③제3호	1.0	전자금융거래 적용범위 제외|정보보호최고책임자 지정 의무 면제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령으로 정하는 금융회사	예외로함	LOGICAL	제21조의3의 전자금융기반시설의 취약점 분석ㆍ평가	제3조③제4호	1.0	전자금융거래 적용범위 제외|취약점 분석 및 평가 의무 면제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융거래 적용범위 제외 대상	구성함	LOGICAL	제3조③ 각 호의 사항	제3조③	0.95	적용범위 제외 대상|제외 사항의 구성	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융거래를 위하여 사용되는 전자문서	준용함	STRUCTURE	「전자문서 및 전자거래 기본법」 제4조부터 제7조까지, 제9조 및 제10조	제5조①	1.0	전자문서의 적용 범위|전자문서의 효력	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사 또는 전자금융업자가 거래지시와 관련하여 수신한 전자문서	간주함	LOGICAL	각 문서마다 독립된 전자문서	제5조②	1.0	전자문서의 독립성|전자문서의 개별성	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자와 이용자 사이의 전자금융거래계약에 따른 확인절차	우선함	LOGICAL	전자문서의 독립성 원칙	제5조②	0.9	확인절차의 우선 적용|예외 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	준수함	ACTION	전자금융거래계약에 따른 확인절차	제5조②	0.95	확인절차 준수|계약에 따른 절차 이행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	준수함	ACTION	접근매체의 선정·사용 및 관리	제6조①	1.0	접근매체 관리 의무|전자금융거래	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	점검함	ACTION	이용자의 신원, 권한 및 거래지시의 내용	제6조①	1.0	이용자 정보 확인|본인 확인 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+접근매체의 선정·사용 및 관리	조건임	LOGICAL	전자금융거래	제6조①	0.9	전자금융거래 목적|접근매체 사용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	절차를따름	ACTION	이용자의 신청이 있는 경우에 한하여 본인임을 확인한 후 접근매체를 발급함	제6조②	1.0	접근매체 발급 절차|이용자 신청|본인 확인	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+접근매체 발급	예외로함	LOGICAL	이용자의 신청이나 본인의 확인이 없는 경우	제6조②	0.95	발급 예외 사유|신청 및 본인확인 면제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+선불전자지급수단 또는 제16조제1항 단서에 따른 전자화폐	조건임	LOGICAL	이용자의 신청이나 본인의 확인이 없는 때에도 접근매체를 발급할 수 있음	제6조②제1호	0.95	발급 예외 대상|선불전자지급수단|전자화폐	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+접근매체의 갱신 또는 대체발급 등을 위하여 대통령령이 정하는 바에 따라 이용자의 동의를 얻은 경우	조건임	LOGICAL	이용자의 신청이나 본인의 확인이 없는 때에도 접근매체를 발급할 수 있음	제6조②제2호	0.95	발급 예외 대상|이용자 동의|대통령령 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+누구든지	금지함	ACTION	접근매체의 양도 또는 양수	제6조③제1호	1.0	접근매체 양도|접근매체 양수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+누구든지	금지함	ACTION	대가를 수수·요구 또는 약속하면서 접근매체를 대여받거나 대여하는 행위	제6조③제2호	1.0	접근매체 대여|접근매체 대여받음|대가 수수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+누구든지	금지함	ACTION	대가를 수수·요구 또는 약속하면서 접근매체를 보관·전달·유통하는 행위	제6조③제2호	1.0	접근매체 보관|접근매체 전달|접근매체 유통	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+누구든지	금지함	ACTION	범죄에 이용할 목적으로 또는 범죄에 이용될 것을 알면서 접근매체를 대여받거나 대여하는 행위	제6조③제3호	1.0	범죄 이용 목적|접근매체 대여	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+누구든지	금지함	ACTION	범죄에 이용할 목적으로 또는 범죄에 이용될 것을 알면서 접근매체를 보관·전달·유통하는 행위	제6조③제3호	1.0	범죄 이용 목적|접근매체 유통	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+누구든지	금지함	ACTION	접근매체를 질권의 목적으로 하는 행위	제6조③제4호	1.0	접근매체 질권 설정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+누구든지	금지함	ACTION	제1호부터 제4호까지의 행위를 알선·중개·광고하거나 대가를 수수·요구 또는 약속하면서 권유하는 행위	제6조③제5호	1.0	접근매체 행위 알선|접근매체 행위 중개|접근매체 행위 광고|접근매체 행위 권유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+선불전자지급수단 또는 전자화폐의 양도 또는 담보제공	예외로함	LOGICAL	제6조③의 금지행위	제6조③단서	0.9	선불전자지급수단 양도|전자화폐 담보제공|제18조 관련	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제6조③제3호의 행위 및 이를 알선·중개하는 행위	예외로함	LOGICAL	선불전자지급수단 또는 전자화폐의 양도 또는 담보제공을 위한 예외	제6조③단서	0.95	범죄 이용 목적 행위 제외|알선·중개 행위 제외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	허용함	ACTION	이용자의 본인 확인	제6조④	1.0	접근매체 반환 시 본인 확인|신분증 제시 요청	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	절차를따름	ACTION	신분증 제시 요청 등의 방법	제6조④	0.95	본인 확인 방법|신분증 제시 요청	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+접근매체 반환	조건임	LOGICAL	전자적 장치의 작동오류 등 불가피한 사유로 이용자의 접근매체를 획득한 경우	제6조④	0.9	접근매체 획득 사유|불가피한 사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	제6조제4항에 따른 본인확인을 요청할 수 있는 사유 및 본인확인 방법	제6조⑤	1.0	본인확인 사유|본인확인 방법	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제6조제4항에 따른 본인확인을 요청할 수 있는 사유 및 본인확인 방법	참조함	STRUCTURE	제6조④	제6조⑤	0.95	본인확인 절차|근거 조항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+검찰총장, 경찰청장 또는 금융감독원장	요구함	ACTION	과학기술정보통신부장관	제6조의2①	1.0	전기통신역무 제공의 중지 요청|불법광고 이용 전화번호 확인	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+검찰총장, 경찰청장 또는 금융감독원장	조건임	LOGICAL	제6조제3항제5호에 따른 불법광고에 이용된 전화번호를 확인한 때	제6조의2①	0.95	요청권 발동 요건|불법광고 이용 전화번호 확인	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+검찰총장, 경찰청장 또는 금융감독원장	요구함	ACTION	해당 전화번호에 대한 전기통신역무 제공의 중지	제6조의2①	1.0	전기통신역무 제공 중지|불법광고 이용 전화번호	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융감독원장	근거함	STRUCTURE	「금융위원회의 설치 등에 관한 법률」 제29조	제6조의2①	1.0	금융감독원장의 법적 지위 정의	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+전기통신역무 제공 중지자	허용함	ACTION	이의신청	제6조의2②	1.0	전기통신역무 제공 중지에 대한 이의신청|이의신청권	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+이의신청	조건임	LOGICAL	제6조의2①에 따른 요청으로 인한 전기통신역무 제공 중지	제6조의2②	0.95	전기통신역무 제공 중지|제6조의2①에 따른 요청	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+전기통신역무 제공 중지자	요구함	ACTION	전기통신역무 제공 중지 요청자	제6조의2②	0.9	이의신청 대상|이의신청 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+대통령령	정함	LOGICAL	제6조의2제2항에 따른 이의신청의 절차 등에 필요한 사항	제6조의2③	1.0	이의신청 절차|위임사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제6조의2제2항에 따른 이의신청의 절차 등에 필요한 사항	참조함	STRUCTURE	제6조의2제2항	제6조의2③	0.95	이의신청|절차적 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+누구든지	금지함	ACTION	범죄에 이용할 목적으로 또는 범죄에 이용될 것을 알면서 계좌와 관련된 정보를 제공받거나 제공하는 행위	제6조의3	1.0	계좌정보의 사용 및 관리|범죄 이용 목적의 정보 제공	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+누구든지	금지함	ACTION	범죄에 이용할 목적으로 또는 범죄에 이용될 것을 알면서 계좌와 관련된 정보를 보관ㆍ전달ㆍ유통하는 행위	제6조의3	1.0	계좌정보의 사용 및 관리|범죄 이용 목적의 정보 보관·전달·유통	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+계좌와 관련된 정보	적용대상임	SCOPE	제6조의3(계좌정보의 사용 및 관리)	제6조의3	0.9	계좌정보|범죄 이용 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	준수함	ACTION	거래내용 확인 의무	제7조①	1.0	거래내용 확인 의무|금융회사 또는 전자금융업자의 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	보장함	ACTION	이용자의 거래내용 확인	제7조①	0.95	이용자 권리|거래내용 확인	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자적 장치	조건임	LOGICAL	거래내용 확인	제7조①	0.9	전자적 장치|확인 수단	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자와 이용자 사이의 약정된 전자적 장치	구성함	LOGICAL	전자적 장치	제7조①	0.85	약정된 전자적 장치|범위 확장	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	준수함	ACTION	거래내용의 서면 교부 의무	제7조②	1.0	거래내용의 확인|서면 교부 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	절차를따름	ACTION	이용자의 서면 제공 요청 시 2주 이내 교부	제7조②	0.95	이용자 요청|2주 이내 교부	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+이용자	요구함	ACTION	거래내용에 관한 서면 제공	제7조②	0.9	서면 제공 요청	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+거래내용에 관한 서면	제외함	LOGICAL	전자문서	제7조②	1.0	서면의 정의|전자문서 제외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	제7조제1항 및 제7조제2항에 따라 제공하는 거래내용의 대상기간, 종류 및 범위 등에 관한 사항	제7조③	1.0	거래내용 제공 사항의 결정|위임사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제7조제1항 및 제7조제2항에 따라 제공하는 거래내용의 대상기간, 종류 및 범위 등에 관한 사항	근거함	STRUCTURE	제7조①	제7조③	0.9	거래내용 확인|위임근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제7조제1항 및 제7조제2항에 따라 제공하는 거래내용의 대상기간, 종류 및 범위 등에 관한 사항	근거함	STRUCTURE	제7조②	제7조③	0.9	거래내용 확인|위임근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이용자	요구함	ACTION	금융회사 또는 전자금융업자	제8조①	1.0	전자금융거래 오류의 정정 요구|오류 정정권	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융거래 오류	조건임	LOGICAL	이용자의 정정 요구	제8조①	0.9	오류 인지|정정 요구의 전제조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	조사함	ACTION	제8조제1항에 따른 오류의 정정요구	제8조②	1.0	즉시 조사|정정요구 수령 시	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사 또는 전자금융업자	시정함	ACTION	제8조제1항에 따른 오류의 정정요구	제8조②	1.0	오류 처리|정정요구 수령 시	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사 또는 전자금융업자	통보함	REPORT	오류의 원인과 처리 결과	제8조②	1.0	2주 이내 통지|대통령령이 정하는 방법	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+오류의 원인과 처리 결과	조건임	LOGICAL	정정요구를 받은 날부터 2주 이내	제8조②	0.9	통지 기한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사 또는 전자금융업자	준수함	ACTION	대통령령으로 정하는 통지 방법	제8조②	0.95	절차 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사 또는 전자금융업자	조사함	ACTION	전자금융거래 오류	제8조③	1.0	전자금융거래 오류의 조사|자발적 인지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	시정함	ACTION	전자금융거래 오류	제8조③	1.0	오류의 처리|사후 조치	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	통보함	REPORT	이용자	제8조③	1.0	오류 원인 및 처리 결과 통지|통지 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	조건임	LOGICAL	오류를 안 날부터 2주 이내	제8조③	1.0	통지 기한|2주 이내	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	책임이있음	SANCTION	이용자에게 발생한 손해	제9조①	1.0	금융회사 또는 전자금융업자의 손해배상책임|손해배상책임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자의 손해배상책임	조건임	LOGICAL	접근매체의 위조나 변조로 발생한 사고	제9조①제1호	0.95	사고 유형|접근매체 위조·변조 사고	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자의 손해배상책임	조건임	LOGICAL	계약체결 또는 거래지시의 전자적 전송이나 처리 과정에서 발생한 사고	제9조①제2호	0.95	사고 유형|전송·처리 과정 사고	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자의 손해배상책임	조건임	LOGICAL	정보통신망 침입 등 부정한 방법으로 획득한 접근매체의 이용으로 발생한 사고	제9조①제3호	0.95	사고 유형|부정한 접근매체 이용 사고	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제9조제1항	우선함	LOGICAL	제9조제2항	제9조②	1.0	제9조제1항의 규정 우선순위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	허용함	ACTION	이용자에게 책임의 전부 또는 일부를 부담하게 함	제9조②	1.0	책임의 전가|면책 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이용자의 고의 또는 중대한 과실 및 사전 약정 체결	조건임	LOGICAL	금융회사 또는 전자금융업자의 책임 면제	제9조②제1호	0.95	이용자의 고의·중과실|사전 약정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+법인 이용자(소기업 제외)에 대한 금융회사 또는 전자금융업자의 주의의무 이행	조건임	LOGICAL	금융회사 또는 전자금융업자의 책임 면제	제9조②제2호	0.95	법인 이용자|합리적 주의의무|보안절차 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	준수함	ACTION	보안절차	제9조②제2호	0.9	보안절차 수립 및 준수|주의의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	준수함	ACTION	제9조제1항에 따른 책임	제9조④	1.0	금융회사 또는 전자금융업자의 책임 이행|제9조제1항의 책임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	절차를따름	ACTION	금융위원회가 정하는 기준	제9조④	0.95	금융위원회 기준 준수|책임 이행 조치 기준	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	충족함	ACTION	보험 또는 공제 가입 및 준비금 적립	제9조④	1.0	보험 가입|공제 가입|준비금 적립	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자의 책임 이행 조치	조건임	LOGICAL	금융위원회가 정하는 기준	제9조④	0.9	조치 이행의 조건|금융위원회 기준	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	절차를따름	ACTION	이용자의 접근매체 분실이나 도난 등의 통지	제10조①	0.9	손해배상 책임의 발생 시점|통지 수령	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불전자지급수단이나 전자화폐의 분실 또는 도난 등으로 발생하는 손해	예외로함	LOGICAL	금융회사 또는 전자금융업자의 손해배상 책임	제10조①	0.95	대통령령으로 정하는 경우|책임 면제 예외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자금융보조업자	구성함	LOGICAL	전자채권관리기관	제11조①	1.0	전자금융보조업자의 범위|전자채권관리기관 포함	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자금융보조업자의 고의나 과실	간주함	LOGICAL	금융회사 또는 전자금융업자의 고의나 과실	제11조①	1.0	책임 귀속|고의·과실의 의제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사 또는 전자금융업자	권한을가짐	ACTION	전자금융보조업자에 대한 구상권	제11조②	1.0	구상권 행사|손해배상 후 구상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자금융보조업자의 고의나 과실로 인한 손해배상	조건임	LOGICAL	금융회사 또는 전자금융업자의 구상권	제11조②	0.9	구상권 발생 요건|손해배상 책임의 전가	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이용자	허용함	ACTION	전자금융보조업자에게 각종 통지를 하는 행위	제11조③	1.0	통지 권한|약정에 따른 통지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융보조업자에게 한 통지	간주함	LOGICAL	금융회사 또는 전자금융업자에게 한 통지	제11조③	1.0	통지의 효력|의제 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	준수함	ACTION	전자지급거래계약의 효력	제12조①	0.95	전자지급거래계약|금액 전송 및 지급 이행 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+금융회사 또는 전자금융업자	절차를따름	ACTION	전자지급거래를 하기 위하여 체결한 약정	제12조①	0.9	전자지급거래계약|약정에 따른 이행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+금융회사 또는 전자금융업자	충족함	ACTION	지급인 또는 수취인이 거래지시한 금액의 전송 및 지급	제12조①	0.95	금액 전송|지급 이행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	0
+금융회사 또는 전자금융업자	준수함	ACTION	제12조①에 따른 자금의 지급 의무	제12조②	0.95	자금 지급 의무|전자지급거래계약의 효력	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사 또는 전자금융업자	조건임	LOGICAL	지급인의 과실로 인하여 지급이 이루어지지 아니한 때	제12조②	0.9	비용 공제 조건|지급인 과실	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사 또는 전자금융업자	권한을가짐	ACTION	비용 공제 권한	제12조②	0.95	전송 비용 공제|지급인 과실 시 공제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+비용 공제 권한	정함	LOGICAL	전송을 위하여 지출한 비용	제12조②	0.9	공제 대상 비용|전송 비용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전자지급수단을 이용한 자금 지급	정함	LOGICAL	지급의 효력발생시기	제13조①	1.0	전자지급수단|자금 지급|효력발생시기	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자자금이체의 지급 효력	조건임	LOGICAL	수취인 계좌 금융회사 또는 전자금융업자의 원장에 입금기록이 끝난 때	제13조①제1호	0.95	전자자금이체|입금기록|원장	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자적 장치를 통한 직접 현금 출금의 지급 효력	조건임	LOGICAL	수취인이 현금을 수령한 때	제13조①제2호	0.95	현금 출금|현금 수령	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불전자지급수단 및 전자화폐를 이용한 지급의 효력	조건임	LOGICAL	거래지시 금액 정보가 수취인이 지정한 전자적 장치에 도달한 때	제13조①제3호	0.95	선불전자지급수단|전자화폐|정보 도달	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+기타 전자지급수단을 이용한 지급의 효력	조건임	LOGICAL	거래지시 금액 정보가 수취인 계좌 금융회사 또는 전자금융업자의 전자적 장치에 입력이 끝난 때	제13조①제4호	0.95	전자지급수단|정보 입력	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+총자산 등을 감안하여 대통령령으로 정하는 금융회사 또는 전자금융업자	준수함	ACTION	대통령령으로 정하는 절차와 방법	제13조②	1.0	지급 효력 발생 절차|대통령령 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이용자	요구함	ACTION	전자자금이체의 지급 효력 발생 시점 설정	제13조②	0.95	이용자의 선택권|거래지시 시점 기준	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+총자산 등을 감안하여 대통령령으로 정하는 금융회사 또는 전자금융업자	정함	LOGICAL	전자자금이체의 지급 효력 발생 시기	제13조②	1.0	지급 효력 발생 시기|거래지시 후 일정 시간 경과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자자금이체의 지급 효력 발생 시기	조건임	LOGICAL	이용자가 거래지시를 하는 때부터 일정 시간이 경과한 후	제13조②	0.98	시간적 조건|지급 효력 발생 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이용자	허용함	ACTION	거래지시의 철회	제14조①	1.0	거래지시의 철회|이용자의 권리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+거래지시의 철회	조건임	LOGICAL	제13조제1항 각 호의 규정에 따른 지급의 효력 발생 전	제14조①	0.95	철회 가능 시점|지급 효력 발생 시기	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자와 이용자	우선함	LOGICAL	제14조제1항	제14조②	1.0	제1항 규정의 우선 적용|예외적 허용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자와 이용자	정함	LOGICAL	거래지시의 철회시기	제14조②	0.95	철회시기 변경|약정에 따른 결정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대량으로 처리하는 거래 또는 예약에 따른 거래	조건임	LOGICAL	거래지시의 철회시기 변경	제14조②	0.9	철회시기 변경의 요건|대량 거래 및 예약 거래	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+미리 정한 약정	근거함	STRUCTURE	거래지시의 철회시기 변경	제14조②	0.95	약정에 의한 철회시기 설정|사전 약정의 효력	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	준수함	ACTION	제14조제1항에 따른 거래지시의 철회방법 및 절차	제14조③	1.0	거래지시 철회방법|거래지시 철회절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	준수함	ACTION	제14조제2항에 따른 약정 사항	제14조③	1.0	거래지시 철회약정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	정함	LOGICAL	약관	제14조③	0.95	약관 기재 의무|거래지시 철회 관련 사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	요구함	ACTION	지급인	제15조①	1.0	추심이체 출금 동의|출금 동의 획득 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사 또는 전자금융업자	절차를따름	ACTION	대통령령이 정하는 바	제15조①	0.95	추심이체 실행 절차|대통령령 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+추심이체	조건임	LOGICAL	지급인의 출금 동의	제15조①	0.9	추심이체 실행 요건|사전 동의	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+지급인	요구함	ACTION	금융회사 또는 전자금융업자	제15조②	1.0	추심이체 출금 동의 철회 요청|지급인의 권리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지급인의 추심이체 출금 동의 철회 요청	조건임	LOGICAL	지급인 계좌의 원장에 출금기록이 끝나기 전	제15조②	0.95	철회 요청 시기|출금기록 완료 전	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지급인의 추심이체 출금 동의 철회 요청	참조함	STRUCTURE	제15조①	제15조②	1.0	제1항의 규정에 따른 동의|철회 대상의 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+지급인의 추심이체 출금 동의 철회 요청	조건임	LOGICAL	수취인의 거래지시	제15조②	0.9	거래지시의 존재|철회 요청의 전제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제15조③	우선함	LOGICAL	제15조②	제15조③	1.0	제15조③의 우선 적용|제15조②의 예외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자	허용함	ACTION	동의의 철회시기를 달리 정하는 것	제15조③	0.95	동의의 철회시기 변경 권한|대량 처리 거래 또는 예약 거래	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자	준수함	ACTION	지급인과 미리 정한 약정	제15조③	0.9	약정에 따른 철회시기 설정|지급인과의 사전 약정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대량으로 처리하는 거래 또는 예약에 따른 거래	조건임	LOGICAL	동의의 철회시기를 달리 정하는 것	제15조③	0.9	철회시기 변경의 전제 조건|특수 거래 유형	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자	준수함	ACTION	제15조④의 약관 기재 사항	제15조④	0.95	약관 기재 의무|추심이체 출금 동의 철회방법 및 절차|추심이체 출금 동의 관련 약정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제15조④의 약관 기재 사항	구성함	LOGICAL	제15조②에 따른 동의의 철회방법 및 절차	제15조④	0.9	철회방법|철회절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제15조④의 약관 기재 사항	구성함	LOGICAL	제15조③에 따른 동의의 철회방법 및 절차	제15조④	0.9	철회방법|철회절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제15조④의 약관 기재 사항	구성함	LOGICAL	추심이체의 출금 동의에 관한 약정	제15조④	0.95	약정 사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자화폐발행자	준수함	ACTION	전자화폐 발행 시 식별번호와 실지명의 또는 예금계좌의 연결 관리	제16조①	1.0	전자화폐 발행|식별번호 부여|실지명의 연결 관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자화폐발행자	정함	LOGICAL	접근매체에 식별번호 부여	제16조①	0.95	접근매체|식별번호	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+발행권면 최고한도가 대통령령이 정하는 금액 이하인 전자화폐	예외로함	LOGICAL	식별번호와 실지명의 또는 예금계좌의 연결 관리 의무	제16조①	0.98	발행권면 최고한도|예외 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자화폐발행자	준수함	ACTION	전자화폐의 보관 및 사용 등에 필요한 조치	제16조③	1.0	전자화폐의 보관 및 사용 조치|전자화폐 사용 보장 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자화폐발행자	보장함	ACTION	전자화폐보유자의 전자화폐 사용	제16조③	0.95	전자화폐 사용권 보장|전자화폐보유자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자화폐발행자	준수함	ACTION	전자화폐보유자의 요청에 따른 전자화폐의 현금 또는 예금 교환 의무	제16조④	1.0	전자화폐발행자|전자화폐 교환 의무|환금	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+전자화폐보유자의 요청	조건임	LOGICAL	전자화폐의 현금 또는 예금 교환	제16조④	0.95	전자화폐보유자|교환 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+전자화폐의 현금 또는 예금 교환	정함	LOGICAL	전자화폐발행자의 의무	제16조④	0.9	환금|의무 사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+대통령령	정함	LOGICAL	전자화폐의 발행·교환의 방법 및 절차	제16조⑤	1.0	전자화폐 발행 및 교환 방법|전자화폐 교환 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자화폐의 발행·교환의 방법 및 절차	근거함	STRUCTURE	제16조제1항 내지 제4항	제16조⑤	0.95	전자화폐 발행 규정|전자화폐 교환 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불전자지급수단 보유자 또는 전자화폐 보유자	허용함	ACTION	선불전자지급수단 또는 전자화폐의 타인 양도	제18조①	1.0	선불전자지급수단 양도|전자화폐 양도	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불전자지급수단 보유자 또는 전자화폐 보유자	허용함	ACTION	선불전자지급수단 또는 전자화폐의 담보 제공	제18조①	1.0	선불전자지급수단 담보 제공|전자화폐 담보 제공	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불전자지급수단 또는 전자화폐의 양도 및 담보 제공	조건임	LOGICAL	발행자와의 약정	제18조①	0.95	발행자와의 약정|양도성 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불전자지급수단 또는 전자화폐의 양도 및 담보 제공	절차를따름	ACTION	발행자의 중앙전산시스템	제18조②	1.0	양도 방식|중앙전산시스템 경유 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불전자지급수단 또는 전자화폐의 양도 및 담보 제공	근거함	STRUCTURE	제18조①	제18조②	1.0	양도 및 담보 제공의 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+실지명의가 확인되지 아니하는 선불전자지급수단 또는 제16조제1항 단서에 따른 전자화폐	예외로함	LOGICAL	발행자의 중앙전산시스템 경유 의무	제18조②	0.95	중앙전산시스템 경유 예외|실지명의 미확인 수단	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	준수함	ACTION	선불전자지급수단 잔액의 환급 의무	제19조①	1.0	선불전자지급수단 발행자|환급 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불전자지급수단 보유자	요구함	ACTION	선불전자지급수단에 기록된 잔액의 환급	제19조①	0.95	환급 청구권|선불전자지급수단 잔액	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불전자지급수단 잔액의 환급	조건임	LOGICAL	미리 약정한 바	제19조①	0.9	환급 방식|사전 약정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	준수함	ACTION	제19조①에 따른 환급 관련 약정의 약관 기재	제19조②	1.0	환급 관련 약정|약관 기재 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	정함	LOGICAL	선불전자지급수단 잔액 전부 지급 내용의 약관 포함	제19조②	1.0	잔액 전부 지급|약관 포함 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불전자지급수단 잔액 전부 지급 조건	구성함	LOGICAL	천재지변 등으로 인한 사용 불능	제19조②	0.95	환급 조건|천재지변	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불전자지급수단 잔액 전부 지급 조건	구성함	LOGICAL	선불전자지급수단의 결함	제19조②	0.95	환급 조건|수단 결함	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불전자지급수단 잔액 전부 지급 조건	구성함	LOGICAL	선불전자지급수단 기록 잔액이 일정비율 이하인 경우	제19조②	0.95	환급 조건|잔액 비율	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불전자지급수단 잔액 전부 지급 조건	구성함	LOGICAL	이용자에게 불리한 가맹점 축소 또는 이용 조건 변경	제19조②	0.95	환급 조건|이용 조건 변경	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+가맹점 폐업, 가맹계약기간의 만료, 대통령령으로 정하는 정당한 이유	예외로함	LOGICAL	이용자에게 불리한 가맹점 축소 또는 이용 조건 변경	제19조②	0.9	예외 사유|정당한 이유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+일정비율	조건임	LOGICAL	100분의 20 미만으로 정할 수 없음	제19조②	1.0	잔액 비율 하한선	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자채권의 양도	간주함	LOGICAL	「민법」 제450조제1항의 대항요건	제20조①	1.0	전자채권양도의 대항요건|대항요건 간주	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자채권의 양도	조건임	LOGICAL	양도인의 채권양도 통지 또는 채무자의 승낙이 「전자서명법」 제2조제2호에 따른 전자서명을 한 전자문서에 의하여 이루어질 것	제20조①제1호	1.0	전자서명|전자문서 통지/승낙	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자채권의 양도	조건임	LOGICAL	제1호의 규정에 따른 통지 또는 승낙이 기재된 전자문서가 전자채권관리기관에 등록될 것	제20조①제2호	1.0	전자채권관리기관 등록|전자문서 등록	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제20조제1항의 통지 또는 승낙이 기재된 전자문서	조건임	LOGICAL	「전자서명법」 제18조에 따른 시점확인	제20조②	1.0	전자문서의 시점확인|대항요건 충족 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제20조제1항의 통지 또는 승낙이 기재된 전자문서	조건임	LOGICAL	제20조제1항의 요건	제20조②	1.0	전자채권양도 요건|대항요건 충족 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제20조제1항의 통지 또는 승낙이 기재된 전자문서가 시점확인 및 제20조제1항의 요건을 모두 갖춘 경우	간주함	LOGICAL	「민법」 제450조제2항의 규정에 따른 대항요건	제20조②	1.0	전자채권양도의 대항요건 간주|민법상 대항요건 충족	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사등	준수함	ACTION	전자금융거래의 안전성 확보를 위한 선량한 관리자로서의 주의의무	제21조①	1.0	안전성의 확보의무|선량한 관리자로서의 주의	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	충족함	ACTION	전자금융거래가 안전하게 처리될 수 있는 상태	제21조①	0.9	안전한 처리|주의의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사등	준수함	ACTION	금융위원회가 정하는 기준	제21조②	1.0	안전성 확보의무|기준 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회가 정하는 기준	구성함	LOGICAL	정보기술부문	제21조②	0.95	인력|시설|전자적 장치|소요경비	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회가 정하는 기준	구성함	LOGICAL	인증방법	제21조②	0.95	전자서명법에 의한 인증서의 사용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회가 정하는 기준	정함	LOGICAL	전자금융거래의 안전성과 신뢰성 확보	제21조②	0.9	목적|안전성 및 신뢰성 확보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	제한함	ACTION	특정 기술 또는 서비스의 사용 강제	제21조③	1.0	기준 설정 시 특정 기술 사용 강제 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	준수함	ACTION	보안기술과 인증기술의 공정한 경쟁 촉진	제21조③	1.0	보안기술과 인증기술의 공정한 경쟁 촉진 노력	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 금융회사 및 전자금융업자	준수함	ACTION	안전한 전자금융거래	제21조④	0.9	안전한 전자금융거래 확보|의무 이행 목적	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 금융회사 및 전자금융업자	정함	LOGICAL	정보기술부문에 대한 계획	제21조④	1.0	매년 수립|정보기술부문 계획	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정보기술부문에 대한 계획	조건임	LOGICAL	대표자의 확인ㆍ서명	제21조④	0.95	계획의 요건|대표자 확인 및 서명	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령으로 정하는 금융회사 및 전자금융업자	보고함	REPORT	금융위원회	제21조④	1.0	정보기술부문에 대한 계획 제출|매년 제출 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정보기술부문에 대한 계획	절차를따름	ACTION	대통령령으로 정하는 바	제21조④	0.9	계획 수립 및 제출 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	준수함	ACTION	정보보호최고책임자 지정	제21조의2①	1.0	정보보호최고책임자 지정 의무|금융회사 및 전자금융업자의 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사 또는 전자금융업자	정함	LOGICAL	정보보호최고책임자	제21조의2①	0.95	정보보호최고책임자 지정|전자금융업무 및 정보기술부문 보안 총괄 책임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+정보보호최고책임자	구성함	LOGICAL	전자금융업무 및 그 기반이 되는 정보기술부문 보안 총괄	제21조의2①	0.9	정보보호최고책임자의 직무 범위|보안 총괄 책임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령으로 정하는 금융회사 또는 전자금융업자	준수함	ACTION	정보보호최고책임자 지정 의무	제21조의2②	1.0	정보보호최고책임자 지정|대통령령으로 정하는 금융회사 또는 전자금융업자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대통령령으로 정하는 금융회사 또는 전자금융업자	충족함	ACTION	정보보호최고책임자의 임원 자격 요건	제21조의2②	0.95	임원 지정|상법 제401조의2제1항제3호	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+정보보호최고책임자	구성함	LOGICAL	임원	제21조의2②	0.9	임원 자격|정보보호최고책임자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+대통령령으로 정하는 금융회사 또는 전자금융업자의 정보보호최고책임자	금지함	ACTION	제21조의2 제4항의 업무 외의 다른 정보기술부문 업무 겸직	제21조의2③	1.0	정보보호최고책임자|겸직 금지|정보기술부문 업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+정보보호최고책임자의 겸직 금지	조건임	LOGICAL	총자산, 종업원 수 등을 감안하여 대통령령으로 정하는 금융회사 또는 전자금융업자	제21조의2③	0.9	적용 범위|대통령령 기준	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+정보보호최고책임자	준수함	ACTION	제21조제1항에 따른 정보보호최고책임자의 업무	제21조의2④	1.0	정보보호최고책임자|업무수행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정보보호최고책임자	절차를따름	ACTION	제21조제2항에 따른 전자금융거래의 안정성 확보 및 이용자 보호를 위한 전략 및 계획의 수립	제21조의2④제1호	1.0	전략수립|이용자보호	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정보보호최고책임자	절차를따름	ACTION	정보기술부문의 보호	제21조의2④제2호	1.0	정보기술부문|보호	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정보보호최고책임자	절차를따름	ACTION	정보기술부문의 보안에 필요한 인력관리 및 예산편성	제21조의2④제3호	1.0	인력관리|예산편성|정보기술보안	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정보보호최고책임자	절차를따름	ACTION	전자금융거래의 사고 예방 및 조치	제21조의2④제4호	1.0	사고예방|사고조치	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+정보보호최고책임자	준수함	ACTION	전자금융거래의 안정성 확보를 위하여 대통령령으로 정하는 사항	제21조의2④제5호	1.0	대통령령|안정성확보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령	정함	LOGICAL	정보보호최고책임자의 자격요건 등에 필요한 사항	제21조의2⑤	1.0	정보보호최고책임자 자격요건|위임사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자금융기반시설의 취약점 분석·평가 대상	구성함	LOGICAL	정보기술부문의 조직, 시설 및 내부통제에 관한 사항	제21조의3①	1.0	분석·평가 대상|정보기술부문 조직·시설·내부통제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전자금융기반시설의 취약점 분석·평가 대상	구성함	LOGICAL	정보기술부문의 전자적 장치 및 접근매체에 관한 사항	제21조의3①	1.0	분석·평가 대상|전자적 장치 및 접근매체	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전자금융기반시설의 취약점 분석·평가 대상	구성함	LOGICAL	전자금융거래의 유지를 위한 침해사고 대응조치에 관한 사항	제21조의3①	1.0	분석·평가 대상|침해사고 대응조치	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전자금융기반시설의 취약점 분석·평가 대상	구성함	LOGICAL	대통령령으로 정하는 사항	제21조의3①	1.0	분석·평가 대상|대통령령 위임사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사 및 전자금융업자	보고함	REPORT	금융위원회	제21조의3①	1.0	분석·평가 결과 보고	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사 및 전자금융업자	준수함	ACTION	제21조의3제1항에 따른 전자금융기반시설의 취약점 분석ㆍ평가 결과에 따른 보완조치 이행계획 수립ㆍ시행	제21조의3②	1.0	보완조치 이행계획 수립|보완조치 이행계획 시행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제21조의3제1항	근거함	STRUCTURE	전자금융기반시설의 취약점 분석ㆍ평가 결과	제21조의3②	0.95	취약점 분석ㆍ평가 결과|보완조치 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+보완조치 이행계획	구성함	LOGICAL	전자금융기반시설의 취약점 분석ㆍ평가 결과에 따른 필요한 보완조치	제21조의3②	0.9	이행계획|보완조치	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	권한을가짐	ACTION	전자금융기반시설의 취약점 분석ㆍ평가 결과 및 보완조치의 이행실태 점검	제21조의3③	1.0	금융위원회|점검권한|전자금융기반시설	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	절차를따름	ACTION	소속 공무원을 통한 점검	제21조의3③	0.9	금융위원회|소속 공무원|점검 수행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자금융기반시설의 취약점 분석ㆍ평가 결과	참조함	STRUCTURE	제21조의3①	제21조의3③	1.0	취약점 분석ㆍ평가 결과|제1항 참조	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+보완조치의 이행실태	참조함	STRUCTURE	제21조의3②	제21조의3③	1.0	보완조치 이행실태|제2항 참조	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제21조의3제1항에 따른 전자금융기반시설의 취약점 분석·평가의 내용 및 절차	제21조의3④	1.0	취약점 분석·평가 내용 및 절차|위임 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	제21조의3제2항에 따른 이행계획의 수립·시행	제21조의3④	1.0	이행계획 수립·시행|위임 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령	정함	LOGICAL	전자금융기반시설의 취약점 분석·평가 및 이행계획에 관하여 필요한 사항	제21조의3④	0.95	기타 필요 사항|위임 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+누구든지	금지함	ACTION	전자적 침해행위	제21조의4	1.0	전자적 침해행위 금지|침해행위 유형	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자적 침해행위	구성함	LOGICAL	접근권한 없는 자의 전자금융기반시설 접근	제21조의4제1호	0.95	무단 접근|전자금융기반시설	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자적 침해행위	구성함	LOGICAL	접근권한을 가진 자의 데이터 조작·파괴·은닉 또는 유출	제21조의4제1호	0.95	권한 남용|데이터 침해	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자적 침해행위	구성함	LOGICAL	컴퓨터 바이러스, 논리폭탄 또는 메일폭탄 등의 프로그램 투입	제21조의4제2호	0.95	악성 프로그램 투입|운영 방해	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자적 침해행위	구성함	LOGICAL	대량의 신호, 고출력 전자기파 또는 데이터 전송을 통한 오류·장애 발생	제21조의4제3호	0.95	서비스 거부|시스템 장애 유발	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 및 전자금융업자	통보함	REPORT	금융위원회	제21조의5①	1.0	침해사고 발생 시|지체 없이|통지 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+침해사고	조건임	LOGICAL	금융회사 및 전자금융업자의 금융위원회 통보 의무	제21조의5①	0.9	전자적 침해행위로 인한 전자금융기반시설의 교란·마비	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+침해사고	정의함	LOGICAL	전자적 침해행위로 인하여 전자금융기반시설이 교란 ㆍ마비되는 등의 사고	제21조의5①	1.0	용어의 정의	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 및 전자금융업자	절차를따름	ACTION	침해사고 원인 분석 및 피해 확산 방지 조치	제21조의5②	1.0	침해사고 발생 시 조치 의무|원인 분석|피해 확산 방지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+침해사고	조건임	LOGICAL	금융회사 및 전자금융업자의 원인 분석 및 피해 확산 방지 조치 의무	제21조의5②	0.95	침해사고 발생|의무 발생 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+침해사고 대응 업무	구성함	LOGICAL	침해사고에 관한 정보의 수집ㆍ전파	제21조의6①1	0.95	침해사고 대응 업무|정보 수집 및 전파	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+침해사고 대응 업무	구성함	LOGICAL	침해사고의 예보ㆍ경보	제21조의6①2	0.95	침해사고 대응 업무|예보 및 경보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+침해사고 대응 업무	구성함	LOGICAL	침해사고에 대한 긴급조치	제21조의6①3	0.95	침해사고 대응 업무|긴급조치	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+침해사고 대응 업무	구성함	LOGICAL	대통령령으로 정하는 침해사고 대응 사항	제21조의6①4	0.9	침해사고 대응 업무|대통령령 위임 사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	제21조의6제1항에 따른 업무를 수행하는 데 필요한 절차ㆍ방법 등	제21조의6②	1.0	침해사고 대응 절차|침해사고 대응 방법	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제21조의6제1항에 따른 업무를 수행하는 데 필요한 절차ㆍ방법 등	근거함	STRUCTURE	제21조의6제1항	제21조의6②	0.95	업무 수행 절차|업무 수행 방법	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사등	준수함	ACTION	전자금융거래기록의 생성 및 보존	제22조①	1.0	전자금융거래기록|생성 의무|보존 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+전자금융거래기록	정의함	LOGICAL	전자금융거래의 내용을 추적ㆍ검색하거나 그 내용에 오류가 발생할 경우에 이를 확인하거나 정정할 수 있는 기록	제22조①	1.0	전자금융거래기록의 정의|추적 및 검색 가능성|오류 확인 및 정정 가능성	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+전자금융거래기록의 보존기간	조건임	LOGICAL	5년의 범위 안에서 대통령령이 정하는 기간	제22조①	1.0	보존기간|5년 범위|대통령령 위임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+대통령령	위임함	STRUCTURE	전자금융거래기록의 구체적 보존기간	제22조①	0.95	대통령령|보존기간의 정함	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+금융회사등	준수함	ACTION	제22조제1항에 따른 보존기간 경과 후 5년 이내 전자금융거래기록 파기 의무	제22조②	1.0	전자금융거래기록 파기|보존기간 경과|상거래관계 종료	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+전자금융거래기록	제외함	LOGICAL	「신용정보의 이용 및 보호에 관한 법률」에 따른 신용정보	제22조②	1.0	파기 대상 제외|신용정보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+다른 법률에 따른 의무 이행	예외로함	LOGICAL	전자금융거래기록의 5년 이내 파기 의무	제22조②제1호	0.95	파기 예외|법적 의무 이행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+금융위원회	정함	LOGICAL	전자금융거래기록을 보관할 필요성이 있는 경우	제22조②제2호	0.95	보관 필요성 결정|파기 예외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+전자금융거래기록의 파기 의무	조건임	LOGICAL	제22조제1항에 따른 보존기간 경과 및 상거래관계 종료	제22조②	0.9	파기 요건|기간 경과|관계 종료	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+대통령령	정함	LOGICAL	전자금융거래기록의 종류, 보존방법, 파기절차ㆍ방법 및 상거래관계 종료일 기준	제22조③	1.0	전자금융거래기록의 보존 및 파기 기준	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자금융거래기록의 종류, 보존방법, 파기절차ㆍ방법 및 상거래관계 종료일 기준	조건임	LOGICAL	제22조① 및 제22조②에 따른 금융회사등의 전자금융거래기록 보존 의무	제22조③	0.95	보존 대상 기록의 한정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제22조① 및 제22조②	참조함	STRUCTURE	금융회사등의 전자금융거래기록 보존 의무	제22조③	0.9	의무 기록의 근거 조항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	제한함	ACTION	금융회사 또는 전자금융업자의 전자지급수단 이용한도	제23조①	1.0	전자지급수단 이용한도 제한|금융회사 또는 전자금융업자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	권한을가짐	ACTION	금융회사 또는 전자금융업자에 대한 필요한 조치	제23조①	0.95	필요한 조치|금융위원회 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	절차를따름	ACTION	대통령령이 정하는 바	제23조①	0.9	대통령령 준수|행정 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자지급수단 이용한도 제한	구성함	LOGICAL	전자화폐 및 선불전자지급수단의 발행권면 최고한도	제23조①제1호	0.95	발행권면 최고한도|전자화폐|선불전자지급수단	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자지급수단 이용한도 제한	구성함	LOGICAL	전자자금이체의 이용한도	제23조①제2호	0.95	전자자금이체|이용한도	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자지급수단 이용한도 제한	구성함	LOGICAL	직불전자지급수단의 이용한도	제23조①제3호	0.95	직불전자지급수단|이용한도	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	제한함	ACTION	전자적 장치로부터의 현금 출금 최고한도	제23조②	1.0	전자적 장치 현금 출금 최고한도 제한|금융위원회 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	절차를따름	ACTION	대통령령	제23조②	0.95	대통령령에 따른 조치|행정 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	제한함	ACTION	금융회사 또는 전자금융업자	제23조②	0.9	금융회사 및 전자금융업자에 대한 조치	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사 또는 전자금융업자	준수함	ACTION	약관의 명시	제24조①	1.0	약관의 명시 의무|전자금융거래 계약 체결	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	준수함	ACTION	약관의 사본 교부	제24조①	1.0	이용자의 요청|금융위원회가 정하는 방법|약관 사본 교부 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	준수함	ACTION	약관의 내용 설명	제24조①	1.0	이용자의 요청|금융위원회가 정하는 방법|약관 내용 설명 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+약관의 사본 교부 및 내용 설명	조건임	LOGICAL	이용자의 요청	제24조①	0.95	이용자 요청 시 의무 발생	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	절차를따름	ACTION	약관 변경 시 게시 및 통지 절차	제24조③	1.0	약관 변경|게시 및 통지 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	준수함	ACTION	약관 변경 시 시행일 1월 전 게시 및 통지	제24조③	0.95	약관 변경|사전 통지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	준수함	ACTION	법령 개정으로 인한 긴급 약관 변경 시 즉시 게시 및 통지	제24조③	0.95	긴급 약관 변경|즉시 통지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	정함	LOGICAL	약관 변경 시 게시 및 통지 방법	제24조③	1.0	게시 방법|통지 방법	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+약관 변경 시 게시 및 통지	조건임	LOGICAL	법령의 개정으로 인하여 긴급하게 약관을 변경하는 때	제24조③	0.9	긴급 변경|예외적 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+이용자	허용함	ACTION	전자금융거래의 계약 해지	제24조④	1.0	약관 변경에 따른 계약 해지권|약관 변경 시행일 전 영업일	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이용자	조건임	LOGICAL	약관의 변경내용에 대하여 이의를 제기하지 아니함	제24조④	0.95	이의제기 부재|약관 변경 승인 간주 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+이용자의 이의제기 부재	간주함	LOGICAL	약관의 변경을 승인한 것	제24조④	1.0	승인 간주|의사표시의 간주	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자금융거래의 계약 해지	참조함	STRUCTURE	제24조③	제24조④	0.9	약관 변경내용의 게시 및 통지|제24조③의 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	권한을가짐	ACTION	금융회사 또는 전자금융업자에 대한 약관의 변경 권고	제25조②	1.0	약관 변경 권고|건전한 전자금융거래질서 유지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	조건임	LOGICAL	건전한 전자금융거래질서를 유지하기 위하여 필요한 경우	제25조②	0.9	권고 요건|전자금융거래질서 유지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	정함	LOGICAL	제25조제1항에 따른 약관의 제정 또는 변경에 대한 보고의 시기·절차 그 밖에 필요한 사항	제25조③	1.0	약관 제정 및 변경 보고 사항 결정|보고의 시기 및 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	권한을가짐	ACTION	제25조제1항에 따른 약관의 제정 또는 변경에 대한 보고의 시기·절차 그 밖에 필요한 사항을 정하는 권한	제25조③	0.9	금융위원회의 권한|약관 보고 사항 결정권	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융거래법 제25조제1항 내지 제3항	예외로함	LOGICAL	제2조제3호 다목 및 라목의 금융회사	제25조④	1.0	예외조항|적용범위 제외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+선불업자	준수함	ACTION	선불충전금의 별도관리	제25조의2①	1.0	선불충전금 보호|선불충전금의 별도관리 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+선불업자	충족함	ACTION	선불충전금의 100분의 50 이상에 해당하는 금액	제25조의2①	0.95	선불충전금 관리 비율|대통령령으로 정하는 금액	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+선불충전금의 별도관리	구성함	LOGICAL	신탁	제25조의2①	1.0	별도관리 방법|신탁	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+선불충전금의 별도관리	구성함	LOGICAL	예치	제25조의2①	1.0	별도관리 방법|예치	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+선불충전금의 별도관리	구성함	LOGICAL	대통령령으로 정하는 방법에 따른 지급보증보험	제25조의2①	1.0	별도관리 방법|지급보증보험	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+선불충전금의 별도관리	절차를따름	ACTION	선불충전금관리기관	제25조의2①	0.9	금융회사|관리 주체	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+선불업자	근거함	STRUCTURE	제28조제2항제3호	제25조의2①	1.0	등록 요건|금융위원회 등록	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+선불업자	허용함	ACTION	선불충전금의 직접 운용	제25조의2②	1.0	선불업자|선불충전금 직접 운용 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불충전금의 직접 운용	조건임	LOGICAL	별도관리하지 아니하는 선불충전금	제25조의2②	0.95	직접 운용 대상|별도관리 제외 선불충전금	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불충전금의 직접 운용	조건임	LOGICAL	제1항제3호에 따라 지급보증보험을 가입한 선불충전금	제25조의2②	0.95	직접 운용 대상|지급보증보험 가입 선불충전금	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불충전금관리기관	준수함	ACTION	대통령령으로 정하는 안전한 방법으로 선불충전금을 운용함	제25조의2③	1.0	선불충전금의 안전한 운용|선불충전금의 별도관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불업자	준수함	ACTION	대통령령으로 정하는 안전한 방법으로 선불충전금을 운용함	제25조의2③	1.0	선불충전금의 안전한 운용|선불충전금의 직접 운용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불충전금관리기관	참조함	STRUCTURE	제25조의2제1항	제25조의2③	0.95	선불충전금의 별도관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불업자	참조함	STRUCTURE	제25조의2제2항	제25조의2③	0.95	선불충전금의 직접 운용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불업자	준수함	ACTION	제25조의2제1항에 따른 선불충전금의 별도관리	제25조의2④	1.0	선불충전금의 별도관리|의무 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+선불업자	통보함	REPORT	선불충전금이 이용자의 재산이라는 사실	제25조의2④	0.95	선불충전금의 보호|이용자 재산권 고지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+선불충전금의 보호	조건임	LOGICAL	선불업자의 선불충전금 이용자 재산 고지 의무	제25조의2④	0.85	선불충전금의 보호|고지 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+누구든지	금지함	ACTION	제25조의2제1항에 따라 별도관리하는 선불충전금의 상계 또는 압류(가압류를 포함한다)	제25조의2⑤	1.0	선불충전금의 상계 금지|선불충전금의 압류 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제25조의2제1항에 따라 별도관리하는 선불충전금	근거함	STRUCTURE	제25조의2제1항	제25조의2⑤	0.95	선불충전금의 별도관리|상계 및 압류 금지의 대상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불업자	금지함	ACTION	제1항에 따라 별도관리하는 선불충전금의 양도 및 담보 제공	제25조의2⑥	1.0	선불충전금의 양도 금지|선불충전금의 담보 제공 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+합병 또는 영업양도 등 대통령령으로 정하는 경우	예외로함	LOGICAL	선불업자의 선불충전금 양도 및 담보 제공 금지	제25조의2⑥	0.95	양도 및 담보 제공의 예외 사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불충전금의 양도 및 담보 제공 금지	조건임	LOGICAL	합병 또는 영업양도 등 대통령령으로 정하는 경우	제25조의2⑥	0.9	금지 행위의 예외 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불충전금관리기관	조건임	LOGICAL	선불업자의 허가 또는 등록 취소·말소, 해산 결의, 파산선고, 전자금융업무 정지명령 등	제25조의2⑦	0.95	선불업자의 자격 상실 사유|지급 의무 발생 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불충전금관리기관	조건임	LOGICAL	이용자의 청구	제25조의2⑦	1.0	이용자의 청구권|지급 실행 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이용자의 청구 방법 등 필요한 절차	절차를따름	ACTION	대통령령	제25조의2⑦	0.95	절차적 규정|위임 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불업자의 전자금융업무 정지명령	근거함	STRUCTURE	제43조제2항	제25조의2⑦	1.0	법적 근거 조항|업무 정지 명령	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제7항 각 호의 어느 하나에 해당하는 사유	조건임	LOGICAL	선불업자 등 대통령령으로 정하는 자의 통지 의무	제25조의2⑧	0.95	사유 발생|통지 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불업자 등 대통령령으로 정하는 자	통보함	REPORT	선불충전금관리기관 등 대통령령으로 정하는 자	제25조의2⑧	1.0	사실 통지 의무|즉시 통지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불업자 등 대통령령으로 정하는 자	절차를따름	ACTION	제25조의2⑦ 각 호의 사유 발생 시 통지 절차	제25조의2⑧	0.9	사유 발생 시 통지|즉시 통지 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불업자	허용함	ACTION	이용자에 관한 정보	제25조의2⑩	1.0	선불충전금 관련 정보 제공|임의적 정보 제공	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+이용자에 관한 정보	구성함	LOGICAL	이용자를 식별할 수 있는 정보	제25조의2⑩	1.0	제공 정보의 구체적 항목	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+이용자에 관한 정보	구성함	LOGICAL	이용자에게 지급하여야 할 선불충전금에 관한 정보	제25조의2⑩	1.0	제공 정보의 구체적 항목	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+이용자에 관한 정보	구성함	LOGICAL	대통령령으로 정하는 이용자의 청구 응대 필요 정보	제25조의2⑩	1.0	제공 정보의 구체적 항목	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+선불업자의 정보 제공	조건임	LOGICAL	선불충전금관리기관의 제7항에 따른 선불충전금 이용자 지급	제25조의2⑩	0.95	정보 제공의 전제 조건|선불충전금 지급 상황	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+선불충전금에 관한 청구권을 가지는 이용자, 그 청구권의 양수인, 그 밖에 대통령령으로 정하는 자	권한을가짐	ACTION	선불업자가 선불충전금으로 별도관리하는 재산에 대하여 다른 채권자보다 우선하여 그 청구권에 관한 금액을 변제받을 권리	제25조의2제11항	1.0	선불충전금 청구권|우선변제권	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+선불충전금에 관한 청구권을 가지는 이용자, 그 청구권의 양수인, 그 밖에 대통령령으로 정하는 자	우선함	LOGICAL	다른 채권자	제25조의2제11항	0.9	우선변제|채권자 우선순위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	점검함	ACTION	제25조의2에 따른 선불충전금의 관리 상황	제25조의2 제12항	1.0	선불충전금 관리 상황 점검|분기별 점검	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+대통령령	정함	LOGICAL	별도관리하여야 하는 선불충전금의 범위 및 산정방법	제25조의2제13항	1.0	선불충전금의 범위|산정방법	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	별도관리의 기준 및 방법	제25조의2제13항	1.0	별도관리 기준|별도관리 방법	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	선불충전금 관리 상황 점검 방식	제25조의2제13항	1.0	점검 방식|선불충전금 관리 상황	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	그 밖에 선불충전금의 관리에 필요한 사항	제25조의2제13항	1.0	선불충전금 관리 사항|위임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+전자금융거래법 제25조의2제13항	위임함	STRUCTURE	대통령령	제25조의2제13항	0.95	선불충전금 관리 사항의 위임|대통령령 위임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+선불업자	금지함	ACTION	선불전자지급수단을 이용한 전자지급거래 외의 다른 목적으로 선불충전금을 사용하는 행위	제25조의2①	1.0	선불충전금 사용 제한|목적 외 사용 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불충전금의 별도관리	조건임	LOGICAL	선불충전금의 100분의 50 이상에 해당하는 금액으로서 대통령령으로 정하는 금액	제25조의2①	0.95	관리 대상 금액|별도관리 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불충전금의 별도관리	절차를따름	ACTION	선불충전금관리기관을 통한 관리	제25조의2①	1.0	선불충전금관리기관|관리 주체	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불충전금관리기관	참조함	STRUCTURE	제25조의2①	제25조의2③	0.95	선불충전금의 별도관리|조항 간 참조	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불업자	참조함	STRUCTURE	제25조의2②	제25조의2③	0.95	선불충전금의 직접 운용|조항 간 참조	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불업자	준수함	ACTION	제25조의2제1항에 따라 별도관리하는 선불충전금이 이용자의 재산이라는 뜻을 밝힐 의무	제25조의2④	1.0	선불업자|선불충전금의 보호|이용자 재산 고지 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+제25조의2제1항에 따라 별도관리하는 선불충전금	조건임	LOGICAL	선불업자의 이용자 재산 고지 의무	제25조의2④	0.95	별도관리 선불충전금|고지 대상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+누구든지	금지함	ACTION	제25조의2제1항에 따라 별도관리하는 선불충전금의 상계 또는 압류	제25조의2⑤	1.0	선불충전금의 상계 금지|선불충전금의 압류 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불충전금의 상계 또는 압류(가압류를 포함한다)	제외함	LOGICAL	제25조의2제1항에 따라 별도관리하는 선불충전금	제25조의2⑤	0.9	선불충전금 보호|압류 및 가압류 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불업자	금지함	ACTION	선불충전금의 양도 및 담보 제공	제25조의2⑥	1.0	선불업자|선불충전금 양도 금지|선불충전금 담보 제공 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불충전금의 양도 및 담보 제공	조건임	LOGICAL	합병 또는 영업양도 등 대통령령으로 정하는 경우	제25조의2⑥	0.95	예외 사유|대통령령으로 정하는 경우	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불충전금의 양도 및 담보 제공	참조함	STRUCTURE	제25조의2제1항	제25조의2⑥	1.0	별도관리 선불충전금|제1항에 따른 관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불충전금의 우선 지급	조건임	LOGICAL	선불업자의 허가 또는 등록 취소·말소, 해산 결의, 파산선고, 전자금융업무 정지명령 등	제25조의2⑦	0.95	지급 조건|선불업자의 법적 상태 변화	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불충전금의 우선 지급 절차	위임함	STRUCTURE	대통령령	제25조의2⑦	1.0	이용자의 청구 방법|필요한 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불충전금의 우선 지급	조건임	LOGICAL	이용자의 청구	제25조의2⑦	0.9	지급 요건|이용자의 권리 행사	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제7항 각 호의 사유 발생	조건임	LOGICAL	선불업자 등 그 사실을 알게 된 자로서 대통령령으로 정하는 자의 통지 의무	제25조의2⑧	1.0	사유 발생|통지 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불업자 등 그 사실을 알게 된 자로서 대통령령으로 정하는 자	통보함	REPORT	선불충전금관리기관 등 대통령령으로 정하는 자	제25조의2⑧	1.0	즉시 통지|사실 통보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제7항 각 호의 사유	참조함	STRUCTURE	제25조의2⑦	제25조의2⑧	0.95	조항 참조|사유 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불충전금관리기관	조건임	LOGICAL	제25조의2제7항제2호 또는 제3호	제25조의2제9항	1.0	선불충전금관리기관의 요건 발생|제25조의2제7항제2호 또는 제3호 해당	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+선불충전금관리기관	우선함	LOGICAL	선불업자	제25조의2제9항	0.95	선불충전금의 우선 지급|대상: 별도관리하는 선불충전금	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+선불업자	준수함	ACTION	대통령령으로 정하는 기간 내 선불충전금 재관리 의무	제25조의2제9항	0.95	선불충전금의 재관리|제1항에 따른 다른 선불충전금관리기관을 통한 관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+선불업자	절차를따름	ACTION	제25조의2제1항	제25조의2제9항	0.9	선불충전금의 재관리 절차|다른 선불충전금관리기관을 통한 관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+선불업자	허용함	ACTION	선불충전금관리기관에 이용자 정보 제공	제25조의2⑩	1.0	선불충전금의 보호|이용자 정보 제공 허용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+선불업자의 정보 제공	조건임	LOGICAL	선불충전금관리기관의 선불충전금 이용자 지급(제7항)	제25조의2⑩	0.95	선불충전금 지급 상황|정보 제공의 전제조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+대통령령	정함	LOGICAL	선불충전금의 관리에 필요한 사항	제25조의2제13항	1.0	선불충전금 관리 사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불충전금의 관리 사항	위임함	STRUCTURE	대통령령	제25조의2제13항	0.9	위임 규정|선불충전금 관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불업자	준수함	ACTION	제25조의2에 따른 선불충전금 보호조치의 내용 고지	제25조의3①	1.0	선불충전금 보호조치의 고지의무|고지 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불업자	통보함	REPORT	이용자	제25조의3①	0.9	선불충전금 보호조치의 고지의무|이용자 고지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불충전금 보호조치의 내용	근거함	STRUCTURE	제25조의2	제25조의3①	1.0	선불충전금 보호조치|법적 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	제25조의3제1항에 따른 고지 내용의 세부사항 및 고지 방법	제25조의3②	1.0	선불충전금 보호조치 고지 세부사항|고지 방법	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제25조의3제1항에 따른 고지 내용의 세부사항 및 고지 방법	참조함	STRUCTURE	제25조의3제1항	제25조의3②	0.95	선불충전금 보호조치 고지의무|고지 내용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자지급결제대행업자	준수함	ACTION	제25조의4 제1항에 따른 정산대상금액의 외부관리	제25조의4①	1.0	정산대상금액의 외부관리|전자지급결제대행업자의 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자지급결제대행업자	금지함	ACTION	정산대상금액의 전자지급결제대행 외 목적 사용	제25조의4①	1.0	정산대상금액의 목적 외 사용 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정산대상금액	정의함	LOGICAL	전자지급결제대행 또는 이용자에 대한 환불을 위하여 일시적으로 보유·관리하는 자금	제25조의4①	1.0	정산대상금액의 정의	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정산대상금액의 외부관리	구성함	LOGICAL	신탁	제25조의4①	0.95	외부관리 방법 1	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정산대상금액의 외부관리	구성함	LOGICAL	예치	제25조의4①	0.95	외부관리 방법 2	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정산대상금액의 외부관리	구성함	LOGICAL	대통령령으로 정하는 방법에 따른 지급보증보험	제25조의4①	0.95	외부관리 방법 3	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정산대상금액의 외부관리	절차를따름	ACTION	정산자금관리기관을 통한 관리	제25조의4①	1.0	정산자금관리기관|외부관리 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자지급결제대행업자	근거함	STRUCTURE	제28조제2항제4호의 업무	제25조의4①	0.9	등록 요건|업무 범위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자지급결제대행업자	허용함	ACTION	정산대상금액의 직접 운용	제25조의4②	1.0	전자지급결제대행업자|정산대상금액|직접 운용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정산대상금액의 직접 운용	조건임	LOGICAL	제25조의4제1항제3호에 따른 지급보증보험 가입	제25조의4②	0.95	지급보증보험 가입|정산대상금액	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정산자금관리기관	준수함	ACTION	대통령령으로 정하는 안전한 방법으로 정산대상금액을 운용하는 방법	제25조의4③	1.0	정산대상금액의 안전한 운용|대통령령 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자지급결제대행업자	준수함	ACTION	대통령령으로 정하는 안전한 방법으로 정산대상금액을 운용하는 방법	제25조의4③	1.0	정산대상금액의 안전한 운용|대통령령 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정산자금관리기관	참조함	STRUCTURE	제25조의4①	제25조의4③	0.95	정산대상금액의 외부관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자지급결제대행업자	참조함	STRUCTURE	제25조의4②	제25조의4③	0.95	정산대상금액의 직접 운용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+누구든지	금지함	ACTION	제25조의4제1항에 따라 외부관리하는 정산대상금액의 상계·압류 또는 가압류	제25조의4④	1.0	상계 금지|압류 금지|가압류 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제25조의4제1항에 따라 외부관리하는 정산대상금액	근거함	STRUCTURE	제25조의4①	제25조의4④	0.95	외부관리 정산대상금액|상계 및 압류 금지 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자지급결제대행업자	금지함	ACTION	제25조의4제1항에 따라 외부관리하는 정산대상금액의 양도 및 담보 제공	제25조의4⑤	1.0	정산대상금액의 양도 금지|정산대상금액의 담보 제공 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+합병 또는 영업양도 등 대통령령으로 정하는 경우	예외로함	LOGICAL	전자지급결제대행업자의 정산대상금액 양도 및 담보 제공 금지	제25조의4⑤	0.95	금지 행위의 예외 사유|대통령령으로 정하는 경우	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정산대상금액의 양도 및 담보 제공 금지	조건임	LOGICAL	합병 또는 영업양도 등 대통령령으로 정하는 경우	제25조의4⑤	0.9	예외적 허용 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+정산대상금액의 지급	조건임	LOGICAL	판매자등의 청구	제25조의4⑥	0.95	청구권 행사|지급 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+판매자등	정의함	LOGICAL	판매자, 이용자, 그 청구권의 양수인 또는 대통령령으로 정하는 청구권자	제25조의4⑥	1.0	판매자등의 정의|청구권자 범위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+판매자	정의함	LOGICAL	재화 또는 용역을 제공하는 자	제25조의4⑥	1.0	판매자의 정의	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+정산대상금액의 지급	조건임	LOGICAL	전자지급결제대행업자의 허가 또는 등록 취소·말소, 해산, 파산, 업무정지 등	제25조의4⑥	0.9	지급 사유 발생|전자지급결제대행업자의 신분 변동	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+판매자등의 청구 방법 등 필요한 절차	위임함	STRUCTURE	대통령령	제25조의4⑥	1.0	절차의 위임|대통령령 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자지급결제대행업자의 업무정지	근거함	STRUCTURE	제43조제2항	제25조의4⑥	1.0	전자금융업무 전부의 정지명령|법적 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제6항 각 호의 어느 하나에 해당하는 사유	조건임	LOGICAL	전자지급결제대행업자 등 그 사실을 알게 된 자로서 대통령령으로 정하는 자의 통지 의무	제25조의4⑦	1.0	사유 발생|통지 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자지급결제대행업자 등 그 사실을 알게 된 자로서 대통령령으로 정하는 자	통보함	REPORT	정산자금관리기관 등 대통령령으로 정하는 자	제25조의4⑦	1.0	즉시 통지 의무|사실 통지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자지급결제대행업자 등 그 사실을 알게 된 자로서 대통령령으로 정하는 자	준수함	ACTION	제25조의4⑥	제25조의4⑦	0.9	사유 발생 시 통지|절차 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+정산자금관리기관	충족함	ACTION	제25조의4제6항제2호 또는 제3호의 조건	제25조의4⑧	1.0	정산자금관리기관의 조건 충족	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+전자지급결제대행업자	준수함	ACTION	대통령령으로 정하는 기간 내 재외부관리 의무	제25조의4⑧	0.95	재외부관리 의무|대통령령으로 정하는 기간	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+전자지급결제대행업자	절차를따름	ACTION	제25조의4제1항에 따른 다른 정산자금관리기관을 통한 재외부관리	제25조의4⑧	1.0	재외부관리 방법|제1항 참조	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+정산대상금액을 외부관리한 전자지급결제대행업자	허용함	ACTION	정산자금관리기관	제25조의4⑨	1.0	판매자등에 관한 정보 제공|정산대상금액의 보호	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+정산자금관리기관	준수함	ACTION	제25조의4⑥	제25조의4⑨	0.9	정산대상금액 지급 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+판매자등	권한을가짐	ACTION	정산대상금액에 대한 청구권	제25조의4⑩	1.0	판매자등|정산대상금액 청구권	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+판매자등	우선함	LOGICAL	다른 채권자	제25조의4⑩	0.95	우선변제권|채권자 간 우선순위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+판매자등	보장함	ACTION	전자지급결제대행업자가 정산대상금액으로 외부관리하는 재산에 대한 변제	제25조의4⑩	0.95	정산대상금액의 보호|우선변제권	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	점검함	ACTION	제25조의4에 따른 정산대상금액의 관리 상황	제25조의4제11항	1.0	정산대상금액 관리 상황 점검|분기별 점검 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+대통령령	정함	LOGICAL	외부관리하여야 하는 정산대상금액의 범위 및 산정방법, 외부관리의 기준 및 방법, 정산대상금액의 관리 상황 점검 방식, 그 밖에 정산대상금액의 관리에 필요한 사항	제25조의4 제12항	1.0	정산대상금액의 관리 사항|대통령령 위임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+정산대상금액의 관리 사항	위임함	STRUCTURE	대통령령	제25조의4 제12항	0.95	정산대상금액의 관리 사항|위임 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융거래와 관련한 업무를 수행하는 자	금지함	ACTION	전자금융거래정보의 타인 제공·누설 및 업무상 목적 외 사용	제26조	1.0	전자금융거래정보의 제공 및 사용 제한|비밀유지의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융거래정보의 타인 제공·누설 및 업무상 목적 외 사용	조건임	LOGICAL	이용자의 동의	제26조	0.95	이용자 동의 원칙	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융거래정보의 타인 제공·누설 및 업무상 목적 외 사용	예외로함	LOGICAL	「금융실명거래 및 비밀보장에 관한 법률」 제4조제1항 단서의 규정	제26조	1.0	법률에 따른 예외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융거래정보의 타인 제공·누설 및 업무상 목적 외 사용	예외로함	LOGICAL	다른 법률에서 정하는 경우	제26조	1.0	법률에 따른 예외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융거래정보	구성함	LOGICAL	이용자의 인적 사항	제26조	1.0	전자금융거래정보의 범위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융거래정보	구성함	LOGICAL	이용자의 계좌, 접근매체 및 전자금융거래의 내용과 실적에 관한 정보 또는 자료	제26조	1.0	전자금융거래정보의 범위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	절차를따름	ACTION	대통령령	제27조①	1.0	전자금융거래 관련 절차 마련 시 준수 사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사 또는 전자금융업자	정함	LOGICAL	이용자의 의견 및 불만 반영 절차	제27조①	1.0	분쟁처리 절차|의견·불만 반영	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사 또는 전자금융업자	정함	LOGICAL	이용자의 손해배상 절차	제27조①	1.0	분쟁처리 절차|손해배상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+이용자	조건임	LOGICAL	전자금융거래의 처리에 관한 이의	제27조②	1.0	이의 제기 조건|분쟁 발생	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이용자	절차를따름	ACTION	제27조①의 분쟁처리 절차	제27조②	0.95	절차 준수|제1항의 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이용자	요구함	ACTION	손해배상 등 분쟁처리	제27조②	1.0	분쟁처리 요구권|손해배상 청구	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+이용자	허용함	ACTION	금융감독원 또는 한국소비자원을 통한 분쟁조정 신청	제27조②	1.0	분쟁조정 신청권|제3자 조정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융감독원 또는 한국소비자원 등	권한을가짐	ACTION	분쟁조정	제27조②	0.9	조정 기관|분쟁조정 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	제27조제1항 및 제2항에 따른 분쟁처리 및 분쟁조정의 신청을 위한 구체적인 절차와 방법	제27조③	1.0	분쟁처리 및 분쟁조정 신청 절차|대통령령 위임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제27조제1항 및 제2항에 따른 분쟁처리 및 분쟁조정의 신청을 위한 구체적인 절차와 방법	참조함	STRUCTURE	제27조제1항	제27조③	0.95	분쟁처리 및 분쟁조정 신청|절차적 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제27조제1항 및 제2항에 따른 분쟁처리 및 분쟁조정의 신청을 위한 구체적인 절차와 방법	참조함	STRUCTURE	제27조제2항	제27조③	0.95	분쟁처리 및 분쟁조정 신청|절차적 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	준수함	ACTION	제27조제1항 내지 제3항의 규정에 따른 절차	제27조④	1.0	분쟁처리 및 분쟁조정 절차|의무 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융회사 또는 전자금융업자	절차를따름	ACTION	전자금융거래의 계약 체결 시 절차 명시 의무	제27조④	0.95	계약 체결 시 명시 의무|전자금융거래 계약	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전자금융거래의 계약 체결 시 절차 명시	근거함	STRUCTURE	제27조제1항 내지 제3항	제27조④	0.9	절차의 근거|상위 규정 참조	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전자화폐의 발행 및 관리업무를 행하고자 하는 자	요구함	ACTION	금융위원회의 허가	제28조①	1.0	전자화폐 발행 및 관리업무|금융위원회 허가 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+은행 및 대통령령이 정하는 금융회사	예외로함	LOGICAL	전자화폐의 발행 및 관리업무를 행하고자 하는 자의 금융위원회 허가	제28조①	0.95	은행법에 따른 은행|허가 예외 대상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+은행 및 대통령령이 정하는 금융회사	근거함	STRUCTURE	「은행법」	제28조①	1.0	은행의 법적 근거|은행법 준용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+전자금융업무를 행하고자 하는 자	준수함	ACTION	금융위원회에 전자금융업 등록 의무	제28조②	1.0	전자금융업의 등록|등록 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자자금이체업무	조건임	LOGICAL	금융위원회 등록 대상	제28조②제1호	0.95	전자금융업의 등록|등록 대상 업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+직불전자지급수단의 발행 및 관리	조건임	LOGICAL	금융위원회 등록 대상	제28조②제2호	0.95	전자금융업의 등록|등록 대상 업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불전자지급수단의 발행 및 관리	조건임	LOGICAL	금융위원회 등록 대상	제28조②제3호	0.95	전자금융업의 등록|등록 대상 업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자지급결제대행에 관한 업무	조건임	LOGICAL	금융위원회 등록 대상	제28조②제4호	0.95	전자금융업의 등록|등록 대상 업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+대통령령이 정하는 전자금융업무	조건임	LOGICAL	금융위원회 등록 대상	제28조②제5호	0.95	전자금융업의 등록|등록 대상 업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+은행 및 대통령령이 정하는 금융회사	예외로함	LOGICAL	금융위원회 등록 의무	제28조②	1.0	전자금융업의 등록|등록 면제	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제28조제2항	우선함	LOGICAL	제28조제3항	제28조③	1.0	제28조제2항의 규정에 불구하고	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제28조제3항에 해당하는 자	허용함	ACTION	전자금융업 업무	제28조③	0.95	금융위원회에 등록하지 아니하고 업무 수행 가능	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+하나의 가맹점(가맹점의 사업주가 동일한 경우로 한정한다)에서만 사용되는 선불전자지급수단을 발행하는 자	적용대상임	SCOPE	제28조제3항에 따른 등록 면제 대상	제28조③	0.9	선불전자지급수단 발행자|가맹점 동일성 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+선불전자지급수단의 발행잔액 및 연간 총발행액이 대통령령으로 정하는 금액 미만인 자	적용대상임	SCOPE	제28조제3항에 따른 등록 면제 대상	제28조③	0.9	발행잔액 및 총발행액 기준	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+이용자에게 저장된 금전적 가치에 대한 책임을 이행하기 위하여 대통령령이 정하는 방법에 따라 상환보증보험 등에 가입한 선불전자지급수단 발행자	적용대상임	SCOPE	제28조제3항에 따른 등록 면제 대상	제28조③	0.9	상환보증보험 가입|금전적 가치 책임 이행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+자금이동에 직접 관여하지 아니하고 전자지급거래의 전자적 처리를 위한 정보만을 전달하는 업무 등 대통령령이 정하는 전자지급결제대행 업무 수행자	적용대상임	SCOPE	제28조제3항에 따른 등록 면제 대상	제28조③	0.9	전자지급결제대행 업무|정보 전달 업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제3항제1호 다목에 따라 등록이 면제된 선불전자지급수단 발행자	준용함	STRUCTURE	전자금융업자에 관한 규정(제4조, 제2장(제19조 제외), 제3장(제21조제4항·제21조의2·제21조의3·제23조·제25조 제외), 제37조, 제38조, 제39조제1항·제6항, 제41조제1항, 제43조제2항·제3조, 제46조, 제46조의2 및 제47조)	제28조④	1.0	등록면제자|준용규정|전자금융업자 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제3항제1호 다목에 따라 등록이 면제된 선불전자지급수단 발행자 중 금융사고가 발생하는 자	준용함	STRUCTURE	전자금융업자에 관한 규정(제25조, 제39조제2항 내지 제5항 및 제40조제2항·제3항)	제28조④	1.0	금융사고 발생|추가준용|지급불능 상태	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	조건임	LOGICAL	제28조제1항에 따른 전자금융업 허가	제28조⑤	1.0	전자금융업 허가 조건 부과|허가 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	권한을가짐	ACTION	제28조제1항에 따른 전자금융업 허가에 조건을 붙이는 행위	제28조⑤	0.95	허가 조건 부과 권한|금융위원회 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+전자화폐의 발행 및 관리업무를 행하고자 하는 자	절차를따름	ACTION	금융위원회의 허가	제28조①	1.0	전자화폐 발행 및 관리업무|금융위원회 허가 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+은행법에 따른 은행 그 밖에 대통령령이 정하는 금융회사	예외로함	LOGICAL	전자화폐의 발행 및 관리업무를 행하고자 하는 자의 금융위원회 허가 의무	제28조①	1.0	허가 의무 면제|금융회사 예외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제3항제1호 다목의 규정에 따라 등록이 면제된 선불전자지급수단을 발행하는 자	준용함	STRUCTURE	제4조, 제2장(제19조 제외), 제3장(제21조제4항, 제21조의2, 제21조의3, 제23조 및 제25조 제외), 제37조, 제38조, 제39조제1항·제6항, 제41조제1항, 제43조제2항·제3항, 제46조, 제46조의2 및 제47조의 전자금융업자에 관한 규정	제28조④	1.0	등록면제 선불전자지급수단 발행자|전자금융업자 규정 준용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+소속 임직원의 위법·부당한 행위로 지급불능 상태가 되는 등 대통령령이 정하는 금융사고가 발생하는 선불전자지급수단 발행자	준용함	STRUCTURE	제25조, 제39조제2항 내지 제5항 및 제40조제2항·제3항의 전자금융업자에 관한 규정	제28조④	1.0	금융사고 발생 시 특례|준용 규정 확대	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	권한을가짐	ACTION	제28조제1항에 따른 허가에 조건을 붙이는 행위	제28조⑤	1.0	전자금융업 허가|조건 부과 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제28조제1항에 따른 허가	조건임	LOGICAL	조건	제28조⑤	0.9	허가 조건|부수적 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자채권의 등록 및 관리업무를 행하고자 하는 자	절차를따름	ACTION	금융위원회	제29조①	1.0	전자채권관리기관의 등록|등록 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+전자채권의 등록 및 관리업무를 행하고자 하는 자	준수함	ACTION	제29조①에 따른 등록 절차	제29조①	0.9	전자채권관리기관의 등록|의무 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제21조, 제22조, 제39조, 제41조 및 제43조의 규정	준용함	STRUCTURE	제1항에 따라 등록한 전자채권관리기관	제29조②	1.0	규정 준용|전자채권관리기관	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+제1항에 따라 등록한 전자채권관리기관	조건임	LOGICAL	제21조, 제22조, 제39조, 제41조 및 제43조의 규정 준용	제29조②	0.9	등록 조건|전자채권의 등록 및 관리업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	3
+전자채권관리기관의 전자채권 등록에 관한 절차와 방법 그 밖에 필요한 사항	정함	LOGICAL	대통령령	제29조③	1.0	전자채권 등록 절차|위임규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제28조제1항의 규정에 따라 허가를 받고자 하는 주식회사	충족함	ACTION	자본금 50억원 이상 요건	제30조①	1.0	자본금 요건|허가 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제30조제1항	근거함	STRUCTURE	제28조제1항	제30조①	0.95	허가 절차|법적 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제28조제1항의 규정에 따라 허가를 받고자 하는 자	정함	LOGICAL	주식회사로서의 자본금 50억원 이상 유지	제30조①	0.9	자본금 요건|주식회사 형태	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제28조제2항제4호ㆍ제5호 및 제29조의 규정에 따라 등록할 수 있는 자	준수함	ACTION	제30조제3항에 따른 자본금·출자총액 또는 기본재산 요건	제30조제3항	1.0	등록할 수 있는 자|자본금 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제28조제2항제4호ㆍ제5호 및 제29조의 규정에 따라 등록할 수 있는 자	구성함	LOGICAL	「상법」제170조에서 정한 회사 또는 「민법」제32조에서 정한 법인	제30조제3항	0.95	법적 형태|상법상 회사|민법상 법인	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+분기별 전자금융거래 총액이 30억원 이하의 범위에서 금융위원회가 정하는 기준 이하로 운영하고자 하는 자	예외로함	LOGICAL	제29조에 따라 등록을 하고자 하는 자	제30조제3항제1호	1.0	운영 기준 미만 자|등록 제외 대상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+분기별 전자금융거래 총액이 30억원 이하의 범위에서 금융위원회가 정하는 기준 이하로 운영하고자 하는 자	충족함	ACTION	3억원 이상으로 대통령령으로 정하는 금액의 자본금·출자총액 또는 기본재산	제30조제3항제1호	1.0	자본금 요건|소규모 운영자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제1호 외의 자	충족함	ACTION	5억원 이상으로 대통령령으로 정하는 금액의 자본금·출자총액 또는 기본재산	제30조제3항제2호	1.0	자본금 요건|일반 등록자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+허가를 받고자 하는 자	준수함	ACTION	자본금 50억원 이상 유지 요건	제30조①	1.0	자본금 요건|허가 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+허가를 받고자 하는 자	절차를따름	ACTION	제28조제1항	제30조①	0.95	허가 절차|제28조제1항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+자본금 요건	근거함	STRUCTURE	제28조제1항	제30조①	0.9	자본금 요건|법적 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+허가를 받고자 하는 자	충족함	ACTION	주식회사로서의 자본금 50억원 이상	제30조①	1.0	자본금 요건|주식회사	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제28조제2항제1호부터 제3호까지의 규정에 따라 등록할 수 있는 자	조건임	LOGICAL	「상법」 제170조에서 정한 회사	제30조제2항제1호	1.0	등록 자격 요건|상법상 회사	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제28조제2항제1호부터 제3호까지의 규정에 따라 등록할 수 있는 자	조건임	LOGICAL	특별법에 따라 설립된 법인	제30조제2항제2호	1.0	등록 자격 요건|특별법인	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+특별법에 따라 설립된 법인	제한함	ACTION	선불전자지급수단의 발행 및 관리업무	제30조제2항제2호	0.95	업무 범위 제한|선불전자지급수단	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제28조제2항제1호부터 제3호까지의 규정에 따라 등록할 수 있는 자	충족함	ACTION	자본금 또는 출자총액이 20억원 이상으로서 대통령령으로 정하는 금액 이상일 것	제30조제2항	1.0	자본금 요건|출자총액 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제28조제2항제4호ㆍ제5호 및 제29조	근거함	STRUCTURE	등록할 수 있는 자	제30조③	1.0	등록 근거|등록 자격	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+등록할 수 있는 자	준수함	ACTION	자본금ㆍ출자총액 또는 기본재산의 업무 종류별 금액 이상 유지	제30조③	1.0	자본금 요건|자본금 유지 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+등록할 수 있는 자	충족함	ACTION	「상법」제170조에서 정한 회사 또는 「민법」제32조에서 정한 법인	제30조③	0.95	법적 형태 요건|조직 형태	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+분기별 전자금융거래 총액을 30억원 이하의 범위에서 운영하려는 자	조건임	LOGICAL	3억원 이상으로 대통령령으로 정하는 금액 이상의 자본금ㆍ출자총액 또는 기본재산	제30조③제1호	1.0	운영 규모별 자본금 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+분기별 전자금융거래 총액을 30억원 초과 300억원 이하의 범위에서 운영하려는 자	조건임	LOGICAL	5억원 이상으로 대통령령으로 정하는 금액 이상의 자본금ㆍ출자총액 또는 기본재산	제30조③제2호	1.0	운영 규모별 자본금 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+분기별 전자금융거래 총액을 300억원을 초과하여 운영하려는 자 및 제29조에 따라 전자채권관리기관으로 등록하려는 자	조건임	LOGICAL	10억원 이상으로 대통령령으로 정하는 금액 이상의 자본금ㆍ출자총액 또는 기본재산	제30조③제3호	1.0	운영 규모별 자본금 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제3항제1호 또는 제2호에 해당하는 자	준수함	ACTION	제28조에 따른 등록	제30조④	1.0	등록 의무|전자금융거래업자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+제3항제1호 또는 제2호에 해당하는 자	보고함	REPORT	2분기 이상 계속하여 분기별 전자금융거래 총액이 제3항제1호 또는 제2호의 기준을 초과하는 내용	제30조④	1.0	금융위원회 신고|기준 초과 사실	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+제3항제1호 또는 제2호에 해당하는 자	충족함	ACTION	자본금ㆍ출자총액 또는 기본재산 요건	제30조④	1.0	자본금 요건 충족|금융위원회 정함 기한 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+금융위원회	정함	LOGICAL	자본금ㆍ출자총액 또는 기본재산 요건을 갖추어야 하는 기한	제30조④	0.95	기한 설정 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+2분기 이상 계속하여 분기별 전자금융거래 총액이 제3항제1호 또는 제2호의 기준을 초과하는 경우	조건임	LOGICAL	금융위원회 신고 및 자본금 요건 충족 의무	제30조④	1.0	신고 및 요건 충족 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	2
+허가를 받거나 등록을 하고자 하는 자	준수함	ACTION	제31조제1항에 따른 허가 및 등록의 요건	제31조①	1.0	허가 및 등록 요건|의무 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+허가를 받거나 등록을 하고자 하는 자	충족함	ACTION	제30조에 따른 자본금 또는 기본재산 보유 요건	제31조①	1.0	자본금|기본재산	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+허가를 받거나 등록을 하고자 하는 자	충족함	ACTION	전문인력 및 전산설비 등 물적 시설 요건	제31조①	1.0	전문인력|전산설비|물적 시설	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+허가를 받거나 등록을 하고자 하는 자	충족함	ACTION	대통령령이 정하는 재무건전성 기준	제31조①	1.0	재무건전성 기준	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+허가를 받고자 하는 자	충족함	ACTION	타당하고 건전한 사업계획 요건	제31조①	1.0	사업계획|허가 요건 한정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+허가를 받고자 하는 자	충족함	ACTION	대통령령이 정하는 주요출자자의 요건	제31조①	1.0	주요출자자|출자능력|재무상태|사회적 신용|허가 요건 한정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제31조제1항	근거함	STRUCTURE	제28조 및 제29조	제31조①	1.0	허가 및 등록의 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제31조제1항제4호 및 제5호	예외로함	LOGICAL	등록의 요건	제31조①	1.0	적용 범위 제한|허가 시에만 적용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	정함	LOGICAL	제31조제1항에 따른 허가 및 등록의 세부요건	제31조②	1.0	허가 및 등록의 세부요건 결정|금융위원회의 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제31조제1항에 따른 허가 및 등록의 세부요건	근거함	STRUCTURE	제31조①	제31조②	0.95	허가 및 등록의 요건|법적 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제32조 각 호의 어느 하나에 해당하는 자	제한함	ACTION	제28조 및 제29조에 따른 허가 및 등록	제32조	1.0	허가 및 등록의 결격사유|결격사유자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제32조 제1호에 해당하는 법인 및 대주주	제한함	ACTION	제28조 및 제29조에 따른 허가 및 등록	제32조	0.95	등록말소 후 1년 미경과|결격사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제32조 제2호에 해당하는 법인 및 대주주	제한함	ACTION	제28조 및 제29조에 따른 허가 및 등록	제32조	0.95	허가 또는 등록 취소 후 3년 미경과|결격사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제32조 제3호에 해당하는 회사의 회생절차 중인 회사 및 대주주	제한함	ACTION	제28조 및 제29조에 따른 허가 및 등록	제32조	0.95	회생절차 진행 중|결격사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제32조 제4호에 해당하는 금융위원회가 정하는 자	제한함	ACTION	제28조 및 제29조에 따른 허가 및 등록	제32조	0.95	채무불이행|결격사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제32조 제5호에 해당하는 최근 3년간 금융관계법령 위반 벌금형 이상 처벌자	제한함	ACTION	제28조 및 제29조에 따른 허가 및 등록	제32조	0.95	금융관계법령 위반|벌금형 이상 처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제32조 제6호에 해당하는 제1호 내지 제5호 해당자를 대주주로 둔 법인	제한함	ACTION	제28조 및 제29조에 따른 허가 및 등록	제32조	0.95	대주주 결격사유 승계|결격사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제32조	근거함	STRUCTURE	제28조 및 제29조	제32조	1.0	허가 및 등록의 제한 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제33조의3 제6호에 해당하는 자가 대주주인 법인	금지함	ACTION	제33조의3에 따른 허가 및 등록	제33조의3	1.0	허가 및 등록의 제한|대주주 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제34조에 따라 등록이 말소된 날부터 1년이 지나지 아니한 법인 및 그 대주주	금지함	ACTION	제33조의3에 따른 허가 및 등록	제33조의3	1.0	등록 말소|결격사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제43조제1항에 따라 허가 또는 등록이 취소된 날부터 3년이 지나지 아니한 법인 및 그 대주주	금지함	ACTION	제33조의3에 따른 허가 및 등록	제33조의3	1.0	허가 및 등록 취소|결격사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+「채무자 회생 및 파산에 관한 법률」에 따른 회생절차 중에 있는 회사 및 그 대주주	금지함	ACTION	제33조의3에 따른 허가 및 등록	제33조의3	1.0	회생절차|결격사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융거래 등 상거래에서 채무를 변제하지 아니하여 금융위원회가 정하는 자	금지함	ACTION	제33조의3에 따른 허가 및 등록	제33조의3	1.0	채무불이행|결격사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+최근 3년간 금융관계법령을 위반하여 벌금형 이상의 처벌을 받은 자	금지함	ACTION	제33조의3에 따른 허가 및 등록	제33조의3	1.0	금융관계법령 위반|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제33조의3에 따른 변경허가 또는 변경등록 신청일	정함	LOGICAL	제5호의 허가 또는 등록 신청일	제33조의3	0.95	변경허가|변경등록|기준일	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	절차를따름	ACTION	제33조제1항	제33조제2항	1.0	신청서 접수 절차|제33조제1항의 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	정함	LOGICAL	허가, 등록 또는 인가	제33조제2항	0.95	대통령령이 정하는 바에 따른 허가·등록·인가	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	통보함	REPORT	신청인	제33조제2항	1.0	허가·등록·인가 결과 통보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	절차를따름	ACTION	제28조, 제29조 및 제45조에 따른 허가, 등록 또는 인가	제33조③	1.0	허가·등록·인가 절차|법적 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+금융위원회	통보함	REPORT	허가, 등록 또는 인가 내용	제33조③	1.0	공고 및 통지|지체 없이	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+금융위원회	절차를따름	ACTION	관보에 의한 공고 및 컴퓨터통신 등을 이용한 일반인 대상 통지	제33조③	1.0	공고 방법|통지 방법	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+제28조제1항에 따른 본허가를 받으려는 자	허용함	ACTION	금융위원회에 예비허가를 신청하는 행위	제33조의2①	1.0	예비허가 신청|본허가 신청 자격	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제33조의2①	근거함	STRUCTURE	제28조제1항에 따른 본허가	제33조의2①	0.95	본허가 정의|허가 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+예비허가 신청	조건임	LOGICAL	제28조제1항에 따른 본허가	제33조의2①	0.9	예비허가|본허가 전 단계	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	점검함	ACTION	예비허가를 받으려는 자의 본허가 요건 충족 여부	제33조의2②	1.0	예비허가 결정|본허가 요건 충족 확인	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	참조함	STRUCTURE	제33조의2①	제33조의2②	0.95	예비허가 결정 기준|제1항에 따른 예비허가	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	권한을가짐	ACTION	예비허가에 조건을 붙이는 행위	제33조의2③	1.0	금융위원회|예비허가|조건부 허가	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+금융위원회	참조함	STRUCTURE	제33조의2②	제33조의2③	1.0	금융위원회|제33조의2제2항|근거조항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+예비허가에 조건을 붙이는 행위	조건임	LOGICAL	제33조의2②에 따른 예비허가	제33조의2③	0.9	예비허가|조건부 행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	2
+예비허가	준용함	STRUCTURE	제33조제1항 및 제33조제2항	제33조의2⑤	1.0	예비허가|준용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제28조제2항 및 제29조에 따라 등록을 한 자	권한을가짐	ACTION	등록의 말소 신청	제34조①	1.0	등록의 말소 신청|등록의 말소 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+등록의 말소 신청	절차를따름	ACTION	대통령령	제34조①	0.95	대통령령이 정하는 바|말소 신청 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+등록의 말소 신청	근거함	STRUCTURE	제28조제2항 및 제29조	제34조①	0.9	등록의 근거 조항|법적 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	절차를따름	ACTION	제34조제2항	제34조제3항	1.0	등록 말소 절차|제2항에 따른 등록 말소	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	통보함	REPORT	등록 말소 내용	제34조제3항	1.0	등록 말소 내용의 공고|지체 없는 통지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+등록 말소 내용	구성함	LOGICAL	관보 공고	제34조제3항	0.9	관보 공고|공고 수단	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+등록 말소 내용	구성함	LOGICAL	컴퓨터통신 등을 이용한 일반인 통지	제34조제3항	0.9	컴퓨터통신 이용|일반인 대상 통지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	준수함	ACTION	지체 없이 공고 및 통지할 의무	제34조제3항	1.0	지체 없는 수행|시간적 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제35조제1항	예외로함	LOGICAL	제35조제2항	제35조②	1.0	겸업제한의 예외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+전자금융업자	조건임	LOGICAL	제28조제1항에 따른 허가	제35조②	1.0	겸업 허용 전제 조건|허가 취득	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+전자금융업자	조건임	LOGICAL	전자화폐 미상환잔액 전부에 대한 지급보증 또는 상환보증보험 가입	제35조②	1.0	겸업 허용 전제 조건|보증 확보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+지급보증	조건임	LOGICAL	대통령령이 정하는 금융회사	제35조②	1.0	보증 주체 제한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+전자금융업자	허용함	ACTION	제35조제1항 각 호의 규정에서 정한 업무 외의 업무	제35조②	1.0	겸업 허용|업무 범위 확대	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	3
+선불업자	권한을가짐	ACTION	소액후불결제업무	제35조의2①	1.0	소액후불결제업무의 겸영|승인 기반 업무 수행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+소액후불결제업무	정의함	LOGICAL	재화 또는 용역의 대가의 지급을 위하여 하는 업무로서 이용자의 선불충전금이 부족한 경우에 그 부족분에 대하여 선불업자 스스로의 신용으로 가맹점에 그 대가를 지급하는 업무	제35조의2①	1.0	소액후불결제업무의 정의|신용 결제 방식	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불업자의 소액후불결제업무 수행	절차를따름	ACTION	대통령령으로 정하는 바에 따른 금융위원회의 승인	제35조의2①	0.95	금융위원회 승인 절차|대통령령 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+선불업자	금지함	ACTION	선불충전금을 소액후불결제업무의 재원으로 하는 행위	제35조의2②1	1.0	소액후불결제업무 겸영 시 금지행위|재원 전용 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+선불업자	금지함	ACTION	소액후불결제업무 이용자에게 금전의 대부 또는 융자를 하는 행위	제35조의2②2	1.0	소액후불결제업무 겸영 시 금지행위|대부 및 융자 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	이용자 보호 및 건전한 거래질서를 저해할 우려가 있는 행위	제35조의2②3	1.0	금지행위의 위임|거래질서 저해 행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+선불업자	금지함	ACTION	대통령령으로 정하는 이용자 보호 및 건전한 거래질서를 저해할 우려가 있는 행위	제35조의2②3	1.0	소액후불결제업무 겸영 시 금지행위|포괄적 금지 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+대통령령	정함	LOGICAL	소액후불결제업무의 범위, 이용한도, 총제공한도, 경영 건전성 관리, 신용 정보 관리, 채권회수 관리 방안, 이용자 보호 방안 및 그 밖에 필요한 사항	제35조의2③	1.0	소액후불결제업무의 세부 사항|위임 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+소액후불결제업무의 범위 등 세부 사항	참조함	STRUCTURE	전자금융거래법 제35조의2제1항 및 제2항	제35조의2③	0.95	제1항 및 제2항 규정 사항 외 사항|법적 위임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제2조제15호의 전자화폐가 아닌 것	금지함	ACTION	전자화폐라는 명칭의 사용	제36조①	1.0	유사명칭 사용 금지|전자화폐 명칭 사용 제한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+전자화폐라는 명칭의 사용	조건임	LOGICAL	제2조제15호의 전자화폐	제36조①	0.9	전자화폐 정의와의 관계|명칭 사용의 전제 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제28조제1항의 규정에 따라 허가를 받지 아니한 자	금지함	ACTION	전자화폐라는 명칭의 사용	제36조②	1.0	유사명칭의 사용금지|전자화폐 명칭 사용 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제28조제1항의 규정에 따라 허가를 받지 아니한 자	참조함	STRUCTURE	제28조제1항	제36조②	1.0	허가 요건|준거 조항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불업자	금지함	ACTION	대통령령으로 정하는 재무건전성 요건을 충족하지 아니한 자의 할인발행 또는 적립금 지급 등 경제적 이익 부여 행위	제36조의2제1호	1.0	재무건전성 요건 미충족|경제적 이익 부여 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	재무건전성 요건	제36조의2제1호	1.0	재무건전성 요건|위임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불업자	금지함	ACTION	제25조의2에 따른 별도관리 없이 경제적 이익을 부여하는 행위	제36조의2제2호	1.0	별도관리 의무|경제적 이익 부여 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제25조의2	근거함	STRUCTURE	선불전자지급수단 금액의 별도관리	제36조의2제2호	0.9	별도관리|자금관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불업자	금지함	ACTION	대통령령으로 정하는 기간 내 통지 없이 가맹점 축소 또는 이용조건을 변경하는 행위	제36조의2제3호	1.0	사전통지 의무|가맹점 축소 금지|이용조건 변경 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	이용자에게 통지하여야 하는 기간	제36조의2제3호	0.9	통지 기간|위임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+선불업자	금지함	ACTION	이용자 보호 또는 건전한 거래질서를 저해할 우려가 있는 대통령령 정함 행위	제36조의2제4호	1.0	이용자 보호|거래질서 유지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+대통령령	정함	LOGICAL	이용자 보호 또는 건전한 거래질서를 저해할 우려가 있는 행위	제36조의2제4호	1.0	저해 행위의 범위|위임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+전자지급결제대행업자	준수함	ACTION	전자지급결제대행 계약에서 정한 기한 내에 수수한 대가를 정산하여 지급할 의무	제36조의3①	1.0	전자지급결제대행업자의 정산 의무|수수한 대가 정산 및 지급	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자지급결제대행업자의 정산 의무	예외로함	LOGICAL	대통령령으로 정하는 정당한 사유	제36조의3①	0.95	정당한 사유에 따른 의무 면제|대통령령에 따른 예외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+가맹점	금지함	ACTION	직불전자지급수단, 선불전자지급수단 또는 전자화폐에 의한 거래를 이유로 재화 또는 용역의 제공 등을 거절하는 행위	제37조①	1.0	가맹점의 준수사항|거래 거절 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+가맹점	금지함	ACTION	직불전자지급수단, 선불전자지급수단 또는 전자화폐에 의한 거래를 이유로 이용자를 불리하게 대우하는 행위	제37조①	1.0	가맹점의 준수사항|불리한 대우 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자화폐등	정의함	LOGICAL	직불전자지급수단, 선불전자지급수단 또는 전자화폐	제37조①	1.0	용어의 정의|전자화폐등	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+가맹점	금지함	ACTION	이용자에게 가맹점수수료를 부담하게 하는 행위	제37조②	1.0	가맹점수수료 부담 금지|가맹점의 준수사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+가맹점	금지함	ACTION	재화 또는 용역의 제공 등이 없이 전자화폐등에 의한 거래를 한 것으로 가장하는 행위	제37조제3항제1호	1.0	가맹점의 금지행위|가장거래 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+가맹점	금지함	ACTION	실제 매출금액을 초과하여 전자화폐등에 의한 거래를 하는 행위	제37조제3항제2호	1.0	가맹점의 금지행위|초과거래 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+가맹점	금지함	ACTION	다른 가맹점 이름으로 전자화폐등에 의한 거래를 하는 행위	제37조제3항제3호	1.0	가맹점의 금지행위|명의도용 거래 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+가맹점	금지함	ACTION	가맹점의 이름을 타인에게 빌려주는 행위	제37조제3항제4호	1.0	가맹점의 금지행위|명의대여 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+가맹점	금지함	ACTION	전자화폐등에 의한 거래를 대행하는 행위	제37조제3항제5호	1.0	가맹점의 금지행위|거래대행 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제2조제20호나목에 따른 가맹점	예외로함	LOGICAL	제37조제3항제1호, 제4호 및 제5호	제37조제3항	1.0	가맹점의 금지행위|적용예외	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+가맹점이 아닌 자	금지함	ACTION	가맹점의 이름으로 전자화폐등에 의한 거래	제37조④	1.0	가맹점 명의의 부정 거래 금지|전자화폐등에 의한 거래 금지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+가맹점이 아닌 자	위반함	SANCTION	가맹점의 이름으로 전자화폐등에 의한 거래를 하는 행위	제37조④	0.9	부정 거래 금지 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	준수함	ACTION	가맹점 모집 시 가맹점이 되고자 하는 자의 영업여부 등 확인 의무	제38조①	1.0	가맹점 모집|영업여부 확인 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+가맹점 모집 시 영업여부 등 확인 의무	예외로함	LOGICAL	「여신전문금융업법」 제16조의2의 규정에 따라 이미 확인을 한 가맹점	제38조①	0.95	확인 의무 면제|여신전문금융업법에 따른 확인	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융회사 또는 전자금융업자	금지함	ACTION	가맹점에 대한 손실 전가	제38조②	1.0	가맹점 손실 전가 금지|분실·도난 및 위조·변조 전자화폐 거래	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+분실되거나 도난된 전자화폐등에 의한 거래	조건임	LOGICAL	가맹점 손실 전가 금지	제38조②	0.95	제1호 거래 유형|손실 전가 금지 대상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+위조되거나 변조된 전자화폐등에 의한 거래	조건임	LOGICAL	가맹점 손실 전가 금지	제38조②	0.95	제2호 거래 유형|손실 전가 금지 대상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자	허용함	ACTION	가맹점의 손실 부담	제38조②	0.9	예외적 손실 전가|가맹점의 고의 또는 중대한 과실 증명|계약 체결	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+가맹점의 고의 또는 중대한 과실 증명 및 관련 계약 체결	예외로함	LOGICAL	가맹점에 대한 손실 전가 금지	제38조②	1.0	단서 조항|손실 전가 예외 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자	통보함	REPORT	가맹점	제38조③	1.0	가맹점 고지 의무|금융위원회 정함에 따른 고지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자	통보함	REPORT	가맹점수수료	제38조③제1호	1.0	가맹점 고지 의무|가맹점수수료	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자	통보함	REPORT	제38조②에 따른 가맹점에 대한 책임	제38조③제2호	1.0	가맹점 고지 의무|가맹점 책임	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자	통보함	REPORT	제37조에 따른 가맹점의 준수사항	제38조③제3호	1.0	가맹점 고지 의무|가맹점 준수사항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자	절차를따름	ACTION	금융위원회가 정하는 방법	제38조③	0.95	고지 방법|금융위원회 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융감독원	준수함	ACTION	금융위원회의 지시	제39조①	0.9	금융위원회의 지시 준수|감독 업무 수행 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융감독원	점검함	ACTION	금융회사 및 전자금융업자의 전자금융거래법 또는 이 법에 의한 명령의 준수여부	제39조①	1.0	감독 및 검사|준수여부 점검	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융감독원	권한을가짐	ACTION	금융회사 및 전자금융업자에 대한 감독	제39조①	0.95	감독 권한|감독 대상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융감독원장	요구함	ACTION	금융회사 또는 전자금융업자	제39조②	1.0	업무 및 재무상태 보고|감독을 위한 보고 요구	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융감독원장	참조함	STRUCTURE	제39조①	제39조②	0.95	제1항의 규정에 따른 감독	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	준수함	ACTION	업무 및 재무상태 보고	제39조②	0.9	보고 의무|재무상태 보고	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융감독원장	점검함	ACTION	금융회사 및 전자금융업자의 전자금융업무와 그와 관련된 재무상태	제39조③	1.0	검사|전자금융업무|재무상태	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장	요구함	ACTION	금융회사 및 전자금융업자에 대한 업무와 재무상태에 관한 자료의 제출 또는 관계 인의 출석	제39조③	1.0	자료제출요구|출석요구	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장	권한을가짐	ACTION	금융회사 및 전자금융업자에 대한 검사 및 자료 제출 또는 출석 요구권	제39조③	0.95	감독권한|검사권	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+검사를 하는 자	절차를따름	ACTION	제39조제3항	제39조④	1.0	검사 권한의 근거|제3항의 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+검사를 하는 자	준수함	ACTION	증표를 지니고 관계인에게 내보여야 하는 의무	제39조④	1.0	증표 제시 의무|권한 표시	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+검사를 하는 자	보장함	ACTION	관계인에 대한 권한 표시	제39조④	0.9	증표 제시|권한의 명시	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장	보고함	REPORT	금융위원회	제39조⑤	1.0	검사 결과 보고|검사 결과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융감독원장의 검사 결과 보고	절차를따름	ACTION	금융위원회가 정하는 바	제39조⑤	0.95	보고 절차|금융위원회 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융감독원장의 검사 결과 보고	근거함	STRUCTURE	제39조③	제39조⑤	1.0	검사 근거|금융감독원의 검사 및 자료 제출 요구권	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	권한을가짐	ACTION	금융회사 또는 전자금융업자에 대한 시정명령	제39조⑥제1호	1.0	금융감독 조치|시정명령	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	권한을가짐	ACTION	금융회사 또는 전자금융업자에 대한 주의 또는 경고	제39조⑥제2호	1.0	금융감독 조치|주의|경고	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	권한을가짐	ACTION	임원과 직원에 대한 주의, 경고 또는 문책의 요구	제39조⑥제3호	1.0	금융감독 조치|문책요구	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	권한을가짐	ACTION	임원의 해임권고 또는 직무정지	제39조⑥제4호	1.0	금융감독 조치|해임권고|직무정지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	절차를따름	ACTION	금융감독원장의 건의	제39조⑥	0.95	금융감독 조치|건의 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융감독원장	권한을가짐	ACTION	시정명령, 주의, 경고, 문책의 요구	제39조⑥	0.9	금융감독 조치|위임된 조치 수행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사 또는 전자금융업자의 전자금융거래법 위반	조건임	LOGICAL	금융위원회의 금융감독 조치	제39조⑥	0.95	법 위반|건전한 운영 저해 우려	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	통보함	REPORT	조치의 내용	제39조의2①	1.0	퇴임한 임원 등에 대한 조치 내용 통보|금융감독원장 포함	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	권한을가짐	ACTION	제39조제6항에 따른 조치	제39조의2①	0.9	금융감독원장의 조치 권한 포함|금융감독 조치	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	통보함	REPORT	금융회사 또는 전자금융업자의 장	제39조의2①	0.95	조치 내용 통보 대상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+퇴임한 임원 또는 퇴직한 직원	조건임	LOGICAL	제39조제6항제3호 또는 제4호에 해당하는 조치를 받았을 것으로 인정되는 경우	제39조의2①	1.0	통보 요건|업무집행책임자 포함	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사 또는 전자금융업자의 장	통보함	REPORT	퇴임·퇴직한 해당 임직원	제39조의2②	1.0	제1항에 따른 조치 내용 통보|퇴임 임직원 대상 통보 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자의 장	준수함	ACTION	제39조의2제1항에 따른 통보 내용의 기록·유지	제39조의2②	1.0	기록 및 유지 의무|통보 내용 관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제39조의2제1항에 따른 통보	조건임	LOGICAL	금융회사 또는 전자금융업자의 장의 통보 및 기록·유지 의무	제39조의2②	0.9	의무 발생 조건|제1항 통보 수신	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 및 전자금융업자	준수함	ACTION	금융위원회가 정하는 기준	제40조①	1.0	외부주문등에 관한 계약 체결 및 변경 시 준수사항|전자금융거래의 안전성 및 신뢰성 확보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융회사 및 전자금융업자	조건임	LOGICAL	전자금융보조업자와의 제휴, 위탁 또는 외부주문등에 관한 계약을 체결하거나 변경하는 때	제40조①	0.95	계약 체결 및 변경 조건|외부주문등의 범위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+전자금융보조업자	조건임	LOGICAL	다른 전자금융보조업자와 외부주문등에 관한 계약을 체결하거나 변경하는 때	제40조①	0.95	보조업자 간 계약 체결 및 변경 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회가 정하는 기준	구성함	LOGICAL	전자금융거래의 안전성 및 신뢰성과 금융회사 및 전자금융업자의 건전성 확보	제40조①	0.9	기준의 목적|건전성 확보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+금융위원회	권한을가짐	ACTION	금융회사 또는 전자금융업자에 대한 계약 내용의 시정 또는 보완 지시	제40조②	1.0	시정 또는 보완 지시|경영의 건전성 침해|이용자의 권익 침해	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	참조함	STRUCTURE	제40조①	제40조②	0.95	제1항의 규정에 따른 계약 내용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제40조①의 규정에 따른 계약 내용	조건임	LOGICAL	금융회사 또는 전자금융업자의 경영의 건전성 및 이용자의 권익을 침해함	제40조②	0.9	경영의 건전성 침해|이용자의 권익 침해	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융감독원장	요구함	ACTION	전자금융보조업자	제40조제3항	1.0	자료제출 요구|외부주문등에 대한 감독 및 검사	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장의 자료제출 요구	조건임	LOGICAL	금융위원회 정하는 기준	제40조제3항	0.9	자료제출 기준|금융위원회 기준	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장의 자료제출 요구	조건임	LOGICAL	제40조제1항에 따른 외부주문등과 관련한 금융회사 또는 전자금융업자에 대한 검사	제40조제3항	0.95	검사 수행 조건|외부주문등 관련 검사	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장	권한을가짐	ACTION	전자금융보조업자	제40조④	1.0	자료 미제출 또는 부실 제출 시 조사 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자금융보조업자의 제3항에 따른 자료 미제출 또는 부실한 자료 제출	조건임	LOGICAL	금융감독원장의 전자금융보조업자에 대한 조사	제40조④	0.95	조사 실시의 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융감독원장의 조사	참조함	STRUCTURE	제40조③	제40조④	0.9	자료 제출 의무의 근거 조항	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융감독원장	권한을가짐	ACTION	전자금융보조업자에 대한 자료 요구	제40조⑤	1.0	조사를 위한 자료 요구|감독 및 검사 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장	요구함	ACTION	진술서의 제출	제40조⑤	1.0	조사사항에 관한 진술서|자료 제출 요구	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장	요구함	ACTION	장부ㆍ서류, 그 밖의 물건의 제출	제40조⑤	1.0	조사에 필요한 장부|서류 및 물건 제출	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장	요구함	ACTION	관계인의 출석	제40조⑤	1.0	관계인 출석 요구|조사 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융감독원장의 자료 요구	조건임	LOGICAL	제40조④에 따른 조사	제40조⑤	0.95	조사 필요성|전제 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융보조업자	금지함	ACTION	정보기술부문의 정보보호와 관련된 업무의 제3자 재위탁	제40조⑥	1.0	정보기술부문 업무 재위탁 금지|정보보호 관련 업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	허용함	ACTION	정보기술부문의 정보보호와 관련된 업무의 제3자 재위탁	제40조⑥	0.95	재위탁 예외 인정|전자금융거래정보의 보호 및 안전한 처리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융거래정보의 보호 및 안전한 처리 저해 여부	조건임	LOGICAL	금융위원회의 재위탁 인정	제40조⑥	0.9	재위탁 허용 조건|안전한 처리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제40조제4항에 따른 조사	준용함	STRUCTURE	제39조제4항	제40조제7항	1.0	조사 절차의 준용|외부주문등에 대한 감독 및 검사	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+한국은행	권한을가짐	ACTION	금융회사 및 전자금융업자에 대한 자료제출 요구권	제41조①	1.0	한국은행의 자료제출 요구권|자료제출 요구	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융통화위원회가 전자지급거래와 관련하여 통화신용정책의 수행 및 지급결제제도의 원활한 운영을 위하여 필요하다고 인정하는 때	조건임	LOGICAL	한국은행의 금융회사 및 전자금융업자에 대한 자료제출 요구	제41조①	1.0	권한 행사의 전제조건|통화신용정책 수행|지급결제제도 운영	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+한국은행의 자료제출 요구	조건임	LOGICAL	금융회사 및 전자금융업자의 업무부담을 고려하여 필요한 최소한의 범위로 한정	제41조①	1.0	요구 자료의 범위 제한|업무부담 고려|최소한의 범위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+한국은행	요구함	ACTION	금융회사 및 전자금융업자	제41조①	0.95	자료제출 요구|대상 기관	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+한국은행	권한을가짐	ACTION	금융감독원에 대한 검사 요구	제41조②	1.0	한국은행의 검사 요구권|금융감독원 검사 요구	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+한국은행	권한을가짐	ACTION	한국은행과의 공동검사 요구	제41조②	1.0	한국은행의 검사 요구권|공동검사 요구	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융통화위원회	조건임	LOGICAL	통화신용정책의 수행을 위하여 필요하다고 인정하는 때	제41조②	0.95	검사 요구의 전제 조건|통화신용정책 수행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융감독원에 대한 검사 요구 및 공동검사 요구	적용대상임	SCOPE	전자화폐발행자 및 제28조제2항제1호의 업무를 행하기 위하여 등록한 금융회사 및 전자금융업자	제41조②	1.0	검사 대상 기관|전자화폐발행자|등록 금융회사|전자금융업자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제41조제1항 및 제2항의 요구 방법 및 절차	준용함	STRUCTURE	「한국은행법」 제87조 및 제88조의 규정	제41조③	1.0	자료제출 요구 방법|자료제출 요구 절차|준용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제41조제1항 및 제2항의 요구 방법 및 절차	준용함	STRUCTURE	「금융위원회의 설치 등에 관한 법률」 제62조의 규정	제41조③	1.0	자료제출 요구 방법|자료제출 요구 절차|준용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	정함	LOGICAL	경영지도기준	제42조②	1.0	경영지도기준의 수립|건전경영지도	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+경영지도기준	조건임	LOGICAL	대통령령이 정하는 바	제42조②	0.95	대통령령에 따른 기준 수립	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	정함	LOGICAL	자본의 적정성에 관한 사항	제42조②	1.0	경영지도기준의 세부사항|자본의 적정성	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	정함	LOGICAL	자산의 건전성에 관한 사항	제42조②	1.0	경영지도기준의 세부사항|자산의 건전성	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	정함	LOGICAL	유동성에 관한 사항	제42조②	1.0	경영지도기준의 세부사항|유동성	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	정함	LOGICAL	경영의 건전성 확보를 위하여 필요한 사항	제42조②	1.0	경영지도기준의 세부사항|경영 건전성 확보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+경영지도기준	적용대상임	SCOPE	금융회사 또는 전자금융업자	제42조②	0.9	건전경영지도 대상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	준수함	ACTION	제28조제1항에 따른 허가 및 제28조제2항에 따른 등록	제42조③	1.0	허가|등록	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자	위반함	SANCTION	제42조②의 경영지도기준	제42조③	0.95	경영지도기준 불충족|경영 건전성 저해 우려	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	요구함	ACTION	경영개선을 위한 조치(자본금의 증액, 이익배당의 제한 등)	제42조③	1.0	경영개선 요구|경영 건전성 확보	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	조건임	LOGICAL	금융회사 또는 전자금융업자가 제42조②의 경영지도기준을 충족하지 못하는 등 경영의 건전성을 크게 해할 우려가 있는 때	제42조③	0.98	경영개선 요구 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제28조제1항에 따라 허가를 받은 금융회사 또는 전자금융업자	준수함	ACTION	「금융산업의 구조개선에 관한 법률」 제10조, 제11조제1항·제4항·제5항, 제13조의2, 제14조, 제14조의2부터 제14조의4까지, 제14조의7, 제15조부터 제19조까지, 제27조 및 제28조	제42조④	1.0	재무상태 경영지도기준 미달|금융사고 또는 부실채권 발생|필요한 조치 준용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융회사 또는 전자금융업자의 재무상태 미달 또는 금융사고·부실채권 발생	준용함	STRUCTURE	「금융산업의 구조개선에 관한 법률」 제10조, 제11조제1항·제4항·제5항, 제13조의2, 제14조, 제14조의2부터 제14조의4까지, 제14조의7, 제15조부터 제19조까지, 제27조 및 제28조	제42조④	0.95	경영지도기준 미달|거액의 금융사고|부실채권 발생|필요한 조치	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융위원회	권한을가짐	ACTION	선불업자 또는 전자지급결제대행업자에 대한 시정 명령	제42조의2①	1.0	시정 명령|이용자 보호	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	요구함	ACTION	이용자 등의 보호를 위하여 필요한 조치	제42조의2①	1.0	필요한 조치 요구|이용자 보호	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	조건임	LOGICAL	선불업자가 제25조의2에 따른 선불충전금 별도관리의 기준을 충족하지 못하는 경우	제42조의2①	0.95	기준 미충족|선불충전금 별도관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	조건임	LOGICAL	전자지급결제대행업자가 제25조의4에 따른 정산대상금액 외부관리의 기준을 충족하지 못하는 경우	제42조의2①	0.95	기준 미충족|정산대상금액 외부관리	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	조건임	LOGICAL	이용자 등의 이익을 크게 해칠 우려가 있다고 인정되는 경우	제42조의2①	1.0	이용자 이익 침해 우려	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전자금융업자	준수함	ACTION	대통령령으로 정하는 이용자 보호 사항	제42조의2②	1.0	이용자 보호 사항 공시 의무|대통령령 정함	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전자금융업자	절차를따름	ACTION	금융위원회가 정하는 공시 방법	제42조의2②	0.95	공시 절차|금융위원회 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+이용자 보호 사항 공시	조건임	LOGICAL	금융위원회가 정하는 바	제42조의2②	0.9	공시 조건|금융위원회 결정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	권한을가짐	ACTION	금융회사 또는 전자금융업자의 허가 또는 등록 취소	제43조①	1.0	허가와 등록의 취소권|행정처분권	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자의 허가 또는 등록 취소	조건임	LOGICAL	허위 그 밖의 부정한 방법으로 제28조의 규정에 따른 허가를 받거나 등록을 한 때	제43조①1호	1.0	취소 사유|부정한 방법의 허가/등록	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자의 허가 또는 등록 취소	조건임	LOGICAL	제32조제1호 내지 제5호에 해당하는 때	제43조①2호	1.0	취소 사유|법규 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자의 허가 또는 등록 취소	조건임	LOGICAL	제43조②의 규정에 따른 업무의 정지명령을 위반한 때	제43조①3호	1.0	취소 사유|업무정지명령 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자의 허가 또는 등록 취소	조건임	LOGICAL	정당한 사유 없이 1년 이상 계속하여 영업을 하지 아니한 때	제43조①4호	1.0	취소 사유|영업 중단	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융회사 또는 전자금융업자의 허가 또는 등록 취소	조건임	LOGICAL	법인의 합병이나 파산이나 영업의 폐지 등으로 사실상 영업을 종료한 때	제43조①5호	1.0	취소 사유|영업 종료	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	근거함	STRUCTURE	제28조의 규정에 따른 허가 또는 등록	제43조①	0.9	허가 및 등록의 근거	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	권한을가짐	ACTION	업무 정지 명령	제43조②	1.0	업무 정지 명령|금융위원회의 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	요구함	ACTION	금융회사 또는 전자금융업자	제43조②	0.9	업무 정지|행정처분 대상	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+업무 정지 명령	조건임	LOGICAL	금융회사 또는 전자금융업자의 법령 위반	제43조②	0.95	위반 행위|처분 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사 또는 전자금융업자	위반함	SANCTION	제6조제1항ㆍ제2항, 제16조제1항부터 제4항까지, 제19조제1항, 제21조제1항ㆍ제2항, 제21조의5제2항, 제25조의 2제1항, 제35조, 제35조의2제2항ㆍ제3항, 제36조 또는 제38조제3항ㆍ제4항	제43조②제1호	1.0	법령 위반|처분 사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사 또는 전자금융업자	위반함	SANCTION	제8조제2항 및 제3항	제43조②제2호	1.0	오류 조사 및 처리 의무 위반|처분 사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사 또는 전자금융업자	위반함	SANCTION	제23조, 제39조제6항, 제40조제2항 또는 제42조제3항에 따른 금융위원회의 조치나 지시 또는 명령	제43조②제3호	1.0	금융위원회 명령 불이행|처분 사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사 또는 전자금융업자	위반함	SANCTION	제30조제4항에 따른 신고 의무	제43조②제4호	1.0	신고 미이행|처분 사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사 또는 전자금융업자	허용함	ACTION	전자금융거래의 지급 및 결제를 위한 업무를 계속하여 행하는 것	제43조③	1.0	업무 계속 수행 권한|지급 및 결제 업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자금융거래의 지급 및 결제를 위한 업무를 계속하여 행하는 것	조건임	LOGICAL	제43조① 및 제43조②에 따른 업무의 전부 또는 일부 정지, 허가 또는 등록의 취소	제43조③	0.95	업무 정지|허가 취소|등록 취소	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제43조① 및 제43조②의 규정	근거함	STRUCTURE	업무의 전부 또는 일부 정지, 허가 또는 등록의 취소	제43조③	0.9	행정처분|업무 정지|허가 취소	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융위원회	절차를따름	ACTION	제43조제1항	제43조④	1.0	허가 또는 등록 취소 절차|제43조제1항의 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	보고함	REPORT	허가 또는 등록 취소 내용	제43조④	0.95	관보 공고|내용 고지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+허가 또는 등록 취소 내용	구성함	LOGICAL	관보 공고 및 일반인 고지	제43조④	0.9	공고 의무|정보 제공	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융회사 또는 전자금융업자	위반함	SANCTION	제6조제1항ㆍ제2항, 제16조제1항부터 제4항까지, 제19조제1항, 제21조제1항ㆍ제2항, 제21조의5제2항, 제25조의 2제1항, 제25조의4제1항, 제35조, 제35조의2제2항ㆍ제3항, 제36조 또는 제38조제3항ㆍ제4항	제43조②제1호	1.0	법규 위반|업무 정지 사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	위반함	SANCTION	제23조, 제39조제6항, 제40조제2항, 제42조제3항 또는 제42조의2제1항에 따른 금융위원회의 조치나 지시 또는 명령	제43조②제3호	1.0	금융위원회 조치 불이행|업무 정지 사유	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+금융회사 또는 전자금융업자	허용함	ACTION	처분 전 전자금융거래의 지급 및 결제를 위한 업무 계속 수행	제43조③	1.0	업무 계속 수행 권한|전자금융거래 지급·결제 업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+처분 전 전자금융거래의 지급 및 결제를 위한 업무 계속 수행	조건임	LOGICAL	제43조① 및 제43조②에 따른 업무 정지 또는 허가·등록 취소	제43조③	0.95	업무 정지|허가 또는 등록의 취소	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제43조③	참조함	STRUCTURE	제43조①	제43조③	1.0	허가 또는 등록의 취소	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제43조③	참조함	STRUCTURE	제43조②	제43조③	1.0	업무 정지 명령	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+허가 또는 등록 취소 내용	절차를따름	ACTION	관보 공고 및 컴퓨터통신 등을 이용한 일반인 고지	제43조④	0.9	공고 절차|일반인 고지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+청문	조건임	LOGICAL	허가 또는 등록의 취소	제44조	0.95	취소 전 필수 절차|행정 처분 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제28조제1항에 따라 허가를 받은 전자금융업자	절차를따름	ACTION	금융위원회의 인가	제45조①	1.0	합병·해산·폐업 등의 인가|대통령령이 정하는 바에 따른 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제28조제1항에 따라 허가를 받은 전자금융업자	조건임	LOGICAL	다른 금융회사 또는 전자금융업자와의 합병	제45조①제1호	0.95	합병 시 인가 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제28조제1항에 따라 허가를 받은 전자금융업자	조건임	LOGICAL	해산 또는 전자금융업무의 폐지	제45조①제2호	0.95	해산 또는 폐지 시 인가 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제28조제1항에 따라 허가를 받은 전자금융업자	조건임	LOGICAL	영업의 전부 또는 일부의 양도와 양수	제45조①제3호	0.95	영업 양도·양수 시 인가 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회의 인가	근거함	STRUCTURE	대통령령	제45조①	0.9	대통령령이 정하는 바에 따른 인가 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	권한을가짐	ACTION	제45조제1항에 따른 인가에 조건을 부과할 권한	제45조②	1.0	인가 조건 부과|금융위원회 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제45조제1항에 따른 인가	조건임	LOGICAL	금융위원회의 조건 부과	제45조②	0.9	인가 조건|조건부 인가	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+인가를 받으려는 자	허용함	ACTION	금융위원회에 예비인가를 신청하는 것	제45조의2①	1.0	예비인가 신청|인가를 받으려는 자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제45조제1항에 따른 인가	정의함	LOGICAL	본인가	제45조의2①	1.0	본인가|용어의 정의	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+예비인가 신청	근거함	STRUCTURE	제45조제1항에 따른 인가	제45조의2①	0.9	예비인가|본인가	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+금융위원회	점검함	ACTION	예비인가를 받으려는 자의 본인가 요건 충족 가능성	제45조의2②	1.0	예비인가 결정 시 요건 확인|본인가 요건 충족 여부 점검	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회의 예비인가 여부 결정	조건임	LOGICAL	예비인가를 받으려는 자의 본인가 요건 충족 가능성 확인	제45조의2②	0.9	예비인가 결정 요건|본인가 요건 충족 확인	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회의 예비인가 여부 결정	참조함	STRUCTURE	제45조의2①	제45조의2②	1.0	예비인가 절차 참조	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	권한을가짐	ACTION	제45조의2제2항에 따른 예비인가에 조건을 붙이는 행위	제45조의2③	1.0	예비인가 조건 부과|금융위원회 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+제45조의2제2항에 따른 예비인가	조건임	LOGICAL	금융위원회의 조건 부과	제45조의2③	0.9	예비인가|조건부 부여	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	점검함	ACTION	예비인가 조건의 이행 여부	제45조의2④	1.0	예비인가 조건 이행 확인|금융위원회 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+금융위원회	점검함	ACTION	본인가 요건 충족 여부	제45조의2④	1.0	본인가 요건 확인|금융위원회 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+예비인가를 받은 자	준수함	ACTION	제45조의2③에 따른 예비인가 조건	제45조의2④	0.9	예비인가 조건 이행|본인가 신청 전제조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+본인가 결정	조건임	LOGICAL	예비인가 조건의 이행 및 본인가 요건의 충족	제45조의2④	0.95	본인가 결정 요건|선결 조건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+예비인가	준용함	STRUCTURE	제33조제1항 및 제2항	제45조의2⑤	1.0	예비인가|준용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융위원회	권한을가짐	ACTION	과징금 부과	제46조①	1.0	금융위원회|과징금 부과 권한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자	위반함	SANCTION	제21조제1항 또는 제2항	제46조①	1.0	금융회사|전자금융업자|법규 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제21조제1항 또는 제2항 위반 행위	구성함	LOGICAL	전자금융거래정보의 타인 제공 또는 누설 및 업무상 목적 외 사용	제46조①	0.95	정보 누설|목적 외 사용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+과징금	정함	LOGICAL	50억원 이하	제46조①	1.0	과징금 상한액|금액 제한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+금융회사 또는 전자금융업자의 제21조제1항 또는 제2항 위반	조건임	LOGICAL	과징금 부과	제46조①	0.9	과징금 부과 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+과징금	정함	LOGICAL	5천만원 이하	제46조②	1.0	과징금 상한액|금액 제한	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+과징금 부과	조건임	LOGICAL	제43조제2항 각 호의 어느 하나에 해당함	제46조②	0.95	부과 요건|위반 행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+과징금 부과	절차를따름	ACTION	대통령령	제46조②	1.0	부과 절차|대통령령 준수	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+금융회사 또는 전자금융업자	적용대상임	SCOPE	과징금 부과	제46조②	0.95	부과 대상자|금융회사|전자금융업자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.7	1
+대통령령	정함	LOGICAL	제46조제1항 또는 제2항에 따른 과징금을 부과하는 위반행위의 종별과 정도 등에 따른 과징금의 금액 그 밖에 필요한 사항	제46조③	1.0	과징금 부과 기준|위반행위의 종별|과징금의 금액	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제46조제1항 또는 제2항에 따른 과징금을 부과하는 위반행위의 종별과 정도 등에 따른 과징금의 금액 그 밖에 필요한 사항	근거함	STRUCTURE	제46조제1항	제46조③	0.9	과징금 부과 기준|위반행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+제46조제1항 또는 제2항에 따른 과징금을 부과하는 위반행위의 종별과 정도 등에 따른 과징금의 금액 그 밖에 필요한 사항	근거함	STRUCTURE	제46조제2항	제46조③	0.9	과징금 부과 기준|위반행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+금융위원회	절차를따름	ACTION	국세체납처분의 예	제46조④	1.0	국세체납처분 예에 따른 징수|징수 절차	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제46조제1항 또는 제46조제2항에 따른 과징금	조건임	LOGICAL	기한 이내에 납부하지 아니하는 때	제46조④	0.95	납부 기한 경과|징수 요건	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+금융위원회	위임함	STRUCTURE	과징금의 징수 및 체납처분에 관한 업무	제46조⑤	1.0	과징금 징수 업무 위탁|업무 위탁	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+금융위원회	허용함	ACTION	국세청장에게 과징금의 징수 및 체납처분에 관한 업무를 위탁하는 행위	제46조⑤	0.95	위탁 권한|국세청장	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+과징금의 징수 및 체납처분에 관한 업무 위탁	조건임	LOGICAL	대통령령이 정하는 바	제46조⑤	0.9	위탁 조건|대통령령	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+과오납금의 충당	조건임	LOGICAL	환급받을 자가 금융위원회에 납부하여야 하는 다른 과징금이 있는 경우	제46조의2②	0.95	충당 조건|과오납금 환급	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+과오납금의 충당	근거함	STRUCTURE	제46조의2①	제46조의2②	1.0	환급 절차|제46조의2①의 환급	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+한국은행	권한을가짐	ACTION	전자금융거래 통계조사	제47조①	1.0	전자금융거래 통계조사|통화신용정책 수립 및 시행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+한국은행	요구함	ACTION	정부기관, 금융회사등과 전자금융거래 관련 법인과 단체	제47조①	1.0	통계조사 자료 요구|자료 제출 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	0
+대통령령	정함	LOGICAL	제47조제1항에 따른 전자금융거래 통계조사의 대상과 방법 및 절차	제47조③	1.0	전자금융거래 통계조사 방법 및 절차|위임규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제47조제1항에 따른 전자금융거래 통계조사의 대상과 방법 및 절차	참조함	STRUCTURE	제47조①	제47조③	0.95	통계조사 근거|상위조항 참조	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제21조의4제1호를 위반하여 전자금융기반시설에 접근하거나 저장된 데이터를 조작ㆍ파괴ㆍ은닉 또는 유출한 자	처벌대상임	SANCTION	10년 이하의 징역 또는 1억원 이하의 벌금	제49조①제1호	1.0	전자금융기반시설 침해|데이터 조작 및 유출|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제21조의4제2호를 위반하여 데이터를 파괴하거나 컴퓨터 바이러스, 논리폭탄 또는 메일폭탄 등의 프로그램을 투입한 자	처벌대상임	SANCTION	10년 이하의 징역 또는 1억원 이하의 벌금	제49조①제2호	1.0	데이터 파괴|악성 프로그램 투입|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제21조의4제3호를 위반하여 일시에 대량의 신호, 고출력 전자기파 또는 데이터를 보내거나 전자금융기반시설에 오류 또는 장애를 발생시킨 자	처벌대상임	SANCTION	10년 이하의 징역 또는 1억원 이하의 벌금	제49조①제3호	1.0	전자금융기반시설 장애 유발|서비스 거부 공격|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제26조를 위반하여 전자금융거래정보를 타인에게 제공 또는 누설하거나 업무상 목적 외에 사용한 자	처벌대상임	SANCTION	10년 이하의 징역 또는 1억원 이하의 벌금	제49조①제4호	1.0	전자금융거래정보 유출|정보 오남용|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제28조제4항에 따라 제26조를 준용하는 선불전자지급수단을 발행하는 자	처벌대상임	SANCTION	10년 이하의 징역 또는 1억원 이하의 벌금	제49조①제4호	0.95	선불전자지급수단 발행자|정보보호 의무 위반|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+접근매체를 위조하거나 변조한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제49조②1호	1.0	접근매체 위조|접근매체 변조|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+위조되거나 변조된 접근매체를 판매알선ㆍ판매ㆍ수출 또는 수입하거나 사용한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제49조②2호	1.0	위조·변조 접근매체 유통|접근매체 사용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+분실되거나 도난된 접근매체를 판매알선ㆍ판매ㆍ수출 또는 수입하거나 사용한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제49조②3호	1.0	분실·도난 접근매체 유통|접근매체 사용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자금융기반시설 또는 전자금융거래를 위한 전자적 장치에 침입하여 거짓이나 그 밖의 부정한 방법으로 접근매체를 획득하거나 획득한 접근매체를 이용하여 전자금융거래를 한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제49조②4호	1.0	부정한 방법의 접근매체 획득|전자금융거래 침입	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+강제로 빼앗거나, 횡령하거나, 사람을 속이거나 공갈하여 획득한 접근매체를 판매알선ㆍ판매ㆍ수출 또는 수입하거나 사용한 자	처벌대상임	SANCTION	7년 이하의 징역 또는 5천만원 이하의 벌금	제49조②5호	1.0	부정한 방법의 접근매체 획득|접근매체 유통 및 사용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+전자화폐	간주함	LOGICAL	「형법」 제214조 내지 제217조에 정한 죄의 유가증권	제49조③	1.0	전자화폐의 유가증권 간주	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+전자화폐	처벌대상임	SANCTION	「형법」 제214조 내지 제217조에 정한 죄의 각 그 죄에 정한 형	제49조③	1.0	전자화폐 처벌 기준|형법상 유가증권 관련 죄의 형량 적용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제6조제3항제1호를 위반하여 접근매체를 양도하거나 양수한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 3천만원 이하의 벌금	제49조④제1호	1.0	접근매체 양도·양수 위반|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제6조제3항제2호 또는 제3호를 위반하여 접근매체를 대여받거나 대여한 자 또는 보관ㆍ전달ㆍ유통한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 3천만원 이하의 벌금	제49조④제2호	1.0	접근매체 대여·보관·전달·유통 위반|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제6조제3항제4호를 위반한 질권설정자 또는 질권자	처벌대상임	SANCTION	5년 이하의 징역 또는 3천만원 이하의 벌금	제49조④제3호	1.0	접근매체 질권설정 위반|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제6조제3항제5호를 위반하여 알선ㆍ중개ㆍ광고하거나 대가를 수수ㆍ요구 또는 약속하면서 권유하는 행위를 한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 3천만원 이하의 벌금	제49조④제4호	1.0	접근매체 알선·중개·광고 위반|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제6조의3을 위반하여 계좌와 관련된 정보를 제공받거나 제공한 자 또는 보관ㆍ전달ㆍ유통한 자	처벌대상임	SANCTION	5년 이하의 징역 또는 3천만원 이하의 벌금	제49조④제5호	1.0	계좌정보 제공·보관·유통 위반|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제49조⑤5호에 해당하는 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤5호	1.0	무허가 업무 수행|무등록 업무 수행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤5호에 해당하는 자	위반함	SANCTION	제28조 또는 제29조에 따른 허가 및 등록 의무	제49조⑤5호	1.0	허가 미취득|등록 미취득	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤6호에 해당하는 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤6호	1.0	부정한 방법의 허가/등록	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤6호에 해당하는 자	위반함	SANCTION	제28조 또는 제29조에 따른 허가 및 등록 절차	제49조⑤6호	1.0	허위 허가|부정한 등록	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤6의2에 해당하는 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤6의2	1.0	무승인 소액후불결제업무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤6의2에 해당하는 자	위반함	SANCTION	제35조의2제1항에 따른 소액후불결제업무 승인	제49조⑤6의2	1.0	승인 미취득	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤7호에 해당하는 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤7호	1.0	타 가맹점 명의 거래	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤7호에 해당하는 자	위반함	SANCTION	제37조제3항제3호	제49조⑤7호	1.0	전자화폐등 거래 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤8호에 해당하는 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤8호	1.0	전자화폐등 거래 대행 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤8호에 해당하는 자	위반함	SANCTION	제37조제3항제5호	제49조⑤8호	1.0	전자화폐등 거래 대행 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤9호에 해당하는 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤9호	1.0	가맹점 명의 전자화폐등 거래	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤9호에 해당하는 자	위반함	SANCTION	제37조제4항	제49조⑤9호	1.0	가맹점 명의 거래 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤9의2에 해당하는 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤9의2	1.0	소액후불결제업무 자금 융통 및 중개·알선·권유·광고	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤10호에 해당하는 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤10호	1.0	부정한 방법의 정보 열람/제공	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조⑤10호에 해당하는 자	위반함	SANCTION	전자금융거래정보의 열람 및 제공 규정	제49조⑤10호	1.0	허위/부정한 정보 열람	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조제6항 각 호의 어느 하나에 해당하는 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제49조제6항	1.0	벌칙|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제37조제1항의 규정을 위반하여 전자화폐등에 의한 거래를 이유로 재화 또는 용역의 제공을 거절하거나 이용자를 불리하게 대우한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제49조제6항제3호	1.0	전자화폐등 거래 거절|이용자 불이익 대우|위반행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제37조제2항의 규정을 위반하여 이용자에게 가맹점수수료를 부담하게 한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제49조제6항제4호	1.0	가맹점수수료 전가|위반행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제37조제3항제4호의 규정을 위반하여 가맹점의 이름을 타인에게 빌려준 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제49조제6항제5호	1.0	가맹점 명의 대여|위반행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제45조제1항의 규정에 따른 인가를 받지 아니하고 해당 행위를 한 자	처벌대상임	SANCTION	1년 이하의 징역 또는 1천만원 이하의 벌금	제49조제6항제6호	1.0	무인가 행위|인가 미취득	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자금융거래법 제49조 제1항제1호, 제2호, 제3호 및 제2항제1호, 제2호, 제4호의 미수범	처벌대상임	SANCTION	전자금융거래법 벌칙	제49조⑦	1.0	미수범 처벌|벌칙 적용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+전자금융거래법 제49조제1항부터 제7항까지의 징역형과 벌금형	허용함	ACTION	징역형과 벌금형의 병과	제49조⑧	1.0	징역형|벌금형|병과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제25조의2제1항을 위반하여 선불충전금을 별도관리하지 아니하고 선불전자지급수단을 이용한 전자지급거래 외의 다른 목적으로 사용한 자	처벌대상임	SANCTION	10년 이하의 징역 또는 1억원 이하의 벌금	제49조①제4호	1.0	선불충전금 목적 외 사용|벌칙	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제25조의4제1항을 위반하여 정산대상금액을 외부관리하지 아니하고 전자지급결제대행 외의 다른 목적으로 사용한 자	처벌대상임	SANCTION	10년 이하의 징역 또는 1억원 이하의 벌금	제49조①제5호	1.0	정산대상금액 목적 외 사용|벌칙	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조②	구성함	LOGICAL	전자금융거래법 벌칙 규정	제49조②	0.9	벌칙|개정사항(2013. 5. 22., 2014. 10. 15.)	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	2
+전자화폐	처벌대상임	SANCTION	「형법」 제214조 내지 제217조에 정한 형	제49조③	1.0	형사 처벌|유가증권 관련 죄	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제28조 또는 제29조의 규정에 따라 허가를 받거나 등록을 하지 아니하고 그 업무를 행한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤5호	1.0	무허가 업무 수행|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+허위 그 밖의 부정한 방법으로 제28조 또는 제29조의 규정에 따라 허가를 받거나 등록을 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤6호	1.0	부정한 방법의 허가·등록|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제35조의2제1항을 위반하여 승인을 받지 아니하고 소액후불결제업무를 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤6의2호	1.0	미승인 소액후불결제업무|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제37조제3항제3호의 규정을 위반하여 다른 가맹점의 이름으로 전자화폐등에 의한 거래를 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤7호	1.0	타 가맹점 명의 거래|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제37조제3항제5호의 규정을 위반하여 전자화폐등에 의한 거래를 대행한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤8호	1.0	전자화폐 거래 대행 위반|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제37조제4항의 규정을 위반하여 가맹점의 이름으로 전자화폐등에 의한 거래를 한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤9호	1.0	가맹점 명의 거래 위반|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+소액후불결제업무로 자금을 융통하여 준 자 또는 이를 중개ㆍ알선ㆍ권유ㆍ광고한 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤9의2호	1.0	부당한 자금 융통|중개·알선 행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+허위 그 밖의 부정한 방법으로 전자금융거래정보를 열람하거나 제공받은 자	처벌대상임	SANCTION	3년 이하의 징역 또는 2천만원 이하의 벌금	제49조⑤10호	1.0	부정한 정보 열람·제공|형사처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제49조제1항제1호·제2호 및 제3호의 미수범	처벌대상임	SANCTION	전자금융거래법 벌칙	제49조⑦	1.0	미수범 처벌|벌칙 적용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제49조제2항제1호·제2호 및 제4호의 미수범	처벌대상임	SANCTION	전자금융거래법 벌칙	제49조⑦	1.0	미수범 처벌|벌칙 적용	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+법인의 대표자나 법인 또는 개인의 대리인, 사용인, 그 밖의 종업원	위반함	SANCTION	제49조제1항, 제2항, 제3항, 제4항부터 제7항까지의 위반행위	제50조①	1.0	위반행위|행위자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+제49조제3항	조건임	LOGICAL	「형법」 제216조에서 정한 형으로 처벌하는 경우	제50조①	1.0	처벌범위한정|형법 제216조	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+행위자	처벌대상임	SANCTION	제49조제1항, 제2항, 제3항, 제4항부터 제7항까지의 위반행위	제50조①	0.9	행위자 처벌	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+법인 또는 개인	책임이있음	SANCTION	벌금형	제50조①	1.0	양벌규정|벌금형 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+상당한 주의와 감독을 게을리하지 아니한 경우	예외로함	LOGICAL	법인 또는 개인에 대한 벌금형 부과	제50조①	1.0	면책사유|주의와 감독 의무	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	3
+제21조제1항 또는 제2항을 위반하여 선량한 관리자로서의 주의를 다하지 아니하거나 금융위원회가 정하는 기준을 준수하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제1호	1.0	선량한 관리자로서의 주의|금융위원회 기준 미준수|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제25조의2제1항을 위반하여 선불충전금을 별도관리하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제2호	1.0	선불충전금 별도관리 의무 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제25조의2제6항을 위반하여 별도관리하는 선불충전금을 양도하거나 담보로 제공한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제3호	1.0	선불충전금 양도 및 담보제공 금지 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제36조를 위반하여 전자화폐의 명칭을 사용한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제4호	1.0	전자화폐 명칭 사용 금지 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제36조의2제1호를 위반하여 선불전자지급수단의 할인발행 또는 적립금 지급 등 경제적 이익을 부여한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제5호	1.0	경제적 이익 부여 제한 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제36조의2제2호를 위반하여 경제적 이익을 부여하고 해당 금액을 별도관리하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제6호	1.0	경제적 이익 부여 금액 별도관리 의무 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제36조의2제3호를 위반하여 해당 사실을 기간 내에 통지하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제7호	1.0	통지 의무 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제36조의2제4호를 위반하여 이용자 보호 또는 건전한 거래질서를 저해할 우려가 있는 행위를 한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제8호	1.0	이용자 보호 및 거래질서 저해 행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제37조제5항을 준수하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제9호	1.0	준수 의무 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제39조제3항(제29조제2항에서 준용하는 경우를 포함한다) 또는 제40조제3항ㆍ제4항에 따른 검사, 자료제출, 출석요구 및 조사를 거부 또는 방해하거나 기피한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제10호	1.0	검사 및 조사 방해|자료제출 및 출석요구 거부	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제28조제4항 단서에 따라 해당 규정을 준용하는 선불전자지급수단을 발행하는 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제10호	1.0	선불전자지급수단 발행자 포함	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제42조제1항을 위반하여 보고서를 제출하지 아니하거나 거짓의 보고서를 제출한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제11호	1.0	보고서 제출 의무 위반|허위 보고	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	2
+제51조제2항 각 호의 어느 하나에 해당하는 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제51조②	1.0	과태료 부과 대상|위반 행위자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제13조제2항을 위반하여 전자자금이체의 지급 효력이 발생하도록 하지 아니한 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제51조②제1호	1.0	전자자금이체 지급 효력 미발생|제13조제2항 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제21조의2제1항 또는 제2항을 위반하여 정보보호최고책임자를 지정하지 아니하거나 정보보호최고책임자를 임원으로 지정하지 아니한 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제51조②제2호	1.0	정보보호최고책임자 미지정|정보보호최고책임자 임원 미지정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제21조의2제3항을 위반하여 정보기술부문 업무를 정보보호최고책임자에게 금 겸직하게 하거나 겸직한 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제51조②제3호	1.0	정보보호최고책임자 겸직 금지 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제21조의3제1항을 위반하여 전자금융기반시설의 취약점을 분석ㆍ평가하지 아니한 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제51조②제4호	1.0	전자금융기반시설 취약점 분석·평가 미실시	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제21조의3제2항을 위반하여 보완조치의 이행계획을 수립ㆍ시행하지 아니한 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제51조②제5호	1.0	보완조치 이행계획 미수립·미시행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제22조제2항을 위반하여 전자금융거래기록을 파기하지 아니한 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제51조②제6호	1.0	전자금융거래기록 파기 의무 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제40조제6항을 위반하여 제3자에게 재위탁을 한 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제51조②제7호	1.0	제3자 재위탁 금지 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	0
+제51조제3항 각 호의 위반자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항	1.0	과태료 부과|위반 행위	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제3항 제1호 위반자	위반함	SANCTION	제7조제2항(거래내용에 관한 서면 교부 의무)	제51조제3항제1호	1.0	서면 교부 의무 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제3항 제2호 위반자	위반함	SANCTION	제8조제2항 및 제3항(오류 원인 및 처리 결과 통지 의무)	제51조제3항제2호	1.0	오류 처리 결과 미통지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제3항 제3호 위반자	위반함	SANCTION	제18조제2항(선불전자지급수단 또는 전자화폐의 양도·담보 제공 제한)	제51조제3항제3호	1.0	양도 및 담보 제공 제한 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제3항 제4호 위반자	위반함	SANCTION	제21조제4항(정보기술부문 계획 제출 의무)	제51조제3항제4호	1.0	정보기술부문 계획 미제출	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제3항 제5호 위반자	위반함	SANCTION	제21조의3제1항(전자금융기반시설 취약점 분석·평가 결과 보고 의무)	제51조제3항제5호	1.0	취약점 분석 결과 미보고	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제3항 제6호 위반자	위반함	SANCTION	제21조의5제1항(침해사고 통지 의무)	제51조제3항제6호	1.0	침해사고 미통지	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제3항 제7호 위반자	위반함	SANCTION	제22조제1항(기록의 생성 및 보존 의무)	제51조제3항제7호	1.0	기록 생성 및 보존 의무 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제3항 제8호 위반자	위반함	SANCTION	제24조제1항 또는 제3항(약관의 명시·설명·교부 및 게시·통지 의무)	제51조제3항제8호	1.0	약관 관련 의무 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제3항 제9호 위반자	위반함	SANCTION	제25조제1항(금융위원회 보고 의무)	제51조제3항제9호	1.0	금융위원회 보고 미이행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제3항 제10호 위반자	위반함	SANCTION	제27조제1항(분쟁처리 절차 마련 의무)	제51조제3항제10호	1.0	분쟁처리 절차 미마련	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제3항 제12호 위반자	위반함	SANCTION	제42조제1항(업무별 구분 회계처리 의무)	제51조제3항제12호	1.0	구분 회계처리 의무 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+선불전자지급수단을 발행하는 자	준용함	STRUCTURE	제28조제4항	제51조제3항	1.0	준용 범위 확대	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	0
+제51조제1항 각 호의 어느 하나에 해당하는 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①	1.0	과태료 부과|위반 행위자	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+선불전자지급수단을 발행하는 자	준용함	STRUCTURE	제28조제4항 단서	제51조①	0.95	제10호 적용 범위|준용 규정	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제25조의4제1항을 위반하여 정산대상금액을 외부관리하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제4호	1.0	정산대상금액 외부관리 의무 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제25조의4제5항을 위반하여 정산대상금액을 양도하거나 담보로 제공한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제5호	1.0	정산대상금액 양도 및 담보제공 금지 위반	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제33조의3을 위반하여 변경허가를 받지 아니하거나 변경등록을 하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제6호	1.0	변경허가 및 변경등록 미이행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제36조의3제2항에 따른 시정명령을 이행하지 아니한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제12호	1.0	시정명령 불이행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+제39조제3항 또는 제40조제3항ㆍ제4항에 따른 검사, 자료제출, 출석요구 및 조사를 거부 또는 방해하거나 기피한 자	과태료대상임	SANCTION	5천만원 이하의 과태료	제51조①제14호	1.0	검사 및 조사 방해/거부/기피	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.8	1
+다음 각 호의 어느 하나에 해당하는 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제51조②	1.0	과태료 부과 대상|과태료	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제21조의2제3항을 위반하여 같은 조 제4항의 업무 외의 다른 정보기술부문 업무를 정보보호최고책임자로 하여 겸직하게 하거나 겸직한 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제51조②제3호	1.0	정보보호최고책임자의 겸직 금지 위반|정보기술부문 업무 겸직	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제42조의2제2항을 위반하여 이용자 등을 보호하기 위하여 필요한 사항을 공시하지 아니한 자	과태료대상임	SANCTION	2천만원 이하의 과태료	제51조②제8호	1.0	이용자 보호 사항 공시 미이행	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	1.0	1
+제51조제3항의 위반자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항	1.0	과태료 부과 대상|과태료 금액	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제51조제3항 제1호, 제6호, 제7호, 제8호 및 제10호	준용함	STRUCTURE	제28조제4항	제51조제3항	1.0	제28조제4항 준용|선불전자지급수단을 발행하는 자 포함	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제7조제2항을 위반하여 거래내용에 관한 서면을 교부하지 아니한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항제1호	1.0	거래내용 서면 미교부|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제8조제2항 및 제3항을 위반하여 오류의 원인과 처리 결과를 알리지 아니한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항제2호	1.0	오류 원인 및 결과 미통지|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제18조제2항을 위반하여 선불전자지급수단 또는 전자화폐를 양도하거나 담보로 제공한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항제3호	1.0	선불전자지급수단 및 전자화폐 양도/담보 제공 위반|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제21조제4항을 위반하여 정보기술부문에 대한 계획을 제출하지 아니한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항제4호	1.0	정보기술부문 계획 미제출|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제21조의3제1항을 위반하여 전자금융기반시설의 취약점 분석ㆍ평가의 결과를 보고하지 아니한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항제5호	1.0	취약점 분석·평가 결과 미보고|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제21조의5제1항을 위반하여 침해사고를 알리지 아니한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항제6호	1.0	침해사고 미통지|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제22조제1항을 위반하여 기록을 생성하거나 보존하지 아니한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항제7호	1.0	기록 생성 및 보존 위반|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제24조제1항 또는 제3항을 위반하여 약관의 명시, 설명, 교부를 하지 아니하거나 게시 또는 통지하지 아니한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항제8호	1.0	약관 명시·설명·교부 및 게시·통지 위반|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제25조제1항을 위반하여 금융위원회에 보고하지 아니한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항제9호	1.0	금융위원회 보고 미이행|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제27조제1항을 위반하여 분쟁처리 절차를 마련하지 아니한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항제10호	1.0	분쟁처리 절차 미마련|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
+제42조제1항을 위반하여 제28조제1항 및 제2항의 업무별로 다른 업무와 구분하여 회계처리를 하지 아니한 자	과태료대상임	SANCTION	1천만원 이하의 과태료	제51조제3항제12호	1.0	업무별 구분 회계처리 위반|과태료 부과	2026-06-28	2.0	google/gemma-4-26b-a4b-it	deepseek/deepseek-v4-flash	0.9	1
